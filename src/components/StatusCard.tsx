@@ -38,16 +38,13 @@ function getStatusConfig(status: IncentiveStatus) {
 }
 
 export default function StatusCard({ incentive }: StatusCardProps) {
-  const [displayStatus, setDisplayStatus] = useState<IncentiveStatus>(incentive.status)
   const [stale, setStale] = useState(false)
 
   useEffect(() => {
-    const isDataStale = isStale(incentive.lastVerified)
-    setStale(isDataStale)
-    setDisplayStatus(isDataStale ? 'limited' : incentive.status)
+    setStale(isStale(incentive.lastVerified))
   }, [incentive])
 
-  const config = getStatusConfig(displayStatus)
+  const config = getStatusConfig(incentive.status)
   const formattedDate = formatDate(incentive.lastVerified)
   const formattedUpdated = formatDate(incentive.lastUpdated)
 

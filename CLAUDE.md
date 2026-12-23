@@ -265,8 +265,8 @@ them.
    utilities, so the eight dual-date pages render the same date twice
    under two labels. The invariant `lastUpdated <= lastVerified` is false
    — a page can be corrected without being re-verified.
-3. Stale downgrade is client-side only (`useEffect`), so SSR HTML and
-   crawlers never see it. Undecided design question, not a defect.
+3. A stale entry gets a warning banner, added client-side. Its stored
+   status and color never change.
 4. `ISODate` is declared twice — `incentives.ts:9-11` and
    `utilities.ts:17-18`.
 5. `MIN_STATES` defaults to 40 against 51 entries.
