@@ -462,7 +462,8 @@ export default function IdahoPage() {
           <p className="text-gray-700 leading-relaxed mb-4">
             Idaho Falls Power, the municipal utility serving Idaho Falls, offers the strongest
             heat pump incentive program in the state. Rebates are substantially higher than any
-            investor-owned utility, and zero-interest on-bill financing is available.
+            investor-owned utility, and a zero-interest on-bill loan is available instead of the
+            rebate.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
