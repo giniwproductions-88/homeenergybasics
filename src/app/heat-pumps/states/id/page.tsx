@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title:
     "Idaho Heat Pump Rebates 2026: $300–$2,400 Utility Rebates + OEMR Loans | Home Energy Basics",
   description:
-    "Idaho Power offers $400–$800. Idaho Falls Power covers up to $2,400. Federal tax credits ended. Here\u2019s every Idaho heat pump incentive in 2026.",
+    "Idaho Power offers $800. Idaho Falls Power covers up to $2,400. Federal tax credits ended. Here\u2019s every Idaho heat pump incentive in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/id",
   },
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Idaho in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Idaho heat pump rebates in 2026 come exclusively from utility programs. Idaho Power offers $400\u2013$800 for ducted air-source heat pumps replacing electric heat. Avista offers $300\u2013$600 through its midstream program. Rocky Mountain Power offers $450\u2013$650. Idaho Falls Power offers the most at $2,000\u2013$2,400 for air-source systems. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Idaho rejected IRA-funded HEAR and HOMES rebates.",
+        text: "Idaho heat pump rebates in 2026 come exclusively from utility programs. Idaho Power offers $800 for ducted air-source heat pumps replacing electric heat, or propane or oil heat where natural gas isn\u2019t readily available. Avista offers $300\u2013$600 through its midstream program. Rocky Mountain Power offers $450\u2013$650. Idaho Falls Power offers the most at $2,000\u2013$2,400 for air-source systems. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Idaho rejected IRA-funded HEAR and HOMES rebates.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack utility rebates with other incentives in Idaho?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Stacking options in Idaho are extremely limited. Because Idaho rejected IRA-funded HEAR and HOMES programs and federal tax credits expired, the only layer available is your utility rebate. You can combine a utility rebate with the OEMR State Energy Loan Program (3\u20137% interest, up to $30,000), but the loan reduces financing costs rather than the purchase price. There is no state tax credit for air-source heat pumps.",
+        text: "Stacking options in Idaho are extremely limited. Because Idaho rejected IRA-funded HEAR and HOMES programs and federal tax credits expired, the only layer available is your utility rebate. You can combine a utility rebate with the OEMR State Energy Loan Program (3\u20137% interest, up to $40,000), but the loan reduces financing costs rather than the purchase price. There is no state tax credit for air-source heat pumps.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Do Idaho Power heat pump rebates work for homes with gas heat?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Generally no. Idaho Power\u2019s Heating and Cooling Efficiency Program rebates for ducted air-source heat pumps are only available when replacing electric heating systems such as electric baseboard, ceiling cable, or electric forced-air furnaces. Homes heated by natural gas from Intermountain Gas do not qualify for Idaho Power\u2019s standard heat pump rebates, which is a significant limitation in the Boise metro area.",
+        text: "No. Idaho Power\u2019s $800 rebate for a ducted air-source heat pump in an existing home applies only when replacing an electric forced-air furnace, electric baseboard, ceiling cable or wall units, or a propane or oil furnace in an area where natural gas isn\u2019t readily available. Homes heated by natural gas from Intermountain Gas do not qualify, which is a significant limitation in the Boise metro area.",
       },
     },
     {
@@ -140,23 +140,24 @@ export default function IdahoPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates Still Active</p>
               <p className="text-sm text-green-900">
-                Idaho Power offers <strong>$400–$800</strong> for ducted heat pumps replacing
-                electric heat. Avista offers <strong>$300–$600</strong>. Rocky Mountain Power
+                Idaho Power offers <strong>$800</strong> for ducted heat pumps replacing
+                electric heat (or propane or oil where gas isn&apos;t available). Avista
+                offers <strong>$300–$600</strong>. Rocky Mountain Power
                 offers <strong>$450–$650</strong>.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Idaho Falls Power — Best in State</p>
               <p className="text-sm text-green-900">
-                Idaho Falls Power offers <strong>$2,000–$2,400</strong> for air-source heat pumps
-                plus zero-interest on-bill financing up to $10,000. By far the strongest
-                program in Idaho.
+                Idaho Falls Power offers <strong>$2,000–$2,400</strong> for air-source heat pumps,
+                or a zero-interest on-bill loan up to $10,000 instead of the rebate. By far the
+                strongest program in Idaho.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ OEMR Low-Interest Loan Available</p>
               <p className="text-sm text-green-900">
-                The state&apos;s Energy Loan Program offers <strong>$1,000–$30,000</strong> at
+                The state&apos;s Energy Loan Program offers up to <strong>$40,000</strong> at
                 3–7% interest for heat pump installations. Not a rebate, but reduces financing
                 costs.
               </p>
@@ -165,7 +166,7 @@ export default function IdahoPage() {
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
               <p className="text-sm text-red-900">
                 Section 25C ($2,000 for heat pumps) and Section 25D (30% for geothermal) both
-                ended December 31, 2025. No reinstatement legislation has been introduced.
+                ended December 31, 2025. Bringing them back would take a new act of Congress.
               </p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
@@ -265,40 +266,44 @@ export default function IdahoPage() {
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Term</th>
                   <th className="text-left p-3 font-semibold">Interest Rate</th>
-                  <th className="text-left p-3 font-semibold">Loan Range</th>
+                  <th className="text-left p-3 font-semibold">Maximum Loan</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">3 years</td>
                   <td className="p-3 font-semibold">3%</td>
-                  <td className="p-3">$1,000–$30,000</td>
+                  <td className="p-3">$40,000</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">5 years</td>
                   <td className="p-3 font-semibold">5%</td>
-                  <td className="p-3">$1,000–$30,000</td>
+                  <td className="p-3">$40,000</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">7 years</td>
                   <td className="p-3 font-semibold">7%</td>
-                  <td className="p-3">$1,000–$30,000</td>
+                  <td className="p-3">$40,000</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            A $100 non-refundable application fee applies. The project must be approved and funded
-            before installation begins, and a licensed Idaho contractor is required. Applications
-            are processed first-come, first-served through December 31, 2026.
+            Applying is free, but projects that pass OEMR&apos;s technical review must go through a
+            credit check with a $100 non-refundable credit analysis fee. Loans must be secured with
+            real estate. The project must be approved and funded before installation begins, and a
+            licensed Idaho contractor is required. Applications are processed first-come,
+            first-served until funding runs out or December 31, 2026, whichever comes first. OEMR
+            says it may reopen applications if funding remains after that date.
           </p>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Idaho Falls Power Offers Zero-Interest Financing</p>
             <p className="text-sm text-blue-900">
               If you live in Idaho Falls, the municipal utility offers up to <strong>$10,000</strong> in
-              zero-interest on-bill financing over 60 months — significantly better than the OEMR loan.
-              This can be combined with Idaho Falls Power&apos;s rebates of <strong>$2,000–$2,400</strong> for
-              air-source heat pumps.
+              zero-interest on-bill financing over up to 60 months ($25 administration charge). The
+              loan is offered <strong>instead of</strong> the <strong>$2,000–$2,400</strong> air-source
+              rebate, not on top of it, and requires 12 months of on-time payment history with the
+              City.
             </p>
           </div>
         </div>
@@ -319,9 +324,11 @@ export default function IdahoPage() {
             Idaho Power — Heating and Cooling Efficiency Program
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Idaho Power serves southern Idaho including Boise, Nampa, Meridian, and Twin Falls.
-            Rebates are only available when replacing electric heating systems — homes heated by
-            natural gas from Intermountain Gas generally do not qualify.
+            Idaho Power serves southern Idaho including Boise, Nampa, Meridian, Twin Falls, and
+            Pocatello. Ducted heat pump rebates in existing homes require replacing electric heat,
+            or a propane or oil furnace in an area where natural gas isn&apos;t readily available.
+            Homes heated by natural gas from Intermountain Gas do not qualify. New-construction
+            rebates also apply only where natural gas isn&apos;t readily available.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -336,25 +343,25 @@ export default function IdahoPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Ducted ASHP (existing home)</td>
-                  <td className="p-3">Electric baseboard/ceiling cable</td>
-                  <td className="p-3 font-semibold">$400</td>
+                  <td className="p-3">Electric furnace, baseboard, ceiling cable or wall units; propane or oil where gas isn&apos;t available</td>
+                  <td className="p-3 font-semibold">$800</td>
                   <td className="p-3">7.2 HSPF2</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ducted ASHP (new construction)</td>
-                  <td className="p-3">N/A</td>
+                  <td className="p-3">N/A (only where gas isn&apos;t available)</td>
                   <td className="p-3 font-semibold">$800</td>
                   <td className="p-3">7.2 HSPF2</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ground-source heat pump</td>
-                  <td className="p-3">Electric or propane</td>
+                  <td className="p-3">Electric, propane or oil</td>
                   <td className="p-3 font-semibold">$3,000</td>
                   <td className="p-3">3.5 COP</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Open-loop water-source HP</td>
-                  <td className="p-3">Electric</td>
+                  <td className="p-3">Electric, propane or oil</td>
                   <td className="p-3 font-semibold">$1,000</td>
                   <td className="p-3">3.5 COP</td>
                 </tr>
@@ -367,9 +374,9 @@ export default function IdahoPage() {
             Avista Utilities — Midstream HVAC Program
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Avista serves northern Idaho including Coeur d&apos;Alene, Moscow, and Lewiston. Rebates
-            flow through a midstream program — discounts appear on the contractor invoice rather
-            than as a customer-filed rebate.
+            Avista serves northern Idaho including Coeur d&apos;Alene, Moscow, and Lewiston. Avista
+            pays the discount to your contractor, who may choose to pass it on to you. Ask for it
+            in writing on the quote. There is no rebate form for you to file.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -396,8 +403,7 @@ export default function IdahoPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">HPWH (min 2.1 UEF)</td>
-                  <td className="p-3 font-semibold" colSpan={2}>$500 (retrofit)</td>
-                  <td className="p-3 font-semibold">$150 (new construction)</td>
+                  <td className="p-3 font-semibold" colSpan={3}>$500 retrofit · $150 new construction</td>
                 </tr>
               </tbody>
             </table>
@@ -408,9 +414,12 @@ export default function IdahoPage() {
             Rocky Mountain Power — Wattsmart Homes
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Rocky Mountain Power serves southeastern Idaho including Pocatello and parts of the
+            Rocky Mountain Power serves eastern Idaho including Rexburg, Preston and parts of the
             Idaho Falls area. Equipment must be the primary heat source serving at least 80% of
-            conditioned space.
+            conditioned space. Heat pump rebates are for existing single-family homes only (not new
+            construction or manufactured homes), and conversions from gas, propane, oil or wood
+            heat do not qualify. Heat pump water heater rebates require replacing an electric
+            storage water heater.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -477,7 +486,7 @@ export default function IdahoPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ductless heat pump</td>
-                  <td className="p-3">From zonal electric heat</td>
+                  <td className="p-3">From zonal electric or electric forced-air heat</td>
                   <td className="p-3 font-semibold">$1,600</td>
                 </tr>
                 <tr className="border-b">
@@ -541,10 +550,10 @@ export default function IdahoPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Federal tax credit (25C): $0 (expired)</li>
                 <li>HEAR rebate: $0 (Idaho rejected funding)</li>
-                <li>Idaho Power rebate: $400–$800</li>
+                <li>Idaho Power rebate: $800</li>
                 <li>State tax credit: $0</li>
               </ul>
-              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: ~$400–$800</p>
+              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: ~$800</p>
             </div>
 
             {/* Idaho Falls Power — best case */}
@@ -554,9 +563,9 @@ export default function IdahoPage() {
                 <li>Federal tax credit (25C): $0 (expired)</li>
                 <li>HEAR rebate: $0 (Idaho rejected funding)</li>
                 <li>Idaho Falls Power rebate: $2,000–$2,400</li>
-                <li>Idaho Falls Power zero-interest loan: up to $10,000</li>
+                <li>Or, instead of the rebate: zero-interest loan up to $10,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,000–$2,400 + zero-interest financing</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,000–$2,400 rebate, or zero-interest financing in its place</p>
             </div>
           </div>
 
@@ -660,7 +669,8 @@ export default function IdahoPage() {
               electric forced-air) benefit the most — they qualify for utility rebates and
               will see the largest energy savings. Propane-heated rural homes without natural
               gas access are also strong candidates, given propane&apos;s high and volatile
-              pricing. Gas-heated homes in Boise have the weakest economic case due to $0 in
+              pricing, and in Idaho Power territory they qualify for the same $800 rebate.
+              Gas-heated homes in Boise have the weakest economic case due to $0 in
               utility rebates from Idaho Power and low natural gas prices.
             </p>
           </div>
@@ -724,9 +734,9 @@ export default function IdahoPage() {
               <div>
                 <p className="font-semibold text-gray-900">Confirm equipment meets efficiency requirements</p>
                 <p className="text-sm text-gray-700">
-                  Each utility has specific HSPF2, SEER2, and COP minimums. Rocky Mountain Power
-                  requires equipment on the NEEP cold-climate heat pump list. Verify before
-                  purchasing.
+                  Each utility has specific HSPF2, SEER2, and COP minimums. Rocky Mountain
+                  Power&apos;s $450 cold-climate rebate requires equipment on the NEEP cold-climate
+                  heat pump list. Verify before purchasing.
                 </p>
               </div>
             </div>
@@ -739,7 +749,8 @@ export default function IdahoPage() {
                 <p className="text-sm text-gray-700">
                   If you plan to use the OEMR State Energy Loan Program, apply and receive
                   approval before installation begins. The loan requires a licensed Idaho
-                  contractor and a $100 application fee.
+                  contractor and a $100 credit analysis fee once the project passes technical
+                  review.
                 </p>
               </div>
             </div>
@@ -750,8 +761,8 @@ export default function IdahoPage() {
               <div>
                 <p className="font-semibold text-gray-900">Submit your rebate application</p>
                 <p className="text-sm text-gray-700">
-                  For Avista, the rebate appears as a line-item discount on your contractor
-                  invoice. For Idaho Power and Rocky Mountain Power, submit the application
+                  For Avista, the discount goes to your contractor, so confirm it is on your
+                  quote. For Idaho Power and Rocky Mountain Power, submit the application
                   after installation (within 90 days for Rocky Mountain Power). Idaho Falls
                   Power processes rebates through their energy efficiency office.
                 </p>
@@ -778,16 +789,15 @@ export default function IdahoPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Federal Credit Reinstatement</p>
               <p className="text-sm text-gray-600 mt-1">
-                No legislation to reinstate Sections 25C or 25D has been introduced as of June
-                2026. A change in political control would be required for reinstatement to become
-                plausible. Do not delay an installation expecting credits to return.
+                Bringing back Sections 25C or 25D would take a new act of Congress. Do not delay
+                an installation expecting credits to return.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Utility Program Budgets</p>
               <p className="text-sm text-gray-600 mt-1">
                 Utility rebate programs operate on annual budgets and can be modified or
-                exhausted. Rocky Mountain Power&apos;s Idaho program was updated March 2, 2026.
+                exhausted. Rocky Mountain Power can change its Idaho rebates with 45 days&apos; notice.
                 Check your utility&apos;s program page before purchasing to confirm current
                 rebate amounts and availability.
               </p>

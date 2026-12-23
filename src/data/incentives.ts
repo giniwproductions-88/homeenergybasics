@@ -1241,10 +1241,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "ID",
     stateName: "Idaho",
     status: "limited",
-    lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastVerified: "2026-12-22",
+    lastUpdated: "2026-12-22",
     summary:
-      "Federal tax credits ended Dec 31, 2025. Idaho rejected IRA-funded HEAR and HOMES rebates. Only utility rebates remain: Idaho Power $400\u2013$800, Avista $300\u2013$600, Rocky Mountain Power $450\u2013$650, Idaho Falls Power up to $2,400. No state tax credit for air-source heat pumps.",
+      "Federal tax credits ended Dec 31, 2025. Idaho rejected IRA-funded HEAR and HOMES rebates. Only utility rebates remain: Idaho Power $800 for a ducted heat pump replacing electric heat (or propane or oil where natural gas isn\u2019t available), Avista $300\u2013$600, Rocky Mountain Power $450\u2013$650, Idaho Falls Power up to $2,400 or a zero-interest loan instead. No state tax credit for air-source heat pumps.",
     sources: [
       {
         label: "Idaho Office of Energy and Mineral Resources \u2014 Programs & Incentives",
@@ -1252,19 +1252,31 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "Idaho Power \u2014 Heating and Cooling Efficiency Program",
-        url: "https://www.idahopower.com/energy-environment/ways-to-save/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/",
       },
       {
-        label: "Avista Utilities \u2014 Idaho Single-Family Energy Rebates",
-        url: "https://www.myavista.com/energy-savings/rebates-idaho/single-family-energy-rebates-idaho",
+        label: "Idaho Power \u2014 Ducted Air-Source Heat Pump, Existing Homes",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/",
+      },
+      {
+        label: "Avista Utilities \u2014 HVAC and Water Heating Incentives (Washington and Idaho)",
+        url: "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
       },
       {
         label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Heat Pumps",
         url: "https://wattsmarthomes.com/rebates/air-source-heat-pumps-id/",
       },
       {
+        label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Heat Pump Water Heaters",
+        url: "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-id/",
+      },
+      {
         label: "Idaho Falls Power \u2014 Heating & Air Conditioning Rebates",
         url: "https://www.ifpower.org/accounts-and-services/energy-efficiency/your-home/heating-air-conditioning/",
+      },
+      {
+        label: "Idaho Falls Power \u2014 Water Heating Rebates",
+        url: "https://www.ifpower.org/accounts-and-services/energy-efficiency/your-home/water-heating/",
       },
       {
         label: "OEMR State Energy Loan Program",
