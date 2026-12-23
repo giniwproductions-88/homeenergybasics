@@ -85,7 +85,7 @@ Edit `src/data/incentives.ts` and update:
 - `status` if changed
 - `summary` if needed
 
-The staleness logic automatically flags data older than 30 days.
+The staleness logic automatically flags data older than 90 days.
 
 ## Adding New States
 

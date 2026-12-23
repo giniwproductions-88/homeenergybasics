@@ -5,7 +5,7 @@ import StateFilter from '@/components/StateFilter'
 
 export const metadata: Metadata = {
   title: 'Heat Pump Incentive Status | Home Energy Basics',
-  description: 'Day-accurate heat pump rebate status by state. Are programs open, limited, or paused? We track it so you know before you call.',
+  description: 'Heat pump rebate status by state, with the date we last checked each one. Are programs open, limited, or paused? Know before you call.',
   alternates: {
     canonical: 'https://homeenergybasics.com/heat-pumps',
   },
@@ -27,7 +27,7 @@ export default function HeatPumpsPage() {
               Heat Pump Incentive Status
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
-              Day-accurate status on heat pump rebates. Are programs open, limited, or paused?
+              Heat pump rebate status by state, with the date we last checked each one. Are programs open, limited, or paused?
               We track it so you know before you call an installer.
             </p>
           </div>

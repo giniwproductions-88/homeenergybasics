@@ -53,7 +53,7 @@ export default function AboutPage() {
               <li>Check official state and utility program pages directly</li>
               <li>Note the date we last verified each status</li>
               <li>Mark programs as "limited" when funding caps, waitlists, or regional restrictions apply</li>
-              <li>Automatically flag data as potentially stale after 30 days without verification</li>
+              <li>Automatically flag data as potentially stale after 90 days without verification</li>
             </ul>
 
             <h3>What Our Timestamps Mean</h3>
@@ -62,7 +62,7 @@ export default function AboutPage() {
               <li><strong>"Last verified":</strong> When we last checked the official sources</li>
             </ul>
             <p>
-              If data is more than 30 days old, we force the status to "limited" and show a warning. 
+              If data is more than 90 days old, we force the status to "limited" and show a warning. 
               This prevents stale data from misleading visitors.
             </p>
 

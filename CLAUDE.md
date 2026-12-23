@@ -52,9 +52,11 @@ operator's instruction supplies the literal date AND names the source that
 was verified. Absent both, refuse and say the date should move.
 
 `lastUpdated` is the opposite: directive, not permissive. It records the
-edit, not a claim about the world. When an edit changes rendered page
-content, move `lastUpdated` to that date — without asking, and without
-needing a source. The two fields are independent. A page can be corrected
+edit, not a claim about the world. On every edit that changes
+reader-visible page content, set `lastUpdated` to today's date — without
+being told, without asking, and without needing a source. This never
+extends to `lastVerified`: you still never originate it. The two fields
+are independent. A page can be corrected
 without being re-verified, so `lastUpdated` may be later than
 `lastVerified`; there is no ordering rule between them.
 
@@ -174,7 +176,7 @@ is still **coherent**. Both are required before the word "clean."
 - [ ] The rendered read belongs to the operator; don't claim it
 
 Sweep the **written file**, never the script's intent (rule 5).
-Expired calendar claims outrank the 30-day clock — grep touched pages for
+Expired calendar claims outrank the 90-day clock — grep touched pages for
 month names + "through" + "expires" (rule 6).
 
 ---

@@ -546,7 +546,7 @@ export default function FederalCreditExpiredPage() {
                 Heat Pump Incentive Status
               </h3>
               <p className="text-gray-600 text-sm">
-                Day-accurate status on heat pump rebates by state.
+                Heat pump rebate status by state, with the date we last checked each one.
               </p>
             </Link>
             <Link

@@ -513,7 +513,7 @@ export default function BatteryPage() {
                 Heat Pump Incentive Tracker
               </h3>
               <p className="text-gray-600 text-sm">
-                Day-accurate status on heat pump rebates across 7 states.
+                Heat pump rebate status for all 50 states and DC, with the date we last checked each one.
               </p>
             </Link>
             <Link

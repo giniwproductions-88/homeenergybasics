@@ -2528,11 +2528,11 @@ export function getDaysSinceVerification(lastVerified: string): number {
 }
 
 /**
- * Check if verification is stale (> 30 days old).
- * Exactly 30 days = not stale.
+ * Check if verification is stale (> 90 days old).
+ * Exactly 90 days = not stale.
  */
 export function isStale(lastVerified: string): boolean {
-  return getDaysSinceVerification(lastVerified) > 30;
+  return getDaysSinceVerification(lastVerified) > 90;
 }
 
 export function getStatusDisplay(status: IncentiveStatus): {
