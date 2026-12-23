@@ -58,8 +58,8 @@ export default function AboutPage() {
 
             <h3>What Our Timestamps Mean</h3>
             <ul>
-              <li><strong>"As of":</strong> The date the displayed status was accurate</li>
-              <li><strong>"Last verified":</strong> When we last checked the official sources</li>
+              <li><strong>"Updated":</strong> The date we last changed what the page says</li>
+              <li><strong>"Sources last checked":</strong> The date we last checked the page against official sources</li>
             </ul>
             <p>
               If data is more than 90 days old, we force the status to "limited" and show a warning. 
@@ -68,8 +68,9 @@ export default function AboutPage() {
 
             <h3>Our Sources</h3>
             <p>
-              We only cite official sources: state energy agencies, utility company program pages, 
-              and federal government resources. We don't rely on news articles, forums, or aggregator sites.
+              We check rebate amounts and program status against official sources: state energy agencies,
+              utility program pages, and federal government resources. Some pages also cite news reports
+              for background, such as a legislature&apos;s vote.
             </p>
 
             <h2>What We Don't Do</h2>
