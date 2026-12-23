@@ -24,6 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/heat-pumps/tracker`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/battery`,
       lastModified: new Date(),
       changeFrequency: "weekly",
@@ -61,6 +67,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/heat-pumps/vs-furnace`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/heat-pumps/savings-by-state`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
