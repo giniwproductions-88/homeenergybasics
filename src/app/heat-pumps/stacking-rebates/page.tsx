@@ -532,8 +532,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-amber-900">
                 HEAR rebates are not retroactive. If your state has approved HEAR funding
                 but the program has not launched yet, installing a heat pump now means you
-                cannot claim HEAR later. In states like New Hampshire, Connecticut, and
-                Pennsylvania where launch is expected in 2026, waiting could save you
+                cannot claim HEAR later. In states like Pennsylvania, where the
+                program lists a spring 2027 launch, waiting could save you
                 $4,000–$8,000.
               </p>
             </div>

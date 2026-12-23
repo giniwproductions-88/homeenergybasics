@@ -475,8 +475,7 @@ export default function HeatPumpCostPage() {
                   <td className="p-3 text-sm">
                     <Link href="/heat-pumps/states/ct" className="text-brand-600 hover:underline">CT</Link>,{" "}
                     <Link href="/heat-pumps/states/mn" className="text-brand-600 hover:underline">MN</Link>,{" "}
-                    <Link href="/heat-pumps/states/or" className="text-brand-600 hover:underline">OR</Link>,{" "}
-                    <Link href="/heat-pumps/states/pa" className="text-brand-600 hover:underline">PA</Link>
+                    <Link href="/heat-pumps/states/or" className="text-brand-600 hover:underline">OR</Link>
                   </td>
                 </tr>
                 <tr className="border-b">
@@ -487,7 +486,8 @@ export default function HeatPumpCostPage() {
                     <Link href="/heat-pumps/states/tx" className="text-brand-600 hover:underline">TX</Link>,{" "}
                     <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">OH</Link>,{" "}
                     <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">FL</Link>,{" "}
-                    <Link href="/heat-pumps/states/id" className="text-brand-600 hover:underline">ID</Link>
+                    <Link href="/heat-pumps/states/id" className="text-brand-600 hover:underline">ID</Link>,{" "}
+                    <Link href="/heat-pumps/states/pa" className="text-brand-600 hover:underline">PA</Link>
                   </td>
                 </tr>
               </tbody>

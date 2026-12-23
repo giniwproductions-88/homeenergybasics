@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Pennsylvania Heat Pump Rebates 2026: Phase V Utility Amounts Rolling Out | Home Energy Basics",
+    "Pennsylvania Heat Pump Rebates 2026: Up to $1,500 by Utility | Home Energy Basics",
   description:
-    "Act 129 Phase V is live: PECO, PPL, and UGI have published new rebate amounts; Duquesne Light and FirstEnergy have not. Penn Energy Savers still not launched. What PA homeowners can claim now.",
+    "Five Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/pa",
   },
   openGraph: {
-    title: "Pennsylvania Heat Pump Rebates 2026",
+    title: "Pennsylvania Heat Pump Rebates 2026: Up to $1,500 by Utility",
     description:
-      "Act 129 Phase V rebates are live at PECO, PPL, and UGI, pending at Duquesne Light and FirstEnergy, and Penn Energy Savers has not launched \u2014 what Pennsylvania homeowners can claim in 2026.",
+      "Five Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
     url: "https://homeenergybasics.com/heat-pumps/states/pa",
     type: "article",
     publishedTime: "2026-03-22T16:55:34-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Pennsylvania in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on your utility. Act 129 Phase V began June 1, 2026, and three utilities have published new, claimable rebate schedules: PECO (up to $300 for an air-source heat pump, up to $300 for a ductless mini-split), PPL ($225\u2013$325 for heat pumps, or $350\u2013$475 for households at or below 250% of the federal poverty level), and UGI Electric ($500 air-source heat pump; mini-splits $175\u2013$300 per ton, up to $1,500). In the Philadelphia area, the EAP Fall 2026 instant rebate adds $250\u2013$1,650 through participating contractors (contracts August 3\u2013November 13, 2026) and can be combined with PECO rebates. Duquesne Light\u2019s program is \u201ccurrently being refreshed\u201d with no published amounts, and FirstEnergy\u2019s portal still shows only Phase IV closeout information. The Penn Energy Savers (HEAR/HOMES) program has still not launched \u2014 DOE issued new program guidance on June 1, 2026, and DEP is revising the program to comply. Federal 25C/25D credits ended December 31, 2025. Also available: the PHFA HEELP loan (1% APR), the KEEP loan, PA Weatherization Assistance, LIHEAP crisis grants, and \u2014 in Philadelphia \u2014 the Energy Authority\u2019s Built to Last program.",
+        text: "It depends on your utility. FirstEnergy (Met-Ed, Penelec, Penn Power, West Penn Power) pays $750\u2013$1,000 for a ducted heat pump, $750 for a mini-split, and $1,500 when either replaces working electric resistance heat. UGI Electric pays $500 for an air-source heat pump and up to $1,500 for a mini-split. PPL pays $225\u2013$325, or $350\u2013$475 for households at or below 250% of the federal poverty level. PECO pays $200\u2013$300 for a ducted heat pump and $150\u2013$300 for a mini-split. Duquesne Light takes $215 off a ducted heat pump and $80 off a mini-split at purchase. Penn Energy Savers (HEAR/HOMES) has not opened; its site lists spring 2027. The Philadelphia-area EAP fall rebate closed to new contracts on November 13, 2026. Federal 25C/25D credits ended December 31, 2025. Also available: the PHFA HEELP loan (1% APR), the KEEP loan, PA Weatherization Assistance, LIHEAP, and, in Philadelphia, the Energy Authority\u2019s Built to Last (waitlist) program.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack utility rebates with Penn Energy Savers in Pennsylvania?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes in principle \u2014 Act 129 utility rebates and Penn Energy Savers draw on different funding sources. Today only the utility side is claimable: PECO, PPL, and UGI have published Phase V rebates, while Penn Energy Savers has not launched. HEELP and KEEP loans are available now and stack with utility rebates. Total incentives generally cannot exceed total project cost.",
+        text: "Yes in principle \u2014 utility rebates and Penn Energy Savers draw on different funding sources. Today only the utility side is open. Penn Energy Savers lists a spring 2027 launch. HEELP and KEEP loans are available now and stack with utility rebates. Total incentives generally cannot exceed total project cost.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "What is the Penn Energy Savers program?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Penn Energy Savers is Pennsylvania\u2019s IRA-funded rebate program (HEAR/HOMES), allocated $258.9 million ($129.2M HEAR, $130M HOMES). When launched, HEAR will cover up to 100% of costs for households below 80% AMI (heat pump cap $8,000) and 50% of costs for households at 81\u2013150% AMI. DEP estimates it will serve 12,000\u201316,000 residents. On June 1, 2026, DOE released new program guidance; DEP\u2019s Energy Programs Office is revising the program design to comply before launching. There is no confirmed launch date.",
+        text: "Penn Energy Savers is Pennsylvania\u2019s IRA-funded rebate program (HEAR/HOMES), allocated $258.9 million (about $129 million each for HEAR and HOMES). When launched, HEAR will cover up to 100% of costs for households below 80% AMI (heat pump cap $8,000) and 50% of costs for households at 81\u2013150% AMI. DEP estimates it will serve 12,000\u201316,000 residents. It has not opened yet. The program\u2019s site lists a spring 2027 launch, and a limited pilot is planned first.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "When do Pennsylvania Act 129 utility rebates expire?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Act 129 Phase V runs June 1, 2026 through May 31, 2031, so utility rebate funding is in place for five years \u2014 but each utility publishes its own schedule and can modify amounts or exhaust annual funding. As of July 2026, PECO, PPL, and UGI have published Phase V amounts; Duquesne Light\u2019s program is being refreshed and FirstEnergy has not posted a new schedule. PECO requires applications within 90 days of purchase or installation for equipment bought on or after June 1, 2026, and PPL requires postmark within 180 days of installation. Confirm the deadline with your utility before you install.",
+        text: "Act 129 Phase V runs June 1, 2026 through May 31, 2031 and covers PECO, PPL, Duquesne Light, and FirstEnergy. Each utility sets its own amounts and can change them or run out of funds. PECO must receive applications within 90 days of purchase or installation. PPL requires a postmark within 180 days of installation. FirstEnergy\u2019s product pages say 90 days from purchase and its form says 180, so apply within 90. Duquesne Light\u2019s discount comes off at purchase. UGI Electric runs a separate voluntary program outside Act 129.",
       },
     },
     {
@@ -72,7 +72,7 @@ const faqJsonLd = {
       name: "Who administers Pennsylvania\u2019s heat pump programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Utility rebates are administered by each electric utility under PUC-regulated Act 129. Penn Energy Savers (HEAR/HOMES) is administered by the PA Department of Environmental Protection. The HEELP loan is administered by the PA Housing Finance Agency. There is no single statewide rebate program \u2014 your utility territory is the primary variable.",
+        text: "Utility rebates are administered by each electric utility, most of them under the state\u2019s Act 129 program. Penn Energy Savers (HEAR/HOMES) is administered by the PA Department of Environmental Protection. The HEELP loan is administered by the PA Housing Finance Agency. There is no single statewide rebate program \u2014 your utility territory is the primary variable.",
       },
     },
   ],
@@ -111,7 +111,7 @@ export default function PennsylvaniaPage() {
             Pennsylvania Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Pennsylvania&apos;s utility rebates are coming back online. Act 129 <strong>Phase V began June 1, 2026</strong>, and three of the five rebate-paying utilities &mdash; PECO, PPL, and UGI Electric &mdash; have published new heat pump rebate schedules that are claimable today. Duquesne Light&apos;s program is &quot;currently being refreshed,&quot; and FirstEnergy&apos;s portal still shows only Phase IV closeout information. Federal tax credits ended December 31, 2025, and <strong>Penn Energy Savers still has not launched</strong>. This guide covers each utility&apos;s current amounts, the Philadelphia-area EAP fall rebate (contract window August 3&ndash;November 13), the 1% HEELP loan, and what to watch for.
+            Five Pennsylvania electric utilities now have heat pump rebates open. FirstEnergy pays <strong>$750&ndash;$1,000</strong> for a ducted heat pump, or <strong>$1,500</strong> if it replaces working electric resistance heat. UGI Electric pays <strong>$500</strong>, PPL <strong>$225&ndash;$475</strong>, PECO <strong>$200&ndash;$300</strong>, and Duquesne Light takes <strong>$215</strong> off at purchase. Federal tax credits ended December 31, 2025, and Penn Energy Savers is listed for spring 2027. This guide covers all major Pennsylvania heat pump incentives available in 2026, including each utility&apos;s current amounts, the 1% HEELP loan, and what to watch for. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {paIncentive.lastUpdated === paIncentive.lastVerified ? (
@@ -138,25 +138,25 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; Utility rebates: rolling out territory by territory</p>
-              <p className="text-sm text-amber-900">Act 129 Phase V began June 1, 2026. PECO, PPL, and UGI Electric have published new rebate amounts and are accepting applications. Duquesne Light&apos;s program is being refreshed and FirstEnergy has not posted a Phase V schedule. Confirm your utility&apos;s current amounts before you buy.</p>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">&#10003; Five utilities now pay heat pump rebates</p>
+              <p className="text-sm text-green-900">FirstEnergy: $750&ndash;$1,000, or $1,500 when replacing working electric resistance heat. UGI Electric: $500, or up to $1,500 for a mini-split. PPL: $225&ndash;$475. PECO: $150&ndash;$300. Duquesne Light: $80&ndash;$215 off at purchase.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">&#10003; Low-interest loans available now</p>
-              <p className="text-sm text-green-900">HEELP: $1,000&ndash;$10,000 at 1% fixed APR for 10 years. KEEP: $2,500&ndash;$25,000 at below-market rates. Both are open today and stack with utility rebates.</p>
+              <p className="text-sm text-green-900">HEELP: $1,000&ndash;$10,000 at 1% fixed APR for 10 years, with income limits. KEEP: $2,500&ndash;$25,000 at 4.99%&ndash;7.99%, depending on the term. Both are open today and stack with utility rebates.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">&#10003; Income-based help is unaffected</p>
-              <p className="text-sm text-green-900">Weatherization Assistance (at or below 200% FPL), LIHEAP crisis grants, and Philadelphia&apos;s Built to Last (100% coverage for low-income homeowners) never ran on Act 129 money and are open now.</p>
+              <p className="text-sm text-green-900">Weatherization Assistance (at or below 200% FPL), LIHEAP crisis grants (season open through April 23, 2027), and Philadelphia&apos;s Built to Last never ran on Act 129 money. Built to Last has a long waitlist.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">&#10007; Federal tax credits expired</p>
               <p className="text-sm text-red-900">Section 25C ($2,000/year for heat pumps) and Section 25D (30% for geothermal) both ended December 31, 2025. Equipment installed in 2026 does not qualify even if purchased in 2025.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; Penn Energy Savers has not launched yet</p>
-              <p className="text-sm text-amber-900">Pennsylvania was allocated $258.9 million in HEAR/HOMES funding, and administrators are hired (EGIS BLN for HEAR, Resource Innovations for HOMES). On June 1, 2026, DOE issued new program guidance; DEP is revising the program to comply before launching. No confirmed launch date. Do not sign contracts contingent on Penn Energy Savers funding until the program officially opens.</p>
+              <p className="font-semibold text-amber-800 mb-1">&#9888; Penn Energy Savers: listed for spring 2027</p>
+              <p className="text-sm text-amber-900">Pennsylvania was allocated $258.9 million in HEAR/HOMES funding. The program&apos;s site now lists a spring 2027 launch, with a limited pilot first. Its income tiers stop at 150% of Area Median Income (AMI). Do not sign contracts that depend on this money until the program opens.</p>
             </div>
           </div>
         </div>
@@ -186,9 +186,9 @@ export default function PennsylvaniaPage() {
       {/* 5. PENN ENERGY SAVERS / HEAR */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Penn Energy Savers (HEAR/HOMES) &mdash; not yet launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Penn Energy Savers (HEAR/HOMES) &mdash; expected spring 2027</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Pennsylvania was allocated <strong>$258.9 million</strong> ($129.2M for HEAR, $130M for HOMES). Program administrators have been hired &mdash; EGIS BLN for HEAR (December 2025) and Resource Innovations for HOMES (August 2025). As of July 2026 <strong>the program has not launched</strong>. On June 1, 2026, DOE released new program guidance; DEP&apos;s Energy Programs Office is working to bring the program design into compliance before opening it to consumers. DEP estimates the program will serve 12,000&ndash;16,000 residents.
+            Pennsylvania was allocated <strong>$258.9 million</strong> (about $129 million each for HEAR and HOMES). Program administrators have been hired &mdash; EGIS BLN for HEAR (December 2025) and Resource Innovations for HOMES (August 2025). As of December 22, 2026 <strong>the program has not opened</strong>. Its site lists a spring 2027 launch, and a limited pilot is planned first. The Department of Environmental Protection (DEP) has been adjusting the program to federal guidance issued June 1, 2026. DEP estimates the program will serve 12,000&ndash;16,000 residents.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts (when live)</h3>
@@ -217,7 +217,7 @@ export default function PennsylvaniaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3 text-gray-500">Above 150% AMI</td>
-                  <td className="p-3 text-gray-500" colSpan={3}>Not eligible for HEAR (may qualify for HOMES)</td>
+                  <td className="p-3 text-gray-500" colSpan={3}>No rebates listed by the program</td>
                 </tr>
               </tbody>
             </table>
@@ -238,25 +238,25 @@ export default function PennsylvaniaPage() {
       {/* 6. UTILITY PROGRAMS */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates &mdash; Phase V is rolling out</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates &mdash; five utilities now paying</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">&#9888; Phase V schedules are appearing utility by utility</p>
-            <p className="text-sm text-amber-900">Act 129 Phase IV closed to new purchases on <strong>May 31, 2026</strong>, and Phase V (June 1, 2026 through May 31, 2031) is now in effect. As of July 10, 2026, <strong>PECO, PPL, and UGI Electric have published Phase V rebate amounts</strong> &mdash; shown below &mdash; while Duquesne Light and FirstEnergy have not. Base amounts at PPL are lower than Phase IV, with larger income-qualified tiers added. Verify with your utility before counting on any rebate.</p>
+            <p className="font-semibold text-amber-800 mb-1">&#9888; Rules differ by utility, so check before you buy</p>
+            <p className="text-sm text-amber-900">PECO, PPL, Duquesne Light, and FirstEnergy run their rebates under Act 129 Phase V (June 1, 2026 through May 31, 2031). UGI Electric is too small to fall under Act 129 and runs its own voluntary program. Efficiency minimums, size minimums, and deadlines all differ. Amounts below were checked December 22, 2026.</p>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            All Pennsylvania utility rebates operate under Act 129, and the amount you receive depends entirely on your electric utility. Here is where each stands.
+            The amount you receive depends on your electric utility. Here is what each one pays.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">PECO (Philadelphia area &mdash; ~1.6M customers)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            PECO&apos;s heating and cooling rebate schedule is live: applications for equipment purchased or installed <strong>on or after June 1, 2026</strong> must be received within 90 days of purchase or installation. (Phase IV closeout: paper applications for pre&ndash;June 1 purchases are due July 20, 2026; online applications are due July 31, 2026.) The separate <strong>EAP rebate</strong> &mdash; covered below &mdash; can be combined with PECO rebates.
+            PECO&apos;s rebates cover equipment purchased or installed <strong>on or after June 1, 2026</strong>. Applications must be received within 90 days of purchase or installation. PECO&apos;s mini-split form excludes new construction. EAP&apos;s separate seasonal rebate, covered below, can be combined with PECO rebates when a round is open.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
-                  <th className="text-left p-3 font-semibold">Rebate (as listed July 10, 2026)</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
                 </tr>
               </thead>
               <tbody>
@@ -269,8 +269,16 @@ export default function PennsylvaniaPage() {
                   <td className="p-3 font-semibold">$300</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">ENERGY STAR ductless mini-split heat pump</td>
-                  <td className="p-3 font-semibold">up to $300</td>
+                  <td className="p-3">ENERGY STAR ductless mini-split heat pump (SEER2 15.2&ndash;17.0, EER2 11.0, HSPF2 7.8+)</td>
+                  <td className="p-3 font-semibold">$150</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">ENERGY STAR ductless mini-split heat pump (SEER2 17.1+, EER2 11.0, HSPF2 7.8+)</td>
+                  <td className="p-3 font-semibold">$300</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">ENERGY STAR heat pump water heater</td>
+                  <td className="p-3 font-semibold">$350</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">ENERGY STAR central air conditioning</td>
@@ -302,15 +310,15 @@ export default function PennsylvaniaPage() {
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Ducted ASHP Tier 1 (SEER2 &#8805;15.2, HSPF2 &#8805;7.8)</td>
+                  <td className="p-3">Ducted ASHP Tier 1 (SEER2 &#8805;15.2, EER2 &#8805;11.7, HSPF2 &#8805;7.8)</td>
                   <td className="p-3 font-semibold">$225 standard / $350 enhanced (&#8804;250% FPL)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Ducted ASHP Tier 2 (SEER2 &#8805;16.3, HSPF2 &#8805;8.2)</td>
+                  <td className="p-3">Ducted ASHP Tier 2 (SEER2 &#8805;16.3, EER2 &#8805;12.9, HSPF2 &#8805;8.2)</td>
                   <td className="p-3 font-semibold">$325 standard / $475 enhanced</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini-split heat pump (SEER2 &#8805;15.2, HSPF2 &#8805;7.8)</td>
+                  <td className="p-3">Mini-split heat pump (SEER2 &#8805;15.2, EER2 &#8805;11.7, HSPF2 &#8805;7.8)</td>
                   <td className="p-3 font-semibold">$225 standard / $350 enhanced</td>
                 </tr>
                 <tr className="border-b">
@@ -330,22 +338,93 @@ export default function PennsylvaniaPage() {
           </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Duquesne Light (Pittsburgh area &mdash; ~600K customers)</h3>
-          <div className="bg-red-50 border border-red-200 rounded-lg p-5 mb-4">
-            <p className="font-semibold text-red-800 mb-1">&#10007; No heat pump rebate available right now</p>
-            <p className="text-sm text-red-900">Duquesne Light&apos;s residential rebate program closed to new purchases on May 31, 2026, and as of July 10, 2026 its rebate hub still states the program is <strong>&quot;currently being refreshed&quot;</strong> with no published restart date or amounts. What is live today: $50 refrigerator/freezer recycling, the whole-house energy audit, and the income-qualified energy assessment.</p>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Duquesne filed its Phase V plan (Docket M-2025-3057325) on December 1, 2025, and its residential rebate programs are now administered by Franklin Energy. When new amounts post, they will appear on Duquesne&apos;s energy rebates hub &mdash; check it before you buy.
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Duquesne Light&apos;s rebates came back on August 1, 2026 as <strong>instant discounts</strong>. Your contractor buys the equipment from a participating distributor and the discount comes off at purchase, so there is no application to file. Ask for it in writing on the quote. The program runs through May 31, 2031 or until funding runs out.
           </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Discount</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Ducted air-source heat pump, under 5.4 tons (SEER2 &#8805;16.3, HSPF2 &#8805;8.2)</td>
+                  <td className="p-3 font-semibold">$215</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless mini-split heat pump (SEER2 &#8805;15.2, EER2 &#8805;11.7, HSPF2 &#8805;7.8)</td>
+                  <td className="p-3 font-semibold">$80</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater, under 120 gallons (UEF &#8805;2.20 at 120V, &#8805;3.30 at 240V)</td>
+                  <td className="p-3 font-semibold">$150</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">FirstEnergy &mdash; Met-Ed, Penelec, Penn Power, West Penn Power</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            FirstEnergy now pays the largest ducted heat pump rebates of the five utilities, for equipment purchased and installed on or after June 1, 2026. Small systems do not qualify: a ducted heat pump must be at least 2.75 tons and a mini-split at least 1.5 tons.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Ducted heat pump, &quot;Efficient&quot; (split system)</td>
+                  <td className="p-3">SEER2 16 / EER2 10 / HSPF2 8.5</td>
+                  <td className="p-3 font-semibold">$750</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ducted heat pump, &quot;Most Efficient&quot; (split system)</td>
+                  <td className="p-3">SEER2 17 / EER2 11 / HSPF2 9.0</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless mini-split heat pump</td>
+                  <td className="p-3">SEER2 18 / EER2 12 / HSPF2 9.5</td>
+                  <td className="p-3 font-semibold">$750</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Ducted heat pump replacing electric resistance heat</td>
+                  <td className="p-3">Same as &quot;Efficient&quot;</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Mini-split replacing electric resistance heat</td>
+                  <td className="p-3">Same as mini-split</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Geothermal heat pump, 3 tons or larger</td>
+                  <td className="p-3">EER and COP minimums vary by type</td>
+                  <td className="p-3 font-semibold">$3,750</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater, 50 gallons or less</td>
+                  <td className="p-3">ENERGY STAR certified</td>
+                  <td className="p-3 font-semibold">$500</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            FirstEnergy&apos;s Pennsylvania rebate portal is back online, but as of July 10, 2026 it still describes only the Phase IV program &mdash; rebates for products &quot;purchased between June 1, 2021 and May 31, 2026&quot; &mdash; and no Phase V schedule has been posted for Met-Ed, Penelec, Penn Power, or West Penn Power customers. Do not budget around a FirstEnergy rebate until a new schedule appears.
+            The <strong>$1,500</strong> rebates require that the electric resistance heat is your main heating system and still works. Each product can get one FirstEnergy rebate, so the $1,500 replaces the standard amount. FirstEnergy&apos;s product pages say to apply within 90 days of purchase, while its application form says 180 days, so apply within 90 to be safe. Households at or below 150% of the federal poverty level can get enhanced amounts, which the form does not list. Call 866-787-5237 to ask.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">UGI Electric (northeastern PA)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            UGI Electric (Luzerne and Wyoming counties) is advertising a live &quot;Save Smart 2026&quot; equipment rebate schedule with an open online application, promoted as up to $1,500 in rebates.
+            UGI Electric (Luzerne and Wyoming counties) pays rebates on ENERGY STAR equipment after installation, with an online or mail-in application. Its program is voluntary rather than part of Act 129.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -376,50 +455,9 @@ export default function PennsylvaniaPage() {
             </table>
           </div>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">EAP HVAC rebate (Philadelphia area) &mdash; Fall 2026 program published</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The Electrical Association of Philadelphia runs a separate, seasonal instant-rebate program through participating contractors. It is a trade-association program, not an Act 129 utility rebate &mdash; PECO&apos;s involvement is limited to publicizing it &mdash; and per EAP it <strong>can be combined with PECO rebates</strong> (but not with manufacturer rebates). Fall 2026 details are now published on EAP&apos;s program page (posted as of July 8, 2026). Here are the heat pump rebates, paid as an instant discount on the participating contractor&apos;s invoice:
-          </p>
-          <div className="overflow-x-auto mb-4">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">System</th>
-                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump &mdash; Tier 1</td>
-                  <td className="p-3">SEER2 15.2+ / EER2 11.0 / HSPF2 7.8</td>
-                  <td className="p-3 font-semibold">$500</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump &mdash; Tier 2</td>
-                  <td className="p-3">SEER2 16+ / EER2 11.0 / HSPF2 7.8</td>
-                  <td className="p-3 font-semibold">$1,000</td>
-                </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Heat pump &mdash; Tier 3</td>
-                  <td className="p-3">SEER2 18+ / EER2 11.0 / HSPF2 7.8</td>
-                  <td className="p-3 font-semibold">$1,400</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Mini-split heat pump</td>
-                  <td className="p-3">SEER2 17 / EER2 12 / HSPF2 8.5</td>
-                  <td className="p-3 font-semibold">$250 single zone, or $200 per zone multizone</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">+ Dual-fuel (hybrid) adder</td>
-                  <td className="p-3">Heat pump must meet a tier above; outdoor unit, indoor coil, and furnace all installed</td>
-                  <td className="p-3 font-semibold">+$250 (not a separate rebate)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">EAP HVAC rebate (Philadelphia area) &mdash; fall 2026 round closed</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The advertised <strong>$250&ndash;$1,650</strong> range is the single-zone mini-split at the bottom and Tier 3 plus the dual-fuel adder at the top. Fall program timeline: contracts may not be signed before <strong>August 3, 2026</strong>, must be signed by <strong>November 13, 2026</strong>, systems installed by <strong>November 27, 2026</strong>, and claim forms received by EAP by <strong>December 4, 2026</strong>. Rebates flow only through participating contractors installing participating brands &mdash; EAP lists the Fall 2026 brand roster on its program page (including Trane, Ruud, American Standard, Amana/Goodman, Bosch, Lennox, York, Bryant and Carrier with tier exclusions, and for mini-splits Mitsubishi and Daikin).
+            The Electrical Association of Philadelphia runs a separate, seasonal instant-rebate program through participating contractors. It is a trade-association program, not a utility rebate, and it <strong>can be combined with PECO rebates</strong> but not with manufacturer rebates. The fall 2026 round paid <strong>$500&ndash;$1,400</strong> for a ducted heat pump, <strong>$250</strong> for a single-zone mini-split or <strong>$200 per zone</strong> for a multizone system, and an extra <strong>$250</strong> for dual-fuel systems. Contracts had to be signed by November 13, 2026, and EAP&apos;s program page lists no 2027 round as of December 22, 2026.
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -428,7 +466,7 @@ export default function PennsylvaniaPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Pennsylvania is the only large Northeast state where your utility matters more than your income</p>
-            <p className="text-sm text-blue-900">In New York, Massachusetts, and Connecticut, the biggest rebates scale by income level. In Pennsylvania, your zip code (utility territory) is still the primary variable: under the published Phase V schedules, a UGI customer gets a <strong>$500</strong> heat pump rebate, a PECO customer <strong>up to $300</strong> (plus up to $1,650 more from EAP&apos;s fall program in the Philadelphia area), and a Duquesne Light customer currently <strong>$0</strong>. But income matters more than it did under Phase IV: PPL pays $350&ndash;$475 instead of $225&ndash;$325 for households at or below 250% of the federal poverty level.</p>
+            <p className="text-sm text-blue-900">In New York, Massachusetts, and Connecticut, the biggest rebates scale by income level. In Pennsylvania, your utility territory is still the primary variable. For a ducted heat pump, a FirstEnergy customer gets <strong>$750&ndash;$1,000</strong>, a UGI customer <strong>$500</strong>, a PECO customer <strong>$200&ndash;$300</strong>, and a Duquesne Light customer <strong>$215</strong>. Income matters most at PPL, which pays <strong>$350&ndash;$475</strong> instead of <strong>$225&ndash;$325</strong> for households at or below 250% of the federal poverty level.</p>
           </div>
         </div>
       </section>
@@ -440,17 +478,17 @@ export default function PennsylvaniaPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Philadelphia Energy Authority &mdash; Built to Last</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            PEA&apos;s Built to Last program provides whole-home repairs and energy upgrades &mdash; including heat pumps, HPWH, and induction stoves &mdash; at <strong>100% cost coverage</strong> for low-income homeowners. PEA has installed heat pump systems in approximately 40 homes through this program and earned EPA&apos;s ENERGY STAR Home Upgrade Service Provider designation.
+            PEA&apos;s Built to Last program provides whole-home repairs and energy upgrades &mdash; including heat pumps, HPWH, and induction stoves &mdash; at <strong>100% cost coverage</strong> for low-income homeowners. Homeowners apply through the city&apos;s One Philly Front Door site. The waitlist is long: a fiscal year 2026 board update listed 4,685 applicants.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">PHFA HEELP Loan</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>$1,000&ndash;$10,000 at 1% fixed APR</strong> for 10 years (~$88/month on a $10,000 loan). No prepayment penalties. Income limit: up to 150% AMI. Covers heat pumps, insulation, air sealing, windows. Requires a PHFA-approved contractor.
+            <strong>$1,000&ndash;$10,000 at 1% fixed APR</strong> for 10 years (~$88/month on a $10,000 loan). No prepayment penalties. Income limit: 80% AMI ($84,800 for a household of four), which PHFA may raise to 150% depending on your circumstances. Covers heating and cooling replacements, insulation, air sealing, and windows. Requires a PHFA-approved contractor, and work cannot start until the loan closes.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">KEEP Home Energy Loan</h3>
           <p className="text-gray-700 leading-relaxed">
-            <strong>$2,500&ndash;$25,000 at below-market rates</strong> for 3&ndash;10 years. Covers heat pumps, HPWH, insulation, EV chargers. Administered by the National Energy Improvement Fund under the PA Energy Development Authority.
+            <strong>$2,500&ndash;$25,000</strong> at 4.99% for 3 years, 6.99% for 5 years, or 7.99% for 10 years. The maximum depends on your credit score, and the reduced rates last only while funds do. Covers heat pumps, HPWH, insulation, EV chargers. Administered by the National Energy Improvement Fund under the PA Energy Development Authority.
           </p>
         </div>
       </section>
@@ -460,7 +498,7 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack in Pennsylvania</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Act 129 utility rebates, EAP&apos;s Philadelphia-area program, Penn Energy Savers, and loan programs draw on different funding sources and can generally be combined. Today the utility rebates at PECO, PPL, and UGI are claimable; EAP&apos;s fall contract window is August 3&ndash;November 13; Penn Energy Savers has not launched. The scenarios below use a typical 3-ton ducted heat pump costing <strong>$10,000&ndash;$14,000</strong>:
+            Utility rebates, EAP&apos;s seasonal program, Penn Energy Savers, and loan programs draw on different funding sources and can generally be combined. Today the utility rebates are open. EAP&apos;s fall round has closed, and Penn Energy Savers has not opened. The scenarios below use a typical 3-ton ducted heat pump costing <strong>$10,000&ndash;$14,000</strong>:
           </p>
 
           <div className="space-y-4 mb-8">
@@ -468,46 +506,41 @@ export default function PennsylvaniaPage() {
               <p className="font-semibold text-gray-900 mb-2">Above 150% AMI &mdash; PECO territory ($12,000 installed, illustrative)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>PECO Phase V rebate: up to $300 &mdash; claimable now</li>
-                <li>EAP Fall 2026 program (contracts Aug 3&ndash;Nov 13): $250&ndash;$1,650</li>
-                <li>Penn Energy Savers: not eligible</li>
-                <li>HOMES (when launched, 20%+ savings): $2,000</li>
+                <li>Penn Energy Savers: no rebates listed above 150% AMI</li>
               </ul>
               <p className="font-semibold text-gray-900 mt-2">Claimable today: <span className="text-green-700">up to $300</span></p>
-              <p className="text-sm text-gray-600">With EAP&apos;s fall window and a HOMES launch: potentially ~$2,550&ndash;$3,950</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">81&ndash;150% AMI &mdash; PECO territory ($12,000 installed, illustrative)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>PECO Phase V rebate: up to $300 &mdash; claimable now</li>
-                <li>EAP Fall 2026 program (contracts Aug 3&ndash;Nov 13): $250&ndash;$1,650</li>
                 <li>HEAR (when launched, 50% of cost): up to $6,000</li>
               </ul>
               <p className="font-semibold text-gray-900 mt-2">Claimable today: <span className="text-green-700">up to $300</span> (plus HEELP/KEEP financing)</p>
-              <p className="text-sm text-gray-600">With EAP&apos;s fall window and a HEAR launch: potentially ~$6,550&ndash;$7,950</p>
+              <p className="text-sm text-gray-600">Once Penn Energy Savers opens: potentially up to ~$6,300</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI &mdash; PECO territory ($12,000 installed, illustrative)</p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>PECO Phase V rebate: up to $300 &mdash; claimable now</li>
-                <li>EAP Fall 2026 program (contracts Aug 3&ndash;Nov 13): $250&ndash;$1,650</li>
                 <li>HEAR (when launched, 100% of cost): up to $8,000</li>
-                <li>PEA Built to Last (Philadelphia): potential full coverage</li>
+                <li>PEA Built to Last (Philadelphia): potential full coverage, but expect a long wait</li>
               </ul>
-              <p className="font-semibold text-gray-900 mt-2">Claimable today: <span className="text-green-700">up to $300</span> &mdash; and Built to Last (Philadelphia) and Weatherization Assistance may cover work now</p>
-              <p className="text-sm text-gray-600">With EAP&apos;s fall window and a HEAR launch: potentially ~$8,550&ndash;$9,950 (capped at project cost)</p>
+              <p className="font-semibold text-gray-900 mt-2">Claimable today: <span className="text-green-700">up to $300</span>. Weatherization Assistance may also cover work.</p>
+              <p className="text-sm text-gray-600">Once Penn Energy Savers opens: potentially up to ~$8,300 (capped at project cost)</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">On a $10,000&ndash;$14,000 ducted heat pump, a PPL customer today gets $225&ndash;$475 back, a PECO customer up to $300, and a UGI customer $500 &mdash; helpful, but most of the cost stays out of pocket, offset by financing (HEELP at 1% APR, KEEP) and, for income-qualified households, Weatherization Assistance or Philadelphia&apos;s Built to Last. If you are income-eligible for Penn Energy Savers (up to $8,000 for a heat pump) and your current system still works, waiting for its launch remains the biggest lever &mdash; it cannot reimburse equipment purchased before it opens.</p>
+            <p className="text-sm text-gray-700">On a $10,000&ndash;$14,000 ducted heat pump, a FirstEnergy customer gets $750&ndash;$1,000 back ($1,500 when replacing working electric resistance heat), a UGI customer $500, a PPL customer $225&ndash;$475, a PECO customer $200&ndash;$300, and a Duquesne Light customer $215 &mdash; helpful, but most of the cost stays out of pocket, offset by financing (HEELP at 1% APR, KEEP) and, for income-qualified households, Weatherization Assistance or, after a long wait, Philadelphia&apos;s Built to Last. If you are income-eligible for Penn Energy Savers (up to $8,000 for a heat pump) and your current system still works, waiting for its launch remains the biggest lever &mdash; it cannot reimburse equipment purchased before it opens.</p>
           </div>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">Timing: why waiting may pay</p>
-            <p className="text-sm text-blue-900">Penn Energy Savers cannot fund work completed before application approval, and EAP&apos;s fall rebate requires a contract signed inside its program window (August 3&ndash;November 13, with installation by November 27) &mdash; so sequencing matters. Utility rebates at PECO, PPL, and UGI are claimable now (mind the 90&ndash;180 day application deadlines). If you are income-qualified and can wait, Penn Energy Savers is the larger prize; if you are in PECO territory and can schedule installation for the fall window, the EAP rebate adds up to $1,650.</p>
+            <p className="text-sm text-blue-900">Penn Energy Savers cannot fund work completed before your application is approved, and its site lists a spring 2027 launch. If your household is at or below 150% AMI and your current system still works, waiting could be worth up to <strong>$8,000</strong>. If you are over that limit or your system is failing, the utility rebates are open now. Mind the deadlines: 90 days at PECO, 180 days at PPL, and 90 days to be safe at FirstEnergy.</p>
           </div>
 
           <p className="text-xs text-gray-400">
@@ -524,7 +557,7 @@ export default function PennsylvaniaPage() {
             Pennsylvania&apos;s WAP, administered by the Department of Community and Economic Development through local Community Action Agencies, provides <strong>free weatherization services</strong> to households at or below 200% of the federal poverty level. Services are determined by an energy audit and can include heating system replacement if identified as cost-effective.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            LIHEAP crisis grants also cover emergency heating system repair or replacement for income-eligible households. Contact your local Community Action Agency or call 2-1-1 to apply. Priority is given to elderly, disabled, and families with children.
+            LIHEAP crisis grants also cover emergency heating system repair or replacement for income-eligible households. The 2026&ndash;27 season runs November 2, 2026 through April 23, 2027, with crisis grants of up to <strong>$1,000</strong>. Contact your local Community Action Agency or call 2-1-1 to apply. Priority is given to elderly, disabled, and families with children.
           </p>
         </div>
       </section>
@@ -582,7 +615,7 @@ export default function PennsylvaniaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>Hybrid/dual-fuel systems</strong> (heat pump + gas furnace backup) are common in PA and make particular sense in Pittsburgh and Scranton where design temps hit 5&#176;F. EAP&apos;s Fall 2026 program keeps the $250 dual-fuel adder rewarding this approach &mdash; the heat pump must meet one of the rebate tiers, and the outdoor unit, indoor coil, and furnace must all be installed.
+            <strong>Hybrid/dual-fuel systems</strong> (heat pump + gas furnace backup) are common in PA and make particular sense in Pittsburgh and Scranton where design temps hit 5&#176;F.
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -597,7 +630,7 @@ export default function PennsylvaniaPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">&#10003; Best candidates for a heat pump in Pennsylvania</p>
-            <p className="text-sm text-green-900">Heating oil or propane users in rural PA and the northern tier &mdash; fuel cost savings alone can justify the switch, with no rebate required. Income-qualified households below 80% AMI, who will benefit most when Penn Energy Savers launches and who may qualify for Weatherization Assistance or Built to Last today. Homeowners with aging electric resistance heat &mdash; heat pumps cut electricity use by 30&ndash;50%. Income-qualified homeowners who can wait: Penn Energy Savers is expected to be the largest rebate and cannot reimburse equipment bought before it launches.</p>
+            <p className="text-sm text-green-900">Heating oil or propane users in rural PA and the northern tier &mdash; fuel cost savings alone can justify the switch, with no rebate required. Income-qualified households below 80% AMI, who will benefit most when Penn Energy Savers launches and who may qualify for Weatherization Assistance today. Homeowners with aging electric resistance heat &mdash; heat pumps cut electricity use by 30&ndash;50%, and FirstEnergy pays $1,500 for the switch if the old system still works. Income-qualified homeowners who can wait: Penn Energy Savers is expected to be the largest rebate and cannot reimburse equipment bought before it launches.</p>
           </div>
         </div>
       </section>
@@ -607,35 +640,35 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to apply for Pennsylvania incentives</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            PECO, PPL, and UGI Electric are paying heat pump rebates right now; Duquesne Light and FirstEnergy are not. Here is the path:
+            Five Pennsylvania utilities are paying heat pump rebates right now. Here is the path:
           </p>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
                 <p className="font-semibold text-gray-900">Identify your electric utility</p>
-                <p className="text-sm text-gray-700">Check your electric bill &mdash; PECO, PPL, Duquesne Light, Met-Ed, Penelec, Penn Power, West Penn Power, or UGI Electric. Your utility determines your rebate: PECO, PPL, and UGI have published Phase V amounts; Duquesne Light and FirstEnergy have not.</p>
+                <p className="text-sm text-gray-700">Check your electric bill &mdash; PECO, PPL, Duquesne Light, Met-Ed, Penelec, Penn Power, West Penn Power, or UGI Electric. Your utility determines your rebate.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
                 <p className="font-semibold text-gray-900">Check rebate eligibility and get quotes</p>
-                <p className="text-sm text-gray-700">Confirm your equipment meets your utility&apos;s published thresholds before you sign anything &mdash; the current PA schedules require ENERGY STAR certification and minimum SEER2/HSPF2 ratings, with higher-efficiency equipment earning larger rebates. In PECO territory, the separate EAP rebate requires a participating EAP contractor installing a participating brand, and a contract signed inside the program window (August 3&ndash;November 13 for Fall 2026).</p>
+                <p className="text-sm text-gray-700">Confirm your equipment meets your utility&apos;s efficiency and size minimums before you sign anything. FirstEnergy requires at least 2.75 tons for a ducted heat pump and 1.5 tons for a mini-split. Duquesne Light&apos;s discount only applies if your contractor buys from a participating distributor, so get it in writing on the quote.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
                 <p className="font-semibold text-gray-900">Know the application deadline before you install</p>
-                <p className="text-sm text-gray-700">Deadlines are live again: PECO requires applications within 90 days of purchase or installation (for equipment bought on or after June 1, 2026), and PPL requires postmark within 180 days of installation. Duquesne Light and FirstEnergy have no open rebate to apply for &mdash; if you are in those territories, ask your utility before you install.</p>
+                <p className="text-sm text-gray-700">PECO must receive your application within 90 days of purchase or installation. PPL requires a postmark within 180 days of installation. FirstEnergy&apos;s product pages say 90 days from purchase and its form says 180, so apply within 90. UGI takes applications online or by mail after installation. Duquesne Light has no application.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
                 <p className="font-semibold text-gray-900">Apply for financing if needed</p>
-                <p className="text-sm text-gray-700">HEELP (1% APR) and KEEP (below-market) loans are available in every territory and stack with utility rebates. Apply separately &mdash; loan programs and utility rebates use different funding sources.</p>
+                <p className="text-sm text-gray-700">HEELP (1% APR) and KEEP (4.99%&ndash;7.99%) loans are available in every territory and stack with utility rebates. Apply separately &mdash; loan programs and utility rebates use different funding sources.</p>
               </div>
             </div>
           </div>
@@ -653,11 +686,11 @@ export default function PennsylvaniaPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Penn Energy Savers launch</p>
-              <p className="text-sm text-gray-600 mt-1">The biggest variable for PA heat pump economics. Funding is allocated and administrators are hired, but DOE issued new program guidance on June 1, 2026 and DEP is revising the program to comply. Monitor pennenergysavers.com; DEP takes resident questions at RA-EPHomeEngRebates@pa.gov.</p>
+              <p className="text-sm text-gray-600 mt-1">The biggest variable for PA heat pump economics. The program&apos;s site lists a spring 2027 launch, with a limited pilot first. Monitor pennenergysavers.com; DEP takes resident questions at RA-EPHomeEngRebates@pa.gov.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Duquesne Light and FirstEnergy Phase V amounts (the near-term ones to watch)</p>
-              <p className="text-sm text-gray-600 mt-1">PECO, PPL, and UGI published Phase V schedules in June 2026. Duquesne Light (Docket M-2025-3057325) says its program is being refreshed, and FirstEnergy&apos;s portal still shows only Phase IV closeout text. Phase V runs through May 2031, so both will return &mdash; the question is when and at what level.</p>
+              <p className="font-semibold text-gray-900">EAP&apos;s next round (Philadelphia area)</p>
+              <p className="text-sm text-gray-600 mt-1">EAP&apos;s fall 2026 round closed to new contracts on November 13, 2026, and no 2027 round is posted. The fall round paid up to $1,650, so PECO customers who can wait should check EAP&apos;s program page early in 2027.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Governor Shapiro&apos;s Lightning Plan</p>
@@ -747,7 +780,7 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Pennsylvania homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Pennsylvania&apos;s incentives vary entirely by utility territory &mdash; amounts shown are based on each utility&apos;s published schedules as of July 10, 2026 (Act 129 Phase V began June 1, 2026; Duquesne Light and FirstEnergy had not published Phase V amounts as of that date). Penn Energy Savers has not launched and expected amounts may change when finalized. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility, the PA DEP, and your contractor before making decisions.
+              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Pennsylvania homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Pennsylvania&apos;s incentives vary entirely by utility territory &mdash; amounts shown are based on each utility&apos;s published schedules as of December 22, 2026 (Act 129 Phase V began June 1, 2026). Penn Energy Savers has not launched and expected amounts may change when finalized. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility, the PA DEP, and your contractor before making decisions.
             </p>
           </div>
           <p className="text-sm text-gray-600 mt-4">
