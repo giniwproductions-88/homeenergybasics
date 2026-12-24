@@ -591,7 +591,7 @@ export default function IdahoPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Federal tax credit (25C): $0 (expired)</li>
                 <li>HEAR rebate: $0 (Idaho rejected funding)</li>
-                <li>Idaho Power rebate: $0 (gas-heated homes do not qualify)</li>
+                <li>Idaho Power heat pump rebate: $0 (gas-heated homes do not qualify)</li>
                 <li>Heat pump water heater, only if it replaces an electric storage one: $300</li>
                 <li>State tax credit: $0 (none for air-source HP)</li>
               </ul>

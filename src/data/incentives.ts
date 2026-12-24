@@ -1801,9 +1801,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Ohio",
     status: "limited",
     lastVerified: "2026-12-23",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     summary:
-      "Almost no heat pump money is open in Ohio right now. Ohio Power (formerly AEP Ohio) pays up to $15,000 through its income-qualified HELP program for homes with electric heat, but applications are paused until January 2027. The state\u2019s $249M in IRA rebates (HEAR/HOMES) have not launched, and most utility rebates ended under HB 6. HWAP weatherization is free for low-income households, with county waiting lists. Federal 25C/25D ended December 31, 2025.",
+      "Few heat pump rebates are open in Ohio right now. Five rural co-ops we checked pay $300 to $600, and Efficiency Smart pays $100 to $750 in 16 cities and villages. Ohio Power (formerly AEP Ohio) pays up to $15,000 through its income-qualified HELP program for homes with electric heat, but applications are paused until January 2027. The state\u2019s $249M in IRA rebates (HEAR/HOMES) have not launched, and most utility rebates ended under HB 6. HWAP weatherization is free for low-income households, with county waiting lists. Federal 25C/25D ended December 31, 2025.",
     sources: [
       {
         label: "Ohio Department of Development \u2014 Home Energy Savings Program",
@@ -1840,6 +1840,42 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "FirstEnergy Ohio Efficiency Programs",
         url: "https://www.firstenergycorp.com/save_energy/save_energy_ohio/for_your_home.html",
+      },
+      {
+        label: "Efficiency Smart \u2014 Home Energy Rebates",
+        url: "https://www.efficiencysmart.org/home-energy-rebates",
+      },
+      {
+        label: "Ohio\u2019s Electric Cooperatives \u2014 Member Co-ops",
+        url: "https://ohioec.org/ohios-cooperatives",
+      },
+      {
+        label: "Butler Rural Electric \u2014 Heat Pump Rebates",
+        url: "https://butlerrural.coop/heat-pump-rebates",
+      },
+      {
+        label: "Butler Rural Electric \u2014 2026 Rebates Insert",
+        url: "https://butlerrural.coop/sites/default/files/2026-01/rebate-bill-insert-february.pdf",
+      },
+      {
+        label: "Consolidated Cooperative \u2014 Residential Rebates",
+        url: "https://www.consolidated.coop/residential-rebates",
+      },
+      {
+        label: "Midwest Electric \u2014 Member Rebate Form",
+        url: "https://www.midwestrec.com/form/member-rebate-form",
+      },
+      {
+        label: "Mid-Ohio Energy \u2014 Heat Pumps and Geothermal",
+        url: "https://www.midohioenergy.com/heat-pumps-geothermal",
+      },
+      {
+        label: "Carroll Electric \u2014 Heat Pump Rebate 2026\u201327",
+        url: "https://cecpower.coop/sites/default/files/2026-07/heat-pump-rebate-2026-27.pdf",
+      },
+      {
+        label: "Carroll Electric \u2014 Geothermal Rebate 2026\u201327",
+        url: "https://cecpower.coop/sites/default/files/2026-07/geothermal-rebate-2026-27.pdf",
       },
       {
         label: "Electrify Cincy",
