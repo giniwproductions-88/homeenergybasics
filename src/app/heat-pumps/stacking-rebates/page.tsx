@@ -641,8 +641,10 @@ export default function StackingRebatesPage() {
               </p>
               <p className="text-sm text-gray-600 mt-1">
                 Households in states without HEAR and with small utility rebates (Texas,
-                Ohio, Florida, Idaho, South Dakota). Expect $0–$1,500 total rebates, except
-                in Idaho Falls, where the city utility pays up to $2,400.
+                Ohio, Florida, Idaho, South Dakota). Expect $0–$1,500 total rebates, with
+                two exceptions. The Idaho Falls city utility pays up to $2,400, and Ohio
+                Power&apos;s income-qualified HELP program can pay up to $15,000 for homes
+                with electric heat once it reopens in January 2027.
                 The decision to install a heat pump in these states depends on energy
                 savings, not incentives.
               </p>

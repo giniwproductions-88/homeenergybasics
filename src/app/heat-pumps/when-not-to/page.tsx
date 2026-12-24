@@ -260,9 +260,10 @@ export default function WhenNotToPage() {
             </h3>
             <p className="text-gray-700 leading-relaxed mb-4">
               With federal tax credits gone, the financial case for a heat pump depends
-              on state and utility rebates. In states like{" "}
-              <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> and{" "}
-              <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>,
+              on state and utility rebates.{" "}
+              <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> has
+              no general rebate open, and in{" "}
+              <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>{" "}
               total available rebates may be <strong>$0–$1,500</strong>. If you also
               earn above 150% AMI (making you ineligible for HEAR), you are paying
               essentially full price for the equipment.

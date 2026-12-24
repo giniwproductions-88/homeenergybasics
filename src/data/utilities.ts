@@ -163,7 +163,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // indicator). NC/SC/IN/KY run Smart $aver with per-state tables and
     // effective dates; FL runs the separate Home Energy Improvement
     // program (Home Energy Check prerequisite); OH has NO residential
-    // heat pump or efficiency rebates (post-deregulation menu carries
+    // heat pump rebates (post-deregulation menu carries
     // supplier-choice and renewable programs only — affirmative absence
     // captured 7/20).
     // SCRAPER NOTE: duke-energy.com bot-blocks fetchers AND cookie-gates
@@ -177,12 +177,12 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
       { state: "IN", hasHeatPumpProgram: true, note: "Smart $aver: $400–$700 replacement, up to $3,000 dual-fuel conversion; $350 HPWH" },
       { state: "FL", hasHeatPumpProgram: true, note: "Home Energy Improvement: $500 heat pump, up to $1,000 strip-heat conversion; free Home Energy Check required" },
       { state: "KY", hasHeatPumpProgram: true, note: "Smart $aver: $300–$800 by efficiency tier and replacement timing" },
-      { state: "OH", hasHeatPumpProgram: false, note: "No residential heat pump or efficiency rebates; supplier-choice and renewable programs only" },
+      { state: "OH", hasHeatPumpProgram: false, note: "No residential heat pump rebate" },
     ],
     status: "open",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
-    summary: "Duke Energy pays residential heat pump rebates in 5 of its 6 states: up to $2,500 for conversions in North Carolina and South Carolina, $3,000 in Indiana, $1,000 in Florida, and $800 in Kentucky, plus $350–$500 heat pump water heater rebates. Ohio has no residential program. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastUpdated: "2026-12-23",
+    summary: "Duke Energy pays residential heat pump rebates in 5 of its 6 states: up to $2,500 for conversions in North Carolina and South Carolina, $3,000 in Indiana, $1,000 in Florida, and $800 in Kentucky, plus $350–$500 heat pump water heater rebates. Ohio has no residential heat pump rebate. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "Duke Energy — Smart $aver Home Improvement Rebates (NC, SC, IN, KY — content set by site location)", url: "https://www.duke-energy.com/home/products/smart-saver" },
       { label: "Duke Energy — Smart $aver Heat Pump Water Heater Rebate (content set by site location)", url: "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater" },

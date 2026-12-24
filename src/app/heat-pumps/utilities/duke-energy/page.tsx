@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title:
     "Duke Energy Heat Pump Rebates 2026: Up to $3,000 by State (NC, SC, FL, IN, KY) | Home Energy Basics",
   description:
-    "Duke Energy Smart $aver pays $300–$3,000 for heat pumps in NC, SC, FL, IN and KY. Ohio has no residential rebate. Every Duke heat pump incentive for 2026.",
+    "Duke Energy Smart $aver pays $300–$3,000 for heat pumps in NC, SC, FL, IN and KY. Ohio has no residential heat pump rebate. Every Duke heat pump incentive for 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/utilities/duke-energy",
   },
@@ -41,7 +41,7 @@ const faqJsonLd = {
       name: "Are Duke Energy heat pump rebates the same in every state?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Each state's program is separately approved by that state's utility commission, so amounts, eligible measures, and effective dates differ. North Carolina and South Carolina share identical Smart $aver tables (up to $900 for replacements, up to $2,500 for conversions), Indiana tops out at $3,000 for a dual-fuel conversion, Florida runs a separate Home Energy Improvement program with a required Home Energy Check, Kentucky pays $300–$800, and Ohio offers no residential rebates at all.",
+        text: "No. Each state's program is separately approved by that state's utility commission, so amounts, eligible measures, and effective dates differ. North Carolina and South Carolina share identical Smart $aver tables (up to $900 for replacements, up to $2,500 for conversions), Indiana tops out at $3,000 for a dual-fuel conversion, Florida runs a separate Home Energy Improvement program with a required Home Energy Check, Kentucky pays $300–$800, and Ohio offers no residential heat pump rebate.",
       },
     },
     {
@@ -65,7 +65,7 @@ const faqJsonLd = {
       name: "Does Duke Energy Ohio offer heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Duke Energy Ohio's residential offerings include supplier choice, renewable energy programs, and billing tools, but no heat pump, HVAC, or efficiency rebates. The Smart $aver program is not available to Ohio customers. Ohio homeowners should check the Ohio state incentives page for what exists outside the utility.",
+        text: "No. Duke Energy Ohio's residential offerings include supplier choice, renewable energy programs, and billing tools, but no heat pump or HVAC rebates. The Smart $aver program is not available to Ohio customers. Ohio homeowners should check the Ohio state incentives page for what exists outside the utility.",
       },
     },
   ],
@@ -101,8 +101,8 @@ export default function DukeEnergyPage() {
             replacement and up to <strong>$2,500</strong> for a conversion in
             the Carolinas, up to <strong>$3,000</strong> in Indiana, and
             $300&ndash;$800 in Kentucky, while Florida runs a separate Home
-            Energy Improvement program and Ohio has no residential rebate at
-            all. This guide covers all major Duke Energy heat pump incentives
+            Energy Improvement program and Ohio has no residential heat pump
+            rebate. This guide covers all major Duke Energy heat pump incentives
             available in 2026, verified state by state on Duke&apos;s own
             program pages, including Smart $aver, Home Energy Improvement, and
             heat pump water heater rebates. Here&apos;s what&apos;s actually
