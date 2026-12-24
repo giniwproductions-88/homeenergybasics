@@ -28,7 +28,7 @@ const faqJsonLd = {
       name: "Which states still have heat pump rebates in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Most states have some form of heat pump incentive in 2026, though availability varies widely. States like Colorado, Maine, New York, Wisconsin, and North Carolina have robust open programs. Others like Texas, Ohio, and Florida have limited or utility-only rebates. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, so state and utility programs are now the primary incentives.",
+        text: "Most states have some form of heat pump incentive in 2026, though availability varies widely. States like Maine, New York, Wisconsin, and North Carolina have robust open programs. Others like Texas, Ohio, and Florida have limited or utility-only rebates. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, so state and utility programs are now the primary incentives.",
       },
     },
     {

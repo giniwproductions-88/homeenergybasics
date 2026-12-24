@@ -575,7 +575,7 @@ export default function WisconsinPage() {
               Wisconsin Xcel customers receive significantly lower incentives
               than Minnesota customers under the same utility. In Minnesota,
               Xcel offers up to $2,000 for cold-climate heat pumps; in Colorado,
-              up to $2,250 per heating ton when replacing gas heat. Wisconsin
+              up to $1,500 per heating ton when replacing gas heat. Wisconsin
               Xcel customers receive only the standard Focus on Energy amounts
               ($400–$900) — a rare cross-border disparity worth noting for
               western Wisconsin households near the Minnesota line.

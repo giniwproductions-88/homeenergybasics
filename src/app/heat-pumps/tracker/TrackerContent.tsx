@@ -427,8 +427,8 @@ export default function TrackerContent() {
               </h3>
               <p className="text-gray-700 leading-relaxed">
                 Most states have some form of heat pump incentive, though
-                availability varies widely. States like Colorado, Maine, New
-                York, Wisconsin, and North Carolina have robust open programs.
+                availability varies widely. States like Maine, New York,
+                Wisconsin, and North Carolina have robust open programs.
                 Others like Texas, Ohio, and Florida have limited or
                 utility-only rebates. Federal tax credits (Sections 25C and 25D)
                 expired December 31, 2025, so state and utility programs are the

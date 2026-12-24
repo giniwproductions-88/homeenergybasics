@@ -283,18 +283,18 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>Xcel Energy utility rebate: <strong>$2,250/ton (~$4,500 for 2-ton)</strong></li>
+              <li>Xcel Energy utility rebate: <strong>$1,500/ton (~$3,000 for 2-ton)</strong></li>
               <li>DRCOG Power Ahead rebate: <strong>$1,500</strong></li>
               <li>Colorado state tax credit: <strong>$1,000</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$7,000
+              Total stacked: ~$5,500
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Out of pocket on a $15,000 project: ~$8,000
+              Out of pocket on a $15,000 project: ~$9,500
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Note: HEAR is no longer part of the Colorado stack. Income-qualified single-family HEAR closed statewide in August 2026 — Region 1 (the Front Range) was fully reserved in late April, and the Colorado Energy Office says Region 2 applications submitted after August 1 will not be reviewed. Xcel&apos;s $2,250/ton is its with-bonus rate for cold-climate systems replacing gas heat, and DRCOG&apos;s Power Ahead rebate covers the Denver metro and requires preapproval before work begins.
+              Note: Xcel cut its bonus rate from $2,250 to $1,500 per ton on October 1, 2026 and has paused payments until 2027. HEAR is closed for single-family homes in Colorado. DRCOG&apos;s Power Ahead rebate covers the Denver metro and requires preapproval before work begins.
             </p>
           </div>
 
@@ -823,8 +823,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-gray-600 mt-1">
                 HEAR and HOMES are funded by the Inflation Reduction Act. The total
                 allocation is fixed — when a state&apos;s funds run out, the program
-                closes. States with high demand (Colorado, Michigan) could exhaust funds
-                in 2026 or 2027. The political environment around IRA funding continues
+                closes. States with high demand, such as Michigan, could exhaust funds
+                in 2026 or 2027. Colorado closed single-family HEAR in August 2026. The political environment around IRA funding continues
                 to shift.
               </p>
             </div>

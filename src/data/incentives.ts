@@ -493,10 +493,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "CO",
     stateName: "Colorado",
     status: "limited",
-    lastVerified: "2026-08-21",
-    lastUpdated: "2026-09-11",
+    lastVerified: "2026-12-23",
+    lastUpdated: "2026-12-23",
     summary:
-      "Xcel Energy pays $2,250/heating ton for cold-climate heat pumps at its with-bonus rate for customers replacing gas heat ($750 standard), stackable with Colorado's $1,000 state tax credit; a revised bonus structure takes effect October 1, 2026. Income-qualified HEAR single-family rebates are closed statewide as of August 2026 — CEO says Region 2 applications submitted after August 1 will not be reviewed. DRCOG's $1,500 Power Ahead rebate (Denver metro, no income limit) is live — preapproval required before work begins. Federal 25C/25D credits expired December 31, 2025.",
+      "Xcel Energy pays up to $1,500 per heating ton for cold-climate heat pumps with its bonus ($750 standard), but has paused payments until 2027 because its 2026 budget is spent. It still accepts applications. Colorado's $1,000 state tax credit is open through a registered contractor, who must pass at least $333 to you. DRCOG's $1,500 Power Ahead rebate (Denver metro, no income limit) requires preapproval before work begins. HEAR is closed for single-family homes. Federal 25C/25D credits expired December 31, 2025.",
     sources: [
       {
         label: "Colorado HEAR program — Colorado Energy Office",
@@ -527,6 +527,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
       },
       {
+        label: "Xcel Energy — 2026 Colorado Rebate Summary (effective October 1, 2026)",
+        url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000VaKHh/LOhy1LXjBUFmC3Wtx5nXUMWKdLrID1qbswR8JUCuM8Q",
+      },
+      {
         label: "Colorado Springs Utilities — rebates and incentives",
         url: "https://www.csu.org/rebates-incentives/residential-hvac",
       },
@@ -537,10 +541,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Weatherization Assistance Program — Colorado Energy Office",
         url: "https://energyoffice.colorado.gov/weatherization-assistance-program",
-      },
-      {
-        label: "Colorado Sun — heat pump installations doubled in 2025",
-        url: "https://coloradosun.com/2026/02/19/heat-pump-colorado-rebates-contractors/",
       },
     ],
   },
@@ -1090,7 +1090,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Wisconsin",
     status: "open",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2026-12-23",
     summary:
       "Focus on Energy offers $400–$900 instant discounts for air-source heat pumps statewide. IRA-funded HEAR rebates cover up to $8,000 for income-qualifying households (below 150% AMI); from September 1, 2026, HEAR is limited to electric-to-electric upgrades under new DOE rules. HOMES rebates up to $10,000 are available at all income levels for whole-home projects. Federal tax credits expired December 31, 2025.",
     sources: [

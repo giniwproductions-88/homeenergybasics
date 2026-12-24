@@ -39,7 +39,7 @@ const strongStates: StateTier[] = [
   { code: "NY", name: "New York", headlineAmount: "Up to $14,000", primaryProgram: "Clean Heat + EmPower+", note: "Six utilities, DAC bonuses, geothermal credit. Best overall program." },
   { code: "MD", name: "Maryland", headlineAmount: "Up to $15,000", primaryProgram: "EmPOWER Maryland", note: "75% of electrification costs covered, to $15,000 — $10,000 at Potomac Edison, which adds $4,000 per unit via Switch-to-Electric." },
   { code: "RI", name: "Rhode Island", headlineAmount: "Up to $11,500", primaryProgram: "Clean Heat RI", note: "Covers up to 60% of heat pump costs. Strong per-capita program." },
-  { code: "CO", name: "Colorado", headlineAmount: "Up to $9,250", primaryProgram: "Xcel + state credit + DRCOG", note: "HEAR single-family closed statewide August 2026 (Region 1 reserved in April; Region 2 applications after Aug 1 not reviewed). Still open with no income limit: Xcel $2,250/ton for cold-climate systems replacing gas heat, $1,000 state tax credit, DRCOG Power Ahead $1,500 in Denver metro." },
+  { code: "CO", name: "Colorado", headlineAmount: "Up to $7,000", primaryProgram: "Xcel + state credit + DRCOG", note: "HEAR single-family closed statewide August 2026 (Region 1 reserved in April; Region 2 applications after Aug 1 not reviewed). Still open with no income limit: Xcel $1,500/ton for cold-climate systems replacing gas heat (payments paused until 2027), $1,000 state tax credit, DRCOG Power Ahead $1,500 in Denver metro." },
   { code: "WI", name: "Wisconsin", headlineAmount: "Up to $18,900", primaryProgram: "HEAR + HOMES + Focus on Energy", note: "First state to launch HOMES. HEAR and Focus on Energy stack." },
   { code: "MI", name: "Michigan", headlineAmount: "Up to $8,000", primaryProgram: "MiHER (HEAR)", note: "Point-of-sale rebates for ≤150% AMI. Ann Arbor A2ZERO adds $4,000–$5,500." },
   { code: "ME", name: "Maine", headlineAmount: "$1,000–$9,000", primaryProgram: "Efficiency Maine", note: "Well-funded through Triennial Plan VI ($529M). Income-tiered rebates." },
@@ -281,12 +281,12 @@ export default function RebatesByStatePage() {
               { rank: 2, code: "wi", name: "Wisconsin", amount: "Up to $18,900", detail: "HEAR + HOMES + Focus on Energy (first state to launch HOMES)" },
               { rank: 3, code: "md", name: "Maryland", amount: "Up to $15,000", detail: "EmPOWER whole-home at BGE, Pepco, Delmarva and SMECO (75% of costs)" },
               { rank: 4, code: "wa", name: "Washington", amount: "Up to $13,000", detail: "State HEAR + PSE (up to $5,000); federal HARP pending" },
-              { rank: 5, code: "co", name: "Colorado", amount: "Up to $9,250", detail: "Xcel Energy + DRCOG Power Ahead + $1,000 state tax credit (HEAR closed)" },
-              { rank: 6, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
-              { rank: 7, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
-              { rank: 8, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HEAR + HER whole-home + Georgia Power" },
-              { rank: 9, code: "dc", name: "Washington DC", amount: "Up to $9,800", detail: "DCSEU electrification + AHEP for low-income" },
-              { rank: 10, code: "me", name: "Maine", amount: "$1,000–$9,000", detail: "Efficiency Maine (Triennial Plan VI, $529M funded)" },
+              { rank: 5, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
+              { rank: 6, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
+              { rank: 7, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HEAR + HER whole-home + Georgia Power" },
+              { rank: 8, code: "dc", name: "Washington DC", amount: "Up to $9,800", detail: "DCSEU electrification + AHEP for low-income" },
+              { rank: 9, code: "me", name: "Maine", amount: "$1,000–$9,000", detail: "Efficiency Maine (Triennial Plan VI, $529M funded)" },
+              { rank: 10, code: "ma", name: "Massachusetts", amount: "Up to $8,500", detail: "Mass Save whole-home rebate + 0% HEAT Loan" },
             ].map((s) => (
               <div key={s.rank} className="flex gap-4 items-start">
                 <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
@@ -311,7 +311,7 @@ export default function RebatesByStatePage() {
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Close runners-up</p>
             <p className="text-sm text-blue-900">
-              <Link href="/heat-pumps/states/ma" className="text-brand-600 hover:underline">Massachusetts</Link>,{" "}
+              <Link href="/heat-pumps/states/co" className="text-brand-600 hover:underline">Colorado</Link>,{" "}
               <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">New Jersey</Link>,{" "}
               <Link href="/heat-pumps/states/mi" className="text-brand-600 hover:underline">Michigan</Link>, and{" "}
               <Link href="/heat-pumps/states/vt" className="text-brand-600 hover:underline">Vermont</Link>{" "}
@@ -456,7 +456,7 @@ export default function RebatesByStatePage() {
 
           <p className="text-gray-700 leading-relaxed mb-6">
             Heat pump rebates in 2026 depend on four factors. Understanding these helps
-            explain why the same heat pump installation might cost $5,750 out of pocket in
+            explain why the same heat pump installation might cost $8,000 out of pocket in
             Colorado but $15,000 in Florida.
           </p>
 

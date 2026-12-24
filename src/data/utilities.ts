@@ -91,7 +91,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // and full rate detail. Order here is canonical presentation order:
     // program states by rebate size, then non-program territories.
     territories: [
-      { state: "CO", hasHeatPumpProgram: true, note: "$750–$2,250/heating ton by tier; income-qualified support up to full cost" },
+      { state: "CO", hasHeatPumpProgram: true, note: "$750–$1,500/heating ton by tier; payments paused until 2027; income-qualified support up to full cost" },
       { state: "MN", hasHeatPumpProgram: true, note: "$1,100–$2,000 per system by equipment and customer type" },
       { state: "NM", hasHeatPumpProgram: true, note: "Installer-quoted amounts; electric customers only" },
       { state: "WI", hasHeatPumpProgram: false, rebateLabel: "Via Focus on Energy", note: "No standalone Xcel rebate; statewide program applies" },
@@ -102,12 +102,13 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     ],
     status: "open",
     lastVerified: "2026-07-14",
-    lastUpdated: "2026-07-14",
-    summary: "Xcel offers heat pump rebates in 3 of its 8 states: up to $2,000 in Minnesota, $2,250 per heating ton in Colorado (with fuel-burning-system bonus), and unpublished installer-quoted amounts in New Mexico. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastUpdated: "2026-12-23",
+    summary: "Xcel offers heat pump rebates in 3 of its 8 states: up to $2,000 in Minnesota, $1,500 per heating ton in Colorado (with fuel-burning-system bonus; payments paused until 2027), and unpublished installer-quoted amounts in New Mexico. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "Xcel Energy — Minnesota 2024–2026 Rebate Summary (PDF)", url: "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf" },
       { label: "Xcel Energy — MN Residential HVAC Rebate Application 24-01-506 (PDF)", url: "https://www.xcelenergy.com/staticfiles/xe-responsive/Programs%20and%20Rebates/Residential/24-01-506_MN-Res_HVAC_OpenPrgms_app.pdf" },
-      { label: "Xcel Energy — Colorado Heat Pumps (rebate page + 2025–2026 Rebate Summary 25-10-417)", url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps" },
+      { label: "Xcel Energy — Colorado Heat Pumps", url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps" },
+      { label: "Xcel Energy — 2026 Colorado Rebate Summary (effective October 1, 2026)", url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000VaKHh/LOhy1LXjBUFmC3Wtx5nXUMWKdLrID1qbswR8JUCuM8Q" },
       { label: "Xcel Energy — Minnesota Heat Pumps", url: "https://mn.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps" },
       { label: "Xcel Energy — New Mexico Heat Pumps", url: "https://nm.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps" },
       { label: "Xcel Energy — North Dakota Home Rebates", url: "https://nd.my.xcelenergy.com/s/residential/home-rebates" },

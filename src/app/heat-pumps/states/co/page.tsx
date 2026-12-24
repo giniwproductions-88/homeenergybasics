@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Colorado Heat Pump Rebates 2026: Xcel up to $2,250/Ton + $1,000 State Credit | Home Energy Basics",
+    "Colorado Heat Pump Rebates 2026: Xcel up to $1,500/Ton + $1,000 State Credit | Home Energy Basics",
   description:
-    "Xcel pays up to $2,250/ton for cold-climate systems. State tax credit adds $1,000. HEAR single-family closed August 2026. Every Colorado heat pump incentive in 2026.",
+    "Xcel pays up to $1,500 per ton for cold-climate heat pumps but has paused payments until 2027. The state credit and Denver-area rebate are still open.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/co",
   },
   openGraph: {
-    title: "Colorado Heat Pump Rebates 2026",
+    title: "Colorado Heat Pump Rebates 2026: Xcel up to $1,500/Ton + $1,000 State Credit",
     description:
-      "Xcel Energy up to $2,250/ton for cold-climate systems, $1,000 state tax credit, DRCOG Power Ahead $1,500 \u2014 the complete guide to Colorado heat pump incentives after HEAR single-family closed and federal credits expired.",
+      "Xcel pays up to $1,500 per ton for cold-climate heat pumps but has paused payments until 2027. The state credit and Denver-area rebate are still open.",
     url: "https://homeenergybasics.com/heat-pumps/states/co",
     type: "article",
     publishedTime: "2026-03-22T12:31:12-05:00",
@@ -47,7 +47,7 @@ export default function ColoradoPage() {
         name: "What heat pump rebates are available in Colorado in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Colorado has three main incentive layers still open in 2026, all with no income limit: Xcel Energy utility rebates (up to $2,250 per ton for cold-climate systems replacing gas heat), the Colorado state heat pump tax credit ($1,000 for air-source), and DRCOG\u2019s Power Ahead Colorado ($1,500 per cold-climate heat pump, Denver metro \u2014 preapproval required before work begins). The fourth layer, HEAR (up to $8,000 for income-qualified households at or below 150% AMI), is closed to new single-family applications statewide as of August 2026: Region 1 (the Front Range) was fully reserved in late April, and the Colorado Energy Office now says Region 2 applications submitted after August 1, 2026 will not be reviewed. The federal 25C tax credit ended December 31, 2025.",
+          text: "Colorado has three main incentives with no income limit: Xcel Energy rebates (up to $1,500 per heating ton for cold-climate systems, with payments paused until 2027), the state heat pump tax credit ($1,000 for air-source, with at least $333 passed to you), and DRCOG\u2019s Power Ahead Colorado ($1,500 per cold-climate heat pump in the Denver metro, with preapproval required before work begins). HEAR is closed for single-family homes. HER rebates are open for manufactured and mobile homes. The federal 25C tax credit ended December 31, 2025.",
         },
       },
       {
@@ -55,7 +55,7 @@ export default function ColoradoPage() {
         name: "Can I stack HEAR with Xcel Energy rebates and the Colorado state tax credit?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "For households that already hold a HEAR reservation: yes. The Colorado Energy Office explicitly permits stacking HEAR rebates with utility rebates and the state heat pump tax credit \u2014 for the tax credit, CEO notes your contractor must be registered with both programs. The main restriction is that HEAR cannot be combined with other federal grants or the HER/HOMES program on the same measure, and total incentives cannot exceed the project cost. HEAR also cannot stack with the DRCOG Power Ahead rebate because both are federally funded. New HEAR single-family applications are no longer being accepted as of August 2026.",
+          text: "For households that already hold a HEAR reservation: yes. The Colorado Energy Office explicitly permits stacking HEAR rebates with utility rebates and the state heat pump tax credit \u2014 for the tax credit, CEO notes your contractor must be registered with both programs. The main restriction is that HEAR cannot be combined with other federal grants or the HER/HOMES program on the same measure, and total incentives cannot exceed the project cost. HEAR also cannot stack with the DRCOG Power Ahead rebate because both are federally funded. HEAR closed to single-family applications on August 1, 2026.",
         },
       },
       {
@@ -63,7 +63,7 @@ export default function ColoradoPage() {
         name: "What is the Xcel Energy heat pump rebate in Colorado?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Xcel Energy\u2019s current Colorado rebate sheet (effective November 16, 2025) pays $2,250 per heating ton for cold-climate air-source heat pumps and $900 per cooling ton for standard ASHPs at the with-bonus rate available to customers with a fuel-burning system (e.g., replacing gas heat); the standard rates are $750 and $300 per ton. Ground-source systems earn $3,300 per heating ton with the bonus ($1,100 standard), and heat pump water heaters $2,250 ($750 standard). Xcel also offers a Whole Home Efficiency bonus (25% on standard rebates when installing 3+ measures) and a $600 insulation/air sealing bonus. Note: effective November 16, 2025, bonus rebates are no longer available to homes that already heat with electricity (e.g., baseboard) \u2014 those homes still qualify for standard rebates. Installations must be invoiced by December 31, 2026; rebate applications are accepted through September 30, 2027. Xcel has announced a revised bonus structure effective October 1, 2026 for customers heating with Xcel natural gas; new amounts were not published at the time of writing.",
+          text: "Under Xcel Energy\u2019s Colorado rebate sheet effective October 1, 2026, cold-climate air-source heat pumps earn $1,500 per heating ton with the bonus ($750 standard), and standard air-source heat pumps earn $600 per cooling ton ($300 standard). Ground-source systems earn $2,200 per heating ton ($1,100 standard), and heat pump water heaters earn $1,500 ($750 standard). Homes that already heat with electricity get the standard rates only. Xcel has paused payments until 2027 because its 2026 budget is spent, but it still accepts applications. Installations must be invoiced by December 31, 2026, with applications accepted through September 30, 2027. Xcel has not posted 2027 amounts.",
         },
       },
       {
@@ -71,7 +71,7 @@ export default function ColoradoPage() {
         name: "Is the Colorado state heat pump tax credit still available?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Colorado\u2019s state heat pump tax credit (HB23-1272) is independent of the expired federal credits. For 2026, it provides $1,000 for air-source heat pumps, $2,000 for ground-source or water-source systems, and $250 for heat pump water heaters. The credit was $1,500 for air-source installations in 2024\u20132025 and stepped down to $1,000 for 2026; the Colorado Energy Office says amounts will decrease again in tax year 2029. The credit is claimed by the contractor, who must pass at least 33% through to the customer as a discount \u2014 a minimum of $333 on the air-source credit.",
+          text: "Yes. Colorado\u2019s state heat pump tax credit (HB23-1272) is independent of the expired federal credits. For 2026, it provides $1,000 for air-source heat pumps, $2,000 for ground-source or water-source systems, and $250 for heat pump water heaters. The credit was $1,500 for air-source installations in 2024\u20132025 and stepped down to $1,000 for 2026; the Colorado Energy Office says amounts will decrease again in tax year 2029. The 2026 amounts also apply to 2027 installations. The credit is claimed by the contractor, who must pass at least 33% through to the customer as a discount \u2014 a minimum of $333 on the air-source credit.",
         },
       },
       {
@@ -87,7 +87,7 @@ export default function ColoradoPage() {
         name: "Do I need a cold-climate heat pump in Colorado?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Cold-climate heat pumps are strongly recommended for most of Colorado. The state spans ASHRAE climate zones 4B through 7, with most Front Range communities in zone 5B. Cold-climate models are also financially incentivized \u2014 at Xcel\u2019s with-bonus tier, cold-climate systems earn 2.5 times the standard-equipment rate ($2,250 vs. $900 per ton). Altitude also affects performance, so proper sizing through Manual J calculations is essential.",
+          text: "Cold-climate heat pumps are strongly recommended for most of Colorado. The state spans ASHRAE climate zones 4B through 7, with most Front Range communities in zone 5B. Cold-climate models are also financially incentivized \u2014 at Xcel\u2019s with-bonus tier, cold-climate systems earn 2.5 times the standard-equipment rate ($1,500 vs. $600 per ton). Altitude also affects performance, so proper sizing through Manual J calculations is essential.",
         },
       },
     ],
@@ -116,22 +116,18 @@ export default function ColoradoPage() {
             Colorado Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Colorado still has a strong heat pump incentive stack in 2026, even
-            after the federal 25C tax credit ended December 31, 2025. Xcel
-            Energy customers replacing gas heat can earn up to{" "}
-            <strong>$2,250 per heating ton</strong> for cold-climate systems
-            (ground-source earns up to $3,300 per ton) and the state&apos;s
-            contractor-claimed heat pump
-            tax credit remains active at <strong>$1,000</strong> for air-source
-            systems &mdash; both with no income limit. Income-qualified HEAR
-            rebates of up to <strong>$8,000</strong> are closed to new
-            single-family applications statewide as of August 2026: Front Range
-            (Region 1) applications closed in late April, and CEO says Region 2
-            applications submitted after August 1 will not be reviewed.
-            This guide covers all major Colorado heat pump incentives available
-            in 2026, including HEAR, Xcel Energy rebates, the state tax credit,
-            and the new DRCOG Power Ahead program. Here&apos;s what&apos;s
-            actually available.
+            Colorado still has several heat pump incentives in 2026, but the
+            biggest one got smaller and slower. Xcel Energy cut its bonus on
+            October 1, 2026, so cold-climate systems now earn up to{" "}
+            <strong>$1,500 per heating ton</strong>, down from $2,250. Xcel has
+            also paused payments until 2027, though it still accepts
+            applications. The state&apos;s <strong>$1,000</strong> heat pump tax
+            credit and DRCOG&apos;s <strong>$1,500</strong> Power Ahead rebate
+            in the Denver metro are open with no income limit. HEAR rebates are
+            closed for single-family homes. This guide covers all major Colorado
+            heat pump incentives available in 2026, including Xcel Energy
+            rebates, the state tax credit, Power Ahead, and HEAR. Here&apos;s
+            what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {coIncentive.lastUpdated === coIncentive.lastVerified ? (
@@ -160,39 +156,41 @@ export default function ColoradoPage() {
             The short version
           </h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">
+            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
+              <p className="font-semibold text-red-800 mb-1">
                 ✗ HEAR rebates (up to $8,000 per heat pump)
               </p>
-              <p className="text-sm text-green-900">
-                Closed to new single-family applications statewide as of August
-                2026 (Region 1 in late April; Region 2 applications after
-                August 1 will not be reviewed). Households with an existing
-                formal reservation notice keep their rebate. Small-multifamily
-                HEAR is still slated for 2026.
+              <p className="text-sm text-red-900">
+                Closed to single-family homes statewide. The Colorado Energy
+                Office took applications from November 13, 2025 to August 1,
+                2026. Households with a formal reservation notice keep their
+                rebate. HEAR for multifamily buildings under 50,000 square feet
+                is now open.
+              </p>
+            </div>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">
+                ⚠ Xcel Energy rebates: up to $1,500/ton, payments paused until
+                2027
+              </p>
+              <p className="text-sm text-amber-900">
+                $1,500 per heating ton for cold-climate heat pumps with the
+                bonus, or $750 standard. Homes that already heat with
+                electricity don&apos;t get the bonus. Xcel still accepts
+                applications and says it will pay eligible rebates at the
+                amount available when you submit. Income-qualified rebates are
+                not paused.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">
-                ✓ Xcel Energy rebates (up to $2,250/ton cold-climate ASHP)
+                ✓ Total potential savings: $5,500 to ~$13,500
               </p>
               <p className="text-sm text-green-900">
-                $2,250 per heating ton for cold-climate heat pumps at the
-                with-bonus rate (customers with a fuel-burning system, e.g.,
-                gas replacement); $750/ton standard. Ground-source earns up to
-                $3,300/ton with the bonus. No income limits, and
-                income-qualified customers can have up to the full cost
-                covered.
-              </p>
-            </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">
-                ✓ Total potential savings: $7,750 to ~$15,750+
-              </p>
-              <p className="text-sm text-green-900">
-                $7,750 (above 150% AMI) to $15,750+ (below 80% AMI with an existing HEAR reservation) for a 3-ton
-                cold-climate system on Xcel. Full electrification packages can
-                reach ~$20,000 total incentives.
+                $5,500 (above 150% AMI) to $13,500 (at or below 150% AMI with
+                an existing HEAR reservation) for a 3-ton cold-climate system on
+                Xcel. Denver metro homes can add $1,500 from Power Ahead, but
+                not on top of HEAR.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -209,13 +207,9 @@ export default function ColoradoPage() {
                 ⚠ HEAR single-family is closed statewide as of August 2026
               </p>
               <p className="text-sm text-amber-900">
-                Income-qualified HEAR funding for the Front Range (Region 1)
-                was fully reserved in late April 2026. The Colorado Energy
-                Office&apos;s August 2026 update closes Region 2 as well:
-                applications and project proposals submitted after August 1,
-                2026 will not be reviewed. You are only guaranteed a rebate if
-                you and your contractor already hold a formal reservation
-                notice. DRCOG&apos;s Power Ahead Colorado ($1,500 per
+                Single-family HEAR applications closed on August 1, 2026. You
+                are only guaranteed a rebate if you and your contractor already
+                hold a formal reservation notice. DRCOG&apos;s Power Ahead Colorado ($1,500 per
                 cold-climate heat pump, Denver metro, no income limit) remains
                 live per DRCOG&apos;s own site and stacks with Xcel and the
                 state credit, but not with HEAR.
@@ -257,8 +251,8 @@ export default function ColoradoPage() {
             because they were tax-code provisions, while HEAR was separately
             appropriated rebate funding administered through states.
             Colorado&apos;s HEAR allocation remains intact. The Home Efficiency
-            Rebates (HER/HOMES) program also survived and is launching in
-            phases.
+            Rebates (HER/HOMES) program also survived and is now open for
+            manufactured and mobile homes.
           </p>
         </div>
       </section>
@@ -277,8 +271,7 @@ export default function ColoradoPage() {
             the contractor subtracts the rebate from your invoice at
             installation. <strong>As of August 2026 the single-family program
             is closed to new applications statewide</strong> (see below); the
-            amounts here apply to projects with existing reservations and show
-            what small-multifamily HEAR, still slated for 2026, is built on.
+            amounts here apply to projects with existing reservations.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             Eligibility requires household income at or below 150% of county
@@ -344,24 +337,15 @@ export default function ColoradoPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            HEAR is available for upgrades in a single-family home, apartment,
-            condo, or manufactured/mobile home; the CEO dashboard says
-            small-multifamily rebates &quot;will not be available until later
-            this year,&quot; with $13.7 million set aside for them. The CEO says the rebates
-            run for an anticipated four-year period, through 2029 or until
-            funds are spent, whichever occurs first &mdash; but demand has far
-            outpaced that schedule. The Colorado Energy Office split
-            single-family funding into two regions, and <strong>Region 1 (the
-            Front Range &mdash; Denver, Boulder, Larimer, El Paso, and ten
-            other counties) stopped accepting new single-family applications in
-            late April 2026</strong> after funds were fully reserved (proposals
-            submitted after April 27 are denied).
-            <strong> Region 2 (all other counties) is now closed as well</strong>{" "}
-            &mdash; CEO&apos;s August 2026 program update states that
-            applications and project proposals submitted after August 1, 2026
-            for Region 2 will not be reviewed and will be denied. Households
-            are only guaranteed a rebate if they and their registered
-            contractor already received a formal reservation notice. The{" "}
+            Single-family HEAR is closed statewide. The Colorado Energy Office
+            (CEO) split the funding into two regions. Region 1 (the Front Range)
+            was fully reserved in late April 2026, and Region 2 (all other
+            counties) closed on August 1, 2026. Households are only guaranteed a
+            rebate if they and their registered contractor already received a
+            formal reservation notice. HEAR for multifamily buildings under
+            50,000 square feet is now open statewide, with about{" "}
+            <strong>$14 million</strong> available through summer 2029 or until
+            funds are spent. The{" "}
             <a
               href="https://energyoffice.colorado.gov/hear-dashboard"
               target="_blank"
@@ -370,7 +354,8 @@ export default function ColoradoPage() {
             >
               CEO HEAR funding dashboard
             </a>{" "}
-            tracks reservation and payment status for existing projects.
+            shows past single-family funding by region (last updated August 3,
+            2026).
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
@@ -378,14 +363,14 @@ export default function ColoradoPage() {
               HOMES (Home Efficiency Rebates) &mdash; separate program
             </p>
             <p className="text-sm text-blue-900">
-              HER (also called HOMES) targets whole-home efficiency
-              improvements for manufactured/mobile homes and large multifamily
-              buildings 50,000 square feet or larger. The Colorado Energy
-              Office says these rebates will be available in 2026; as of{" "}
-              {formattedDate}, CEO had not announced that HER applications were
-              open. It does not apply to site-built single-family homes. HEAR
-              and HER cannot be combined on the same upgrade, but a household
-              can use both programs for different measures.
+              Home Efficiency Rebates (HER, also called HOMES) are now open for
+              manufactured and mobile homes statewide, and for multifamily
+              buildings of 50,000 square feet or more that are covered by the
+              state&apos;s Building Performance Colorado program. As of December
+              2026, CEO listed $5.2 million for manufactured and mobile homes,
+              with 100% remaining. HER does not apply to site-built
+              single-family homes. HEAR and HER cannot be combined on the same
+              upgrade.
             </p>
           </div>
         </div>
@@ -403,8 +388,9 @@ export default function ColoradoPage() {
             The air-source credit was <strong>$1,500</strong> for 2024&ndash;2025
             installations and stepped down to <strong>$1,000</strong> for
             equipment installed on or after January 1, 2026; the Colorado
-            Energy Office says amounts will decrease again in tax year 2029. No
-            income limits apply, and unlike HEAR, new construction can qualify.
+            Energy Office says amounts will decrease again in tax year 2029. The
+            2026 amounts also apply to 2027 installations. No income limits
+            apply, and unlike HEAR, new construction can qualify.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -415,7 +401,7 @@ export default function ColoradoPage() {
                     Equipment type
                   </th>
                   <th className="text-left p-3 font-semibold">
-                    2026 credit amount
+                    2026&ndash;2027 credit amount
                   </th>
                 </tr>
               </thead>
@@ -459,11 +445,9 @@ export default function ColoradoPage() {
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             Xcel Energy is Colorado&apos;s largest electric utility and offers
-            the state&apos;s most substantial utility-level heat pump rebates.
-            Xcel issued 10,640 heat pump rebates worth{" "}
-            <strong>$57 million</strong> in 2025, and its current
-            2025&ndash;2026 rebate sheet (effective November 16, 2025) carries
-            elevated rates through 2026.
+            some of the state&apos;s largest utility heat pump rebates. Its
+            current rebate sheet took effect October 1, 2026 and cut the bonus from
+            three times the standard rebate to two times.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -483,7 +467,7 @@ export default function ColoradoPage() {
                     Cold-climate ASHP (ducted, non-ducted, or mixed)
                   </td>
                   <td className="p-3 font-semibold">
-                    $2,250/heating ton (with bonus) &middot; $750 standard
+                    $1,500/heating ton (with bonus) &middot; $750 standard
                   </td>
                   <td className="p-3">
                     COP &ge;1.75 at 5&deg;F, 70% of rated heating capacity
@@ -494,23 +478,41 @@ export default function ColoradoPage() {
                 <tr className="border-b">
                   <td className="p-3">Standard ASHP</td>
                   <td className="p-3 font-semibold">
-                    $900/cooling ton (with bonus) &middot; $300 standard
+                    $600/cooling ton (with bonus) &middot; $300 standard
                   </td>
                   <td className="p-3">15.2 SEER2, 11.7 EER2, 7.8 HSPF2</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ground-source heat pump</td>
                   <td className="p-3 font-semibold">
-                    $3,300/heating ton (with bonus) &middot; $1,100 standard
+                    $2,200/heating ton (with bonus) &middot; $1,100 standard
                   </td>
                   <td className="p-3">16 EER2, 3.3 COP</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold">
-                    $2,250 (with bonus) &middot; $750 standard
+                    $1,500 (with bonus) &middot; $750 standard
                   </td>
-                  <td className="p-3">ENERGY STAR rated</td>
+                  <td className="p-3">ENERGY STAR rated, 3.3 UEF</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Air-to-water heat pump</td>
+                  <td className="p-3 font-semibold">
+                    $1,900/heating ton (with bonus) &middot; $950 standard
+                  </td>
+                  <td className="p-3">
+                    COP &ge;1.7 at 5&deg;F, on Xcel&apos;s qualified product
+                    list
+                  </td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Mini-split for supplemental heat (garage, addition, single
+                    room)
+                  </td>
+                  <td className="p-3 font-semibold">$500 flat, no bonus</td>
+                  <td className="p-3">Can be self-installed</td>
                 </tr>
               </tbody>
             </table>
@@ -518,15 +520,17 @@ export default function ColoradoPage() {
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
             <p className="font-semibold text-amber-800 mb-1">
-              ⚠ Xcel bonus rebates change October 1, 2026
+              ⚠ Xcel has paused heat pump rebate payments until 2027
             </p>
             <p className="text-sm text-amber-900">
-              Xcel says a revised heat pump bonus takes effect October 1, 2026
-              for customers who heat with Xcel natural gas, with amounts varying
-              by the efficiency rating of the equipment installed. Xcel has not
-              published the new amounts. The rates on this page are the ones in
-              effect before that date. Confirm current amounts with your
-              contractor or Xcel before signing a contract.
+              Xcel says it paused payment of Colorado heat pump and heat pump
+              water heater rebates until 2027 to stay within its approved 2026
+              budget. You can still submit an application, and Xcel says
+              eligible rebates will be paid at the amount available when you
+              submit. Income-qualified rebates are not affected. The bonus
+              requires an invoice dated in 2026, and Xcel has not posted 2027
+              amounts. If your installation will be invoiced in 2027, ask Xcel
+              which rate applies before you sign. Call 800-895-4999.
             </p>
           </div>
 
@@ -546,10 +550,10 @@ export default function ColoradoPage() {
             baseboard heat), though those homes still qualify for standard
             rebates; and installations must be invoiced by{" "}
             <strong>December 31, 2026</strong>, with rebate applications
-            accepted through <strong>September 30, 2027</strong>. Non-ducted
-            mini-splits can be self-installed and still qualify &mdash; Xcel
-            offers a DIY rebate path &mdash; while ducted and ground-source
-            installs go through Xcel&apos;s Trade Partner Network.
+            accepted through <strong>September 30, 2027</strong>. Mini-splits
+            used for supplemental heat can be self-installed and earn a flat{" "}
+            <strong>$500</strong>. Systems that heat at least half the home must
+            be installed by a contractor in Xcel&apos;s Trade Partner Network.
             Income-qualified customers may be eligible for additional rebates
             and services covering up to the full cost of a heat pump and its
             installation &mdash; Xcel&apos;s Income-Qualified Home Energy Squad
@@ -610,9 +614,13 @@ export default function ColoradoPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Holy Cross Energy</p>
               <p className="text-sm text-gray-600 mt-1">
-                Offers both standard and income-qualified tiers with
-                weatherization bonuses. Serves the Vail Valley, Aspen, and
-                surrounding mountain communities.
+                Pays <strong>$3,500</strong> for cold-climate, ground-source and
+                air-to-water heat pumps, or <strong>$7,000</strong> for members
+                under 150% of area median income. Total rebates are capped at
+                $5,000 per account per year ($10,000 income-qualified). You must
+                enroll in Peak Time Payback or Power+ and apply within 90 days
+                of your invoice. Serves the Vail Valley, Aspen, and surrounding
+                mountain communities.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -709,11 +717,10 @@ export default function ColoradoPage() {
             restrictions: HEAR cannot be combined with other federal grants
             (including HER/HOMES and Power Ahead) on the same measure, HEAR is
             only available at or below 150% AMI, and total incentives cannot
-            exceed project cost. Note that HEAR single-family applications are
-            closed statewide as of August 2026 (Region 1 in late April; Region
-            2 applications after August 1 are not reviewed) &mdash; so the HEAR
-            scenarios below apply only to projects that already hold a formal
-            reservation notice.
+            exceed project cost. Single-family HEAR is closed statewide, so the
+            HEAR scenarios below apply only to projects that already hold a
+            formal reservation notice. Xcel&apos;s share will not be paid until
+            2027.
           </p>
 
           <div className="space-y-4 mb-8">
@@ -723,15 +730,21 @@ export default function ColoradoPage() {
                 gas replacement)
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Xcel Energy rebate ($2,250 &times; 3 tons): $6,750</li>
-                <li>Colorado state heat pump tax credit: $1,000</li>
+                <li>
+                  Xcel Energy rebate ($1,500 &times; 3 tons): $4,500 (paid in
+                  2027)
+                </li>
+                <li>
+                  Colorado state heat pump tax credit: up to $1,000 (at least
+                  $333 passed to you)
+                </li>
                 <li>
                   Power Ahead Colorado (Denver metro only, preapproval before
                   work begins): $1,500
                 </li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$9,250 (Denver metro) or ~$7,750 (outside
+                Realistic maximum: ~$7,000 (Denver metro) or ~$5,500 (outside
                 Denver)
               </p>
             </div>
@@ -742,11 +755,17 @@ export default function ColoradoPage() {
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>HEAR rebate (50% coverage, up to cap): $8,000</li>
-                <li>Xcel Energy rebate ($2,250 &times; 3 tons): $6,750</li>
-                <li>Colorado state heat pump tax credit: $1,000</li>
+                <li>
+                  Xcel Energy rebate ($1,500 &times; 3 tons): $4,500 (paid in
+                  2027)
+                </li>
+                <li>
+                  Colorado state heat pump tax credit: up to $1,000 (at least
+                  $333 passed to you)
+                </li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$15,750
+                Realistic maximum: ~$13,500
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -756,11 +775,17 @@ export default function ColoradoPage() {
               </p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>HEAR rebate (100% coverage, up to cap): $8,000</li>
-                <li>Xcel Energy rebate ($2,250 &times; 3 tons): $6,750</li>
-                <li>Colorado state heat pump tax credit: $1,000</li>
+                <li>
+                  Xcel Energy rebate ($1,500 &times; 3 tons): $4,500 (paid in
+                  2027)
+                </li>
+                <li>
+                  Colorado state heat pump tax credit: up to $1,000 (at least
+                  $333 passed to you)
+                </li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$15,750 (may cover full project cost)
+                Realistic maximum: ~$13,500 (may cover full project cost)
               </p>
             </div>
           </div>
@@ -773,11 +798,16 @@ export default function ColoradoPage() {
               A typical 3-ton cold-climate heat pump installation in Colorado
               costs <strong>$13,200&ndash;$21,000</strong>. After stacking
               available incentives, expect to pay approximately{" "}
-              <strong>$5,450&ndash;$13,250 out of pocket</strong> above 150%
-              AMI, or as little as <strong>$0&ndash;$5,250</strong> for
-              income-qualified households below 80% AMI holding an existing
-              HEAR reservation (HEAR covers 100% of costs up to the
-              per-measure cap).
+              <strong>$7,700&ndash;$15,500 out of pocket</strong> (less another
+              $1,500 in the Denver metro) above 150% AMI, or as little as{" "}
+              <strong>$0&ndash;$7,500</strong> for income-qualified households
+              below 80% AMI holding an existing HEAR reservation (HEAR covers
+              100% of costs up to the per-measure cap). Because Xcel is not
+              paying rebates until 2027, ask your contractor whether they will
+              take the rebate off your invoice or leave you to wait for the
+              check. These ranges assume your contractor passes along the full
+              $1,000 state credit. Only $333 is guaranteed, so you could pay up
+              to $667 more.
             </p>
           </div>
 
@@ -805,7 +835,7 @@ export default function ColoradoPage() {
               <p className="text-sm text-gray-600 mt-1">
                 Income-qualified Xcel customers may be eligible for rebates
                 and services covering up to the full cost of a heat pump and
-                its installation, plus free insulation. Eligibility runs
+                its installation. Eligibility runs
                 through Xcel&apos;s Home Energy Squad &mdash; see the Xcel
                 section above for coverage levels and how to qualify. Call
                 303-446-7910.
@@ -816,11 +846,11 @@ export default function ColoradoPage() {
                 Weatherization Assistance Program (WAP)
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Free home energy upgrades &mdash; including heat pumps on a
-                limited basis &mdash; for households earning below 60% of State
-                Median Income. Colorado was the first state to integrate HEAR
-                funding into WAP (October 2024). Automatic qualification for
-                recipients of SNAP, LEAP, TANF, SSI, or Medicaid. Apply at{" "}
+                Free home energy upgrades for income-qualified households,
+                including heat pumps on a limited basis. Income limits depend on
+                your county and household size. You may qualify automatically if
+                you receive SNAP, LEAP, TANF, SSI, or Aid to the Needy Disabled.
+                Some areas have a waiting list. Apply at{" "}
                 <a
                   href="https://energyoffice.colorado.gov/weatherization-assistance-program"
                   target="_blank"
@@ -829,7 +859,7 @@ export default function ColoradoPage() {
                 >
                   energyoffice.colorado.gov
                 </a>{" "}
-                or call 1-866-HEAT-HELP.
+                or through your county&apos;s provider listed there.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -848,8 +878,7 @@ export default function ColoradoPage() {
               </p>
               <p className="text-sm text-gray-600 mt-1">
                 Heating cost assistance November through April. While not a heat
-                pump program, LEAP recipients automatically qualify for WAP and
-                CARE services.
+                pump program, LEAP recipients may automatically qualify for WAP.
               </p>
             </div>
           </div>
@@ -859,10 +888,10 @@ export default function ColoradoPage() {
               ✓ Best candidates for Colorado heat pump incentives
             </p>
             <p className="text-sm text-green-900">
-              Xcel Energy customers replacing gas heat (highest utility
-              rebates), households below 150% AMI who already hold a HEAR
+              Xcel Energy customers replacing gas heat (among the highest
+              utility rebates), households below 150% AMI who already hold a HEAR
               reservation notice, homeowners in Mountain Energy
-              Project communities (dramatically enhanced Xcel rebates), Denver
+              Project communities, Denver
               metro residents (Power Ahead $1,500 &mdash; preapproval before
               work begins), and anyone planning multiple upgrades (Whole Home
               Efficiency bonus).
@@ -883,8 +912,8 @@ export default function ColoradoPage() {
             7 (cold to very cold). Cold-climate heat pumps are strongly
             recommended statewide and financially incentivized &mdash; at
             Xcel&apos;s with-bonus tier, cold-climate systems earn 2.5 times
-            the standard-equipment rate (<strong>$2,250</strong> vs.{" "}
-            <strong>$900</strong> per ton).
+            the standard-equipment rate (<strong>$1,500</strong> vs.{" "}
+            <strong>$600</strong> per ton).
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -991,9 +1020,8 @@ export default function ColoradoPage() {
                 </p>
                 <p className="text-sm text-gray-700">
                   Use the Colorado Energy Office portal or call 866-336-0016.
-                  HEAR single-family applications are closed statewide as of
-                  August 2026 &mdash; this step now applies only to checking
-                  the status of an existing application or reservation. New
+                  HEAR is closed for single-family homes, so this step now
+                  applies only to checking the status of an existing application or reservation. New
                   applicants should plan around Xcel, the state tax credit,
                   and (Denver metro) Power Ahead instead.
                 </p>
@@ -1008,10 +1036,9 @@ export default function ColoradoPage() {
                   Get quotes from CEO-registered contractors
                 </p>
                 <p className="text-sm text-gray-700">
-                  A registered contractor will guide you through HEAR
-                  qualification and handle the point-of-sale discount. Get
-                  2&ndash;3 quotes. You must use a registered contractor to
-                  receive HEAR rebates.
+                  The state tax credit is only available through a contractor
+                  registered with the Colorado Energy Office. Get 2&ndash;3
+                  quotes.
                 </p>
               </div>
             </div>
@@ -1028,7 +1055,8 @@ export default function ColoradoPage() {
                   standard) and whether you qualify for the with-bonus rate
                   (fuel-burning system, e.g., gas replacement) or the standard
                   rate. If you&apos;re not an Xcel customer, check your utility
-                  directly.
+                  directly. Ask when Xcel will pay, since payments are paused
+                  until 2027.
                 </p>
               </div>
             </div>
@@ -1072,7 +1100,7 @@ export default function ColoradoPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            What to watch in 2026
+            What to watch
           </h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -1080,18 +1108,10 @@ export default function ColoradoPage() {
                 HEAR single-family: closed statewide
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                The Colorado Energy Office planned an anticipated four-year
-                rebate period, through 2029 or until funds are spent &mdash;
-                but demand far outran that schedule. Region 1 (the Front
-                Range) was fully reserved and stopped taking new single-family
-                applications in late April 2026. CEO set an August 1, 2026
-                cutoff for Region 2, briefly replaced it with open-ended
-                &quot;until funding is fully reserved&quot; language, then
-                closed with August 1 as the effective line: its August 2026
-                update says Region 2 applications and project proposals
-                submitted after that date will not be reviewed. Existing
-                formal reservations are still honored; rebates for small
-                multifamily buildings are still slated for 2026.
+                The Colorado Energy Office took single-family applications from
+                November 13, 2025 to August 1, 2026. Existing formal
+                reservations are still honored. HEAR for small multifamily
+                buildings is now open.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -1112,31 +1132,24 @@ export default function ColoradoPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">
-                HER housing-type rollout
+                HER is open for manufactured and mobile homes
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                HEAR already covers single-family homes, apartments, condos,
-                and manufactured/mobile homes; the CEO dashboard says
-                small-multifamily rebates &quot;will not be available until
-                later this year,&quot; with $13.7 million reserved.
-                The separate Home Efficiency Rebates (HER) program for
-                manufactured/mobile homes and large multifamily buildings is
-                slated for 2026 but had not opened as of {formattedDate}.
-                Check the CEO website for current eligibility.
+                The Colorado Energy Office has opened Home Efficiency Rebates
+                for manufactured and mobile homes statewide, through summer 2029
+                or until funds are spent. As of December 2026 none of the $5.2
+                million had been used.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">
-                Xcel rebate funding cycle
+                Xcel&apos;s 2027 rebates
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Xcel&apos;s rebate sheet notes that funding is limited,
-                first-come first-served, and that rebates are available
-                &quot;until the funding approved by the Public Utility
-                Commission for the rebate program is expended, or the rebate
-                program is discontinued.&quot; Amounts and terms can change at
-                any time &mdash; confirm current rates with Xcel or your
-                contractor before purchasing.
+                Xcel&apos;s 2026 rebate budget is spent, and payments resume in
+                2027. It has not posted 2027 amounts. Xcel says its rebates are
+                first-come, first-served and can change at any time, so confirm
+                the current rate with Xcel or your contractor before you buy.
               </p>
             </div>
           </div>
