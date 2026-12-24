@@ -716,7 +716,7 @@ export default function SavingsByStatePage() {
               >
                 Washington
               </Link>{" "}
-              ($484/yr savings + up to $14,000 HEAR),{" "}
+              ($484/yr savings + state HEAR or up to $4,000 from PSE),{" "}
               <Link
                 href="/heat-pumps/states/ga"
                 className="hover:underline font-semibold"

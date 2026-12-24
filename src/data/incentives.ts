@@ -200,8 +200,12 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
       },
       {
-        label: "Otter Tail Power — 2026 Minnesota Rebates (PDF)",
-        url: "https://www.otpco.com/media/4avh2i0f/2026april_rebates_mn.pdf",
+        label: "Otter Tail Power — Heat Pump Rebates (choose your state)",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
+      },
+      {
+        label: "Otter Tail Power — Appliance Rebates (heat pump water heater)",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
       },
       {
         label: "MN Commerce — Save Energy Minnesota",
@@ -371,17 +375,21 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Washington",
     status: "open",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-08-22",
+    lastUpdated: "2026-12-24",
     summary:
-      "Washington has two rebate tracks plus utility programs. The state HEAR program (Climate Commitment Act, ~$103.6M) is open and paying rebates for households \u2264150% AMI. The federal HARP/HOMES rebates (up to $8,000, Guidehouse administering) have no launch date \u2014 DOE issued revised program guidelines June 1, 2026 and Commerce is reassessing. PSE utility rebates run up to $5,000 (income-qualified) and require a PSE Trade Ally or REP contractor. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations by September 30, 2026). Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Washington has a state program, a federal program on the way, and utility rebates. The state HEAR program (Climate Commitment Act, ~$103.6M) is open for households at or below 150% AMI, with amounts set by local administrators. The federal HARP/HOMES rebates (up to $8,000) were approved on December 2, 2026, and applications are expected in February 2027. PSE pays $1,500, or up to $4,000 income-qualified, through a PSE Trade Ally or REP contractor. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations completed by May 30, 2027). Federal tax credits (25C/25D) ended December 31, 2025.",
     sources: [
       {
         label: "Puget Sound Energy — Home Heating Rebates",
         url: "https://www.pse.com/en/rebates/heating",
       },
       {
-        label: "PSE — Pierce County HEAR ($5,000 cold-climate, income-qualified)",
-        url: "https://www.pse.com/en/rebates/hear",
+        label: "PSE — Heat pump upgrade rebate ($1,500 / $2,400)",
+        url: "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate",
+      },
+      {
+        label: "PSE — Gas to heat pump rebate ($4,000, income-qualified)",
+        url: "https://www.pse.com/en/rebates/heating/mi-heatpump",
       },
       {
         label: "Seattle Clean Heat Program (oil-to-heat-pump rebates)",
@@ -406,6 +414,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS 25C (expired)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "DOE Program Notice 26-2",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Ballotpedia News — Initiative 2066 ruling (September 2026)",
+        url: "https://news.ballotpedia.org/2026/09/18/washington-supreme-court-overturns-natural-gas-initiative-approved-by-voters-in-2024/",
       },
     ],
   },
@@ -1623,7 +1639,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-06-11",
     lastUpdated: "2026-12-24",
     summary:
-      "Utility rebates only. Otter Tail Power offers $300\u2013$1,040/ton for heat pumps with adders. Xcel Energy provides $1,600\u20132,000 flat-rate rebates. Minnkota co-ops offer $150/ton. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
+      "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
     sources: [
       {
         label: "ND Commerce \u2014 Home Energy Rebates Program",
@@ -1638,12 +1654,12 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.commerce.nd.gov/community-services/low-income-programs/weatherization-assistance",
       },
       {
-        label: "Otter Tail Power \u2014 Heat Pump Rebates",
-        url: "https://www.otpco.com/ways-to-save/programs/heat-pump/",
+        label: "Otter Tail Power \u2014 Heat Pump Rebates (choose your state)",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
       },
       {
-        label: "Xcel Energy \u2014 MN/ND Residential Rebate Summary (2024\u20132026)",
-        url: "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf",
+        label: "Xcel Energy \u2014 North Dakota Home Rebates",
+        url: "https://nd.my.xcelenergy.com/s/residential/home-rebates",
       },
       {
         label: "Minnkota Power \u2014 Rebates & Energy Incentives",
@@ -1656,6 +1672,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "DOE Program Notice 26-2",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
       },
     ],
   },
@@ -2269,9 +2289,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "South Dakota",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
-      "South Dakota has no statewide heat pump program and was the first state to decline IRA HEAR/HOMES rebates outright ($68.56M). Federal credits expired. Utility rebates range from $0 (NorthWestern Energy) to over $4,000 (Otter Tail Power) depending on provider.",
+      "South Dakota has no statewide heat pump program and was the first state to decline IRA HEAR/HOMES rebates outright ($68.56M). Federal credits expired. Utility rebates range from $0 (NorthWestern Energy) to $4,000 (Otter Tail Power) depending on provider.",
     sources: [
       {
         label: "SD Bureau of Administration \u2014 Energy Management",
@@ -2282,8 +2302,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://puc.sd.gov/energyefficiency/default.aspx",
       },
       {
-        label: "Otter Tail Power \u2014 Heat Pump Rebates",
-        url: "https://otpco.com/ways-to-save/programs/heat-pump/",
+        label: "Otter Tail Power \u2014 Heat Pump Rebates (choose your state)",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
       },
       {
         label: "Heartland Energy \u2014 Heating & Cooling Rebates",

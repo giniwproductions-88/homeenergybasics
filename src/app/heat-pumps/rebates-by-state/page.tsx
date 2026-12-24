@@ -40,12 +40,12 @@ const strongStates: StateTier[] = [
   { code: "MD", name: "Maryland", headlineAmount: "Up to $15,000", primaryProgram: "EmPOWER Maryland", note: "75% of electrification costs covered, to $15,000 — $10,000 at Potomac Edison, which adds $4,000 per unit via Switch-to-Electric." },
   { code: "RI", name: "Rhode Island", headlineAmount: "Up to $11,500", primaryProgram: "Clean Heat RI", note: "Covers up to 60% of heat pump costs. Strong per-capita program." },
   { code: "CO", name: "Colorado", headlineAmount: "Up to $7,000", primaryProgram: "Xcel + state credit + DRCOG", note: "HEAR single-family closed statewide August 2026 (Region 1 reserved in April; Region 2 applications after Aug 1 not reviewed). Still open with no income limit: Xcel $1,500/ton for cold-climate systems replacing gas heat (payments paused until 2027), $1,000 state tax credit, DRCOG Power Ahead $1,500 in Denver metro." },
-  { code: "WI", name: "Wisconsin", headlineAmount: "Up to $18,900", primaryProgram: "HEAR + HOMES + Focus on Energy", note: "First state to launch HOMES. HEAR and Focus on Energy stack." },
+  { code: "WI", name: "Wisconsin", headlineAmount: "Up to $14,900", primaryProgram: "HEAR or HOMES + Focus on Energy", note: "First state to launch HOMES. HEAR and Focus on Energy stack." },
   { code: "MI", name: "Michigan", headlineAmount: "Up to $8,000", primaryProgram: "MiHER (HEAR)", note: "Point-of-sale rebates for ≤150% AMI. Ann Arbor A2ZERO adds $4,000–$5,500." },
   { code: "ME", name: "Maine", headlineAmount: "$1,000–$9,000", primaryProgram: "Efficiency Maine", note: "Well-funded through Triennial Plan VI ($529M). Income-tiered rebates." },
   { code: "MA", name: "Massachusetts", headlineAmount: "Up to $8,500", primaryProgram: "Mass Save", note: "Restructured rebates. R-410A excluded. $500 weatherization bonus." },
   { code: "NJ", name: "New Jersey", headlineAmount: "Up to $7,500+", primaryProgram: "Whole Home + utility rebates", note: "Cash-back plus 0% financing. Four utilities stack on top." },
-  { code: "WA", name: "Washington", headlineAmount: "Up to $13,000", primaryProgram: "State HEAR + PSE", note: "State HEAR active (Climate Commitment Act, ~$103.6M, income-qualified); PSE up to $5,000; Seattle City Light $2,000. Federal HARP ($8,000/heat pump) in final preparation — not yet launched." },
+  { code: "WA", name: "Washington", headlineAmount: "Up to $6,000+", primaryProgram: "State HEAR + Seattle Clean Heat + PSE", note: "State HEAR open at or below 150% AMI, amounts set locally. Seattle pays up to $6,000 to replace oil heat; PSE $1,500 to $4,000. Federal HARP (up to $8,000) approved, expected February 2027." },
   { code: "NC", name: "North Carolina", headlineAmount: "Up to $16,000", primaryProgram: "Energy Saver NC", note: "HEAR + HOMES live statewide. Duke Energy adds $500–$1,000." },
   { code: "GA", name: "Georgia", headlineAmount: "Up to $16,000", primaryProgram: "HER", note: "HER whole-home up to $16,000 under 80% AMI, up to $4,000 at or above. HEAR now covers wiring and panels only." },
   { code: "IN", name: "Indiana", headlineAmount: "Up to $8,000+", primaryProgram: "Indiana Energy Saver (HEAR)", note: "HEAR and HOMES both active. Utility rebates add $275–$3,000." },
@@ -81,11 +81,11 @@ const limitedStates: StateTier[] = [
   { code: "IA", name: "Iowa", headlineAmount: "$300–$713", primaryProgram: "MidAmerican + Alliant", note: "Cold-climate models get top tier. $121M IRA not launched." },
   { code: "MT", name: "Montana", headlineAmount: "$450–$1,560", primaryProgram: "NorthWestern + BPA co-ops", note: "Bozeman offers a local HPWH rebate. HEAR/HOMES paused." },
   { code: "WY", name: "Wyoming", headlineAmount: "$500–$1,700", primaryProgram: "RMP Wattsmart + co-ops", note: "HESP ($69M) not launched. Several co-ops offer $500–$1,800." },
-  { code: "ND", name: "North Dakota", headlineAmount: "$300–$2,000", primaryProgram: "Otter Tail + Xcel", note: "Otter Tail $300–$1,040/ton with adders; Xcel $1,600–$2,000 flat rate. MDU offers nothing. HEAR/HOMES not launched." },
+  { code: "ND", name: "North Dakota", headlineAmount: "$150–$800/ton", primaryProgram: "Otter Tail + Minnkota co-ops", note: "Otter Tail $400–$600/ton on a controlled rate, plus $200/ton for certified installation. Minnkota co-ops $150/ton. No Xcel rebate." },
   { code: "FL", name: "Florida", headlineAmount: "$40–$1,150", primaryProgram: "FPL, Duke, TECO", note: "$346M IRA unlaunched. Utility rebates range from almost nothing to modest." },
   { code: "OH", name: "Ohio", headlineAmount: "Almost none", primaryProgram: "Ohio Power HELP (income-qualified, paused until January 2027)", note: "HB 6 ended most utility programs. $249M IRA funding not launched. HELP pays up to $15,000 when open." },
   { code: "ID", name: "Idaho", headlineAmount: "$300–$2,400", primaryProgram: "Idaho Power, Avista, Idaho Falls Power", note: "Rejected IRA HEAR/HOMES rebates. Utility rebates are all that remain." },
-  { code: "SD", name: "South Dakota", headlineAmount: "$0–$4,000+", primaryProgram: "Varies by utility", note: "Opted out of IRA rebates ($68.5M declined). Otter Tail customers fare best." },
+  { code: "SD", name: "South Dakota", headlineAmount: "$0–$4,000", primaryProgram: "Varies by utility", note: "Opted out of IRA rebates ($68.5M declined). Otter Tail customers fare best." },
   { code: "AK", name: "Alaska", headlineAmount: "$500–$17,500", primaryProgram: "ACES + Fairbanks change-out", note: "Location-dependent: ACES pays $4,000–$8,500 across 43 coastal communities and Fairbanks up to $17,500. Most other areas get $500–$1,000 in utility rebates. HEAR/HOMES not launched." },
   { code: "AR", name: "Arkansas", headlineAmount: "Up to $3,000", primaryProgram: "SWEPCO + OG&E", note: "SWEPCO pays $250–$600/ton (up to ~$3,000 per address); OG&E up to $3,000 near Fort Smith. Entergy Arkansas has no central HP rebate. HEAR/HOMES not launched." },
   { code: "KS", name: "Kansas", headlineAmount: "$300–$1,000", primaryProgram: "Evergy + KEPCo co-ops", note: "Evergy pays $500–$1,000 under KEEIA; KEPCo co-ops add $300–$600. Midwest Energy offers on-bill financing. HEAR/HOMES not launched." },
@@ -104,7 +104,7 @@ const faqJsonLd = {
       name: "Which states have the best heat pump rebates in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "New York, Maryland, Wisconsin, North Carolina, and Rhode Island offer the strongest heat pump rebates in 2026, with programs reaching $10,000 or more for qualifying households. The programs differ by state: Wisconsin stacks HEAR, HOMES, and Focus on Energy, and North Carolina runs HEAR and HOMES through Energy Saver NC, while New York reaches those amounts through NYS Clean Heat and EmPower+, Maryland through EmPOWER Maryland, and Rhode Island through Clean Heat RI. Maryland has not launched HEAR or HOMES, and Rhode Island's HEAR does not cover heat pump HVAC.",
+        text: "New York, Maryland, Wisconsin, North Carolina, and Rhode Island offer the strongest heat pump rebates in 2026, with programs reaching $10,000 or more for qualifying households. The programs differ by state: Wisconsin stacks HEAR or HOMES with Focus on Energy, and North Carolina runs HEAR and HOMES through Energy Saver NC, while New York reaches those amounts through NYS Clean Heat and EmPower+, Maryland through EmPOWER Maryland, and Rhode Island through Clean Heat RI. Maryland has not launched HEAR or HOMES, and Rhode Island's HEAR does not cover heat pump HVAC.",
       },
     },
     {
@@ -120,7 +120,7 @@ const faqJsonLd = {
       name: "What is the HEAR program and which states have it?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and Washington. Two early launchers have since cut back: Colorado closed single-family HEAR statewide in August 2026, and Georgia's HEAR now covers only electrical wiring and panel upgrades. Many other states have received funding but have not launched consumer-facing programs.",
+        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and New Hampshire. Washington runs a separate, state-funded HEAR program. Two early launchers have since cut back: Colorado closed single-family HEAR statewide in August 2026, and Georgia's HEAR now covers only electrical wiring and panel upgrades. Many other states have received funding but have not launched consumer-facing programs.",
       },
     },
     {
@@ -128,7 +128,7 @@ const faqJsonLd = {
       name: "Can you stack heat pump rebates from different programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In most states, yes. Utility rebates, state programs, and IRA-funded HEAR or HOMES rebates can typically stack. The rules vary by state. Some states, including Wisconsin, explicitly allow stacking all three layers. The main restriction is that total incentives generally cannot exceed 100% of project cost. Check your specific state guide for stacking rules.",
+        text: "In most states, yes. Utility rebates, state programs, and IRA-funded HEAR or HOMES rebates can typically stack. The rules vary by state. The main restriction is that total incentives generally cannot exceed 100% of project cost. Check your specific state guide for stacking rules.",
       },
     },
     {
@@ -253,7 +253,7 @@ export default function RebatesByStatePage() {
           <div className="bg-white border border-gray-200 rounded-lg p-5">
             <p className="text-gray-700 leading-relaxed">
               <strong>Highest rebates:</strong> New York, Maryland, Wisconsin,
-              Washington, Rhode Island, and North Carolina — all offer $10,000+ for
+              New Hampshire, Rhode Island, and North Carolina — all offer $10,000+ for
               income-qualifying households through stacked programs.{" "}
               <strong>Lowest incentives:</strong> Ohio, Idaho, South Dakota, and states
               that declined IRA funding have little beyond small utility rebates. Federal
@@ -272,18 +272,19 @@ export default function RebatesByStatePage() {
 
           <p className="text-gray-700 leading-relaxed mb-6">
             Ranked by realistic maximum rebates available to a homeowner installing a
-            ducted heat pump system, combining all stackable programs.
+            ducted heat pump system, combining all stackable programs. Alaska
+            isn&apos;t ranked because its highest amount is only for the Fairbanks area.
           </p>
 
           <div className="space-y-3 mb-6">
             {[
-              { rank: 1, code: "ny", name: "New York", amount: "Up to $14,000", detail: "Clean Heat + EmPower+ + HEAR + geothermal credit" },
-              { rank: 2, code: "wi", name: "Wisconsin", amount: "Up to $18,900", detail: "HEAR + HOMES + Focus on Energy (first state to launch HOMES)" },
+              { rank: 1, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
+              { rank: 2, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HER whole-home + Georgia Power" },
               { rank: 3, code: "md", name: "Maryland", amount: "Up to $15,000", detail: "EmPOWER whole-home at BGE, Pepco, Delmarva and SMECO (75% of costs)" },
-              { rank: 4, code: "wa", name: "Washington", amount: "Up to $13,000", detail: "State HEAR + PSE (up to $5,000); federal HARP pending" },
-              { rank: 5, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
-              { rank: 6, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
-              { rank: 7, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HER whole-home + Georgia Power" },
+              { rank: 4, code: "wi", name: "Wisconsin", amount: "Up to $14,900", detail: "HEAR or HOMES + Focus on Energy (first state to launch HOMES)" },
+              { rank: 5, code: "ny", name: "New York", amount: "Up to $14,000", detail: "Clean Heat + EmPower+ + HEAR + geothermal credit" },
+              { rank: 6, code: "nh", name: "New Hampshire", amount: "Up to $14,000", detail: "Energy Saver NH (HEAR) + NHSaves" },
+              { rank: 7, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
               { rank: 8, code: "dc", name: "Washington DC", amount: "Up to $9,800", detail: "DCSEU electrification + AHEP for low-income" },
               { rank: 9, code: "me", name: "Maine", amount: "$1,000–$9,000", detail: "Efficiency Maine (Triennial Plan VI, $529M funded)" },
               { rank: 10, code: "ma", name: "Massachusetts", amount: "Up to $8,500", detail: "Mass Save whole-home rebate + 0% HEAT Loan" },
@@ -439,7 +440,7 @@ export default function RebatesByStatePage() {
             <p className="text-sm text-blue-900">
               Rebate availability often depends more on your electric utility than your state.
               In Texas, Austin Energy customers can get ~$3,000 while most of the state gets
-              nothing. In South Dakota, Otter Tail Power customers get $4,000+ while
+              nothing. In South Dakota, Otter Tail Power customers get up to $4,000 while
               NorthWestern Energy customers get $0. Always check with your specific utility
               before assuming nothing is available.
             </p>

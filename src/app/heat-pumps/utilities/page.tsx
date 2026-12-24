@@ -135,8 +135,22 @@ export default function UtilitiesHubPage() {
             collects every dedicated provider guide we publish — each one
             verified against the provider&apos;s own program documents — and
             organizes them two ways: by provider, and by state. Coverage is
-            expanding; if your provider isn&apos;t here yet, your state guide
+            expanding; if your provider isn&apos;t here yet,{" "}
+            <Link
+              href="/heat-pumps/rebates-by-state"
+              className="text-brand-600 hover:underline"
+            >
+              your state guide
+            </Link>{" "}
             is the place to start.
+          </p>
+          <p className="mt-6">
+            <Link
+              href="/heat-pumps/rebates-by-state"
+              className="text-brand-600 hover:underline"
+            >
+              Looking for your state? See rebates by state &rarr;
+            </Link>
           </p>
         </div>
       </section>
@@ -257,7 +271,7 @@ export default function UtilitiesHubPage() {
           </p>
           <p>
             <Link
-              href="/heat-pumps"
+              href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
               Find your state&apos;s heat pump incentive guide &rarr;

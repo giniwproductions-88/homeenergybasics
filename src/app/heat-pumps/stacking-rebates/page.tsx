@@ -217,8 +217,8 @@ export default function StackingRebatesPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             Your electric utility likely offers its own rebate, separate from state and
-            federal programs. These range from $200 (small co-ops) to $5,000+ (PSE in
-            Washington, Con Edison in New York). Utility rebates almost always stack with
+            federal programs. These range from $200 (small co-ops) to $5,000+ (Con
+            Edison in New York). Utility rebates usually stack with
             HEAR and HOMES because they come from different funding sources (ratepayer
             charges, not federal money).
           </p>
@@ -304,19 +304,22 @@ export default function StackingRebatesPage() {
             <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">
               Wisconsin
             </Link>{" "}
-            — Below 80% AMI
+            — Below 80% AMI (Replacing Electric Heat)
           </h3>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>HEAR rebate (100% coverage): <strong>$8,000</strong></li>
-              <li>HOMES whole-home rebate: <strong>up to $10,000</strong></li>
+              <li>HEAR heat pump rebate (100% coverage): <strong>up to $8,000</strong></li>
+              <li>HEAR for a water heater, panel and wiring: <strong>up to $6,000 more</strong> ($14,000 household cap)</li>
               <li>Focus on Energy instant discount: <strong>$400–$900</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: up to ~$18,900
+              Total stacked: ~$8,900 for the heat pump alone, up to ~$14,900 for full electrification
             </p>
             <p className="text-sm text-gray-600 mt-1">
               Out of pocket: potentially $0 (100% rule caps total at project cost)
+            </p>
+            <p className="text-sm text-gray-600 mt-1">
+              Wisconsin&apos;s HEAR page says HEAR and HOMES can&apos;t both pay for the same type of upgrade.
             </p>
           </div>
 
@@ -606,8 +609,8 @@ export default function StackingRebatesPage() {
                 ✓ Best candidates for deep stacking
               </p>
               <p className="text-sm text-green-900">
-                Households below 80% AMI in states with active HEAR programs (Wisconsin,
-                Michigan, North Carolina, Arizona, Washington, Indiana). These households
+                Households below 80% AMI in states with active HEAR programs (Michigan,
+                North Carolina, Arizona, and Indiana). These households
                 can stack HEAR (100% coverage up to $8,000) + utility rebates + HOMES for
                 insulation work. Many can get a full system for $0–$2,000 out of pocket.
               </p>
@@ -702,7 +705,7 @@ export default function StackingRebatesPage() {
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Utility + state program</td>
                   <td className="p-3 font-semibold">✓ Yes</td>
-                  <td className="p-3">Almost always. A few states have exceptions.</td>
+                  <td className="p-3">Usually. Some utilities limit it, so check both programs&apos; rules.</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">HEAR + HEAR (two heat pumps)</td>

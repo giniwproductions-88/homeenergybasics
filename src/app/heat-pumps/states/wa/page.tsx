@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Washington Heat Pump Rebates 2026: $1,500–$5,000 + State HEAR & PSE Programs | Home Energy Basics",
+    "Washington Heat Pump Rebates 2026: PSE $1,500–$4,000, Seattle Up to $6,000 + State HEAR | Home Energy Basics",
   description:
-    "PSE offers up to $5,000 income-qualified. State HEAR is open now for ≤150% AMI. Federal HARP delayed by new DOE guidance. Federal credits ended. Every Washington heat pump incentive in 2026.",
+    "PSE pays $1,500, or up to $4,000 by income. State HEAR is open at or below 150% AMI. Federal HARP is approved and expected in February 2027. Every Washington heat pump incentive.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/wa",
   },
   openGraph: {
     title: "Washington Heat Pump Rebates 2026",
     description:
-      "PSE up to $5,000, state-funded HEAR open now, federal HARP delayed — the complete guide to Washington heat pump incentives after federal credits expired.",
+      "PSE up to $4,000, state-funded HEAR open now, federal HARP expected in February 2027 — the complete guide to Washington heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/wa",
     type: "article",
     publishedTime: "2026-03-21T23:25:20-05:00",
@@ -47,7 +47,7 @@ export default function WashingtonPage() {
         name: "What heat pump rebates are available in Washington in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Washington heat pump rebates come from three layers: utility rebates (PSE up to $5,000 income-qualified, Seattle City Light/Clean Heat $300\u2013$6,000, Snohomish PUD $1,800\u2013$2,500), the active state-funded HEAR program ($103.6M from Climate Commitment Act for households \u2264150% AMI), and the upcoming federal HARP program (up to $8,000, not yet launched). Federal 25C and 25D tax credits expired December 31, 2025.",
+          text: "Washington heat pump rebates come from three layers: utility rebates (PSE up to $4,000 income-qualified, Seattle City Light/Clean Heat $300\u2013$6,000, Snohomish PUD $1,800\u2013$2,500), the active state-funded HEAR program ($103.6M from Climate Commitment Act for households \u2264150% AMI), and the federal HARP program (up to $8,000, approved and expected to open in February 2027). Federal 25C and 25D tax credits expired December 31, 2025.",
         },
       },
       {
@@ -55,7 +55,7 @@ export default function WashingtonPage() {
         name: "What is the difference between the state HEAR program and the federal HARP?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Washington has two separate programs. The state HEAR program is funded by the Climate Commitment Act (cap-and-invest auction revenue), is open now, and serves households at or below 150% AMI. The federal HARP is IRA-funded and has not launched: on June 1, 2026 the U.S. Department of Energy issued revised program guidelines (notices 26-1 and 26-2), and Commerce is evaluating how those changes affect the program before setting next steps with its administrator. Both offer heat pump rebates but through different funding sources and administrators.",
+          text: "Washington has two separate programs. The state HEAR program is funded by the Climate Commitment Act (cap-and-invest auction revenue), is open now, and serves households at or below 150% AMI. The federal HARP is IRA-funded. The U.S. Department of Energy approved it on December 2, 2026 to proceed with launch, and Commerce expects to start taking applications in February 2027. Both offer heat pump rebates but through different funding sources and administrators.",
         },
       },
       {
@@ -71,7 +71,7 @@ export default function WashingtonPage() {
         name: "What PSE rebates are available for heat pumps?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Puget Sound Energy offers $1,500 for converting from electric resistance to an air-source heat pump ($2,400 for income-qualified). Gas-to-heat-pump full conversion is a $4,000 income-qualified rebate; the standard-tier option for gas customers is a hybrid heat pump paired with a gas furnace ($1,500, or $2,400 income-qualified). The separate Pierce County HEAR program offers $5,000 for income-qualified cold-climate heat pump installations. PSE requires all rebate installations to use a PSE Trade Ally or Recommended Energy Professional \u2014 out-of-network contractors and DIY installs do not qualify.",
+          text: "Puget Sound Energy offers $1,500 for converting from electric resistance to an air-source heat pump ($2,400 for income-qualified). Gas-to-heat-pump full conversion is a $4,000 income-qualified rebate; the standard-tier option for gas customers is a hybrid heat pump paired with a gas furnace ($1,500, or $2,400 income-qualified). Replacing an older central heat pump that is out of warranty with a new cold-climate model pays $1,500, or $2,400 income-qualified. PSE requires all rebate installations to use a PSE Trade Ally or Recommended Energy Professional \u2014 out-of-network contractors and DIY installs do not qualify.",
         },
       },
       {
@@ -79,7 +79,7 @@ export default function WashingtonPage() {
         name: "What is Initiative 2066 and does it affect heat pump rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Initiative 2066 was a voter-approved measure in November 2024 that aimed to prevent limits on natural gas. A King County judge struck it down as unconstitutional in March 2025 for violating the state constitution\u2019s single-subject rule and related requirements for initiatives. The Building Industry Association of Washington appealed directly to the Washington Supreme Court, which heard oral arguments on January 22, 2026 and is reviewing the case de novo. As of August 2026 the court has not issued a decision and gave no timeline for one. I-2066\u2019s legal status remains unresolved while the appeal is pending. Existing heat pump rebate programs have not been affected by I-2066 either way.",
+          text: "Initiative 2066 was a measure approved by voters in November 2024 that aimed to protect access to natural gas. A King County judge struck it down in March 2025, and the Washington Supreme Court upheld that ruling 6\u20133 on September 17, 2026, finding that it broke the state constitution\u2019s single-subject rule. It is not in effect, and it never changed any heat pump rebate program.",
         },
       },
       {
@@ -87,7 +87,7 @@ export default function WashingtonPage() {
         name: "Do I need a cold-climate heat pump in Washington?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It depends on where you live. Western Washington\u2019s mild maritime climate works well with standard heat pumps. Eastern Washington (Spokane, Pullman) requires cold-climate models rated to 0\u00b0F or below. Most utility programs now require minimum HSPF2 ratings of 7.5\u20138.5. State HEAR-funded equipment must be ENERGY STAR or AHRI certified, and some administrators \u2014 like PSE\u2019s Pierce County HEAR program \u2014 require cold-climate rated models.",
+          text: "It depends on where you live. Western Washington\u2019s mild maritime climate works well with standard heat pumps. Eastern Washington (Spokane, Pullman) requires cold-climate models rated to 0\u00b0F or below. Most utility programs now require minimum HSPF2 ratings of 7.5\u20138.5. State HEAR-funded equipment must be ENERGY STAR or AHRI certified, and PSE\u2019s heat pump upgrade rebate requires a cold-climate model.",
         },
       },
     ],
@@ -111,7 +111,7 @@ export default function WashingtonPage() {
             Washington Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal tax credits are gone, but Washington has more active incentive layers than most states. Utility rebates from PSE reach up to <strong>$5,000</strong> income-qualified, a state-funded HEAR program backed by <strong>$103.6 million</strong> in Climate Commitment Act revenue is open and paying rebates, and federal HARP rebates (up to <strong>$8,000</strong>) remain unlaunched after DOE revised its program guidelines on June 1, 2026. Seattle&apos;s Clean Heat program offers <strong>$2,000</strong> for oil-to-heat-pump conversions at any income — up to <strong>$6,000</strong> with the moderate-income bonus (installations by September 30, 2026). This guide covers all major Washington heat pump incentives available in 2026, including PSE, Seattle City Light, Snohomish PUD, Avista, the state HEAR program, and the pending federal HARP/HOMES programs. Here&apos;s what&apos;s actually available.
+            Federal tax credits are gone, but Washington has more active incentive layers than most states. Utility rebates from PSE reach up to <strong>$4,000</strong> income-qualified, a state-funded HEAR program backed by <strong>$103.6 million</strong> in Climate Commitment Act revenue is open and paying rebates, and federal HARP rebates (up to <strong>$8,000</strong>) are approved, with applications expected in February 2027. Seattle&apos;s Clean Heat program offers <strong>$2,000</strong> for oil-to-heat-pump conversions at any income — up to <strong>$6,000</strong> with the moderate-income bonus (installations completed by May 30, 2027). This guide covers all major Washington heat pump incentives available in 2026, including PSE, Seattle City Light, Snohomish PUD, Avista, the state HEAR program, and the federal HARP/HOMES programs. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {waIncentive.lastUpdated === waIncentive.lastVerified ? (
@@ -140,23 +140,23 @@ export default function WashingtonPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ State HEAR — Active Now</p>
-              <p className="text-sm text-green-900">~$103.6M from Climate Commitment Act. For households ≤150% AMI. Apply through local community administrators. Equipment must be ENERGY STAR or AHRI certified (some administrators require cold-climate models).</p>
+              <p className="text-sm text-green-900">~$103.6M from Climate Commitment Act. For households ≤150% AMI. Apply through local community administrators. Equipment must be ENERGY STAR or AHRI certified (ask your administrator about other equipment rules).</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates — Active</p>
-              <p className="text-sm text-green-900">PSE: $1,500–$5,000. Seattle City Light/Clean Heat: $300–$6,000. Snohomish PUD: $1,800–$2,500. Tacoma Power: $1,000–$2,000. No income restrictions for standard tiers.</p>
+              <p className="text-sm text-green-900">PSE: $1,500–$4,000. Seattle City Light/Clean Heat: $300–$6,000. Snohomish PUD: $1,800–$2,500. Tacoma Power: $1,000–$2,000. No income restrictions for standard tiers.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$1,500–$2,000 (above 150% AMI) from utility rebates alone — the largest amounts (PSE&apos;s $5,000 Pierce County HEAR, Seattle&apos;s $6,000 Clean Heat total) are income-qualified. Income-qualified households can stack state HEAR + utility for substantially more. Full electrification packages could reach near-zero out-of-pocket if HARP launches.</p>
+              <p className="text-sm text-green-900">$1,500–$2,000 (above 150% AMI) from utility rebates alone — the largest amounts (PSE&apos;s $4,000 gas-to-heat-pump rebate, Seattle&apos;s $6,000 Clean Heat total) are income-qualified. Income-qualified households may be able to add state HEAR, but check first, because PSE limits combining its rebates with others. Costs could approach zero for some households once HARP opens.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
               <p className="text-sm text-red-900">Section 25C ($2,000 for heat pumps) and Section 25D (30% for geothermal) both ended December 31, 2025. No replacement exists in 2026.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">⚠ Federal HARP/HOMES — Not Yet Launched</p>
-              <p className="text-sm text-amber-900">Washington&apos;s federal HARP/HOMES programs (over $165M applied for, per Commerce) have no launch date. DOE issued revised program guidelines on June 1, 2026 and Commerce is reworking next steps with Guidehouse, its statewide administrator. Rebates will not be retroactive — do not count on these when budgeting a 2026 installation.</p>
+              <p className="font-semibold text-amber-800 mb-1">⚠ Federal HARP/HOMES — Approved, Expected February 2027</p>
+              <p className="text-sm text-amber-900">The U.S. Department of Energy approved Washington on December 2, 2026 to proceed with launch. Commerce expects its administrator, Guidehouse, to start taking applications in February 2027. Rebates are not retroactive, so work done before you are approved won&apos;t qualify.</p>
             </div>
           </div>
         </div>
@@ -182,14 +182,14 @@ export default function WashingtonPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">State HEAR Program — Active Now</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Washington&apos;s state-funded HEAR program is separate from the federal IRA programs, and Commerce confirms it is <strong>open and paying rebates</strong>. It draws on roughly <strong>$103.6 million</strong> in Climate Commitment Act cap-and-invest revenue — about $73.5 million already invested across 55 rebate and incentive programs in 2024–2025, plus a further $30.1 million anticipated to continue existing programs and establish new ones — and serves households at or below 150% of Area Median Income (AMI). The program covers heat pumps (ducted, ductless, air-source, ground-source), heat pump water heaters, heat pump clothes dryers, induction cooking, and electric panel and wiring upgrades needed to install the new equipment. Equipment must be ENERGY STAR or AHRI certified; some administrators require cold-climate rated models.
+            Washington&apos;s state-funded HEAR program is separate from the federal IRA programs, and Commerce confirms it is <strong>open and paying rebates</strong>. It draws on roughly <strong>$103.6 million</strong> in Climate Commitment Act cap-and-invest revenue — about $73.5 million already invested across 55 rebate and incentive programs in 2024–2025, plus a further $30.1 million anticipated to continue existing programs and establish new ones — and serves households at or below 150% of Area Median Income (AMI). The program covers heat pumps (ducted, ductless, air-source, ground-source), heat pump water heaters, heat pump clothes dryers, induction cooking, and electric panel and wiring upgrades needed to install the new equipment. Equipment must be ENERGY STAR or AHRI certified.
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-6">
             The program is expanding: Commerce&apos;s most recent award round distributed roughly <strong>$39.3 million</strong> to <strong>40 local third-party administrators</strong> — counties, cities, PUDs, tribal governments, and community organizations, from King County ($3.8M) to Yakama Nation Housing Authority ($1.65M) — funded through the 2025 biennial and 2026 supplemental budgets. Beyond households, eligibility extends to small businesses and nonprofits with 50 or fewer employees and to DSHS-licensed adult family homes.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Rebate levels and application processes are set by each administrator, and not every administrator offers every rebate or uses identical eligibility criteria — confirm with your local administrator. United Hub, for example, funds <strong>50%</strong> of qualified equipment purchase and installation costs for homeowners below 150% AMI, and <strong>100%</strong> for homeowners below 80% AMI, in its five counties.
+            Rebate levels and application processes are set by each administrator, and not every administrator offers every rebate or uses identical eligibility criteria — confirm with your local administrator. United Hub, for example, funds <strong>50%</strong> of qualified equipment purchase and installation costs for homeowners below 150% AMI, and <strong>100%</strong> for homeowners below 80% AMI, in its five counties. Commerce lists each administrator once its contract is final. If none is listed for your area, the contract may still be pending, or no organization was funded to serve it.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Known Active Administrators</h3>
@@ -236,12 +236,12 @@ export default function WashingtonPage() {
       {/* 6. FEDERAL HARP/HOMES — bg-gray-50 */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal HARP &amp; HOMES Rebates — Not Yet Launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal HARP &amp; HOMES Rebates — Approved, Expected February 2027</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Washington applied for <strong>over $165 million</strong> in federal HARP and HOMES funding (per Commerce), with <strong>Guidehouse</strong> as the statewide administrator. The program was in late-stage launch preparation through early 2026, but on <strong>June 1, 2026</strong> the U.S. Department of Energy issued revised program guidelines (program notices 26-1 and 26-2). Commerce says it is evaluating how those changes affect the program and working with its administrator to determine next steps. No launch date has been announced. Rebates will not be retroactive — nothing purchased or installed before approval can be reimbursed. Commerce&apos;s own advice in the meantime is to check the state HEAR program, which is already running.
+            Washington applied for <strong>over $165 million</strong> in federal HARP and HOMES funding (per Commerce), with <strong>Guidehouse</strong> as the statewide administrator. On <strong>December 2, 2026</strong>, the U.S. Department of Energy approved the state to proceed with launch. Commerce expects Guidehouse to start taking applications for both programs in <strong>February 2027</strong> and says more details will follow. Households up to 150% AMI will be eligible, and renters can qualify as well as homeowners. Rebates are not retroactive: Commerce can&apos;t pay for purchases or work done before you are approved. The state HEAR program is already running in the meantime.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">HARP Rebate Structure (When Launched)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">HARP Rebate Structure (Federal Framework)</h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
@@ -259,7 +259,7 @@ export default function WashingtonPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">80–150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">Up to $8,000</td>
                   <td className="p-3">50% of costs (up to cap)</td>
                 </tr>
                 <tr className="border-b">
@@ -272,7 +272,10 @@ export default function WashingtonPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed">
-            Under the federal framework, a <strong>$14,000 per household</strong> cap applies across all HARP measures combined, with heat pump rebates capped at $8,000. HOMES provides performance-based rebates of roughly <strong>$2,000–$8,000</strong> for whole-home retrofits achieving 20–35%+ energy savings — available at all income levels, with the largest amounts reserved for lower-income households. Washington&apos;s final program design may differ.
+            Under the federal framework, a <strong>$14,000 per household</strong> cap applies across all HARP measures combined, with heat pump rebates capped at $8,000. HOMES provides performance-based rebates of roughly <strong>$2,000–$8,000</strong> for whole-home retrofits achieving 20–35%+ energy savings — with the largest amounts reserved for lower-income households. Commerce says eligibility will stop at 150% AMI. Washington&apos;s final program design may differ.
+          </p>
+          <p className="text-gray-700 leading-relaxed mt-6">
+            DOE Program Notice 26-2 ended these federal appliance rebates for replacing a gas, propane, or oil system. It does let a home keep that system and add a heat pump. Commerce hasn&apos;t published its final HARP rules, so confirm them before you plan around the money. The notice covers the federal program, not Washington&apos;s state-funded HEAR, which already helps pay for oil-to-heat-pump conversions in Seattle.
           </p>
         </div>
       </section>
@@ -312,20 +315,20 @@ export default function WashingtonPage() {
                   <td className="p-3 font-semibold">$2,400</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Pierce County HEAR (cold-climate HP)</td>
-                  <td className="p-3 text-gray-500">&mdash;</td>
-                  <td className="p-3 font-semibold">$5,000</td>
+                  <td className="p-3">Older central heat pump → new cold-climate heat pump</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3 font-semibold">$2,400</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            PSE requires all heat pump rebate installations to use a PSE Trade Ally or Recommended Energy Professional — out-of-network contractors and DIY installs do not qualify. PSE describes the Pierce County HEAR rebate as a limited-time offer. The City of Lacey&apos;s matching program, which doubled PSE rebates for residents inside city limits (including a second $4,000 on the income-qualified gas-to-heat-pump rebate), is <strong>closed</strong> — as of August 2026, PSE states the program is no longer accepting new enrollments.
+            PSE requires all heat pump rebate installations to use a PSE Trade Ally or Recommended Energy Professional — out-of-network contractors and DIY installs do not qualify. PSE&apos;s electric resistance and heat pump upgrade rebates can&apos;t be combined with other rebates except where noted, so ask PSE before counting on state HEAR too. The <strong>$4,000</strong> gas rebate requires removing or decommissioning the gas heating equipment, and you must apply within <strong>30 days</strong> of installation. PSE&apos;s $5,000 Pierce County HEAR offer has ended. The City of Lacey&apos;s matching program, which doubled PSE rebates for residents inside city limits (including a second $4,000 on the income-qualified gas-to-heat-pump rebate), is <strong>closed</strong> — as of August 2026, PSE states the program is no longer accepting new enrollments.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Seattle City Light</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Standard rebates of <strong>$300–$600</strong>, with a <strong>$2,000</strong> instant rebate at any income for oil-to-heat-pump conversions under the city&apos;s Clean Heat program (targeting oil-free Seattle by 2030). Moderate-income households (81–150% AMI) get a <strong>$4,000 bonus</strong> on top — up to <strong>$6,000 total</strong> — for installations completed by <strong>September 30, 2026</strong>; the bonus is funded by the state HEAR program. Clean Heat currently applies to qualifying Mitsubishi heat pumps installed by participating contractors, and lower-income households may qualify for a free conversion through the Office of Housing. The <strong>HomeWise Program</strong> provides free heat pump installations for income-eligible Seattle households. The <strong>Energy Smart Eastside</strong> collaborative (Bellevue, Issaquah, Kirkland, Mercer Island, Redmond, Sammamish) offers a Boost Program that fully covers heat pump costs for households at ≤80% AMI, stackable with PSE utility incentives.
+            Standard rebates of <strong>$300–$600</strong>, with a <strong>$2,000</strong> instant rebate at any income for oil-to-heat-pump conversions under the city&apos;s Clean Heat program (targeting oil-free Seattle by 2030). Moderate-income households (81–150% AMI) get a <strong>$4,000 bonus</strong> on top — up to <strong>$6,000 total</strong> — for installations completed by <strong>May 30, 2027</strong>; the bonus is funded by the state HEAR program. Clean Heat currently applies to qualifying Mitsubishi heat pumps installed by participating contractors, and lower-income households may qualify for a free conversion through the Office of Housing. The <strong>HomeWise Program</strong> provides free heat pump installations for income-eligible Seattle households. The <strong>Energy Smart Eastside</strong> collaborative (Bellevue, Issaquah, Kirkland, Mercer Island, Redmond, Sammamish) offers a Boost Program that fully covers heat pump costs for households at ≤80% AMI, stackable with PSE utility incentives.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Other Utilities</h3>
@@ -373,11 +376,11 @@ export default function WashingtonPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Initiative 2066 &amp; What It Means for Rebates</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Initiative 2066 was a voter-approved measure in November 2024 that aimed to prevent limits on natural gas — blocking building codes from discouraging gas, stopping PSE&apos;s gas transition plan, and restricting municipal energy standards. In March 2025, a King County judge struck I-2066 down as unconstitutional. The Building Industry Association of Washington appealed directly to the Washington Supreme Court, which heard oral arguments on January 22, 2026 and is reviewing the case de novo. As of August 2026 the court has not ruled and has given no timeline. I-2066&apos;s legal status remains unresolved while the appeal is pending, and the state Building Code Council has kept the existing 2021 energy codes in place while it investigates changes.
+            Initiative 2066, approved by voters in November 2024, aimed to protect access to natural gas. It would have kept building codes from discouraging gas, stopped PSE&apos;s gas transition plan, and restricted municipal energy standards. A King County judge struck it down in March 2025. On <strong>September 17, 2026</strong>, the Washington Supreme Court upheld that ruling 6–3, finding that the measure broke the state constitution&apos;s single-subject rule. It is not in effect.
           </p>
           <div className="bg-white border border-gray-200 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What this means for heat pump rebates:</p>
-            <p className="text-sm text-gray-600 mt-1"><strong>Nothing has changed for existing programs.</strong> All utility rebates, the state HEAR program, and the upcoming federal HARP/HOMES programs are unaffected by I-2066 regardless of the Supreme Court outcome. The initiative targets building codes and utility planning — not incentive programs.</p>
+            <p className="text-sm text-gray-600 mt-1"><strong>The ruling doesn&apos;t change any rebate program.</strong> The initiative targeted building codes and utility planning, not incentives.</p>
           </div>
         </div>
       </section>
@@ -387,7 +390,7 @@ export default function WashingtonPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Washington has two separate HEAR-type programs plus utility rebates. State HEAR and utility rebates can stack. Federal HARP (when launched) is expected to stack with utility rebates and, under the federal framework, cannot combine with HOMES for the same measure. Total incentives cannot exceed project cost.
+            Washington has two separate HEAR-type programs plus utility rebates. Whether you can combine state HEAR with a utility rebate depends on both programs&apos; rules, and PSE limits combining on two of its heat pump rebates. Commerce hasn&apos;t said how HARP will combine with utility rebates. Under the federal framework, HARP can&apos;t be combined with HOMES for the same measure. Total incentives cannot exceed project cost.
           </p>
 
           <div className="space-y-4 mb-8">
@@ -407,25 +410,25 @@ export default function WashingtonPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>PSE income-qualified (electric resistance → HP): $2,400</li>
                 <li>State HEAR (through local administrator): varies — United Hub pays 50% of qualified project costs in its five counties</li>
-                <li>Federal HARP: $0 (not launched)</li>
+                <li>Federal HARP: $0 (applications expected February 2027)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,400 + state HEAR</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,400, plus state HEAR if both programs allow it</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — PSE Territory (If HARP Launches)</p>
+              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — PSE Territory (Once HARP Opens)</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>PSE income-qualified (gas → HP): $4,000</li>
+                <li>PSE income-qualified (electric resistance → HP): $2,400</li>
                 <li>State HEAR: varies by administrator — United Hub funds 100% of qualified costs below 80% AMI in its five counties</li>
-                <li>Federal HARP: up to $8,000</li>
+                <li>Federal HARP: up to $8,000 (replacing electric heat)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Some households could see near-zero out-of-pocket costs</p>
+              <p className="font-semibold text-green-700 mt-2">Some households could see near-zero out-of-pocket costs if the programs can be combined</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$6,000–$13,500 out of pocket</strong> after utility rebates ($1,500–$2,000 depending on utility). Income-qualified households in PSE territory with active state HEAR can cut that significantly. If federal HARP launches, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$6,000–$13,500 out of pocket</strong> after utility rebates ($1,500–$2,000 depending on utility). Income-qualified households in PSE territory with active state HEAR can cut that significantly if both programs allow it. Once federal HARP opens, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
           </div>
         </div>
       </section>
@@ -443,7 +446,7 @@ export default function WashingtonPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Washington Heat Pump Incentives</p>
-            <p className="text-sm text-green-900">Income-qualified PSE customers replacing electric resistance heating — $2,400 utility rebate plus state HEAR. Seattle residents heating with oil — $2,000 Clean Heat rebate at any income, up to $6,000 for moderate-income households (installations by September 30, 2026). Eastside residents (Bellevue, Kirkland, Redmond, etc.) at ≤80% AMI — Energy Smart Eastside Boost covers full cost plus PSE stacks. Pierce County households at ≤150% AMI — $5,000 Pierce County HEAR through PSE. Any household at ≤150% AMI — apply to state HEAR through your local administrator now while federal HARP is pending.</p>
+            <p className="text-sm text-green-900">Income-qualified PSE customers replacing electric resistance heating — $2,400 utility rebate, plus state HEAR if both programs allow it. Seattle residents heating with oil — $2,000 Clean Heat rebate at any income, up to $6,000 for moderate-income households (installations completed by May 30, 2027). Eastside residents (Bellevue, Kirkland, Redmond, etc.) at ≤80% AMI — Energy Smart Eastside Boost covers full cost plus PSE stacks. Any household at ≤150% AMI — apply to state HEAR through your local administrator now. Federal HARP applications are expected in February 2027.</p>
           </div>
         </div>
       </section>
@@ -496,12 +499,12 @@ export default function WashingtonPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            Western Washington&apos;s mild maritime climate makes standard heat pumps efficient year-round. Oil-to-heat-pump conversion programs are particularly active in Seattle. Eastern Washington requires cold-climate models rated to 0°F or below, and building code allows backup gas systems for extreme cold. Most utility programs now require minimum HSPF2 ratings of 7.5–8.5. State HEAR equipment must be ENERGY STAR or AHRI certified; PSE&apos;s Pierce County HEAR program requires cold-climate rated systems. For more on battery storage and time-of-use strategies, see our <Link href="/battery" className="text-brand-600 hover:underline">home battery guide</Link>.
+            Western Washington&apos;s mild maritime climate makes standard heat pumps efficient year-round. Oil-to-heat-pump conversion programs are particularly active in Seattle. Eastern Washington requires cold-climate models rated to 0°F or below, and building code allows backup gas systems for extreme cold. Most utility programs now require minimum HSPF2 ratings of 7.5–8.5. State HEAR equipment must be ENERGY STAR or AHRI certified; PSE&apos;s heat pump upgrade rebate requires a cold-climate model. For more on battery storage and time-of-use strategies, see our <Link href="/battery" className="text-brand-600 hover:underline">home battery guide</Link>.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Avista customers in Eastern WA — federal HARP will be especially important</p>
-            <p className="text-sm text-blue-900">Avista rebates are more modest ($500–$1,000) than western Washington utilities. When the federal HARP program launches, it will be a critical funding source for Eastern Washington households replacing gas or electric resistance heating with cold-climate heat pumps.</p>
+            <p className="text-sm text-blue-900">Avista rebates are more modest ($500–$1,000) than western Washington utilities. Federal HARP applications are expected in February 2027. HARP could be a major funding source for Eastern Washington households replacing electric resistance heating with cold-climate heat pumps, but it won&apos;t pay to replace a gas system.</p>
           </div>
         </div>
       </section>
@@ -534,8 +537,8 @@ export default function WashingtonPage() {
                 3
               </div>
               <div>
-                <p className="font-semibold text-gray-900">For federal HARP/HOMES (when live)</p>
-                <p className="text-sm text-gray-700">No application portal yet. Guidehouse will administer statewide. Sign up for updates at <a href="https://www.commerce.wa.gov/energy-incentives/ira-home-energy-rebates/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">WA Commerce IRA page</a>.</p>
+                <p className="font-semibold text-gray-900">For federal HARP/HOMES (expected February 2027)</p>
+                <p className="text-sm text-gray-700">Applications aren&apos;t open yet. Guidehouse will run them statewide. Sign up for updates at <a href="https://www.commerce.wa.gov/energy-incentives/ira-home-energy-rebates/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">WA Commerce IRA page</a>.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -558,15 +561,15 @@ export default function WashingtonPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA Funding Runway</p>
-              <p className="text-sm text-gray-600 mt-1">Washington&apos;s IRA-funded HARP/HOMES rebates remain in preparation, but federal guidance changes have already delayed the launch once and future federal budget actions could affect the program. Check Commerce&apos;s IRA Home Energy Rebates page for status.</p>
+              <p className="text-sm text-gray-600 mt-1">Washington&apos;s HARP and HOMES programs are approved but not open yet. Future federal budget actions could still affect them. Check Commerce&apos;s IRA Home Energy Rebates page for status.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Federal HARP Launch Date</p>
-              <p className="text-sm text-gray-600 mt-1">Guidehouse is the selected administrator, but DOE&apos;s June 1, 2026 program notices (26-1 and 26-2) sent Commerce back to reassess program design, and no launch date has been announced. When live, HARP could add $4,000–$8,000 for income-qualified households; stacking rules with utility and state HEAR rebates will be set at launch.</p>
+              <p className="text-sm text-gray-600 mt-1">Commerce expects to open applications in February 2027. Under the federal framework, HARP could cover up to $8,000 of a heat pump for income-qualified households. If you plan to use it, don&apos;t start work until you are approved.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">I-2066 Supreme Court Ruling</p>
-              <p className="text-sm text-gray-600 mt-1">Argued January 22, 2026; no decision as of August 2026, and the court set no timeline. The state Building Code Council has kept the existing 2021 energy codes in place while it investigates changes. A ruling does not affect existing rebate programs but would shape future building code and utility electrification planning.</p>
+              <p className="font-semibold text-gray-900">I-2066 Struck Down</p>
+              <p className="text-sm text-gray-600 mt-1">The Washington Supreme Court ruled on September 17, 2026 that Initiative 2066 is unconstitutional. The ruling doesn&apos;t affect rebate programs, but it leaves the state and cities free to adopt building policies that favor electric heat.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">PSE Trade Ally Requirement (in effect)</p>

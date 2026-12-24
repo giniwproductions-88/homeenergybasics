@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "South Dakota Heat Pump Rebates 2026: $0–$4,160 Utility Rebates + No State Programs | Home Energy Basics",
+    "South Dakota Heat Pump Rebates 2026: $0–$4,000 Utility Rebates + No State Programs | Home Energy Basics",
   description:
-    "Utility rebates cover $0–$4,160. SD opted out of IRA programs. Federal credits ended. Here's every South Dakota heat pump incentive in 2026.",
+    "Utility rebates cover $0–$4,000. SD opted out of IRA programs. Federal credits ended. Here's every South Dakota heat pump incentive in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/sd",
   },
   openGraph: {
     title: "South Dakota Heat Pump Rebates 2026",
     description:
-      "Utility rebates from $0 to $4,160 depending on provider — the complete guide to South Dakota heat pump incentives after federal credits expired.",
+      "Utility rebates from $0 to $4,000 depending on provider — the complete guide to South Dakota heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/sd",
     type: "article",
     publishedTime: "2026-03-24T14:01:07-05:00",
@@ -48,7 +48,7 @@ export default function SouthDakotaPage() {
         name: "What heat pump rebates are available in South Dakota in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "South Dakota has no statewide heat pump rebate program and opted out of federal IRA rebate funding (HEAR and HOMES). Federal Section 25C and 25D tax credits expired December 31, 2025. The only financial incentives come from individual electric utilities, with rebates ranging from $0 (NorthWestern Energy) to over $4,000 (Otter Tail Power Company) depending on your provider. Geothermal systems qualify for a 4-year property tax exemption.",
+          text: "South Dakota has no statewide heat pump rebate program and opted out of federal IRA rebate funding (HEAR and HOMES). Federal Section 25C and 25D tax credits expired December 31, 2025. The only financial incentives come from individual electric utilities, with rebates ranging from $0 (NorthWestern Energy) to $4,000 (Otter Tail Power Company) depending on your provider. Geothermal systems qualify for a 4-year property tax exemption.",
         },
       },
       {
@@ -72,7 +72,7 @@ export default function SouthDakotaPage() {
         name: "Which South Dakota utilities offer heat pump rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Several South Dakota utilities offer heat pump rebates: Otter Tail Power Company (up to $4,160 for cold-climate systems), Heartland Energy municipal utilities including Sioux Falls ($1,000–$2,000), Sioux Valley Energy ($600–$1,200), Southeastern Electric Cooperative ($300–$800), Black Hills Energy (amounts vary), and MRES/Bright Energy Solutions municipal utilities ($150–$450). NorthWestern Energy and Montana-Dakota Utilities currently offer no residential heat pump rebates in South Dakota.",
+          text: "Several South Dakota utilities offer heat pump rebates: Otter Tail Power Company (up to $4,000 for cold-climate systems), Heartland Energy municipal utilities including Sioux Falls ($1,000–$2,000), Sioux Valley Energy ($600–$1,200), Southeastern Electric Cooperative ($300–$800), Black Hills Energy (amounts vary), and MRES/Bright Energy Solutions municipal utilities ($150–$450). NorthWestern Energy and Montana-Dakota Utilities currently offer no residential heat pump rebates in South Dakota.",
         },
       },
       {
@@ -104,7 +104,7 @@ export default function SouthDakotaPage() {
             South Dakota Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            South Dakota was the first state in America to opt out of federal IRA heat pump rebate funding — Idaho&apos;s legislature later voted to block participation too — and federal tax credits expired at the end of 2025. The only incentives left come from individual electric utilities, with rebates ranging from <strong>$0 to over $4,000</strong> depending on your provider. This guide covers all major South Dakota heat pump incentives available in 2026, including Otter Tail Power, Heartland Energy, Sioux Valley Energy, Black Hills Energy, and cooperative programs. Here&apos;s what&apos;s actually available.
+            South Dakota was the first state in America to opt out of federal IRA heat pump rebate funding — Idaho&apos;s legislature later voted to block participation too — and federal tax credits expired at the end of 2025. The only incentives left come from individual electric utilities, with rebates ranging from <strong>$0 to $4,000</strong> depending on your provider. This guide covers all major South Dakota heat pump incentives available in 2026, including Otter Tail Power, Heartland Energy, Sioux Valley Energy, Black Hills Energy, and cooperative programs. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {sdIncentive.lastUpdated === sdIncentive.lastVerified ? (
@@ -132,7 +132,7 @@ export default function SouthDakotaPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Otter Tail Power: up to $4,160</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Otter Tail Power: up to $4,000</p>
               <p className="text-sm text-green-900">The most generous program in the state. Per-ton rebates for cold-climate ducted heat pumps with quality install and energy control bonuses. Serves parts of northeastern South Dakota.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -141,7 +141,7 @@ export default function SouthDakotaPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Co-op programs with heat rates as low as 6.77¢/kWh</p>
-              <p className="text-sm text-green-900">$0 (NorthWestern Energy) to $4,160+ (Otter Tail Power). Co-ops like Sioux Valley and Southeastern offer special winter electric rates and low-interest loans that can be more valuable than the rebate itself over a system&apos;s lifetime.</p>
+              <p className="text-sm text-green-900">$0 (NorthWestern Energy) to $4,000 (Otter Tail Power). Co-ops like Sioux Valley and Southeastern offer special winter electric rates and low-interest loans that can be more valuable than the rebate itself over a system&apos;s lifetime.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal credits expired + SD opted out of IRA rebates</p>
@@ -149,7 +149,7 @@ export default function SouthDakotaPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
               <p className="font-semibold text-amber-800 mb-1">⚠ Your electric utility determines everything</p>
-              <p className="text-sm text-amber-900">With no federal or state incentives, your utility provider is the single most important variable. Rebates range from $0 to over $4,000. Before getting quotes, identify your electric utility and contact them directly for current rebate details — programs can change mid-year when budgets deplete.</p>
+              <p className="text-sm text-amber-900">With no federal or state incentives, your utility provider is the single most important variable. Rebates range from $0 to $4,000. Before getting quotes, identify your electric utility and contact them directly for current rebate details — programs can change mid-year when budgets deplete.</p>
             </div>
           </div>
         </div>
@@ -224,7 +224,7 @@ export default function SouthDakotaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates by provider</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With no federal or state incentives, utility programs carry nearly all the financial weight. Rebates vary dramatically by provider — from nothing to over <strong>$4,000</strong>.
+            With no federal or state incentives, utility programs carry nearly all the financial weight. Rebates vary dramatically by provider — from nothing to <strong>$4,000</strong>.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Otter Tail Power Company</h3>
@@ -248,29 +248,24 @@ export default function SouthDakotaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Cold-climate ductless HP (≥16.0 SEER2, ≥8.0 HSPF2)</td>
-                  <td className="p-3 font-semibold">$600/ton</td>
-                  <td className="p-3 font-semibold">Up to $840/ton</td>
+                  <td className="p-3 font-semibold">$500/ton</td>
+                  <td className="p-3 font-semibold">Up to $800/ton</td>
                 </tr>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Cold-climate ducted HP (≥16.0 SEER2, ≥8.0 HSPF2)</td>
-                  <td className="p-3 font-semibold">$800/ton</td>
-                  <td className="p-3 font-semibold">Up to $1,040/ton</td>
+                  <td className="p-3 font-semibold">$700/ton</td>
+                  <td className="p-3 font-semibold">Up to $1,000/ton</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Geothermal HP (ENERGY STAR or COP/EER minimums)</td>
-                  <td className="p-3 font-semibold">$1,200/ton</td>
-                  <td className="p-3 font-semibold">Up to $1,640/ton</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3 font-semibold">$200</td>
-                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3 font-semibold">$1,100/ton</td>
+                  <td className="p-3 font-semibold">Up to $1,500/ton</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            A typical <strong>4-ton cold-climate ducted heat pump</strong> could qualify for up to <strong>~$4,160</strong> in combined base and bonus rebates. Rebates cannot exceed 75% of project cost (50% for geothermal). Applications accepted through March 31 of the following calendar year.
+            A typical <strong>4-ton cold-climate ducted heat pump</strong> could qualify for up to <strong>~$4,000</strong> in combined base and bonus rebates. Rebates cannot exceed 75% of project cost (50% for geothermal). Applications accepted through March 31 of the following calendar year.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Heartland Energy municipal utilities</h3>
@@ -418,10 +413,10 @@ export default function SouthDakotaPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Federal tax credits: $0 (expired)</li>
                 <li>State programs: $0 (opted out / none exist)</li>
-                <li>Otter Tail base rebate: $3,200 ($800/ton × 4 tons)</li>
-                <li>Quality install + energy control bonuses: ~$960</li>
+                <li>Otter Tail base rebate: $2,800 ($700/ton × 4 tons)</li>
+                <li>Quality install + energy control bonuses: $1,200 ($300/ton × 4 tons)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$4,160</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$4,000</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -449,7 +444,7 @@ export default function SouthDakotaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-4">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">For a typical <strong>$12,000–$18,000</strong> ducted cold-climate heat pump installation, expect to pay <strong>$8,000 to $18,000 out of pocket</strong> depending on your utility territory. In the best case (Otter Tail Power), rebates cover roughly 25–35% of system cost. In NorthWestern Energy or MDU territory, expect to pay full price with no utility assistance.</p>
+            <p className="text-sm text-gray-700">For a typical <strong>$12,000–$18,000</strong> ducted cold-climate heat pump installation, expect to pay <strong>$8,000 to $18,000 out of pocket</strong> depending on your utility territory. In the best case (Otter Tail Power), rebates cover roughly 22–33% of system cost. In NorthWestern Energy or MDU territory, expect to pay full price with no utility assistance.</p>
           </div>
 
           <p className="text-sm text-gray-500">

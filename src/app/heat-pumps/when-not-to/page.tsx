@@ -274,7 +274,7 @@ export default function WhenNotToPage() {
               <Link href="/heat-pumps/states/sd" className="text-brand-600 hover:underline">South Dakota</Link>{" "}
               both declined IRA rebate funding, so what you can get there depends
               entirely on your utility rather than your state. South Dakota runs from{" "}
-              <strong>$0</strong> at NorthWestern Energy to <strong>$4,160</strong> at
+              <strong>$0</strong> at NorthWestern Energy to <strong>$4,000</strong> at
               Otter Tail Power; Idaho pays <strong>$300–$800</strong> at Idaho Power and
               Avista but up to <strong>$2,400</strong> at Idaho Falls Power. Check your
               utility before assuming there is nothing available.
