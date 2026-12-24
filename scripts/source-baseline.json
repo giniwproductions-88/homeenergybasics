@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:54:19.086Z",
+ "generatedAt": "2026-12-24T18:04:23.881Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -4712,18 +4712,20 @@
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:20.135Z",
-   "length": 252625,
+   "fetchedAt": "2026-12-24T18:02:42.783Z",
+   "length": 272128,
    "kind": "html",
-   "textHash": "76c9b6d0c9d05ac9",
+   "textHash": "6e7d5b994e53307a",
    "dollars": [
     "$0",
     "$0.05",
     "$50",
-    "$300",
+    "$200",
     "$400",
     "$500",
-    "$800"
+    "$800",
+    "$900",
+    "$1,500"
    ],
    "keywords": {}
   },
@@ -4745,36 +4747,39 @@
     "TN"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:20.941Z",
-   "length": 248972,
+   "fetchedAt": "2026-12-24T18:00:19.915Z",
+   "length": 258184,
    "kind": "html",
-   "textHash": "294f180f5840dc74",
+   "textHash": "8d7fb2a0a0fe4243",
    "dollars": [
-    "$15",
     "$50",
     "$300",
-    "$500",
+    "$600",
     "$700",
     "$800",
+    "$900",
     "$1,500"
    ],
    "keywords": {
+    "no longer": 1,
     "now available": 1
    }
   },
   "https://mte.com/HomeRebates": {
    "url": "https://mte.com/HomeRebates",
-   "finalUrl": "https://mte.com/HomeRebates",
+   "finalUrl": "https://mte.com/home-rebates-for-energy-saving-upgrades",
    "label": "MTE — Home Rebates",
    "states": [
     "TN"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:21.618Z",
-   "length": 214664,
+   "fetchedAt": "2026-12-24T18:00:20.800Z",
+   "length": 142725,
    "kind": "html",
-   "textHash": "70b4fa2c18dbe324",
-   "dollars": [],
+   "textHash": "1a8ee8cb96416e26",
+   "dollars": [
+    "$5"
+   ],
    "keywords": {}
   },
   "https://thda.org/help-for-homeowners/weatherization-assistance-program/": {
@@ -7736,39 +7741,45 @@
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-20T20:30:12.186Z",
-   "length": 251612,
+   "fetchedAt": "2026-12-24T18:02:43.116Z",
+   "length": 263360,
    "kind": "html",
-   "textHash": "705a24dadba326a1",
+   "textHash": "59f95cf5fb8b0126",
    "dollars": [
     "$0",
     "$0.05",
+    "$50",
+    "$200",
     "$400",
+    "$500",
     "$800",
+    "$900",
     "$1,500"
    ],
-   "keywords": {
-    "now available": 1
-   }
+   "keywords": {}
   },
   "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/": {
    "url": "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
    "finalUrl": "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
    "label": "TVA EnergyRight — Financing",
    "states": [
+    "TN",
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-20T20:30:12.252Z",
-   "length": 236142,
+   "fetchedAt": "2026-12-24T18:02:42.822Z",
+   "length": 320698,
    "kind": "html",
-   "textHash": "ef354ef03379606f",
+   "textHash": "729558058594515a",
    "dollars": [
     "$0",
     "$0.05",
-    "$200",
+    "$190",
+    "$300",
     "$400",
     "$800",
+    "$900",
+    "$1,100",
     "$2,500",
     "$20,000"
    ],
@@ -7779,20 +7790,22 @@
    "finalUrl": "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/",
    "label": "TVA EnergyRight — Home Uplift",
    "states": [
+    "TN",
     "MS",
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:36.474Z",
-   "length": 217952,
+   "fetchedAt": "2026-12-24T18:02:42.778Z",
+   "length": 242468,
    "kind": "html",
-   "textHash": "45c2b01f9e56a9e1",
+   "textHash": "9c613a9e47f6c961",
    "dollars": [
     "$0",
     "$0.05",
     "$400",
     "$500",
     "$800",
+    "$900",
     "$10,000"
    ],
    "keywords": {}
@@ -7805,8 +7818,8 @@
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-07-20T20:30:14.222Z",
-   "length": 5839,
+   "fetchedAt": "2026-12-24T18:02:45.040Z",
+   "length": 5604,
    "error": "HTTP 403"
   },
   "https://www.fpl.com/save/programs/ac-rebate.html": {
@@ -8286,20 +8299,18 @@
   "https://energyrebates.georgia.gov/hear-program-updates": {
    "url": "https://energyrebates.georgia.gov/hear-program-updates",
    "finalUrl": "https://energyrebates.georgia.gov/hear-program-updates",
-   "label": "GEFA — HEAR Program Updates (pause + fuel-switching deadline)",
+   "label": "GEFA — HEAR Program Updates (reopened for wiring and panels only)",
    "states": [
-    "GA"
+    "GA",
+    "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.468Z",
-   "length": 72339,
+   "fetchedAt": "2026-12-24T18:02:42.923Z",
+   "length": 70171,
    "kind": "html",
-   "textHash": "7615576f04f23432",
+   "textHash": "3a24681af8ab6e51",
    "dollars": [],
-   "keywords": {
-    "paused": 1,
-    "no longer": 1
-   }
+   "keywords": {}
   },
   "https://energywv.org/programs-initiatives/home-energy-rebate-programs/": {
    "url": "https://energywv.org/programs-initiatives/home-energy-rebate-programs/",
@@ -9280,6 +9291,162 @@
    "keywords": {
     "closed": 8
    }
+  },
+  "https://energyright.com/residential/heat-pump-water-heater/": {
+   "url": "https://energyright.com/residential/heat-pump-water-heater/",
+   "finalUrl": "https://energyright.com/residential/heat-pump-water-heater/",
+   "label": "TVA EnergyRight — Heat Pump Water Heater Coupon",
+   "states": [
+    "TN",
+    "KY",
+    "TVA-ENERGYRIGHT"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:02:42.808Z",
+   "length": 237614,
+   "kind": "html",
+   "textHash": "7df0c824f4b249aa",
+   "dollars": [
+    "$0",
+    "$0.05",
+    "$400",
+    "$550",
+    "$800",
+    "$900"
+   ],
+   "keywords": {}
+  },
+  "https://www.tn.gov/environment/program-areas/energy/state-energy-office/programs-projects/inflation-reduction-act/energy-rebate.html": {
+   "url": "https://www.tn.gov/environment/program-areas/energy/state-energy-office/programs-projects/inflation-reduction-act/energy-rebate.html",
+   "finalUrl": "https://www.tn.gov/environment/program-areas/energy/state-energy-office/programs-projects/inflation-reduction-act/energy-rebate.html",
+   "label": "TDEC — Home Energy Rebate Programs",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:00:21.372Z",
+   "length": 84432,
+   "kind": "html",
+   "textHash": "612c5a8e0dab9fea",
+   "dollars": [
+    "$8",
+    "$1,600",
+    "$1,750",
+    "$2,000",
+    "$2,500",
+    "$4,000",
+    "$8,000",
+    "$14,000",
+    "$400,00",
+    "$200,000",
+    "$400,000",
+    "$83,390,060",
+    "$83,708,676"
+   ],
+   "keywords": {}
+  },
+  "https://thda.org/weatherization": {
+   "url": "https://thda.org/weatherization",
+   "finalUrl": "https://thda.org/help-for-homeowners/weatherization-assistance-program/",
+   "label": "THDA — Weatherization Assistance Program",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:00:20.989Z",
+   "length": 105617,
+   "kind": "html",
+   "textHash": "b05127359ebe9f9c",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf": {
+   "url": "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
+   "finalUrl": "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
+   "label": "THDA — Weatherization Master File (income limit)",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 404,
+   "fetchedAt": "2026-12-24T18:00:22.754Z",
+   "length": 90628,
+   "error": "HTTP 404"
+  },
+  "https://www.energycodes.gov/status/states/tennessee": {
+   "url": "https://www.energycodes.gov/status/states/tennessee",
+   "finalUrl": "https://www.energycodes.gov/status/states/tennessee",
+   "label": "DOE — Tennessee energy code status",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:00:20.463Z",
+   "length": 48580,
+   "kind": "html",
+   "textHash": "121621f9d121b609",
+   "dollars": [
+    "$785",
+    "$4,941",
+    "$11,289",
+    "$17,718,235",
+    "$254,804,019"
+   ],
+   "keywords": {}
+  },
+  "https://www.chattanoogagas.com/submit-your-rebate.html": {
+   "url": "https://www.chattanoogagas.com/submit-your-rebate.html",
+   "finalUrl": "https://www.chattanoogagas.com/submit-your-rebate.html",
+   "label": "Chattanooga Gas — Residential Conversion Rebates",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:00:20.794Z",
+   "length": 128739,
+   "kind": "html",
+   "textHash": "cbfd623fb5c74e76",
+   "dollars": [
+    "$20",
+    "$30",
+    "$200",
+    "$300",
+    "$400",
+    "$500",
+    "$750",
+    "$1,000",
+    "$1,500",
+    "$2,000",
+    "$3,000",
+    "$3,750",
+    "$4,500",
+    "$5,000",
+    "$6,000",
+    "$10,000",
+    "$15,000",
+    "$21,000",
+    "$65,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.kub.org/start-stop-service/new-service/natural-gas-service/converting-to-natural-gas/natural-gas-rebate-program-faqs-terms-and-conditions": {
+   "url": "https://www.kub.org/start-stop-service/new-service/natural-gas-service/converting-to-natural-gas/natural-gas-rebate-program-faqs-terms-and-conditions",
+   "finalUrl": "https://www.kub.org/start-stop-service/new-service/natural-gas-service/converting-to-natural-gas/natural-gas-rebate-program-faqs-terms-and-conditions",
+   "label": "KUB — Natural Gas Rebate Program Terms",
+   "states": [
+    "TN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T18:00:21.121Z",
+   "length": 27359,
+   "kind": "html",
+   "textHash": "9da2fed1abcb84c8",
+   "dollars": [
+    "$100",
+    "$300",
+    "$600",
+    "$1,100"
+   ],
+   "keywords": {}
   }
  }
 }
