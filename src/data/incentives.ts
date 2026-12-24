@@ -566,9 +566,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Colorado",
     status: "limited",
     lastVerified: "2026-12-23",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     summary:
-      "Xcel Energy pays up to $1,500 per heating ton for cold-climate heat pumps with its bonus ($750 standard), but has paused payments until 2027 because its 2026 budget is spent. It still accepts applications. Colorado's $1,000 state tax credit is open through a registered contractor, who must pass at least $333 to you. DRCOG's $1,500 Power Ahead rebate (Denver metro, no income limit) requires preapproval before work begins. HEAR is closed for single-family homes. Federal 25C/25D credits expired December 31, 2025.",
+      "Xcel Energy pays up to $1,500 per heating ton for cold-climate heat pumps with its bonus ($750 standard), but has paused payments until 2027 because its 2026 budget is spent. It still accepts applications. Colorado's $1,000 state tax credit is open through a registered contractor, who must pass at least $333 to you. DRCOG's $1,500 Power Ahead rebate (Denver metro, no income limit) requires preapproval before work begins. HEAR is closed for single-family homes. Outside Xcel's area, Black Hills Energy, Colorado Springs Utilities, Efficiency Works, Holy Cross Energy and several rural co-ops pay their own rebates. Federal 25C/25D credits expired December 31, 2025.",
     sources: [
       {
         label: "Colorado HEAR program — Colorado Energy Office",
@@ -613,6 +613,54 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Holy Cross Energy — residential rebates 2026",
         url: "https://www.holycross.com/member-programs/energy-efficiency-and-rebates/residential-rebates-2026",
+      },
+      {
+        label: "Black Hills Energy — Colorado Electric Rebates",
+        url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/colorado-electric-residential-rebates",
+      },
+      {
+        label: "Black Hills Energy — 2026 Residential Rebate Form",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-COE-EE-Residential-Precriptive-Rebate-App.pdf",
+      },
+      {
+        label: "Black Hills Energy — Beneficial Electrification Catalog (January 2026)",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/COE_Residential_Beneficial_Electification_Rebate_Application.pdf",
+      },
+      {
+        label: "Efficiency Works — Home Rebates",
+        url: "https://efficiencyworks.org/for-your-home-rebates-and-incentives/",
+      },
+      {
+        label: "Efficiency Works — HVAC Rebate Amounts",
+        url: "https://efficiencyworks.org/wp-content/uploads/2025/02/EW_HVAC-Incentives.pdf",
+      },
+      {
+        label: "United Power — Rebates",
+        url: "https://www.unitedpower.com/rebates",
+      },
+      {
+        label: "Mountain View Electric — Heat Pump Rebates",
+        url: "https://mvea.coop/save-energy-money/rebates/electric-heat-pump-rebates/",
+      },
+      {
+        label: "Mountain View Electric — 2027 Rebate Guide",
+        url: "https://mvea.coop/wp-content/uploads/2026/12/2027_MVEA_RebateProductGuide.pdf",
+      },
+      {
+        label: "Poudre Valley REA — Heating and Cooling Rebates",
+        url: "https://pvrea.coop/for-members/rebates/heating-cooling-rebates/",
+      },
+      {
+        label: "La Plata Electric — Heat Pump Rebates",
+        url: "https://lpea.coop/heat-pump-rebatesmini-split-system-rebates",
+      },
+      {
+        label: "Tri-State — On-Bill Repayment",
+        url: "https://tristate.coop/on-bill-repayment/",
+      },
+      {
+        label: "The Colorado Sun — Heat Pump Installations (February 2026)",
+        url: "https://coloradosun.com/2026/02/19/heat-pump-colorado-rebates-contractors/",
       },
       {
         label: "Weatherization Assistance Program — Colorado Energy Office",

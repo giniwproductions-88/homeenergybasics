@@ -47,7 +47,7 @@ export default function ColoradoPage() {
         name: "What heat pump rebates are available in Colorado in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Colorado has three main incentives with no income limit: Xcel Energy rebates (up to $1,500 per heating ton for cold-climate systems, with payments paused until 2027), the state heat pump tax credit ($1,000 for air-source, with at least $333 passed to you), and DRCOG\u2019s Power Ahead Colorado ($1,500 per cold-climate heat pump in the Denver metro, with preapproval required before work begins). HEAR is closed for single-family homes. HER rebates are open for manufactured and mobile homes. The federal 25C tax credit ended December 31, 2025.",
+          text: "Colorado has three main incentives with no income limit: Xcel Energy rebates (up to $1,500 per heating ton for cold-climate systems, with payments paused until 2027), the state heat pump tax credit ($1,000 for air-source, with at least $333 passed to you), and DRCOG\u2019s Power Ahead Colorado ($1,500 per cold-climate heat pump in the Denver metro, with preapproval required before work begins). Other utilities pay their own rebates, including Black Hills Energy ($3,648 to replace gas heat), Colorado Springs Utilities (up to $3,000 for natural gas customers), Efficiency Works (up to $2,000 for a ducted system), Holy Cross Energy ($3,500 or $7,000), and several rural co-ops. HEAR is closed for single-family homes. HER rebates are open for manufactured and mobile homes. The federal 25C tax credit ended December 31, 2025.",
         },
       },
       {
@@ -124,7 +124,9 @@ export default function ColoradoPage() {
             applications. The state&apos;s <strong>$1,000</strong> heat pump tax
             credit and DRCOG&apos;s <strong>$1,500</strong> Power Ahead rebate
             in the Denver metro are open with no income limit. HEAR rebates are
-            closed for single-family homes. This guide covers all major Colorado
+            closed for single-family homes. Outside Xcel&apos;s area, Black Hills
+            Energy, Colorado Springs Utilities, Efficiency Works, Holy Cross
+            Energy and several rural co-ops pay their own rebates. This guide covers all major Colorado
             heat pump incentives available in 2026, including Xcel Energy
             rebates, the state tax credit, Power Ahead, and HEAR. Here&apos;s
             what&apos;s actually available.
@@ -180,6 +182,19 @@ export default function ColoradoPage() {
                 applications and says it will pay eligible rebates at the
                 amount available when you submit. Income-qualified rebates are
                 not paused.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5 md:col-span-2">
+              <p className="font-semibold text-green-800 mb-1">
+                ✓ Not on Xcel? Your utility may pay its own rebate
+              </p>
+              <p className="text-sm text-green-900">
+                Black Hills Energy pays $3,648 to replace gas heat with a heat
+                pump. Colorado Springs Utilities pays its natural gas customers
+                up to $3,000. Efficiency Works pays up to $2,000 for a ducted system
+                in Fort Collins, Loveland, Longmont and Estes Park. Holy Cross
+                Energy pays $3,500, or $7,000 below 150% of area median
+                income.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -604,6 +619,26 @@ export default function ColoradoPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">
+                Black Hills Energy (Pueblo area)
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                For electric customers replacing gas heat, its Beneficial
+                Electrification program pays <strong>$3,648</strong> for an
+                air-source heat pump, <strong>$3,280</strong> for a
+                mini-split, <strong>$9,860</strong> for geothermal, and{" "}
+                <strong>$2,325</strong> for a heat pump water heater that
+                replaces a gas one. The program must preapprove your
+                application in writing: 888-391-8702. Its standard rebates are{" "}
+                <strong>$1,500</strong> for an air-source heat pump or
+                mini-split, <strong>$2,500</strong> for a cold-climate model,{" "}
+                <strong>$1,700</strong> for geothermal, and{" "}
+                <strong>$500</strong> for a heat pump water heater. For the
+                standard rebates, finish the work by December 31, 2026 and get
+                the form in by January 31, 2027.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
                 Colorado Springs Utilities
               </p>
               <p className="text-sm text-gray-600 mt-1">
@@ -621,7 +656,9 @@ export default function ColoradoPage() {
               <p className="text-sm text-gray-600 mt-1">
                 Pays <strong>$3,500</strong> for cold-climate, ground-source and
                 air-to-water heat pumps, or <strong>$7,000</strong> for members
-                under 150% of area median income. Total rebates are capped at
+                under 150% of area median income. Heat pump water heaters earn{" "}
+                <strong>$1,000</strong>, or <strong>$2,000</strong> for
+                income-qualified members. Total rebates are capped at
                 $5,000 per account per year ($10,000 income-qualified). You must
                 enroll in Peak Time Payback or Power+ and apply within 90 days
                 of your invoice. Serves the Vail Valley, Aspen, and surrounding
@@ -633,15 +670,86 @@ export default function ColoradoPage() {
                 Efficiency Works (Fort Collins / Platte River Power Authority)
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Heat pump rebates for Fort Collins, Loveland, Longmont, and
-                Estes Park customers through the Efficiency Works program.
+                For Fort Collins, Loveland, Longmont and Estes Park electric
+                customers. 2026 rebates: <strong>$1,500</strong> for a ducted
+                heat pump, or <strong>$2,000</strong> for a cold-climate
+                model. Ductless systems earn <strong>$500</strong> per ton, or{" "}
+                <strong>$1,000</strong> per ton when they replace electric
+                baseboard heat. Geothermal earns <strong>$3,000</strong>. A
+                heat pump water heater earns <strong>$600</strong> replacing
+                electric or propane, or <strong>$400</strong> replacing gas.
+                In 2027, a cold-climate ducted system earns{" "}
+                <strong>$2,000</strong> with backup heat or{" "}
+                <strong>$3,000</strong> without. For heat pumps, use a
+                participating service provider and apply within 45 days of
+                completion.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">United Power</p>
               <p className="text-sm text-gray-600 mt-1">
-                Serves the northern Denver metro area. Offers rebates up to{" "}
-                <strong>$2,500</strong> for qualifying heat pump installations.
+                Serves the northern Denver metro area. Its 2026 money for heat
+                pumps and electric water heaters is used up. If your system
+                was installed by November 1, 2026, you have 90 days from
+                installation to apply. Ask about 2027 amounts before you buy:
+                303-637-1300.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
+                Mountain View Electric Association (Falcon and Limon)
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                Pays <strong>$500</strong> for systems up to 1.5 tons and{" "}
+                <strong>$1,500</strong> for larger ones, plus{" "}
+                <strong>$500</strong> for a ducted system with propane or gas
+                backup. Rebates can&apos;t exceed 50% of equipment cost.
+                Geothermal earns <strong>$500</strong> per ton. Its 2027 guide
+                keeps these amounts through December 31, 2027, pays{" "}
+                <strong>$500</strong> to replace an existing heat pump, and
+                pays <strong>$400</strong> for a heat pump water heater. Apply
+                within 90 days of purchase.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
+                Poudre Valley REA (Fort Collins area)
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                Pays <strong>$500</strong> for systems up to 1.5 tons and{" "}
+                <strong>$1,500</strong> for larger ones, up to 50% of
+                equipment cost. Dual-fuel systems with propane or gas earn{" "}
+                <strong>$500</strong> more if the heat pump is the home&apos;s
+                main heat source. Geothermal earns <strong>$500</strong> per
+                ton and a heat pump water heater <strong>$350</strong>. Apply
+                within 90 days of purchase.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
+                La Plata Electric Association (Durango area)
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                Pays <strong>$250</strong> per ton, or <strong>$500</strong>{" "}
+                per ton for income-qualified members, up to 50% of material
+                costs. Adding insulation or air sealing earns another{" "}
+                <strong>$200</strong>, or <strong>$400</strong> if
+                income-qualified. Rebates change in 2027. For 2026 amounts,
+                install in 2026 and apply by January 21, 2027.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
+                Other rural co-ops
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                Fifteen Colorado co-ops buy power from Tri-State, and The
+                Colorado Sun reported in February 2026 that rebates through
+                its member co-ops run as high as <strong>$5,500</strong>. Seven also let you repay a heat pump
+                on your electric bill with no money down and interest of 5% or
+                less: Gunnison County, Highline, Mountain View, San Luis
+                Valley, San Miguel Power, Sangre de Cristo, and White River.
+                Ask your co-op for its current amounts.
               </p>
             </div>
           </div>
@@ -820,8 +928,9 @@ export default function ColoradoPage() {
           <p className="text-sm text-gray-500">
             Scenarios assume Xcel gas-to-electric replacement tier. The HEAR
             scenarios also assume your HEAR and Xcel rebates can be combined, so
-            confirm with your contractor. Non-Xcel
-            utility customers will have different rebate amounts. Power Ahead
+            confirm with your contractor. If another
+            utility serves you, use its amounts from &quot;Other Colorado
+            utilities&quot; above. Power Ahead
             and HEAR cannot be combined on the same project. Xcel Whole Home
             Efficiency bonus and Mountain Energy Project could increase savings
             further in qualifying situations.
@@ -1062,8 +1171,9 @@ export default function ColoradoPage() {
                   Confirm which equipment tier applies (cold-climate vs.
                   standard) and whether you qualify for the with-bonus rate
                   (fuel-burning system, e.g., gas replacement) or the standard
-                  rate. If you&apos;re not an Xcel customer, check your utility
-                  directly. Ask when Xcel will pay, since payments are paused
+                  rate. If you&apos;re not an Xcel customer, see &quot;Other
+                  Colorado utilities&quot; above, then confirm the amount with
+                  your utility before you sign. Ask when Xcel will pay, since payments are paused
                   until 2027.
                 </p>
               </div>
@@ -1158,6 +1268,17 @@ export default function ColoradoPage() {
                 2027. It has not posted 2027 amounts. Xcel says its rebates are
                 first-come, first-served and can change at any time, so confirm
                 the current rate with Xcel or your contractor before you buy.
+              </p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">
+                Other utilities&apos; 2027 rebates
+              </p>
+              <p className="text-sm text-gray-600 mt-1">
+                La Plata&apos;s rebates change in 2027, and Black Hills
+                Energy&apos;s website still lists its 2026 forms. United
+                Power&apos;s 2026 money is used up. Check the current amount
+                with your utility before you sign.
               </p>
             </div>
           </div>
