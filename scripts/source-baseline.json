@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:13:42.592Z",
+ "generatedAt": "2026-12-24T15:54:19.086Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -4352,37 +4352,18 @@
   "https://www.aepohio.com/homeupgrades": {
    "url": "https://www.aepohio.com/homeupgrades",
    "finalUrl": "https://www.aepohio.com/savings/home/energy/high-efficiency-low-income/",
-   "label": "AEP Ohio HELP Program",
+   "label": "Ohio Power (formerly AEP Ohio) — HELP Program",
    "states": [
     "OH"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:19.223Z",
-   "length": 189296,
+   "fetchedAt": "2026-12-24T15:53:13.737Z",
+   "length": 214333,
    "kind": "html",
-   "textHash": "051e0983170b2172",
-   "dollars": [
-    "$11,360",
-    "$17,040",
-    "$31,920",
-    "$43,280",
-    "$47,880",
-    "$54,640",
-    "$64,920",
-    "$66,000",
-    "$77,360",
-    "$81,960",
-    "$88,720",
-    "$99,000",
-    "$100,080",
-    "$111,440",
-    "$116,040",
-    "$133,080",
-    "$150,120",
-    "$167,160"
-   ],
+   "textHash": "0641795e8e002696",
+   "dollars": [],
    "keywords": {
-    "paused": 1
+    "paused": 2
    }
   },
   "https://energyhelp.ohio.gov": {
@@ -4408,10 +4389,10 @@
     "OH"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:18.452Z",
-   "length": 60555,
+   "fetchedAt": "2026-12-24T15:53:13.997Z",
+   "length": 62558,
    "kind": "html",
-   "textHash": "57d3a406dc250452",
+   "textHash": "b77a6c3168db415f",
    "dollars": [],
    "keywords": {
     "no longer": 1
@@ -4425,10 +4406,10 @@
     "OH"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:18.292Z",
-   "length": 60419,
+   "fetchedAt": "2026-12-24T15:53:14.051Z",
+   "length": 63614,
    "kind": "html",
-   "textHash": "aaa550df4c482867",
+   "textHash": "5fdb2370696292cb",
    "dollars": [],
    "keywords": {}
   },
@@ -4439,18 +4420,8 @@
    "states": [
     "OH"
    ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:18.324Z",
-   "length": 228682,
-   "kind": "html",
-   "textHash": "7274a3cb13ffaa58",
-   "dollars": [
-    "$840",
-    "$5,000",
-    "$25,000",
-    "$100,000"
-   ],
-   "keywords": {}
+   "fetchedAt": "2026-12-24T15:53:15.993Z",
+   "error": "fetch failed"
   },
   "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program": {
    "url": "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program",
@@ -9137,6 +9108,177 @@
     "no longer": 1,
     "expired": 1,
     "now available": 1
+   }
+  },
+  "https://development.ohio.gov/individual/energy-assistance/energy-savings": {
+   "url": "https://development.ohio.gov/individual/energy-assistance/energy-savings",
+   "finalUrl": "https://development.ohio.gov/individual/energy-assistance/energy-savings",
+   "label": "Ohio Department of Development — Home Energy Savings Program",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:13.538Z",
+   "length": 385403,
+   "kind": "html",
+   "textHash": "ea8aa917367bcc30",
+   "dollars": [
+    "$249",
+    "$1,750",
+    "$2,000",
+    "$4,000",
+    "$8,000",
+    "$14,000",
+    "$400,000",
+    "$2,500,000",
+    "$124,150,970",
+    "$124,628,229"
+   ],
+   "keywords": {
+    "closed": 1,
+    "no longer": 1
+   }
+  },
+  "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/": {
+   "url": "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/",
+   "finalUrl": "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/",
+   "label": "Ohio Treasurer — Programs for Ohioans & Small Businesses",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:12.993Z",
+   "length": 34786,
+   "kind": "html",
+   "textHash": "434c8e0f8d4c8424",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_Program-Manual_V3-1v1.pdf": {
+   "url": "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_Program-Manual_V3-1v1.pdf",
+   "finalUrl": "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_Program-Manual_V3-1v1.pdf",
+   "label": "Ohio Power — HELP Program Manual (February 2026)",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:14.671Z",
+   "length": 3135267,
+   "kind": "pdf",
+   "bytesHash": "7ae86eaaa2a9cab9"
+  },
+  "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_HELP-Program-Customer-Fact-Sheet_V2.pdf": {
+   "url": "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_HELP-Program-Customer-Fact-Sheet_V2.pdf",
+   "finalUrl": "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_HELP-Program-Customer-Fact-Sheet_V2.pdf",
+   "label": "Ohio Power — HELP Customer Fact Sheet",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:13.823Z",
+   "length": 681868,
+   "kind": "pdf",
+   "bytesHash": "cc954c6e6b4355fc"
+  },
+  "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance": {
+   "url": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
+   "finalUrl": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
+   "label": "Ohio Job & Family Services — Energy Assistance (HWAP)",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:13.292Z",
+   "length": 84255,
+   "kind": "html",
+   "textHash": "8bdec55eefc84ec9",
+   "dollars": [],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio": {
+   "url": "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio",
+   "finalUrl": "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio",
+   "label": "PUCO — Duke Energy Ohio electric security plan",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:15.078Z",
+   "length": 762653,
+   "kind": "html",
+   "textHash": "1690cfdd1de34f35",
+   "dollars": [
+    "$7",
+    "$575,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap": {
+   "url": "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap",
+   "finalUrl": "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap",
+   "label": "Ohio Consumers’ Counsel — HWAP Factsheet",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:14.243Z",
+   "length": 39457,
+   "kind": "html",
+   "textHash": "48bbb9ec5df7efad",
+   "dollars": [
+    "$31,920",
+    "$43,280",
+    "$54,640",
+    "$66,000",
+    "$77,360",
+    "$88,720",
+    "$100,080"
+   ],
+   "keywords": {}
+  },
+  "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/Energy%20and%20Community%20Assistance/PY2026_OH-HWAP_State_Plan_-_APPROVED_1.pdf": {
+   "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/Energy%20and%20Community%20Assistance/PY2026_OH-HWAP_State_Plan_-_APPROVED_1.pdf",
+   "finalUrl": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/Energy%20and%20Community%20Assistance/PY2026_OH-HWAP_State_Plan_-_APPROVED_1.pdf",
+   "label": "Ohio JFS — 2026 HWAP State Plan",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:14.578Z",
+   "length": 1183091,
+   "kind": "pdf",
+   "bytesHash": "e6c873a9758f1c44"
+  },
+  "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf": {
+   "url": "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
+   "finalUrl": "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
+   "label": "U.S. EIA — Main Heating Fuel by State (2020)",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:14.651Z",
+   "length": 215900,
+   "kind": "pdf",
+   "bytesHash": "7c4d1ef426c5f0fd"
+  },
+  "https://law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01": {
+   "url": "https://law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01",
+   "finalUrl": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01",
+   "label": "Ohio Administrative Code 4101:8-11-01 — Climate zones by county",
+   "states": [
+    "OH"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T15:53:15.029Z",
+   "length": 203088,
+   "kind": "html",
+   "textHash": "fc04a876366fd404",
+   "dollars": [],
+   "keywords": {
+    "closed": 8
    }
   }
  }
