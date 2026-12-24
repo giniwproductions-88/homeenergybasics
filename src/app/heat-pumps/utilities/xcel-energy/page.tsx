@@ -82,7 +82,7 @@ const STATE_NAMES: Record<string, string> = {
 };
 
 // State pages that exist today; non-members render as plain text.
-const LIVE_STATE_PAGES = new Set(["CO", "MN", "WI", "TX"]);
+const LIVE_STATE_PAGES = new Set(["CO", "MN", "WI", "TX", "NM", "ND", "SD", "MI"]);
 
 export default function XcelEnergyPage() {
   const utility = utilities["xcel-energy"];
@@ -442,8 +442,10 @@ export default function XcelEnergyPage() {
             Xcel-approved installer, so get the figure in writing before you
             sign. The current participating installer list is on Xcel&apos;s
             New Mexico heat pumps page. A reduced electric space-heating rate
-            is also available. A dedicated New Mexico state guide is{" "}
-            <em>coming soon</em>.
+            is also available. Full state-level coverage is in the{" "}
+            <Link href="/heat-pumps/states/nm" className="text-brand-600 hover:underline">
+              New Mexico heat pump guide
+            </Link>.
           </p>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">
@@ -493,8 +495,8 @@ export default function XcelEnergyPage() {
               The federal <strong>Section 25C</strong> credit (up to $2,000
               for heat pumps) and <strong>Section 25D</strong> credit (30% for
               geothermal) both expired on <strong>Dec. 31, 2025</strong>.
-              Xcel&apos;s utility rebates are now the largest incentives
-              available to most of its customers, alongside state programs.
+              In Colorado and Minnesota, Xcel&apos;s utility rebates are now
+              among the largest incentives available, alongside state programs.
               See{" "}
               <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
                 what the federal expiration means for your project

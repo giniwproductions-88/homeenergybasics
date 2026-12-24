@@ -116,8 +116,8 @@ export default function ColoradoPage() {
             Colorado Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Colorado still has several heat pump incentives in 2026, but the
-            biggest one got smaller and slower. Xcel Energy cut its bonus on
+            Colorado still has several heat pump incentives in 2026, but one
+            of the biggest got smaller and slower. Xcel Energy cut its bonus on
             October 1, 2026, so cold-climate systems now earn up to{" "}
             <strong>$1,500 per heating ton</strong>, down from $2,250. Xcel has
             also paused payments until 2027, though it still accepts
@@ -250,7 +250,8 @@ export default function ColoradoPage() {
             program was not affected by the OBBBA. The federal tax credits ended
             because they were tax-code provisions, while HEAR was separately
             appropriated rebate funding administered through states.
-            Colorado&apos;s HEAR allocation remains intact. The Home Efficiency
+            Colorado kept its HEAR funding, but the single-family share is fully
+            used. The Home Efficiency
             Rebates (HER/HOMES) program also survived and is now open for
             manufactured and mobile homes.
           </p>
@@ -1016,7 +1017,7 @@ export default function ColoradoPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">
-                  Check your income eligibility for HEAR
+                  Check on an existing HEAR reservation
                 </p>
                 <p className="text-sm text-gray-700">
                   Use the Colorado Energy Office portal or call 866-336-0016.
