@@ -63,7 +63,7 @@ const moderateStates: StateTier[] = [
   { code: "NM", name: "New Mexico", headlineAmount: "Up to $8,000", primaryProgram: "HEAR + geothermal credit", note: "HEAR applications open but restricted to ≤80% AMI. PNM adds $550–$700. Sustainable Building Tax Credit adds $1,000–$2,000." },
   { code: "DE", name: "Delaware", headlineAmount: "$800–$2,200", primaryProgram: "Energize Delaware", note: "HPwES program. DEMEC customers can stack Efficiency Smart rebates." },
   { code: "UT", name: "Utah", headlineAmount: "$2,450–$2,650", primaryProgram: "RMP + Enbridge stack", note: "Wattsmart + ThermWise dual-fuel stack. HEAR/HOMES not launched." },
-  { code: "KY", name: "Kentucky", headlineAmount: "$250–$1,500", primaryProgram: "TVA EnergyRight + EKPC", note: "TVA $500–$1,500; EKPC co-ops $500–$1,000 incl. $1,000 cold-climate bonus; LG&E/KU $400. HEAR approved but not launched." },
+  { code: "KY", name: "Kentucky", headlineAmount: "$250–$1,500", primaryProgram: "TVA EnergyRight + EKPC", note: "TVA $500–$1,500; EKPC co-ops $500–$1,000 incl. $1,000 cold-climate bonus; LG&E/KU $400. HEAR not launched; awaiting full federal approval." },
   { code: "PA", name: "Pennsylvania", headlineAmount: "$80–$1,500", primaryProgram: "FirstEnergy, UGI, PPL, PECO, Duquesne Light", note: "FirstEnergy pays $750–$1,500, UGI $500 (mini-splits to $1,500), PPL $225–$475, PECO $150–$300, Duquesne Light $80–$215. FirstEnergy geothermal $3,750. Penn Energy Savers ($258.9M) not open; its site lists spring 2027." },
   { code: "VA", name: "Virginia", headlineAmount: "Up to $2,000", primaryProgram: "Washington Gas (NoVA only)", note: "$188M IRA funding pending. Most areas limited to small utility rebates." },
   { code: "MO", name: "Missouri", headlineAmount: "$200–$5,000", primaryProgram: "Ameren + Evergy + Columbia W&L", note: "No statewide program. Ameren offers $2,000 for ducted ASHPs." },
@@ -75,7 +75,7 @@ const moderateStates: StateTier[] = [
 const limitedStates: StateTier[] = [
   { code: "TX", name: "Texas", headlineAmount: "Varies widely", primaryProgram: "Utility-by-utility", note: "No statewide program. Austin Energy best (~$3,000). $690M IRA not launched." },
   { code: "CA", name: "California", headlineAmount: "Utility-only", primaryProgram: "SMUD, LADWP", note: "TECH and HEEHRA single-family exhausted statewide. Utility rebates remain." },
-  { code: "TN", name: "Tennessee", headlineAmount: "$500–$1,500", primaryProgram: "TVA EnergyRight", note: "TVA only active incentive. HEAR/HOMES expected Q3 2026." },
+  { code: "TN", name: "Tennessee", headlineAmount: "$500–$1,500", primaryProgram: "TVA EnergyRight", note: "TVA is the only active heat pump incentive. HEAR/HOMES not launched, no date set." },
   { code: "AL", name: "Alabama", headlineAmount: "$500–$1,500", primaryProgram: "TVA + Alabama Power", note: "Northern AL gets TVA rebates. Alabama Power $1,000 gas-to-electric." },
   { code: "SC", name: "South Carolina", headlineAmount: "$300–$1,000", primaryProgram: "Duke + Dominion + Santee Cooper", note: "Geothermal credit 25% up to $3,500. HEAR/HOMES pending." },
   { code: "IA", name: "Iowa", headlineAmount: "$300–$713", primaryProgram: "MidAmerican + Alliant", note: "Cold-climate models get top tier. $121M IRA not launched." },

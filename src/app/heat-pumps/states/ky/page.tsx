@@ -467,14 +467,18 @@ export default function KentuckyPage() {
                   <td className="p-3">Geothermal heat pump</td>
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater (retail coupon)</td>
+                  <td className="p-3 font-semibold">$900</td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            All work must be completed by a TVA Quality Contractor Network member, and heat pumps must replace an existing primary electric heat source. TVA&apos;s Home Uplift program provides free comprehensive energy upgrades to qualifying low-income households. TVA also offers <strong>$0-down fixed-rate financing</strong> for qualifying upgrades through participating local power companies.
+            Apart from the water heater coupon, all work must be completed by a TVA Quality Contractor Network member, and heat pumps must replace an existing primary electric heat source. TVA&apos;s Home Uplift program provides free comprehensive energy upgrades to qualifying low-income households. TVA also offers <strong>$0-down fixed-rate financing</strong> for qualifying upgrades through participating local power companies.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            The current TVA EnergyRight menu lists no heat pump water heater rebate — HPWHs are financeable through the $0-down loans, and some local power companies offer their own. For the full region-wide menu, financing terms, and Home Uplift details, see our{" "}
+            TVA also takes $900 off a heat pump water heater with a coupon from the EnergyRight Marketplace, and water heaters can be financed through the $0-down loans. For the full region-wide menu, financing terms, and Home Uplift details, see our{" "}
             <Link href="/heat-pumps/utilities/tva-energyright" className="text-brand-600 hover:underline">complete TVA EnergyRight guide</Link>.
           </p>
         </div>

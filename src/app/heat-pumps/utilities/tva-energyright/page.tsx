@@ -36,7 +36,7 @@ const faqJsonLd = {
       name: "What heat pump rebates does TVA EnergyRight offer in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "TVA EnergyRight and your local power company pay $800 for a ducted air source or dual fuel heat pump at 17 SEER2 or higher, $500 at 15 to 16.99 SEER2, $800 for a ductless mini split at 17 SEER2 or higher, and $1,500 for a geothermal heat pump. Central air conditioning rebates run up to $400, HVAC tune-ups pay $50, and duct sealing, repair, insulation, or replacement pays $300. All work must be done by a Quality Contractor Network member.",
+        text: "TVA EnergyRight and your local power company pay $800 for a ducted air source or dual fuel heat pump at 17 SEER2 or higher, $500 at 15 to 16.99 SEER2, $800 for a ductless mini split at 17 SEER2 or higher, and $1,500 for a geothermal heat pump. Central air conditioning pays $200 or $400, HVAC tune-ups pay $50, and duct sealing, repair, insulation, or replacement pays $300. A heat pump water heater coupon takes $900 off at participating retailers. Apart from that coupon, all work must be done by a Quality Contractor Network member.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "Can I stack TVA rebates with state HEAR rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In principle yes — TVA EnergyRight rebates are utility-side incentives and IRA Home Energy Rebates are state-administered, so they operate on separate tracks. HEAR now covers electric-to-electric upgrades only, so for a gas-heated household the stacking question does not arise for the heat pump itself. In practice, most Valley states had not launched HEAR as of July 2026: Kentucky’s state energy office, for example, warns that its rebates are not yet available. Check your state’s page for current HEAR status before counting on a stack. Federal 25C and 25D tax credits expired December 31, 2025 and cannot be part of any 2026 stack.",
+        text: "In principle yes — TVA EnergyRight rebates are utility-side incentives and IRA Home Energy Rebates are state-administered, so they operate on separate tracks. HEAR now covers electric-to-electric upgrades only, so for a gas-heated household the stacking question does not arise for the heat pump itself. In practice, most Valley states had not launched HEAR as of December 2026: Kentucky’s state energy office, for example, warns that its rebates are not yet available. Check your state’s page for current HEAR status before counting on a stack. Federal 25C and 25D tax credits expired December 31, 2025 and cannot be part of any 2026 stack.",
       },
     },
     {
@@ -60,7 +60,7 @@ const faqJsonLd = {
       name: "Do I have to use a specific contractor to get a TVA rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. All TVA EnergyRight rebate-eligible upgrades must be completed by a member of the Quality Contractor Network and meet TVA standards effective on the installation date. The contractor submits the rebate for you after the job; TVA then emails you a redemption code to claim payment.",
+        text: "Yes, for everything except the heat pump water heater coupon. All other TVA EnergyRight rebate-eligible upgrades must be completed by a member of the Quality Contractor Network and meet TVA standards effective on the installation date. The contractor submits the rebate for you after the job; TVA then emails you a redemption code to claim payment.",
       },
     },
     {
@@ -124,9 +124,10 @@ export default function TvaEnergyRightPage() {
             companies that distribute TVA power across seven states, and TVA
             EnergyRight rebates arrive through that local power company. The
             menu pays <strong>$500–$800</strong> for ducted heat pumps,{" "}
-            <strong>$800</strong> for mini splits, and{" "}
-            <strong>$1,500</strong> for geothermal, with $0-down financing up
-            to <strong>$20,000</strong> and free income-qualified upgrades
+            <strong>$800</strong> for mini splits,{" "}
+            <strong>$1,500</strong> for geothermal, and{" "}
+            <strong>$900</strong> toward a heat pump water heater, with
+            $0-down financing up to <strong>$20,000</strong> and free income-qualified upgrades
             averaging <strong>$10,000</strong> through Home Uplift. This guide
             covers all major TVA heat pump incentives available in 2026,
             including EnergyRight rebates, on-bill financing, and Home Uplift.
@@ -181,7 +182,8 @@ export default function TvaEnergyRightPage() {
               </p>
               <p className="text-sm text-green-900">
                 Geothermal heat pumps earn a flat $1,500. Ductless mini splits
-                at 17 SEER2 or higher earn $800. Duct sealing adds $300.
+                at 17 SEER2 or higher earn $800. Duct sealing adds $300. TVA also
+                takes $900 off a heat pump water heater with a retail coupon.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -190,7 +192,8 @@ export default function TvaEnergyRightPage() {
               </p>
               <p className="text-sm text-green-900">
                 A geothermal install plus duct work reaches ~$1,800 from the
-                menu. Income-eligible households at participating local power
+                menu. A heat pump water heater coupon adds $900.
+                Income-eligible households at participating local power
                 companies can instead receive an average of $10,000 in free
                 upgrades through Home Uplift.
               </p>
@@ -214,7 +217,7 @@ export default function TvaEnergyRightPage() {
                 Uplift requires a participating local power company, and
                 state HEAR rebates vary by state and now reach
                 electric-to-electric upgrades only — most Valley states had
-                not launched them as of July 2026.
+                not launched them as of December 2026.
               </p>
             </div>
           </div>
@@ -299,7 +302,7 @@ export default function TvaEnergyRightPage() {
             Unlike multi-state investor-owned utilities that run a different
             program in every state, TVA EnergyRight publishes one region-wide
             residential menu. These amounts, verified directly at
-            energyright.com in July 2026, apply through every participating
+            energyright.com in December 2026, apply through every participating
             local power company:
           </p>
           <div className="overflow-x-auto mb-6">
@@ -333,9 +336,14 @@ export default function TvaEnergyRightPage() {
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
                 <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3">ENERGY STAR model, coupon used at a participating retailer, limit two per address</td>
+                  <td className="p-3 font-semibold">$900</td>
+                </tr>
+                <tr className="border-b">
                   <td className="p-3">Central air conditioning</td>
-                  <td className="p-3">15 SEER2 or higher, replaces existing AC</td>
-                  <td className="p-3 font-semibold">Up to $400</td>
+                  <td className="p-3">15–16.99 SEER2, or 17 SEER2 or higher</td>
+                  <td className="p-3 font-semibold">$200 or $400</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">HVAC tune-up (existing heat pump or central AC)</td>
@@ -352,13 +360,13 @@ export default function TvaEnergyRightPage() {
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
             TVA also publishes flat region-wide amounts for air sealing and
-            home insulation: <strong>$500</strong> for attic insulation,{" "}
+            home insulation: <strong>$300</strong> for attic insulation,{" "}
             <strong>$300</strong> for wall insulation, and{" "}
             <strong>$300</strong> for whole-home envelope air sealing. Heat
-            pump water heaters are notable by their absence:
-            the current TVA EnergyRight residential menu lists no HPWH
-            rebate, though HPWHs are eligible for TVA financing and some
-            local power companies offer their own HPWH rebates.
+            pump water heaters work differently. You request a <strong>$900</strong> coupon
+            on the EnergyRight Marketplace and use it in-store or online at
+            a participating retailer. Chattanooga&apos;s EPB says it only
+            covers replacing an electric water heater.
           </p>
         </div>
       </section>
@@ -372,13 +380,15 @@ export default function TvaEnergyRightPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             The efficiency bar is SEER2-based: <strong>17 SEER2</strong> for
             the top ducted tier and for mini splits, <strong>15
-            SEER2</strong> for the lower ducted tier and central AC. All
-            rebate-eligible upgrades must be completed by a member of the
+            SEER2</strong> for the lower ducted tier and central AC. Apart
+            from the water heater coupon, all rebate-eligible upgrades must be
+            completed by a member of the
             Quality Contractor Network and meet TVA standards effective on
             the installation date — a self-installed or
             non-network-installed system earns nothing. For the $300 duct
             rebate, the complete duct system must be brought to TVA
-            standards.
+            standards. TVA&apos;s rebates are for existing homes only, not new
+            construction.
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">
@@ -490,8 +500,10 @@ export default function TvaEnergyRightPage() {
             example). State HEAR rebates would stack on top where launched
             and where the project upgrades existing electric equipment,
             but most Valley states had not opened HEAR applications as of
-            July 2026 — the scenarios below use only the verified TVA
-            menu. Check your state&apos;s page for the current HEAR layer.
+            December 2026 — the scenarios below use only the verified TVA
+            menu. Check your state&apos;s page for the current HEAR layer. If
+            you also replace an electric water heater, the $900 coupon is on
+            top of these totals.
           </p>
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -547,9 +559,10 @@ export default function TvaEnergyRightPage() {
             </p>
           </div>
           <p className="text-sm text-gray-500 mt-4">
-            There is no TVA-level income-tiered rebate adder, no state tax
-            credit tied to TVA, and no point-of-sale discount — rebates
-            are paid after installation via emailed redemption code.
+            There is no TVA-level income-tiered rebate adder and no state
+            tax credit tied to TVA. The water heater coupon comes off at
+            checkout. Every other rebate is paid after installation through
+            an emailed redemption code.
           </p>
         </div>
       </section>
@@ -570,8 +583,9 @@ export default function TvaEnergyRightPage() {
                   Find a Quality Contractor Network member
                 </p>
                 <p className="text-sm text-gray-700">
-                  Use the QCN search tool on energyright.com — only
-                  network contractors can trigger a rebate. Get a Manual J
+                  Use the QCN search tool on energyright.com — apart from
+                  the water heater coupon, only network contractors can
+                  trigger a rebate. Get a Manual J
                   load calculation so the system is sized correctly.
                 </p>
               </div>
@@ -640,9 +654,12 @@ export default function TvaEnergyRightPage() {
               <p className="text-sm text-gray-600 mt-1">
                 IRA Home Energy Rebates are state-administered and would
                 stack on top of TVA rebates on electric-to-electric projects,
-                but as of July 2026 most Valley
+                but as of December 2026 most Valley
                 states had not launched — Kentucky&apos;s energy office,
                 for one, explicitly warns its rebates are not yet available.
+                Georgia&apos;s program has reopened, but only for electrical
+                wiring and panel upgrades done alongside a larger efficiency
+                project.
                 Each launch changes the stacking math on this page; IRA
                 funding, once launched, runs until each state&apos;s
                 allocation is spent.
@@ -653,9 +670,10 @@ export default function TvaEnergyRightPage() {
                 Menu updates at the fiscal-year boundary
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                TVA&apos;s fiscal year begins October 1. The heat pump rebate
-                page was last updated in mid-July 2026; watch for amount or
-                tier changes around the fiscal turnover.
+                TVA&apos;s fiscal year begins October 1. Between
+                September and December 2026, attic insulation fell from $500
+                to $300 and the lower central AC tier fell from $250 to $200.
+                The heat pump amounts did not change.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">

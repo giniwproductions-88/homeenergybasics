@@ -39,7 +39,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Alabama",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     summary:
       "Alabama has no statewide heat pump rebate. TVA EnergyRight offers $500\u2013800 for air-source heat pumps ($1,500 geothermal) in northern Alabama. Alabama Power offers $1,000 for gas-to-electric conversions. Rural co-ops offer $300\u2013400/ton. Federal tax credits expired. IRA HEAR rebates not yet launched.",
     sources: [
@@ -74,6 +74,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Wiregrass EC \u2014 Rebate Program",
         url: "https://www.wiregrass.coop/energy-conservation/rebate-program/",
+      },
+      {
+        label: "TVA EnergyRight Marketplace \u2014 Heat Pump Water Heater Coupon",
+        url: "https://energyright.clearesult.com/heat-pump-water-heater",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
@@ -1780,18 +1784,34 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "TN",
     stateName: "Tennessee",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-24",
     summary:
-      "TVA EnergyRight heat pump rebates ($500\u2013$800 air-source; $800 ductless mini split; $1,500 geothermal) are the only active incentive in Tennessee in 2026. IRA-funded HEAR and HOMES rebates are approved but not yet launched, with no confirmed date. Federal tax credits expired December 31, 2025.",
+      "TVA EnergyRight pays $500\u2013$800 for an air-source heat pump, $800 for a ductless mini split, $1,500 for geothermal, and $900 off a heat pump water heater. Switching from gas heat doesn\u2019t qualify. IRA-funded HEAR and HOMES rebates have not launched because the state is still waiting for full federal approval. Federal tax credits expired December 31, 2025.",
     sources: [
       {
         label: "TVA EnergyRight \u2014 Heat Pump Rebates",
         url: "https://energyright.com/residential/rebates/heat-pump/",
       },
       {
+        label: "TVA EnergyRight \u2014 Residential Rebates",
+        url: "https://energyright.com/residential/rebates/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Heat Pump Water Heater Coupon",
+        url: "https://energyright.com/residential/heat-pump-water-heater/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Financing",
+        url: "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Home Uplift",
+        url: "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/",
+      },
+      {
         label: "TDEC \u2014 Home Energy Rebate Programs",
-        url: "https://www.tn.gov/environment/program-areas/energy/state-energy-office--seo-/programs-projects/programs-and-projects/inflation-reduction-act/home-energy-rebate-programs.html",
+        url: "https://www.tn.gov/environment/program-areas/energy/state-energy-office/programs-projects/inflation-reduction-act/energy-rebate.html",
       },
       {
         label: "EPB \u2014 Home Energy Improvement Rebates",
@@ -1803,7 +1823,27 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "THDA \u2014 Weatherization Assistance Program",
-        url: "https://thda.org/help-for-homeowners/weatherization-assistance-program/",
+        url: "https://thda.org/weatherization",
+      },
+      {
+        label: "THDA \u2014 Weatherization Master File (income limit)",
+        url: "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
+      },
+      {
+        label: "DOE \u2014 Tennessee energy code status",
+        url: "https://www.energycodes.gov/status/states/tennessee",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Chattanooga Gas \u2014 Residential Conversion Rebates",
+        url: "https://www.chattanoogagas.com/submit-your-rebate.html",
+      },
+      {
+        label: "KUB \u2014 Natural Gas Rebate Program Terms",
+        url: "https://www.kub.org/start-stop-service/new-service/natural-gas-service/converting-to-natural-gas/natural-gas-rebate-program-faqs-terms-and-conditions",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
@@ -2013,7 +2053,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Kentucky",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-24",
     summary:
       "Kentucky utility heat pump rebates range from $250 to $1,500 depending on provider. TVA EnergyRight offers $500–$1,500; EKPC co-ops offer $500–$1,000 including a $1,000 cold-climate bonus. LG&E/KU offers $400. IRA-funded HEAR rebates (up to $8,000) are approved but not yet launched. Federal 25C/25D credits expired Dec 2025.",
     sources: [
@@ -2044,6 +2084,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "TVA EnergyRight — Residential Rebates",
         url: "https://energyright.com/residential/rebates/",
+      },
+      {
+        label: "TVA EnergyRight — Heat Pump Water Heater Coupon",
+        url: "https://energyright.com/residential/heat-pump-water-heater/",
       },
       {
         label: "Kentucky Energy and Environment Cabinet — Home Energy Rebates",
@@ -2248,7 +2292,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Mississippi",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     summary:
       "No statewide rebate program. Entergy Mississippi offers up to $1,100 for heat pumps. TVA EnergyRight provides up to $800 air-source ($1,500 geothermal; $800 ductless mini split) in northeast MS. Mississippi Power offers $160\u2013$200/ton. Federal 25C/25D expired. IRA HEAR/HOMES ($104.8M) not yet launched.",
     sources: [
@@ -2279,6 +2323,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "MDHS \u2014 Weatherization Assistance Program",
         url: "https://www.mdhs.ms.gov/wap/",
+      },
+      {
+        label: "TVA EnergyRight Marketplace \u2014 Heat Pump Water Heater Coupon",
+        url: "https://energyright.clearesult.com/heat-pump-water-heater",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",

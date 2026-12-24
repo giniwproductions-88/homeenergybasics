@@ -207,8 +207,8 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // repeat: the many-to-many join here carries coverage truth, not
     // program differentiation. Delivery is via local power companies;
     // financing and Home Uplift participation vary by LPC, not by state.
-    // HPWH: ABSENT from the current TVA residential menu (financeable
-    // only; some LPCs run their own) — no TVA-level HPWH figure anywhere.
+    // TVA pays $900 toward a heat pump water heater through a retail
+    // coupon (read 2026-12-24).
     territories: [
       { state: "TN", hasHeatPumpProgram: true, note: "Full EnergyRight menu; TVA serves almost all of the state" },
       { state: "AL", hasHeatPumpProgram: true, note: "Full EnergyRight menu; partial TVA coverage — confirm your local power company is TVA-served" },
@@ -219,16 +219,18 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
       { state: "VA", hasHeatPumpProgram: true, note: "Full EnergyRight menu; partial TVA coverage — confirm your local power company is TVA-served" },
     ],
     status: "open",
-    lastVerified: "2026-09-06",
-    lastUpdated: "2026-09-06",
-    summary: "TVA EnergyRight pays $500–$800 for ducted heat pumps, $800 for mini splits, and $1,500 for geothermal region-wide across all seven Valley states, delivered through 153 local power companies. $0-down financing to $20,000 and ~$10,000 average free upgrades via Home Uplift where the LPC participates. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-24",
+    summary: "TVA EnergyRight pays $500–$800 for ducted heat pumps, $800 for mini splits, $1,500 for geothermal, and $900 off a heat pump water heater region-wide across all seven Valley states, delivered through 153 local power companies. $0-down financing to $20,000 and ~$10,000 average free upgrades via Home Uplift where the LPC participates. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "TVA EnergyRight — Heat Pump Rebate", url: "https://energyright.com/residential/rebates/heat-pump/" },
       { label: "TVA EnergyRight — Geothermal Heat Pump Rebate", url: "https://energyright.com/residential/rebates/geothermal-heat-pump/" },
+      { label: "TVA EnergyRight — Heat Pump Water Heater Coupon", url: "https://energyright.com/residential/heat-pump-water-heater/" },
       { label: "TVA EnergyRight — All Residential Rebates", url: "https://energyright.com/residential/rebates/" },
       { label: "TVA EnergyRight — Financing", url: "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/" },
       { label: "TVA EnergyRight — Home Uplift", url: "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/" },
       { label: "TVA — Public Power Partnerships (153 local power companies)", url: "https://www.tva.com/energy/public-power-partnerships" },
+      { label: "Georgia Home Energy Rebates — HEAR Program Updates", url: "https://energyrebates.georgia.gov/hear-program-updates" },
     ],
   },
 

@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack TVA EnergyRight and Alabama Power rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. TVA EnergyRight and Alabama Power serve different territories — you cannot be a customer of both for the same home. You can stack your utility rebate with future HEAR rebates once Alabama launches that program. TVA customers can combine heat pump, duct sealing, and attic insulation rebates on the same project for roughly $1,600 total.",
+        text: "No. TVA EnergyRight and Alabama Power serve different territories — you cannot be a customer of both for the same home. You can stack your utility rebate with future HEAR rebates once Alabama launches that program. TVA customers can combine heat pump, duct sealing, and attic insulation rebates on the same project for roughly $1,400 total.",
       },
     },
     {
@@ -158,11 +158,11 @@ export default function AlabamaPage() {
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Total potential savings: $1,200–$15,200</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Total potential savings: $1,200–$15,000</p>
               <p className="text-sm text-green-900">
-                $1,200 (above 150% AMI, Alabama Power territory) to $1,600
+                $1,200 (above 150% AMI, Alabama Power territory) to $1,400
                 (above 150% AMI, TVA territory). When HEAR launches,
-                income-qualified households below 80% AMI could reach ~$15,200
+                income-qualified households below 80% AMI could reach ~$15,000
                 in total incentives. Rural co-ops add $900–$1,200 for a
                 typical 3-ton system.
               </p>
@@ -423,14 +423,19 @@ export default function AlabamaPage() {
                   <td className="p-3">Qualifying geothermal heat pump</td>
                 </tr>
                 <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">$900</td>
+                  <td className="p-3">ENERGY STAR model, coupon used at a participating retailer, limit two per address</td>
+                </tr>
+                <tr className="border-b">
                   <td className="p-3">Duct sealing, repair, insulation, or replacement</td>
                   <td className="p-3 font-semibold">$300</td>
                   <td className="p-3">Complete duct system must be brought to TVA standards</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Attic insulation</td>
-                  <td className="p-3 font-semibold">$500</td>
-                  <td className="p-3">Limited-time rebate</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Installed by a Quality Contractor Network member</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Tune-up (existing heat pump or central AC)</td>
@@ -446,20 +451,19 @@ export default function AlabamaPage() {
             <p className="text-sm text-blue-900">
               A Huntsville homeowner installing a 17+ SEER2 heat pump, duct
               sealing, and attic insulation can stack roughly{" "}
-              <strong>$1,600</strong> in rebates from a single program — well
-              beyond what&apos;s available
-              in Alabama Power territory. TVA also runs the Home Uplift program,
+              <strong>$1,400</strong> in rebates from a single program, compared
+              with about $1,200 in Alabama Power territory. TVA also runs the Home Uplift program,
               providing an average of <strong>~$10,000</strong> in free home energy
               upgrades for income-eligible customers.
             </p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            All TVA rebates require work by a TVA Quality Contractor Network member,
-            and your contractor submits the rebate for you — TVA EnergyRight then
-            emails you a redemption code to claim it. TVA&apos;s residential menu does
-            not include a heat pump water heater rebate, though some local power
-            companies and manufacturers run their own offers. Dual-fuel
+            Apart from the water heater coupon, TVA rebates require work by a TVA Quality
+            Contractor Network member, and your contractor submits the rebate for you — TVA EnergyRight then
+            emails you a redemption code to claim it. The $900 water
+            heater coupon comes from the EnergyRight Marketplace and is used at checkout.
+            Dual-fuel
             systems (a heat pump with gas backup) qualify for the same rebate
             tiers as all-electric systems. Affordable, $0 down financing may be
             available from your local power company.
@@ -559,23 +563,23 @@ export default function AlabamaPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>TVA heat pump rebate (17+ SEER2): $800</li>
                 <li>TVA duct sealing: $300</li>
-                <li>TVA attic insulation (limited time): $500</li>
+                <li>TVA attic insulation: $300</li>
                 <li>Federal tax credit: $0 (expired)</li>
                 <li>HEAR: $0 (not launched)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,600</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,400</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">TVA territory — below 80% AMI (best case, when HEAR launches)</p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>TVA heat pump rebate (17+ SEER2): $800</li>
-                <li>TVA duct sealing + attic insulation: $800</li>
+                <li>TVA duct sealing + attic insulation: $600</li>
                 <li>HEAR heat pump rebate: up to $8,000</li>
                 <li>HEAR panel/wiring upgrade: up to $4,000</li>
                 <li>HEAR insulation/air sealing: up to $1,600</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$15,200 (HEAR not yet available)</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$15,000 (HEAR not yet available)</p>
             </div>
           </div>
 
@@ -585,7 +589,7 @@ export default function AlabamaPage() {
               Without HEAR, Alabama Power customers will pay roughly{" "}
               <strong>$13,800–$18,800 out of pocket</strong> for a whole-home heat
               pump system after utility rebates. In TVA territory, that drops to
-              roughly <strong>$13,400–$18,400</strong>. When HEAR eventually
+              roughly <strong>$13,600–$18,600</strong>. When HEAR eventually
               launches, income-qualified households could see costs drop dramatically
               — potentially to under $5,000 with full stacking.
             </p>
@@ -812,9 +816,8 @@ export default function AlabamaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">TVA EnergyRight menu changes</p>
               <p className="text-sm text-gray-600 mt-1">
-                TVA&apos;s rebate menu changed during 2026 — the top air-source
-                tier is now $800 and the attic insulation rebate is labeled
-                limited-time. Menu updates typically align with TVA&apos;s fiscal
+                TVA&apos;s rebate menu changed during 2026: the top air-source tier
+                is $800, and attic insulation fell from $500 to $300. Menu updates typically align with TVA&apos;s fiscal
                 year, which begins October 1. Confirm current amounts with a
                 Quality Contractor Network contractor before signing a contract.
               </p>

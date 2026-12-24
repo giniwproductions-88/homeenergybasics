@@ -410,6 +410,11 @@ export default function MississippiPage() {
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
                 <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3">ENERGY STAR model, coupon used at a participating retailer, limit two per address</td>
+                  <td className="p-3 font-semibold">$900</td>
+                </tr>
+                <tr className="border-b">
                   <td className="p-3">Heat pump, 15–16.99 SEER2</td>
                   <td className="p-3">Air source or dual fuel</td>
                   <td className="p-3 font-semibold">$500</td>
@@ -425,13 +430,12 @@ export default function MississippiPage() {
           <p className="text-gray-700 leading-relaxed mb-4">
             The top air-source tier pays <strong>$800</strong> for 17+ SEER2 equipment (ducted, dual fuel, or
             ductless mini-split); geothermal systems earn the program&apos;s largest rebate at
-            <strong> $1,500</strong>. All TVA rebates require installation by a Quality Contractor
-            Network (QCN) member.
+            <strong> $1,500</strong>. Apart from the water heater coupon, TVA rebates
+            require installation by a Quality Contractor Network (QCN) member.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            TVA&apos;s residential menu does not include a heat pump water heater rebate. Some local
-            power companies and manufacturers run their own HPWH offers, so confirm directly with
-            your distributor before counting on one.
+            TVA also takes <strong>$900</strong> off a heat pump water heater. Request the coupon on
+            the EnergyRight Marketplace, then use it in-store or online at a participating retailer.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
@@ -623,7 +627,7 @@ export default function MississippiPage() {
           </p>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best candidates for Mississippi heat pump upgrades</p>
-            <p className="text-sm text-green-900">Homeowners replacing electric resistance heating (baseboard, wall heaters, or portable space heaters) — a heat pump can cut heating costs by 50% or more. Propane-heated homes in rural areas where propane prices are volatile. Income-qualifying households in TVA territory who can combine $1,500 TVA rebate with future HEAR rebates. Mississippi Power customers who should lock in current per-ton rebates before any program changes.</p>
+            <p className="text-sm text-green-900">Homeowners replacing electric resistance heating (baseboard, wall heaters, or portable space heaters) — a heat pump can cut heating costs by 50% or more. Propane-heated homes in rural areas where propane prices are volatile. Income-qualifying households in TVA territory who could combine TVA&apos;s $800 air-source rebate with HEAR if it launches. Mississippi Power customers who should lock in current per-ton rebates before any program changes.</p>
           </div>
         </div>
       </section>
