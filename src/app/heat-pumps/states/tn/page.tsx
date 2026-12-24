@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "Do all Tennessee utilities offer the same heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes for TVA\u0027s rebates, which are the same at every participating local power company: $500–$800 for air-source heat pumps, $1,500 for geothermal, and $900 off a heat pump water heater. We found no Tennessee utility adding its own heat pump rebate. Financing and Home Uplift depend on whether your power company takes part.",
+        text: "Yes for TVA\u0027s rebates, which are the same at every participating local power company: $500–$800 for air-source heat pumps, $1,500 for geothermal, and $900 off a heat pump water heater. Appalachian Power customers in the Kingsport area can\u0027t get them. We found no Tennessee utility adding its own heat pump rebate. Financing and Home Uplift depend on whether your power company takes part.",
       },
     },
   ],
@@ -335,7 +335,7 @@ export default function TennesseePage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Tennessee utilities handle heat pump rebates</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            TVA&apos;s rebate amounts are the same at every participating local power company, and we found no Tennessee utility adding its own heat pump rebate. What differs is the support each one offers, and whether it also sells gas.
+            TVA&apos;s rebate amounts are the same at every participating local power company, and we found no Tennessee utility adding its own heat pump rebate. TVA&apos;s rebates don&apos;t reach the Kingsport area. Appalachian Power serves it, and the company says it has no energy efficiency programs for Tennessee customers. Among TVA power companies, what differs is the support each one offers, and whether it also sells gas.
           </p>
 
           <div className="space-y-4 mb-6">

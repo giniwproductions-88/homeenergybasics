@@ -185,7 +185,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
-      "Xcel Energy pays up to $2,000 for cold-climate heat pumps, or $900 for ducted systems when another utility supplies the gas, plus a $600 insulation bonus. CenterPoint adds $1,100 for dual-fuel systems. Minnesota Power pays $1,000 and Otter Tail Power up to $800/ton for cold-climate heat pumps. Save Energy Minnesota (HEAR + $4,000 state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% AMI. Federal 25C/25D expired Dec 31, 2025.",
+      "Xcel Energy pays up to $2,000 for cold-climate heat pumps, or $900 for ducted systems when another utility supplies the gas, plus a $600 insulation bonus. CenterPoint adds $1,100 for dual-fuel systems. Minnesota Power pays $1,000 and Otter Tail Power up to $800/ton for cold-climate heat pumps. City utilities in Rochester, Austin and Owatonna pay $1,500 for ducted systems, and some electric co-ops pay up to $1,000. Save Energy Minnesota (HEAR + $4,000 state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% AMI. Federal 25C/25D expired Dec 31, 2025.",
     sources: [
       {
         label: "Xcel Energy — MN 2025–2026 Rebate Summary",
@@ -210,6 +210,58 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Otter Tail Power — Appliance Rebates (heat pump water heater)",
         url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
+      },
+      {
+        label: "Rochester Public Utilities — 2026 Heat Pump Rebates (PDF)",
+        url: "https://www.rpu.org/media/ak4jv05a/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf",
+      },
+      {
+        label: "Austin and Owatonna Utilities — 2026 Heat Pump Rebates (PDF)",
+        url: "https://www.austinutilities.com/assetmanager/downloads/Rebate%20Forms/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf",
+      },
+      {
+        label: "Bright Energy Solutions — Find Your City Utility",
+        url: "https://www.brightenergysolutions.com/members",
+      },
+      {
+        label: "Bright Energy Solutions — Moorhead Home Rebates",
+        url: "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential",
+      },
+      {
+        label: "Connexus Energy — Heating and Cooling Rebates",
+        url: "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling",
+      },
+      {
+        label: "Dakota Electric — Energy Wise Rebates",
+        url: "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/",
+      },
+      {
+        label: "Dakota Electric — Air-Source Heat Pump Flyer, February 2026 (PDF)",
+        url: "https://www.dakotaelectric.com/wp-content/uploads/2023/12/Air-Source-Heat-Pump_0226.pdf",
+      },
+      {
+        label: "Minnesota Valley Electric — Rebates",
+        url: "https://www.mvec.net/savings/rebates/",
+      },
+      {
+        label: "Wright-Hennepin — 2026 Rebates",
+        url: "https://www.whe.org/rebates",
+      },
+      {
+        label: "East Central Energy — Heating and Cooling Options",
+        url: "https://www.eastcentralenergy.com/heating-cooling-options",
+      },
+      {
+        label: "Lake Country Power — Rates and Rebates",
+        url: "https://lakecountrypower.coop/rates-and-rebates",
+      },
+      {
+        label: "MiEnergy — 2026 HVAC Incentives (PDF)",
+        url: "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_HVAC.pdf",
+      },
+      {
+        label: "Lake Region Electric — Rebates",
+        url: "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/",
       },
       {
         label: "MN Commerce — Save Energy Minnesota",
@@ -2048,6 +2100,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "MTE \u2014 Home Rebates",
         url: "https://mte.com/HomeRebates",
+      },
+      {
+        label: "Appalachian Power \u2014 Home Savings",
+        url: "https://www.appalachianpower.com/savings/home/",
       },
       {
         label: "THDA \u2014 Weatherization Assistance Program",

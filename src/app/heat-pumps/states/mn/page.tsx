@@ -49,7 +49,7 @@ export default function MinnesotaPage() {
         name: "What heat pump rebates are available in Minnesota in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utility rebates are the primary incentive. Xcel Energy offers up to $2,000 for cold-climate air-source heat pumps (plus a $600 insulation bonus). CenterPoint offers $1,100 for ducted heat pumps paired with a gas furnace. Minnesota Power offers $1,000 for cold-climate heat pumps. Otter Tail Power pays up to $800 per ton for cold-climate heat pumps. Federal 25C/25D tax credits ended December 31, 2025. The state HEAR program and a $4,000 state heat pump rebate are approved, with applications expected in early 2027 for households below 80% AMI.",
+          text: "Utility rebates are the primary incentive. Xcel Energy offers up to $2,000 for cold-climate air-source heat pumps (plus a $600 insulation bonus). CenterPoint offers $1,100 for ducted heat pumps paired with a gas furnace. Minnesota Power offers $1,000 for cold-climate heat pumps. Otter Tail Power pays up to $800 per ton for cold-climate heat pumps. City utilities in Rochester, Austin, and Owatonna pay $1,500 for ducted heat pumps, and Connexus Energy, East Central Energy, and Lake Country Power pay up to $1,000. Federal 25C/25D tax credits ended December 31, 2025. The state HEAR program and a $4,000 state heat pump rebate are approved, with applications expected in early 2027 for households below 80% AMI.",
         },
       },
       {
@@ -89,7 +89,7 @@ export default function MinnesotaPage() {
         name: "Who administers Minnesota's heat pump rebate programs?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utility rebates are administered directly by Xcel Energy, CenterPoint Energy, Minnesota Power, and Otter Tail Power. Minneapolis city rebates are administered through the Center for Energy and Environment (CEE). Save Energy Minnesota (HEAR + state HP rebate) is administered by the Minnesota Department of Commerce. Weatherization assistance is coordinated through local community action agencies.",
+          text: "Utility rebates are administered directly by Xcel Energy, CenterPoint Energy, Minnesota Power, Otter Tail Power, city utilities, and electric co-ops. Minneapolis city rebates are administered through the Center for Energy and Environment (CEE). Save Energy Minnesota (HEAR + state HP rebate) is administered by the Minnesota Department of Commerce. Weatherization assistance is coordinated through local community action agencies.",
         },
       },
     ],
@@ -113,7 +113,7 @@ export default function MinnesotaPage() {
             Minnesota Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal heat pump tax credits ended December 31, 2025. What&apos;s available now is utility money: up to <strong>$2,000</strong> from Xcel Energy, <strong>$1,100</strong> from CenterPoint for a dual-fuel system, <strong>$1,000</strong> from Minnesota Power, and up to <strong>$800 per ton</strong> from Otter Tail Power. A home with Xcel electricity and CenterPoint gas can reach <strong>$2,600</strong> with Xcel&apos;s insulation bonus. Save Energy Minnesota (HEAR plus a <strong>$4,000</strong> state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% of Area Median Income. This guide covers all major Minnesota heat pump incentives available in 2026, including Xcel Energy, CenterPoint Energy, Minnesota Power, Otter Tail Power, Minneapolis Green Cost Share, and Save Energy Minnesota. Here&apos;s what&apos;s actually available.
+            Federal heat pump tax credits ended December 31, 2025. What&apos;s available now is utility money: up to <strong>$2,000</strong> from Xcel Energy, <strong>$1,100</strong> from CenterPoint for a dual-fuel system, <strong>$1,000</strong> from Minnesota Power, and up to <strong>$800 per ton</strong> from Otter Tail Power. City utilities in Rochester, Austin, and Owatonna pay <strong>$1,500</strong> for a ducted system, and some electric co-ops pay up to <strong>$1,000</strong>. A home with Xcel electricity and CenterPoint gas can reach <strong>$2,600</strong> with Xcel&apos;s insulation bonus. Save Energy Minnesota (HEAR plus a <strong>$4,000</strong> state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% of Area Median Income. This guide covers all major Minnesota heat pump incentives available in 2026, including Xcel Energy, CenterPoint Energy, Minnesota Power, Otter Tail Power, city utilities, electric co-ops, Minneapolis Green Cost Share, and Save Energy Minnesota. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {mnIncentive.lastUpdated === mnIncentive.lastVerified ? (
@@ -147,6 +147,10 @@ export default function MinnesotaPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ CenterPoint: $1,100 for dual-fuel</p>
               <p className="text-sm text-green-900">Paid when a ducted heat pump works with a 92%+ AFUE gas furnace. 2026 applications are due December 31, 2026. Minneapolis has also offered city bonus rebates, but its 2026 deadline was December 15.</p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5 md:col-span-2">
+              <p className="font-semibold text-green-800 mb-1">✓ City utilities and co-ops: up to $1,500 for ducted systems</p>
+              <p className="text-sm text-green-900">Rochester, Austin, and Owatonna pay $1,500 for a ducted system. Moorhead pays $150–$1,050. Connexus Energy, East Central Energy, and Lake Country Power pay up to $1,000.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total potential savings</p>
@@ -247,9 +251,9 @@ export default function MinnesotaPage() {
       {/* 7. Utility Programs */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility Rebates — Available Now</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility Rebates for 2026</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebates are the primary incentive available to Minnesota homeowners today. Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.
+            Utility rebates are the primary incentive available to Minnesota homeowners today. Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, a city utility, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.
           </p>
 
           {/* Xcel Energy */}
@@ -311,7 +315,7 @@ export default function MinnesotaPage() {
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ These amounts end December 31, 2026</p>
-            <p className="text-sm text-amber-900">Xcel requires installation and invoicing by December 31, 2026, and accepts applications through September 30, 2027. CenterPoint&apos;s 2026 applications are due December 31, 2026. Minnesota Power&apos;s 2026 heat pump rebates also run through December 31. We haven&apos;t found 2027 amounts for any of them, so confirm the rate before you sign for a 2027 installation.</p>
+            <p className="text-sm text-amber-900">Xcel requires installation and invoicing by December 31, 2026, and accepts applications through September 30, 2027. CenterPoint&apos;s 2026 applications are due December 31, 2026. Minnesota Power&apos;s 2026 heat pump rebates also run through December 31. We haven&apos;t found 2027 amounts for any of them, so confirm the rate before you sign for a 2027 installation. City utilities and co-ops set their own deadlines, listed below.</p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
@@ -460,6 +464,124 @@ export default function MinnesotaPage() {
               </tbody>
             </table>
           </div>
+
+          {/* City utilities */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">City Utilities — Rochester, Austin, Owatonna, Moorhead, and More</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            If your city runs its own electric utility, you use its rebates instead of Xcel&apos;s. Rochester Public Utilities, Austin Utilities, and Owatonna Public Utilities pay the same amounts. They must receive applications for 2026 purchases by March 31, 2027.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Ducted heat pump</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3">SEER2 ≥ 16.2, HSPF2 ≥ 7.8. Must be your main heating and cooling system, or switch to backup heat at 30°F or lower</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Mini-split, home with working electric heat</td>
+                  <td className="p-3 font-semibold">$900–$2,200</td>
+                  <td className="p-3">Depends on size and efficiency; up to 50% of equipment cost</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Mini-split, new home or failed heating system</td>
+                  <td className="p-3 font-semibold">$800–$2,000</td>
+                  <td className="p-3">Same rules</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Mini-split, home with working gas heat</td>
+                  <td className="p-3 font-semibold">$100–$200</td>
+                  <td className="p-3">Same rules</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ground-source (geothermal)</td>
+                  <td className="p-3 font-semibold">$200/ton</td>
+                  <td className="p-3">Up to $200/ton more for higher efficiency; up to 50% of equipment cost</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Another 25 Minnesota city utilities offer rebates through Bright Energy Solutions, including Moorhead, Alexandria, Willmar, Marshall, Hutchinson, Worthington, and Detroit Lakes. Moorhead pays <strong>$600–$1,050</strong> for a heat pump with gas or propane backup, or <strong>$150–$350</strong> with electric backup. Mini-splits earn <strong>$250–$400</strong> per outdoor unit, geothermal <strong>$200 per ton</strong>, and heat pump water heaters <strong>$200</strong>. A certified Quality Install contractor adds <strong>$100</strong>. Check your own city&apos;s page for its amounts.
+          </p>
+
+          {/* Electric co-ops */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Electric Co-ops</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Minnesota&apos;s co-ops run their own rebates. We checked these eight. If yours isn&apos;t here, call it and ask for its heat pump rebate form. At Dakota Electric, Wright-Hennepin, East Central, and Lake Country, the higher ducted amount is for equipment on the CEE Tier 1 list, which your contractor can check.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Co-op</th>
+                  <th className="text-left p-3 font-semibold">Air-source heat pump</th>
+                  <th className="text-left p-3 font-semibold">Geothermal and water heater</th>
+                  <th className="text-left p-3 font-semibold">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Connexus Energy (north metro)</td>
+                  <td className="p-3 font-semibold">Ducted $630–$850, cold-climate ducted $1,000, ductless $500</td>
+                  <td className="p-3">$400/ton new, $600/ton with a Master Installer; water heater $100</td>
+                  <td className="p-3">Applications due December 31, 2026. A qualified installer files the ducted application</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Dakota Electric (south metro)</td>
+                  <td className="p-3 font-semibold">Ducted $600 or $800; ductless over 1 ton $400 or $600</td>
+                  <td className="p-3">$400/ton, $500/ton with a Master Installer; water heater $500</td>
+                  <td className="p-3">Registered contractor required for ducted. First-time dual-fuel enrollment adds $300</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Minnesota Valley Electric (southwest metro)</td>
+                  <td className="p-3 font-semibold">Ducted $500, ductless $300</td>
+                  <td className="p-3">$200/ton, up to 5 tons; water heater $600</td>
+                  <td className="p-3">Air-source heat pumps must be on a metered off-peak program</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Wright-Hennepin (west metro)</td>
+                  <td className="p-3 font-semibold">Ducted $580 or $630; certified contractor required</td>
+                  <td className="p-3">Geothermal up to $1,950</td>
+                  <td className="p-3">Other options: $150/ton, up to $675, if the co-op can manage the unit, or $400 if it can&apos;t and you heat mainly with fossil fuel. Those two can&apos;t be combined</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">East Central Energy (Braham area)</td>
+                  <td className="p-3 font-semibold">Ducted $750 or $1,000; ductless $200 up to 1 ton, $500 above</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">Ends when funds run out. 0% financing may be available</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Lake Country Power (northeastern Minnesota)</td>
+                  <td className="p-3 font-semibold">Ducted $750 or $1,000, ductless $500</td>
+                  <td className="p-3">$400/ton; water heater $500</td>
+                  <td className="p-3">Ducted needs a certified installer and a separate meter. Heat pump electric rate is 7.64¢/kWh</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">MiEnergy (southeastern Minnesota)</td>
+                  <td className="p-3 font-semibold">$200/ton, ducted or ductless</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">Runs through December 31, 2026. Send paperwork within 3 months of installation</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Lake Region Electric (Pelican Rapids area)</td>
+                  <td className="p-3 text-gray-500">Closed for 2026. Paid $750 or $1,000 ducted</td>
+                  <td className="p-3 text-gray-500">Closed for 2026</td>
+                  <td className="p-3 text-gray-500">The 2026 deadline was December 1. Ask about 2027</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed">
+            Dakota Electric&apos;s rebate page lists <strong>$600 or $800</strong> for ducted systems, but its February 2026 flyer says <strong>$750 to $1,000</strong>. Confirm the amount before you sign.
+          </p>
         </div>
       </section>
 
@@ -551,7 +673,7 @@ export default function MinnesotaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mt-6 mb-4">
-            Final stacking rules between HEAR, the state HP rebate, and utility rebates have not been confirmed. The state program is &quot;designed to be stacked&quot; per the Department of Commerce, and the state rebate shrinks if your other rebates already cover most of the cost. No state loan program or state tax credit for heat pumps exists in Minnesota.
+            Final stacking rules between HEAR, the state HP rebate, and utility rebates have not been confirmed. The state program is &quot;designed to be stacked&quot; per the Department of Commerce, and the state rebate shrinks if your other rebates already cover most of the cost. No state loan program or state tax credit for heat pumps exists in Minnesota. If a city utility or co-op supplies your electricity, use its rebate in place of Xcel&apos;s in these examples, and ask whether it combines with CenterPoint&apos;s.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -628,7 +750,7 @@ export default function MinnesotaPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
                 <p className="font-semibold text-gray-900">Identify your utilities</p>
-                <p className="text-sm text-gray-700">Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.</p>
+                <p className="text-sm text-gray-700">Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, a city utility, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -649,7 +771,7 @@ export default function MinnesotaPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
                 <p className="font-semibold text-gray-900">Submit rebates after installation</p>
-                <p className="text-sm text-gray-700">Xcel: apply at <a href="https://www.xcelenergy.com/digital_application" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">xcelenergy.com/digital_application</a> (deadline: Sept 30 of the following year). CenterPoint: submitted with your dealer on form CNP-1375 by December 31 of the installation year. Minnesota Power: contractor files on your behalf (8–10 weeks processing).</p>
+                <p className="text-sm text-gray-700">Xcel: apply at <a href="https://www.xcelenergy.com/digital_application" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">xcelenergy.com/digital_application</a> (deadline: Sept 30 of the following year). CenterPoint: submitted with your dealer on form CNP-1375 by December 31 of the installation year. Minnesota Power: contractor files on your behalf (8–10 weeks processing). Rochester, Austin, and Owatonna: applications must arrive by March 31, 2027. Connexus: December 31, 2026. For other co-ops and cities, check the rebate form.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -753,7 +875,7 @@ export default function MinnesotaPage() {
         <div className="container-narrow">
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Minnesota homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Co-op rebates (e.g., Dakota Electric, Lake Region Electric) vary and are not individually listed. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility, the Minnesota Department of Commerce, and your contractor before making decisions.
+              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Minnesota homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Not every Minnesota co-op or city utility is listed here, and yours may have its own rebate. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility, the Minnesota Department of Commerce, and your contractor before making decisions.
             </p>
           </div>
               <p className="text-sm text-gray-600 mt-4">
