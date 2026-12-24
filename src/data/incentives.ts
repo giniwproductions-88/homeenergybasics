@@ -1636,7 +1636,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "ND",
     stateName: "North Dakota",
     status: "limited",
-    lastVerified: "2026-06-11",
+    lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
       "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
@@ -1676,6 +1676,18 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "DOE Program Notice 26-2",
         url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Roughrider Electric \u2014 Heat Pump Rebates",
+        url: "https://www.roughriderelectric.com/heat-pump-rebates",
+      },
+      {
+        label: "Verendrye Electric \u2014 Rebates",
+        url: "https://verendrye.com/rebates",
+      },
+      {
+        label: "McLean Electric \u2014 Rebates",
+        url: "https://mcleanelectric.com/rebates",
       },
     ],
   },

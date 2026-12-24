@@ -347,8 +347,7 @@ export default function NorthDakotaPage() {
             <strong>$200/ton Quality Installation (QI) bonus</strong> applies when a certified
             contractor does the work. A 4-ton ducted cold-climate system earns{" "}
             <strong>$2,400</strong>, or <strong>$3,200</strong> with the bonus. Requests are due by{" "}
-            <strong>March 31</strong> of the year after installation. OTP also offers
-            a <strong>$150 heat pump tune-up rebate</strong> (once per 10 years).
+            <strong>March 31</strong> of the year after installation.
           </p>
 
           {/* Montana-Dakota Utilities */}
@@ -356,7 +355,7 @@ export default function NorthDakotaPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             MDU serves Bismarck, Dickinson, Williston, and other western communities primarily
             as a natural gas utility. MDU explicitly states:{" "}
-            <strong>&quot;There are no incentive programs for North Dakota and Wyoming residential
+            <strong>&quot;There are no incentive programs for North Dakota residential
             customers at this time.&quot;</strong> No heat pump, heat pump water heater, or energy efficiency
             rebates of any kind are available from MDU in North Dakota.
           </p>
@@ -400,8 +399,8 @@ export default function NorthDakotaPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             Minnkota co-ops do <strong>not</strong> require air-source or mini-split heat pumps to
             participate in off-peak load management to receive the rebate. For ground-source systems,
-            electric resistance backup heat must be on the off-peak program to qualify. Off-peak
-            electric rates range from{" "}
+            electric resistance backup heat must be on the off-peak program to qualify. When we
+            checked in June 2026, off-peak electric rates ranged from{" "}
             <strong>$0.064–$0.081/kWh</strong>, providing significant ongoing savings beyond the
             upfront rebate.
           </p>
@@ -442,9 +441,9 @@ export default function NorthDakotaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Roughrider Electric (western ND)</td>
-                  <td className="p-3 font-semibold">Active</td>
-                  <td className="p-3 font-semibold">Active</td>
-                  <td className="p-3">Program runs through December 31, 2026</td>
+                  <td className="p-3 font-semibold">$100/ton</td>
+                  <td className="p-3 font-semibold">$150/ton</td>
+                  <td className="p-3">Max $400 ASHP, $600 GSHP; must be bought and installed by December 31, 2026</td>
                 </tr>
               </tbody>
             </table>
@@ -669,7 +668,7 @@ export default function NorthDakotaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Enroll in Off-Peak or Dual Fuel Rates</p>
-                <p className="text-sm text-gray-700">Ask about discounted heating rates. OTP&apos;s Deferred Load rate saves up to 30% on electric heating. Minnkota co-ops offer off-peak rates as low as $0.064/kWh. These ongoing savings often exceed the one-time rebate value over the system&apos;s lifetime.</p>
+                <p className="text-sm text-gray-700">Ask about discounted heating rates. OTP&apos;s Deferred Load rate saves up to 30% on electric heating. Minnkota co-ops offer discounted off-peak rates. These ongoing savings often exceed the one-time rebate value over the system&apos;s lifetime.</p>
               </div>
             </div>
           </div>
