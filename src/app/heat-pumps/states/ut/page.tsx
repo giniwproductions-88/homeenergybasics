@@ -47,7 +47,7 @@ export default function UtahPage() {
         name: "What heat pump rebates are available in Utah in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utah\u2019s main heat pump rebates in 2026 come from Rocky Mountain Power\u2019s Wattsmart program ($450\u2013$1,700 depending on system type) and Enbridge Gas\u2019s ThermWise program ($700\u2013$1,200 for dual-fuel systems). Federal Section 25C and 25D tax credits expired December 31, 2025. Utah\u2019s $101 million in IRA-funded HEAR and HOMES rebates are on hold pending U.S. Department of Energy approval and have not launched. Provo City Power and UAMPS member cities offer additional rebates of $200\u2013$1,000.",
+          text: "Utah\u2019s main heat pump rebates in 2026 come from Rocky Mountain Power\u2019s Wattsmart program ($450\u2013$1,700 depending on system type) and Enbridge Gas\u2019s ThermWise program ($700\u2013$1,200 for dual-fuel systems). Federal Section 25C and 25D tax credits expired December 31, 2025. Utah\u2019s $101 million in IRA-funded HEAR and HOMES rebates are on hold pending U.S. Department of Energy approval and have not launched. Provo City Power and UAMPS member cities offer additional rebates of $200\u2013$1,300.",
         },
       },
       {
@@ -103,7 +103,7 @@ export default function UtahPage() {
             Utah Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Utah homeowners can currently stack Rocky Mountain Power Wattsmart rebates of up to <strong>$1,700</strong> with Enbridge Gas ThermWise rebates of up to <strong>$1,200</strong> for a combined <strong>$2,450–$2,650</strong> on dual-fuel heat pump systems. Federal tax credits ended in 2025, and Utah&apos;s $101 million in IRA-funded HEAR and HOMES rebates have not yet launched. This guide covers all major Utah heat pump incentives available in 2026, including Wattsmart, ThermWise, Provo RenewChoice, and UAMPS Cool Cash. Here&apos;s what&apos;s actually available.
+            Utah homeowners can currently stack Rocky Mountain Power Wattsmart rebates of up to <strong>$1,700</strong> with Enbridge Gas ThermWise rebates of up to <strong>$1,200</strong> for a combined <strong>$2,450–$2,650</strong> on dual-fuel heat pump systems. Federal tax credits ended in 2025, and Utah&apos;s $101 million in IRA-funded HEAR and HOMES rebates have not yet launched. This guide covers all major Utah heat pump incentives available in 2026, including Wattsmart, ThermWise, Provo RenewChoice, and UAMPS Smart Energy. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {utIncentive.lastUpdated === utIncentive.lastVerified ? (
@@ -432,12 +432,12 @@ export default function UtahPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Provo City Power — RenewChoice Conserve</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Provo offers the most generous municipal rebates in Utah: <strong>$1,000</strong> for ducted dual-fuel heat pump conversions and <strong>$500</strong> for ductless heat pumps.
+            Provo runs its own rebates: <strong>$1,000</strong> for ducted dual-fuel heat pump conversions and <strong>$500</strong> for ductless heat pumps.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">UAMPS Member Cities</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Cities like Kaysville and Price participate in UAMPS Cool Cash and Smart Energy programs, offering <strong>$200–$400</strong> for ducted heat pumps and <strong>$400–$1,300</strong> for ductless systems. Rebate amounts vary by efficiency tier.
+            Some city utilities take part in UAMPS&apos;s Smart Energy rebates, so ask yours. They pay <strong>$200 or $400</strong> for a ducted heat pump, depending on efficiency, and <strong>$1,000</strong> (one indoor unit) or <strong>$1,300</strong> (more than one) for a ductless system. The ductless rebate is for homes heated mainly by electric resistance, such as baseboards. The home must already exist, a contractor must do the work, and you must apply within 90 days. Questions: 1-888-365-1558.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Rural Electric Cooperatives</h3>
@@ -514,7 +514,10 @@ export default function UtahPage() {
             The Utah Weatherization Assistance Program (WAP) provides free home energy improvements to households at or below <strong>200% of the Federal Poverty Level</strong>. The program is administered by the Utah Department of Workforce Services through local community action agencies.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            WAP can cover heat pump installation if the computerized energy audit determines it cost-effective for the home. Average savings run approximately <strong>$583 per year</strong> (about 35% energy reduction). The program covers insulation, air sealing, furnace repair or replacement, and other efficiency measures.
+            WAP can cover heat pump installation if the computerized energy audit determines it cost-effective for the home. The program covers insulation, air sealing, furnace repair or replacement, and other efficiency measures.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Utah Community Action serves Salt Lake, Tooele, Davis, Weber and Morgan counties: 801-359-2444. It&apos;s free for homeowners and renters who qualify, but the wait can be several months or longer. Elsewhere, call the state at 1-877-488-3233.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -609,7 +612,7 @@ export default function UtahPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Check your utility service</p>
-                <p className="text-sm text-gray-700">Confirm whether you are served by Rocky Mountain Power (electric) and/or Enbridge Gas. Municipal utility customers (Provo, Kaysville, etc.) should check their city&apos;s program instead of Wattsmart.</p>
+                <p className="text-sm text-gray-700">Confirm whether you are served by Rocky Mountain Power (electric) and/or Enbridge Gas. Municipal utility customers (in Provo, for example) should check their city&apos;s program instead of Wattsmart.</p>
               </div>
             </div>
             <div className="flex gap-4">

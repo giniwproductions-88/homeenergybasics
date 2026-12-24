@@ -230,7 +230,7 @@ export default function CaliforniaPage() {
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            SMUD (Sacramento) &#8212; Boosted February 2026
+            SMUD (Sacramento) &#8212; Heat Pump Rebates Boosted February 2026
           </h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -258,15 +258,15 @@ export default function CaliforniaPage() {
                   <td className="p-3">Same efficiency requirements</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Go Electric panel + circuits bonus</td>
-                  <td className="p-3 font-semibold">Up to $2,000</td>
-                  <td className="p-3">Gas-to-electric conversion required</td>
+                  <td className="p-3">Go Electric rebates</td>
+                  <td className="p-3 font-semibold">Up to $5,500</td>
+                  <td className="p-3">Gas-to-electric conversion required; up to $2,000 of it for a subpanel and circuits</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Must use a participating contractor in the SMUD Contractor Network. Rebates are subject to funding availability on a first-come, first-served basis. A SMUD customer doing a full gas-to-electric HVAC + HPWH conversion with panel upgrade can reach <strong>~$9,000</strong> in combined SMUD rebates. For the full breakdown &#8212; water heater size tiers, Go Electric circuit rules, induction rebates and SMUD&apos;s published installation costs &#8212; see our{" "}
+            Must use a participating contractor in the SMUD Contractor Network. Rebates are subject to funding availability on a first-come, first-served basis. A SMUD customer doing a full gas-to-electric HVAC + HPWH conversion can reach <strong>~$9,000</strong> in combined SMUD rebates, counting $2,000 for a subpanel and circuits. For the full breakdown &#8212; water heater size tiers, Go Electric circuit rules, induction rebates and SMUD&apos;s published installation costs &#8212; see our{" "}
             <Link href="/heat-pumps/utilities/smud" className="text-brand-600 hover:underline">
               SMUD heat pump rebates guide
             </Link>
@@ -346,11 +346,11 @@ export default function CaliforniaPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>SMUD heat pump HVAC rebate: $3,000</li>
                 <li>SMUD heat pump water heater rebate: $4,000</li>
-                <li>SMUD Go Electric panel/circuits bonus: $2,000</li>
+                <li>SMUD Go Electric rebates (subpanel and circuits): $2,000</li>
                 <li>Federal tax credits: $0 (expired)</li>
                 <li>TECH/HEEHRA: $0 (exhausted)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,000, counting $2,000 for a subpanel and circuits</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">LADWP Customer &#8212; 3-Ton Heat Pump HVAC + HPWH</p>
@@ -376,7 +376,7 @@ export default function CaliforniaPage() {
           </div>
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">A typical whole-home heat pump HVAC installation in California costs <strong>$8,000&#8211;$16,000</strong> before incentives. SMUD customers installing now may pay <strong>$0&#8211;$7,000 out of pocket</strong> after rebates. LADWP customers may pay roughly <strong>$3,500&#8211;$11,500</strong> with a typical central ducted system, or as little as <strong>$0&#8211;$6,000</strong> with a top-tier ductless system. PG&amp;E, SCE, and SDG&amp;E customers may pay <strong>$8,000&#8211;$16,000</strong> &#8212; the full cost &#8212; until HOMES or HEEHRA Phase II launch, since Energy Smart Homes 2026 funding is fully subscribed.</p>
+            <p className="text-sm text-gray-700">A typical whole-home heat pump HVAC installation in California costs <strong>$8,000&#8211;$16,000</strong> before incentives, though SMUD&apos;s median for replacing gas heat is <strong>$19,193</strong>. SMUD customers replacing gas heat pay roughly <strong>$16,200</strong> after the $3,000 rebate, based on SMUD&apos;s median installed cost. LADWP customers may pay roughly <strong>$3,500&#8211;$11,500</strong> with a typical central ducted system, or as little as <strong>$0&#8211;$6,000</strong> with a top-tier ductless system. PG&amp;E, SCE, and SDG&amp;E customers may pay <strong>$8,000&#8211;$16,000</strong> &#8212; the full cost &#8212; until HOMES or HEEHRA Phase II launch, since Energy Smart Homes 2026 funding is fully subscribed.</p>
           </div>
           <p className="text-sm text-gray-500">
             No state tax credit for heat pumps is available in California. GoGreen Financing provides low-interest loans but is not a rebate.
@@ -517,7 +517,7 @@ export default function CaliforniaPage() {
 
           <div className="mt-4 bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Installing Now</p>
-            <p className="text-sm text-green-900">SMUD customers (up to $9,000 combined for full conversion), LADWP customers (up to $10,000 for HVAC + HPWH), and homeowners whose existing heating system is failing and cannot afford to wait for HOMES/HEEHRA Phase II.</p>
+            <p className="text-sm text-green-900">SMUD customers (up to $9,000 combined for full conversion, counting $2,000 for a subpanel and circuits), LADWP customers (up to $10,000 for HVAC + HPWH), and homeowners whose existing heating system is failing and cannot afford to wait for HOMES/HEEHRA Phase II.</p>
           </div>
         </div>
       </section>

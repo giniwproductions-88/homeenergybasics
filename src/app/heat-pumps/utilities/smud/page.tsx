@@ -8,16 +8,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "SMUD Heat Pump Rebates 2026: Up to $9,750 in Sacramento, California | Home Energy Basics",
+    "SMUD Heat Pump Rebates 2026: Up to $3,000 HVAC, $4,000 Water Heater | Home Energy Basics",
   description:
-    "SMUD pays $2,000\u2013$3,000 for heat pump HVAC conversions and up to $4,000 for heat pump water heaters, plus a $2,000 Go Electric bonus. Every SMUD rebate in 2026.",
+    "SMUD pays $2,000\u2013$3,000 for heat pump HVAC conversions and up to $4,000 for heat pump water heaters, plus up to $5,500 in Go Electric rebates (up to $2,000 of it for a subpanel and circuits). Every SMUD rebate in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/utilities/smud",
   },
   openGraph: {
     title: "SMUD Heat Pump Rebates 2026",
     description:
-      "Up to $9,750 in combined SMUD rebates for full gas-to-electric conversions \u2014 the complete guide to Sacramento heat pump incentives after federal credits expired.",
+      "About $9,750 in combined SMUD rebates for full gas-to-electric conversions, or up to ~$13,250 if you qualify for the full $5,500 in Go Electric rebates \u2014 the complete guide to Sacramento heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/utilities/smud",
     type: "article",
   },
@@ -37,7 +37,7 @@ export default function SmudPage() {
         name: "What heat pump rebates does SMUD offer in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "SMUD pays $3,000 for a variable-stage heat pump HVAC system replacing gas heating ($2,000 for two-stage systems) and $1,000 for electric-to-electric heat pump upgrades. Heat pump water heaters replacing gas earn $3,000 to $4,000 depending on tank size ($1,000 electric-to-electric). A Go Electric bonus adds up to $2,000 for panel and circuit work, and gas-to-induction cooktop conversions earn $750. Federal Section 25C and 25D tax credits expired December 31, 2025 and no longer apply.",
+          text: "SMUD pays $3,000 for a variable-stage heat pump HVAC system replacing gas heating ($2,000 for two-stage systems) and $1,000 for electric-to-electric heat pump upgrades. Heat pump water heaters replacing gas earn $3,000 to $4,000 depending on tank size ($1,000 electric-to-electric). SMUD also pays up to $5,500 in Go Electric rebates (up to $2,000 of it for a subpanel and circuits), and gas-to-induction cooktop conversions earn $750. Federal Section 25C and 25D tax credits expired December 31, 2025 and no longer apply.",
         },
       },
       {
@@ -53,7 +53,7 @@ export default function SmudPage() {
         name: "Do I have to switch from gas to get the biggest SMUD rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. The headline amounts are for gas-to-electric conversions. Replacing an existing electric heat pump or electric resistance system with a new heat pump earns $1,000 for HVAC and $1,000 for a water heater, not $3,000 to $4,000. The $2,000 Go Electric bonus also requires replacing an existing gas furnace or gas water heater with a qualifying heat pump, and the home must be made all-electric ready with the panel plus all eligible circuits.",
+          text: "Yes. The headline amounts are for gas-to-electric conversions. Replacing an existing electric heat pump or electric resistance system with a new heat pump earns $1,000 for HVAC and $1,000 for a water heater, not $3,000 to $4,000. Go Electric rebates of up to $5,500 (up to $2,000 of it for a subpanel and circuits) also require replacing an existing gas furnace or gas water heater with a qualifying heat pump.",
         },
       },
       {
@@ -98,10 +98,12 @@ export default function SmudPage() {
             of the largest heat pump rebates in California: up to{" "}
             <strong>$3,000</strong> for a gas-to-electric heat pump HVAC
             conversion, up to <strong>$4,000</strong> for a heat pump water
-            heater, and a <strong>$2,000</strong> Go Electric bonus for panel
-            and circuit work &mdash; up to <strong>~$9,750</strong> combined
-            for a full electrification project. SMUD raised these amounts in
-            February 2026, explicitly citing the expiration of federal tax
+            heater, and up to <strong>$5,500</strong> in Go Electric rebates (up
+            to $2,000 of it for a subpanel and circuits). A full electrification
+            project can reach <strong>~$9,750</strong>, counting $2,000 for a
+            subpanel and circuits, or up to <strong>~$13,250</strong> if you
+            qualify for the full $5,500. SMUD raised its heat pump HVAC and heat
+            pump water heater rebates in February 2026, explicitly citing the expiration of federal tax
             credits and state incentive programs. This guide covers all major SMUD
             heat pump incentives available in 2026, including HVAC, water
             heater, Go Electric and induction rebates. Here&apos;s what&apos;s
@@ -125,9 +127,9 @@ export default function SmudPage() {
             </p>
             <p className="text-sm text-green-900">
               SMUD&apos;s heat pump HVAC, heat pump water heater, Go Electric
-              and induction rebates are all active as of {formattedDate}, with
-              increased amounts in effect since February 2026. All rebates are
-              subject to availability of funding and must be submitted through
+              and induction rebates are all active as of {formattedDate}. The
+              heat pump HVAC and heat pump water heater amounts went up in
+              February 2026. All rebates are subject to availability of funding and must be submitted through
               the SMUD Contractor Network.
             </p>
           </div>
@@ -161,15 +163,17 @@ export default function SmudPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">
-                &#10003; Up to ~$9,750 combined
+                &#10003; Up to ~$9,750 combined, or up to ~$13,250 if you qualify for
+                the full $5,500 in Go Electric rebates
               </p>
               <p className="text-sm text-green-900">
                 Individual equipment rebates run $1,000&ndash;$4,000 by
                 conversion type; an eligible gas-to-electric project can reach
-                $6,000 once the equipment rebate combines with the Go Electric
-                bonus. Full packages (HVAC + water heater + panel work +
-                induction) can reach <strong>~$9,750</strong> in total SMUD
-                incentives.
+                ~$6,000 once the equipment rebate combines with Go Electric
+                rebates, counting $2,000 for a subpanel and circuits. Full
+                packages (HVAC + water heater + $2,000 for a subpanel and
+                circuits + induction) can reach <strong>~$9,750</strong> in
+                total SMUD incentives.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -178,8 +182,8 @@ export default function SmudPage() {
               </p>
               <p className="text-sm text-red-900">
                 Section 25C and Section 25D federal tax credits ended December
-                31, 2025. SMUD&apos;s February 2026 rebate increases were a
-                direct response.
+                31, 2025. SMUD&apos;s February 2026 heat pump rebate
+                increases were a direct response.
               </p>
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
@@ -298,9 +302,7 @@ export default function SmudPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump water heater rebates</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Water heater rebates scale with tank size for gas-to-electric
-            conversions. Units must meet NEEA Tier III or IV requirements for
-            climate zone 12, and every installation must include a
-            thermostatic mixing valve.
+            conversions. Units must meet NEEA Tier III or IV requirements.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -336,18 +338,21 @@ export default function SmudPage() {
             </table>
           </div>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Go Electric bonus (panel and circuit work)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Go Electric rebates (panel and circuit work)</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The Go Electric bonus is often summarized as a $2,000 panel
-            rebate, but it is structured per circuit: SMUD pays up to{" "}
-            <strong>$500</strong> for each eligible circuit wired to the
-            source &mdash; clothes dryer, cooktop/range and electric vehicle
-            charger &mdash; plus up to <strong>$500</strong> for a sub-panel
-            if more panel space is needed, up to a total of{" "}
-            <strong>$2,000</strong>. Two conditions apply: the project must
-            replace an existing gas furnace or gas water heater with a
-            qualifying heat pump, and the home must be made all-electric ready
-            with the panel plus all eligible circuits.
+            SMUD&apos;s Go Electric rebates go up to <strong>$5,500</strong>. SMUD
+            doesn&apos;t spell out which rebates combine to reach that total, so
+            ask your contractor. If you replace a gas furnace or gas water heater with a heat pump, you
+            can get <strong>$1,500</strong> to replace an unsafe meter panel with
+            one of the same size, <strong>$500</strong> for a subpanel, and{" "}
+            <strong>$500</strong> each for a new range, cooktop or dryer circuit.
+            Subpanel and circuit rebates stop at <strong>$2,000</strong> in
+            total. A smart panel earns <strong>$2,000</strong>, or{" "}
+            <strong>$2,500</strong> with a same-size meter panel replacement. For
+            the smart panel rebates, your service must be 200 amps or less and
+            you can&apos;t increase your panel size. An EV charger circuit is a
+            separate <strong>$750</strong> rebate through SMUD&apos;s Charge@Home
+            program.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Induction cooktop rebate</h3>
@@ -367,8 +372,8 @@ export default function SmudPage() {
               Unusually among utilities, SMUD publishes real installed-cost
               data from its own customers&apos; projects, refreshed quarterly:
               the median gas-to-electric heat pump HVAC installation runs
-              $18,897, and the median gas-to-electric heat pump water heater
-              runs $6,244. Use those numbers to sanity-check contractor bids
+              $19,193, and the median gas-to-electric heat pump water heater
+              runs $6,017. Use those numbers to sanity-check contractor bids
               before you sign.
             </p>
           </div>
@@ -393,7 +398,7 @@ export default function SmudPage() {
             <p className="text-sm text-green-900">
               Homes with a gas furnace and gas water heater planning a full
               conversion capture the most: both top-tier rebates, the Go
-              Electric bonus and the induction rebate in one project. A water
+              Electric rebates and the induction rebate in one project. A water
               heater in the garage (easy airflow), an aging AC unit, and a
               panel that needs work anyway all tilt the math further toward
               converting now.
@@ -425,15 +430,13 @@ export default function SmudPage() {
           </p>
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump water heaters</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Units must meet NEEA Tier III or IV requirements for climate zone
-            12 and include a thermostatic mixing valve. Projects must be
+            Units must meet NEEA Tier III or IV requirements. Projects must be
             permitted and pass all city or county inspections. Most units need
             a 240V circuit and 30-amp breaker, though a growing number run on
             a standard 120V circuit &mdash; a SMUD Contractor Network
             contractor can confirm what your panel supports. Eligibility
             covers single-family homes and individually metered multifamily
-            dwellings up to 4 units; manufactured homes qualify only on
-            permanent foundations subject to state and local building codes.
+            dwellings up to 4 units.
           </p>
         </div>
       </section>
@@ -446,10 +449,8 @@ export default function SmudPage() {
             <p className="text-red-900 leading-relaxed">
               The federal <strong>Section 25C</strong> and{" "}
               <strong>Section 25D</strong> tax credits expired{" "}
-              <strong>December 31, 2025</strong>. SMUD&apos;s own rebate pages
-              note that the federal credit applies only to systems installed
-              before that date, and SMUD cited the expiration when it raised
-              its rebates in February 2026. Details:{" "}
+              <strong>December 31, 2025</strong>. SMUD cited the
+              expiration when it raised its heat pump rebates in February 2026. Details:{" "}
               <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
                 what the federal credit expiration means for you
               </Link>
@@ -488,13 +489,13 @@ export default function SmudPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">
-                Gas-to-electric HVAC conversion + Go Electric bonus
+                Gas-to-electric HVAC conversion + Go Electric rebates
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Variable-stage heat pump HVAC (gas to electric): $3,000</li>
-                <li>Go Electric bonus (if the project makes the home all-electric ready): up to $2,000</li>
+                <li>Go Electric rebates (subpanel and circuits): up to $2,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,000, counting $2,000 for a subpanel and circuits</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">
@@ -503,23 +504,25 @@ export default function SmudPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Variable-stage heat pump HVAC (gas to electric): $3,000</li>
                 <li>Heat pump water heater, 80 gallon+ (gas to electric): $4,000</li>
-                <li>Go Electric bonus (panel + circuits): $2,000</li>
+                <li>Go Electric rebates (subpanel and circuits): $2,000</li>
                 <li>Induction cooktop (gas to induction): $750</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,750</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,750, counting $2,000 for a subpanel and circuits, or up to ~$13,250 if you qualify for the full $5,500 in Go Electric rebates</p>
             </div>
           </div>
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
             <p className="text-sm text-gray-700">
-              Using SMUD&apos;s own published medians: a stand-alone
-              gas-to-electric heat pump water heater runs about $6,244
-              installed, leaving roughly $2,200&ndash;$3,200 after the rebate.
-              A stand-alone gas-to-electric HVAC conversion runs about $18,897
-              installed, leaving roughly $15,900. A full package combining
-              both plus panel work lands around $25,100 in median equipment
-              costs before the $9,000 in core rebates &mdash; expect roughly{" "}
-              <strong>$2,200 to $16,000+ out of pocket</strong> depending on
+              These figures use SMUD&apos;s own published medians. For a
+              stand-alone gas-to-electric heat pump water heater, SMUD&apos;s
+              median installed cost is $5,607 for 50 gallons, $5,788 for 65 and
+              $6,588 for 80. After the $3,000, $3,500 or $4,000 rebate, that
+              leaves about $2,300 to $2,600. A stand-alone gas-to-electric HVAC
+              conversion runs about $19,193 installed, leaving roughly $16,200.
+              A full package combining both plus a subpanel and circuits lands
+              around $25,200 in median equipment costs before the $9,000 in core
+              rebates &mdash; expect roughly{" "}
+              <strong>$2,300 to $16,200+ out of pocket</strong> depending on
               scope, before electrical and induction costs.
             </p>
           </div>
@@ -611,8 +614,8 @@ export default function SmudPage() {
               <p className="font-semibold text-gray-900">Funding availability</p>
               <p className="text-sm text-gray-600 mt-1">
                 Every SMUD rebate is explicitly subject to availability of
-                funding. The current amounts date from a February 2026
-                increase; SMUD&apos;s board sets the budget and can revise
+                funding. The current heat pump HVAC and heat pump water heater
+                amounts date from a February 2026 increase; SMUD&apos;s board sets the budget and can revise
                 amounts in either direction without a fixed schedule.
               </p>
             </div>

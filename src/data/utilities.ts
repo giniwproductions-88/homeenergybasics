@@ -281,22 +281,24 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     type: "municipal",
     // Single-territory municipal utility: ~900 sq mi, most of Sacramento
     // County + small adjoining portions of Placer and Yolo counties.
-    // Verified 2026-07-16 at rule-1 depth (fetched smud.org program pages,
+    // Verified 2026-12-24 at rule-1 depth (fetched smud.org program pages,
     // quotes in session). Amounts reflect the February 2026 increase.
     // No income tiers in SMUD's published residential rebate tables.
     territories: [
-      { state: "CA", hasHeatPumpProgram: true, note: "$1,000–$3,000 heat pump HVAC and $1,000–$4,000 HPWH by conversion type; $2,000 Go Electric bonus" },
+      { state: "CA", hasHeatPumpProgram: true, note: "$1,000–$3,000 heat pump HVAC and $1,000–$4,000 HPWH by conversion type; up to $5,500 in Go Electric rebates (up to $2,000 of it for a subpanel and circuits)" },
     ],
     status: "open",
-    lastVerified: "2026-07-16",
-    lastUpdated: "2026-07-16",
-    summary: "SMUD, Sacramento's community-owned utility, pays $2,000–$3,000 for gas-to-electric heat pump HVAC conversions and $3,000–$4,000 for heat pump water heaters, plus a $2,000 Go Electric panel-and-circuit bonus — up to ~$9,750 combined with induction. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-24",
+    summary: "SMUD, Sacramento's community-owned utility, pays $2,000–$3,000 for gas-to-electric heat pump HVAC conversions and $3,000–$4,000 for heat pump water heaters, plus up to $5,500 in Go Electric rebates (up to $2,000 of it for a subpanel and circuits). With induction, the total is up to ~$9,750 counting $2,000 for a subpanel and circuits, or up to ~$13,250 if you qualify for the full $5,500. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
-      { label: "SMUD — Heating and Cooling Rebates (heat pump HVAC)", url: "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates" },
-      { label: "SMUD — Appliance Rebates (heat pump water heater, induction)", url: "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates" },
-      { label: "SMUD — Go Electric Bonus Rebates", url: "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-Bonus-Package" },
-      { label: "SMUD — News: SMUD Boosts Rebates for Heat Pumps (February 2026)", url: "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps" },
-      { label: "SMUD — Service Territory Map", url: "https://www.smud.org/Corporate/About-us/SMUDs-Territory-Map" },
+      { label: "SMUD — Heating and Cooling Rebates (heat pump HVAC)", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac" },
+      { label: "SMUD — Appliance Rebates (heat pump water heater, induction)", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances" },
+      { label: "SMUD — Heat pump water heater rebates", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/heat-pump-water-heater" },
+      { label: "SMUD — Induction rebates", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/induction-cooktop" },
+      { label: "SMUD — Go Electric rebates", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/go-electric-rebates" },
+      { label: "Roseville Today — SMUD raises heat pump rebates (February 2026)", url: "https://rosevilletoday.com/news/sacramento/smud-increases-residential-heat-pump-rebates-federal-credits-expire/" },
+      { label: "SMUD — Our service area", url: "https://www.smud.org/about-smud/company-info/our-service-area" },
       { label: "SMUD Contractor Network", url: "https://smudcontractornetwork.org/" },
     ],
   },

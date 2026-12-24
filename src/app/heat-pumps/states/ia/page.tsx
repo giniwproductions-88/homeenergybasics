@@ -61,10 +61,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "Why haven\u2019t Iowa\u2019s HEAR and HOMES rebates launched yet?",
+      name: "Have Iowa\u2019s HEAR and HOMES rebates launched?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Iowa submitted its HEAR/HOMES application to the Department of Energy on January 17, 2025, just before the Trump administration\u2019s executive order freezing IRA program funding. Iowa received a conditional award of approximately $121.3 million but the programs remain paused. The Iowa Economic Development Authority states that timing is uncertain and rebates will not be retroactive to installations made before the program\u2019s Iowa launch date. Homeowners can subscribe to updates by emailing energy@iowaeda.com.",
+        text: "Iowa\u2019s HEAR and HOMES rebates haven\u2019t launched. The state\u2019s page says they aren\u2019t available yet and still shows an old mid-2025 estimate, so there is no current launch date. Iowa\u2019s allocation is more than $120 million. The Iowa Economic Development Authority states that rebates will not be retroactive to installations made before the program\u2019s Iowa launch date. Sign up for updates on the state\u2019s page.",
       },
     },
   ],
@@ -139,7 +139,7 @@ export default function IowaPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility instant discounts</p>
-              <p className="text-sm text-green-900">MidAmerican Energy and Alliant Energy offer <strong>$300–$713</strong> per air-source heat pump. Cold-climate models qualify for the top tier. Applied at point of sale through participating distributors.</p>
+              <p className="text-sm text-green-900">MidAmerican Energy and Alliant Energy offer <strong>$300–$713</strong> per air-source heat pump. Cold-climate models qualify for the top tier. Applied at point of sale through participating distributors or, for Alliant, its online marketplace.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Municipal &amp; co-op rebates</p>
@@ -155,7 +155,7 @@ export default function IowaPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR/HOMES funded but not launched</p>
-              <p className="text-sm text-amber-900">Iowa has a $121.3 million IRA allocation for HEAR and HOMES rebates, but the programs have not launched. Timing is uncertain due to the federal funding freeze. Rebates will not be retroactive — do not delay a needed replacement waiting for these programs.</p>
+              <p className="text-sm text-amber-900">Iowa has an IRA allocation of more than $120 million, but its HEAR and HOMES rebates haven&apos;t launched. The state&apos;s page says they aren&apos;t available yet and still shows an old mid-2025 estimate, so there is no current launch date. Rebates will not be retroactive — do not delay a needed replacement waiting for these programs.</p>
             </div>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function IowaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Iowa&apos;s HEAR program — funded at approximately <strong>$60.5 million</strong> through the Inflation Reduction Act — would provide point-of-sale rebates for heat pumps and related electrical work to income-qualified households. The Iowa Economic Development Authority (IEDA) submitted its application to the Department of Energy on January 17, 2025, but the program has not launched due to the federal funding freeze.
+            Iowa&apos;s HEAR program — funded at <strong>about $60 million</strong> through the Inflation Reduction Act — would provide point-of-sale rebates for heat pumps and related electrical work to income-qualified households. Iowa&apos;s HEAR and HOMES rebates haven&apos;t launched. The state&apos;s page says they aren&apos;t available yet and still shows an old mid-2025 estimate, so there is no current launch date.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts (when program launches)</h3>
@@ -234,7 +234,7 @@ export default function IowaPage() {
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Waiting for HEAR could delay needed replacements</p>
-            <p className="text-sm text-amber-900">IEDA has stated that rebates will not be retroactive to installations made before the program&apos;s Iowa launch date. If your current heating system needs replacement, do not delay — claim available utility rebates now and subscribe to HEAR updates at energy@iowaeda.com.</p>
+            <p className="text-sm text-amber-900">The Iowa Economic Development Authority (IEDA) has stated that rebates will not be retroactive to installations made before the program&apos;s Iowa launch date. If your current heating system needs replacement, do not delay — claim available utility rebates now. Sign up for updates on <a href="https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">the state&apos;s page</a>.</p>
           </div>
         </div>
       </section>
@@ -244,7 +244,7 @@ export default function IowaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Owner Managing Energy Savings (HOMES)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Iowa&apos;s HOMES allocation of approximately <strong>$60.8 million</strong> would provide performance-based rebates for whole-home energy efficiency improvements to households at all income levels. Like HEAR, this program has not launched.
+            Iowa&apos;s HOMES allocation of <strong>more than $60 million</strong> would provide performance-based rebates for whole-home energy efficiency improvements to households at all income levels. Like HEAR, this program has not launched.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -282,7 +282,7 @@ export default function IowaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility instant discounts: MidAmerican Energy &amp; Alliant Energy</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Iowa&apos;s two investor-owned utilities — MidAmerican Energy and Alliant Energy (Interstate Power and Light) — operate a shared Instant Discounts program with identical rebate amounts and efficiency requirements. Both programs are active for 2026 and represent the most accessible incentives currently available to Iowa homeowners. Discounts are applied at point of sale through participating distributors — no paperwork required.
+            Iowa&apos;s two investor-owned utilities — MidAmerican Energy and Alliant Energy (Interstate Power and Light) — operate a shared Instant Discounts program with identical rebate amounts and efficiency requirements. Both programs are active for 2026 and represent the most accessible incentives currently available to Iowa homeowners. Discounts are applied at point of sale through participating distributors or, for Alliant, its online marketplace — no paperwork required.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -331,7 +331,7 @@ export default function IowaPage() {
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            MidAmerican caps rebates at <strong>70% of equipment cost</strong> (excluding labor). Alliant caps at <strong>50% of equipment purchase price</strong>. Both require purchase through participating distributors.
+            MidAmerican caps rebates at <strong>70% of equipment cost</strong> (excluding labor) and requires purchase through participating distributors. Alliant no longer takes rebate forms. The discount comes off when you buy from a participating distributor or its online marketplace.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
@@ -555,7 +555,7 @@ export default function IowaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Choose a participating contractor and distributor</p>
-                <p className="text-sm text-gray-700">MidAmerican and Alliant instant discounts require purchasing through a participating distributor. Confirm equipment meets the SEER2, HSPF2, and EER2 minimums for your desired rebate tier. Cold-climate models (≥17.0 SEER2) qualify for the highest rebates.</p>
+                <p className="text-sm text-gray-700">MidAmerican and Alliant instant discounts require purchasing through a participating distributor or, for Alliant, its online marketplace. Confirm equipment meets the SEER2, HSPF2, and EER2 minimums for your desired rebate tier. Cold-climate models (≥17.0 SEER2) qualify for the highest rebates.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -573,7 +573,7 @@ export default function IowaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Subscribe to HEAR/HOMES updates</p>
-                <p className="text-sm text-gray-700">Email energy@iowaeda.com to be notified when Iowa&apos;s IRA rebate programs launch. The programs are expected to be first-come, first-served, so early awareness matters.</p>
+                <p className="text-sm text-gray-700">Sign up for updates on <a href="https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">the state&apos;s page</a> to be notified when Iowa&apos;s IRA rebate programs launch. The programs are expected to be first-come, first-served, so early awareness matters.</p>
               </div>
             </div>
           </div>
@@ -587,7 +587,7 @@ export default function IowaPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway and HEAR/HOMES launch</p>
-              <p className="text-sm text-gray-600 mt-1">Iowa&apos;s $121.3 million IRA allocation has been conditionally awarded but not released. The federal funding freeze makes timing uncertain. If the freeze lifts, Iowa could launch both programs relatively quickly since the IEDA application was already submitted. Monitor iafederalfunding.org for updates.</p>
+              <p className="text-sm text-gray-600 mt-1">Iowa has an IRA allocation of more than $120 million. Iowa&apos;s HEAR and HOMES rebates haven&apos;t launched. The state&apos;s page says they aren&apos;t available yet and still shows an old mid-2025 estimate, so there is no current launch date. Check for updates: <a href="https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">Iowa Economic Development Authority — Residential energy rebates</a>.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Utility program changes for 2027</p>

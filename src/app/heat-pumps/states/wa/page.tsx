@@ -633,7 +633,7 @@ export default function WashingtonPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Avista customers in Eastern WA — federal HARP will be especially important</p>
-            <p className="text-sm text-blue-900">Avista pays $300–$600 per outdoor unit, less than PSE, Tacoma Power or Snohomish PUD. They reach you as a discount through your contractor, who can choose whether to pass it on, so ask for it in the quote. Federal HARP applications are expected in February 2027. HARP could be a major funding source for Eastern Washington households replacing electric resistance heating with cold-climate heat pumps, but it won&apos;t pay to replace a gas system.</p>
+            <p className="text-sm text-blue-900">Avista pays $300–$600 per outdoor unit, less than PSE, Tacoma Power or Snohomish PUD. The rebate reaches you as a discount through your contractor, who can choose whether to pass it on, so ask for it in the quote. Federal HARP applications are expected in February 2027. HARP could be a major funding source for Eastern Washington households replacing electric resistance heating with cold-climate heat pumps, but it won&apos;t pay to replace a gas system.</p>
           </div>
         </div>
       </section>

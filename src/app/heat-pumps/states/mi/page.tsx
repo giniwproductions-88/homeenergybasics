@@ -47,7 +47,7 @@ export default function MichiganPage() {
         name: "What heat pump rebates are available in Michigan in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Michigan\u2019s main heat pump rebate is the MiHER HEAR program, which offers up to $8,000 for a heat pump at point of sale for households at or below 150% of Area Median Income. Utility rebates add $150\u2013$1,200 from the major utilities: DTE Energy offers $150\u2013$1,200, Consumers Energy offers $300\u2013$350, and Lansing BWL offers $200\u2013$600. Traverse City Light & Power offered up to $3,000 in its 2025\u20132026 program year, which ended June 30, 2026; a new schedule had not been posted as of July 2026. The federal Section 25C tax credit expired December 31, 2025.",
+          text: "Michigan\u2019s main heat pump rebate is the MiHER HEAR program, which offers up to $8,000 for a heat pump at point of sale for households at or below 150% of Area Median Income. Utility rebates add $150\u2013$1,200 from the major utilities: DTE Energy offers $150\u2013$1,200, Consumers Energy offers $300\u2013$350, and Lansing BWL offers $200\u2013$600. Traverse City Light & Power pays up to $3,000 per heat pump system through December 31, 2026. The federal Section 25C tax credit expired December 31, 2025.",
         },
       },
       {
@@ -161,9 +161,10 @@ export default function MichiganPage() {
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates</p>
               <p className="text-sm text-green-900">
                 DTE Energy up to <strong>$1,200</strong>. Consumers Energy <strong>$300–$350</strong>.
-                BWL up to <strong>$600</strong>. All stack with MiHER. TCLP&apos;s up-to-<strong>$3,000</strong> rebate
-                and Ann Arbor A2ZERO&apos;s <strong>$4,000–$5,500</strong> both belong to 2025–26
-                program years that ended June 30, 2026 — new schedules were pending as of July 2026.
+                BWL up to <strong>$600</strong>. All stack with MiHER. TCLP in Traverse City pays up
+                to <strong>$3,000</strong> per system through December 31, 2026. Ann Arbor
+                A2ZERO&apos;s <strong>$4,000–$5,500</strong> belongs to a 2025–26 program year that
+                ended June 30, 2026 — a new schedule was pending as of July 2026.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -415,13 +416,13 @@ export default function MichiganPage() {
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">Traverse City Has Offered Michigan&apos;s Best Utility Rebates</p>
+            <p className="font-semibold text-blue-800 mb-1">Traverse City Pays Up to $3,000 per Heat Pump System</p>
             <p className="text-sm text-blue-900">
-              TCLP&apos;s 2025–26 program year paid up to <strong>$3,000</strong> per cold-climate
+              TCLP&apos;s 2026 program pays up to <strong>$3,000</strong> per cold-climate
               heat pump system — far more than DTE&apos;s $1,200 or Consumers Energy&apos;s $350.
-              That program year ended June 30, 2026, and TCLP had not posted a new-year
-              schedule as of July 2026; confirm current amounts at 231-922-4940 before
-              purchase. TCLP also offers on-bill financing ($5,000–$30,000).
+              It runs January 1 to December 31, 2026. Confirm current amounts at 231-922-4940
+              before purchase. TCLP also offers on-bill financing ($5,000–$30,000 at 3%
+              for up to 10 years).
             </p>
           </div>
 
@@ -502,7 +503,7 @@ export default function MichiganPage() {
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Traverse City Light &amp; Power (TCLP)</h3>
-          <p className="text-sm text-gray-500 mb-4">Traverse City area — Michigan&apos;s most generous utility rebates in 2025–26; new program year pending</p>
+          <p className="text-sm text-gray-500 mb-4">Traverse City area: open through December 31, 2026</p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
@@ -536,11 +537,11 @@ export default function MichiganPage() {
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-6">
-            Amounts above are from TCLP&apos;s 2025–26 program year (July 1, 2025 – June 30,
-            2026), which has ended; TCLP had not posted a 2026–27 schedule as of July 2026.
-            The panel upgrade rebate required installation of an EV charger or a 240V
-            appliance. On-bill financing available ($5,000–$30,000). Confirm current
-            offers at 231-922-4940.
+            These amounts are from TCLP&apos;s 2026 list, which runs January 1 to December 31,
+            2026. Rebates are first come, first served, for TCLP customers only, and can&apos;t be
+            more than the purchase price. TCLP must get your application within 6 months of
+            purchase. The panel rebate requires an EV charger or 240V appliance. TCLP hadn&apos;t
+            posted a 2027 list as of December 24, 2026.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Lansing Board of Water &amp; Light (BWL)</h3>
@@ -733,7 +734,7 @@ export default function MichiganPage() {
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Heat Pumps in Michigan</p>
             <p className="text-sm text-green-900">
-              Households ≤150% AMI who qualify for MiHER HEAR (up to $8,000), outside the paused EGLE Detroit and Warren Districts. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens, who can stack A2ZERO + MiHER + DTE. TCLP customers in Traverse City if TCLP renews its up-to-$3,000 rebate. Low-income households who may qualify for both WAP and HEAR.
+              Households ≤150% AMI who qualify for MiHER HEAR (up to $8,000), outside the paused EGLE Detroit and Warren Districts. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens, who can stack A2ZERO + MiHER + DTE. TCLP customers in Traverse City, who can get up to $3,000 per system through December 31, 2026. Low-income households who may qualify for both WAP and HEAR.
             </p>
           </div>
         </div>
@@ -849,7 +850,7 @@ export default function MichiganPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">TCLP and A2ZERO New Program Years</p>
-              <p className="text-sm text-gray-600 mt-1">Both TCLP&apos;s residential incentive program and Ann Arbor&apos;s A2ZERO rebates ran on program years that ended June 30, 2026. Ann Arbor has said it plans to offer rebates in future years under the Community Climate Action Millage; TCLP&apos;s posted measures list still shows the 2025–26 year. New schedules for either could raise or change the amounts on this page.</p>
+              <p className="text-sm text-gray-600 mt-1">TCLP&apos;s 2026 list runs through December 31, 2026. TCLP hadn&apos;t posted a 2027 list as of December 24, 2026. Ann Arbor&apos;s A2ZERO rebates ran on a program year that ended June 30, 2026. Ann Arbor has said it plans to offer rebates in future years under the Community Climate Action Millage. New schedules for either could raise or change the amounts on this page.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Utility Gas-to-Electric Policy</p>

@@ -99,9 +99,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Alaska",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
-      "Alaska incentives depend heavily on location. The ACES program offers $4,000\u2013$8,500 for 43 coastal communities. Fairbanks provides up to $17,500 through its air-quality change-out program. Utility rebates range $500\u2013$1,000 (Chugach Electric, Homer Electric, AP&T). Federal 25C/25D credits expired Dec 2025. HEAR/HOMES ($74.6M) have not launched.",
+      "Alaska incentives depend heavily on location. The ACES program offers $4,000\u2013$8,500 for 43 coastal communities. Fairbanks provides up to $17,500 through its air-quality change-out program. Utility rebates range $900\u2013$1,000 (Chugach Electric, Homer Electric). Federal 25C/25D credits expired Dec 2025. HEAR/HOMES ($74.6M) have not launched.",
     sources: [
       {
         label: "AHFC \u2014 Alaska Residential Energy Rebates",
@@ -124,8 +124,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.homerelectric.com/energy-efficiency/heat-pump-program/",
       },
       {
-        label: "Alaska Power & Telephone \u2014 Heat Pumps",
-        url: "https://www.aptalaska.com/heat-pumps/",
+        label: "AP&T \u2014 Power incentives",
+        url: "https://aptalaska.com/power/incentives/",
       },
       {
         label: "EPA \u2014 Southeast Conference Alaska (ACES Grant)",
@@ -143,7 +143,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "California",
     status: "limited",
     lastVerified: "2026-07-06",
-    lastUpdated: "2026-07-06",
+    lastUpdated: "2026-12-24",
     summary:
       "Most California statewide heat pump rebates are fully reserved. TECH Clean California single-family incentives and HEEHRA single-family rebates are exhausted statewide. Federal tax credits (25C/25D) ended December 31, 2025. Utility rebates remain — SMUD offers up to $3,000–$4,000 and LADWP up to $2,500/ton. HOMES (~$291M) and HEEHRA Phase II ($152M) are funded but not yet launched.",
     sources: [
@@ -157,7 +157,11 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "SMUD — Heating & Cooling Rebates",
-        url: "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
+        url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac",
+      },
+      {
+        label: "Roseville Today — SMUD raises heat pump rebates (February 2026)",
+        url: "https://rosevilletoday.com/news/sacramento/smud-increases-residential-heat-pump-rebates-federal-credits-expire/",
       },
       {
         label: "LADWP — Consumer Rebate Program",
@@ -348,8 +352,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.homeenergyrebates.oregon.gov/",
       },
       {
-        label: "Energy Trust of Oregon — Heating & Cooling (rebate amounts)",
-        url: "https://www.energytrust.org/residential/heating-cooling/",
+        label: "Energy Trust — Home incentives list",
+        url: "https://www.energytrust.org/residential/cash-incentives/",
       },
       {
         label: "Energy Trust of Oregon — HOMES and HEAR (awaiting DOE approval)",
@@ -826,9 +830,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Michigan",
     status: "limited",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-08-22",
+    lastUpdated: "2026-12-24",
     summary:
-      "Michigan's $210 million MiHER program offers up to $8,000 for heat pumps at point of sale — but as of August 2026, applications are open to low- to moderate-income households (≤150% AMI) only, and new income-qualified applications are paused in the EGLE Detroit and Warren Districts. Under DOE Program Notice 26-2, MiHER's HEAR rebates reach only upgrades from existing electric equipment; its HOMES rebates remain fuel-neutral. DTE Energy rebates run $150–$1,200 (electric-heat replacements only). Consumers Energy offers $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP's up-to-$3,000 rebate and Ann Arbor A2ZERO's $4,000–$5,500 belong to 2025–26 program years that ended June 30, 2026; new schedules were pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Michigan's $210 million MiHER program offers up to $8,000 for heat pumps at point of sale — but as of August 2026, applications are open to low- to moderate-income households (≤150% AMI) only, and new income-qualified applications are paused in the EGLE Detroit and Warren Districts. Under DOE Program Notice 26-2, MiHER's HEAR rebates reach only upgrades from existing electric equipment; its HOMES rebates remain fuel-neutral. DTE Energy rebates run $150–$1,200 (electric-heat replacements only). Consumers Energy offers $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP in Traverse City pays up to $3,000 per heat pump system through December 31, 2026. Ann Arbor A2ZERO's $4,000–$5,500 belongs to a 2025–26 program year that ended June 30, 2026; a new schedule was pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
     sources: [
       {
         label: "MiHER Home Energy Rebates (EGLE)",
@@ -851,8 +855,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.consumersenergy.com/-/media/CE/Documents/residential/save-money-and-energy/rebates/hvac/res-programs.pdf",
       },
       {
-        label: "TCLP Residential Incentives (2025–2026 PDF, program year ended June 30, 2026)",
-        url: "https://www.tclp.org/wp-content/uploads/2026/04/Energy-Rewards-Residential-Measures-Updated.pdf",
+        label: "TCLP — Residential Incentives",
+        url: "https://www.tclp.org/residential-incentives/",
+      },
+      {
+        label: "TCLP — 2026 rebate list (PDF)",
+        url: "https://www.tclp.org/wp-content/uploads/2026/07/Energy-Rewards-Residential-Measures-Updated.pdf",
+      },
+      {
+        label: "TCLP — On-bill financing",
+        url: "https://www.tclp.org/on-bill-financing/",
       },
       {
         label: "Lansing BWL 2026 Rebate Application",
@@ -1294,7 +1306,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Hawaii",
     status: "open",
     lastVerified: "2026-09-16",
-    lastUpdated: "2026-09-16",
+    lastUpdated: "2026-12-24",
     summary:
       "Hawaii Energy instant rebates are the main heat pump incentive open now, on every island except Kauai: up to $550 per mini-split unit, $1,250 for a central AC retrofit, and up to $700 for a heat pump water heater, through June 30, 2027 while funding lasts. Kauai is served by KIUC instead ($500 HPWH, no mini-split rebate). The state\u2019s eHale program (HEEHR and HOMES) is pending DOE approval \u2014 HSEO\u2019s page says late 2026 while its own FAQ says it cannot estimate a date \u2014 and publishes no rebate amounts. Federal 25C/25D expired Dec 2025.",
     sources: [
@@ -1315,8 +1327,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://kiuc.coop/form/heat-pump-water-heater-rebate-pr",
       },
       {
-        label: "Hawaii Green Infrastructure Authority \u2014 GEM$ On-Bill Program",
-        url: "https://gems.hawaii.gov/gems-on-bill/",
+        label: "HGIA \u2014 GEM$ home energy efficiency financing",
+        url: "https://gems.hawaii.gov/residential-energy-efficiency-applications/",
+      },
+      {
+        label: "HGIA \u2014 Approved improvements list",
+        url: "https://gems.hawaii.gov/approved-energy-improvements-ei-list/",
+      },
+      {
+        label: "HGIA \u2014 $18 million in loan capital (December 2025)",
+        url: "https://gems.hawaii.gov/main/press-release-hgia-releases-18m/",
       },
       {
         label: "Governor Green \u2014 HEAR Program Announcement",
@@ -1334,14 +1354,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Iowa",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
-      "MidAmerican Energy and Alliant Energy offer $300\u2013$713 instant discounts for air-source heat pumps, with cold-climate models at the top tier. Iowa\u2019s $121M HEAR/HOMES IRA allocation is funded but programs have not launched. Federal 25C/25D credits expired Dec 31, 2025.",
+      "MidAmerican Energy and Alliant Energy offer $300\u2013$713 instant discounts for air-source heat pumps, with cold-climate models at the top tier. Iowa has an IRA allocation of more than $120 million, but its HEAR and HOMES rebates haven\u2019t launched and there is no current launch date. Federal 25C/25D credits expired Dec 31, 2025.",
     sources: [
-      {
-        label: "Iowa Energy & Infrastructure Funding Hub \u2014 HEAR/HOMES Status",
-        url: "https://iafederalfunding.org/individuals/",
-      },
       {
         label: "MidAmerican Energy \u2014 Home Discounts and Rebates",
         url: "https://www.midamericanenergy.com/home-discounts-and-rebates",
@@ -1355,11 +1371,11 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.alliantenergy.com/ways-to-save/instant-discounts/iowa",
       },
       {
-        label: "Alliant Energy \u2014 Rebate Terms and Conditions",
-        url: "https://www.alliantenergy.com/ways-to-save/rebates/terms",
+        label: "Alliant Energy \u2014 Rebate terms",
+        url: "https://www.alliantenergy.com/ways-to-save/rebate-terms",
       },
       {
-        label: "Iowa Economic Development Authority \u2014 Residential Energy Programs",
+        label: "Iowa Economic Development Authority \u2014 Residential energy rebates",
         url: "https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs",
       },
       {
@@ -2306,12 +2322,12 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://renewchoice.com/programs/conserve/",
       },
       {
-        label: "UAMPS \u2014 Cool Cash Program",
-        url: "https://www.uamps.com/cool-cash",
+        label: "UAMPS \u2014 Smart Energy rebates",
+        url: "https://www.uamps.com/smart-energy",
       },
       {
-        label: "Utah Department of Workforce Services \u2014 Weatherization Assistance",
-        url: "https://jobs.utah.gov/housing/scso/wap/index.html",
+        label: "Utah Community Action \u2014 Home Weatherization",
+        url: "https://utahca.org/home-weatherization/",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ (FS-2025-05)",
@@ -2509,7 +2525,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-09-22",
     lastUpdated: "2026-12-24",
     summary:
-      "NorthWestern Energy offers $450 per air-source heat pump (Aug 2026\u2013Jun 2027 cycle) and up to $3,000 for a heat pump water heater replacing an electric water heater. Cooperatives pay more: Flathead Electric $600\u2013$1,560 for variable-speed systems, Missoula Electric $1,400\u2013$1,800 for HPWHs. Bozeman adds $500 for HPWHs; Missoula County\u2019s rebate closed in 2025. Federal 25C/25D expired Dec 2025 and Montana\u2019s geothermal credit was repealed. HEAR and HOMES have not launched.",
+      "NorthWestern Energy offers $450 per air-source heat pump (Aug 2026\u2013Jun 2027 cycle) and up to $3,000 for a heat pump water heater replacing an electric water heater. Cooperatives pay more: Flathead Electric $600\u2013$1,560 for variable-speed systems, Missoula Electric $1,400\u2013$1,800 for HPWHs. Bozeman has offered $500 for HPWHs, but the city\u2019s rebate page was gone when we checked on December 24, 2026, so call the city before you count on it. Missoula County\u2019s rebate has closed, and the county\u2019s page no longer lists it. Federal 25C/25D expired Dec 2025 and Montana\u2019s geothermal credit was repealed. HEAR and HOMES have not launched.",
     sources: [
       {
         label: "Montana DEQ \u2014 Home Energy Rebates Program",
@@ -2564,20 +2580,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.montana-dakota.com/energy-efficiency/savings-for-your-home/",
       },
       {
-        label: "City of Bozeman \u2014 HPWH Rebate",
-        url: "https://www.bozemanmt.gov/departments/strategic-services/sustainability/waterheaterrebate",
-      },
-      {
-        label: "Missoula County \u2014 Energy Efficiency Rebates (closed Oct 2025)",
-        url: "https://www.missoulacounty.gov/departments/planning-development-and-sustainability/climate-action/resources-for-residents/energy-efficiency-rebates/",
+        label: "Missoula County \u2014 Resources for Residents",
+        url: "https://www.missoulacounty.gov/departments/planning-development-and-sustainability/climate-action/resources-for-residents/",
       },
       {
         label: "Montana DEQ \u2014 Alternative Energy Revolving Loan Program",
         url: "https://deq.mt.gov/energy/Programs/AERLP",
       },
       {
-        label: "Montana DOR \u2014 Geothermal System Credit (Repealed)",
-        url: "https://revenue.mt.gov/publications/geothermal-system-credit-form-enrg-a",
+        label: "Montana DOR \u2014 Repealed tax credits",
+        url: "https://revenue.mt.gov/taxes/repealed/",
       },
       {
         label: "Montana DPHHS \u2014 LIHEAP & Weatherization Assistance",

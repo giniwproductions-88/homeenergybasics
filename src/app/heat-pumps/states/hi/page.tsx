@@ -401,7 +401,7 @@ export default function HawaiiPage() {
             <p className="text-sm text-gray-700">For a typical mini-split + HPWH installation costing $8,000&ndash;$12,000 total, a homeowner on Oahu, Maui, Molokai, Lanai or Hawaii Island can claim about $1,250 from Hawaii Energy today at any income, leaving <strong>$6,750&ndash;$10,750 out of pocket</strong>. On Kauai, KIUC offers $500 for a heat pump water heater and no mini-split rebate. Income-qualified households would pay substantially less once eHale opens — up to 50% of eligible cost between 80% and 150% AMI, and up to 100% below 80% AMI — but HSEO has not published Hawaii&apos;s amounts, is not accepting applications, and has not said whether eHale combines with Hawaii Energy rebates.</p>
           </div>
           <p className="text-sm text-gray-500 mt-4">
-            Note: Hawaii&apos;s state renewable energy tax credit (RETITC) does not cover heat pumps or heat pump water heaters. No additional state tax credit is available. GEM$ on-bill financing can cover remaining out-of-pocket costs for eligible households.
+            Note: Hawaii&apos;s state renewable energy tax credit (RETITC) does not cover heat pumps or heat pump water heaters. No additional state tax credit is available. GEM$ on-bill financing can cover what&apos;s left of a heat pump water heater&apos;s cost for eligible households.
           </p>
         </div>
       </section>
@@ -413,7 +413,7 @@ export default function HawaiiPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">GEM$ On-Bill Program</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The Green Energy Money $aver (GEM$) program, administered by the Hawaii Green Infrastructure Authority, provides financing for clean energy improvements including heat pump water heaters. The program offers a <strong>fixed 5.5% interest rate</strong> with terms up to 25 years, no credit check (underwriting based on utility bill payment history), and no upfront costs. Repayment appears on the monthly electric bill. The program targets underserved ratepayers on Hawaiian Electric-served islands and has <strong>$18 million</strong> in available capital.
+            The Green Energy Money $aver (GEM$) program, run by the Hawaii Green Infrastructure Authority, can finance a heat pump water heater. You repay it on your monthly electric bill. For homes, its approved list doesn&apos;t include heat pumps that heat or cool rooms. The rate is fixed at <strong>5.5%</strong>, with terms up to 25 years. The debt is tied to the electric meter, not to you, so it passes to the next customer at that address. To qualify, you need a household income under 140% of area median income, at least 6 months as a Hawaiian Electric, Maui Electric or Hawaii Electric Light customer, and an upgrade expected to cut your bill by at least 5%. Past disconnection notices raise that to 10% or 15%. The state announced <strong>$18 million</strong> in new loan money in December 2025, shared with nonprofits and small businesses.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Weatherization Assistance Program (WAP)</h3>
@@ -523,8 +523,8 @@ export default function HawaiiPage() {
                 4
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Explore GEM$ financing for remaining costs</p>
-                <p className="text-sm text-gray-700">If you have out-of-pocket costs after rebates, apply for GEM$ on-bill financing through the Hawaii Green Infrastructure Authority. No credit check required — eligibility is based on utility bill payment history.</p>
+                <p className="font-semibold text-gray-900">Explore GEM$ financing for a heat pump water heater</p>
+                <p className="text-sm text-gray-700">If you still have water heater costs after rebates, apply for GEM$ on-bill financing through the Hawaii Green Infrastructure Authority. Have a government ID, your latest federal tax return and a recent electric bill ready.</p>
               </div>
             </div>
           </div>

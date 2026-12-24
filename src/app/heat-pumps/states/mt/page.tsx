@@ -49,7 +49,7 @@ export default function MontanaPage() {
         name: "What heat pump rebates are available in Montana in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Montana heat pump rebates in 2026 come primarily from utilities. NorthWestern Energy offers $450 per air-source heat pump and up to $3,000 for a heat pump water heater that replaces an existing electric water heater. BPA-funded cooperatives like Flathead Electric offer $600\u2013$1,560 for variable-speed air-source systems. Bozeman offers a $500 heat pump water heater rebate; Missoula County\u0027s rebate closed in October 2025. Federal tax credits under Sections 25C and 25D expired December 31, 2025, and Montana repealed its geothermal tax credit after 2021. Montana\u0027s HEAR and HOMES IRA rebate programs have not yet launched.",
+          text: "Montana heat pump rebates in 2026 come primarily from utilities. NorthWestern Energy offers $450 per air-source heat pump and up to $3,000 for a heat pump water heater that replaces an existing electric water heater. BPA-funded cooperatives like Flathead Electric offer $600\u2013$1,560 for variable-speed air-source systems. Bozeman has offered a $500 rebate for heat pump water heaters. The city\u0027s rebate page was gone when we checked on December 24, 2026, so call the city before you count on it. Missoula County\u0027s rebate has closed, and the county\u0027s page no longer lists it. Federal tax credits under Sections 25C and 25D expired December 31, 2025, and Montana repealed its geothermal tax credit after 2021. Montana\u0027s HEAR and HOMES IRA rebate programs have not yet launched.",
         },
       },
       {
@@ -57,7 +57,7 @@ export default function MontanaPage() {
         name: "Can I stack NorthWestern Energy rebates with HEAR or local rebates in Montana?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Utility rebates from NorthWestern Energy or cooperatives can stack with local rebates. A Bozeman NWE customer replacing an electric water heater could combine NWE\u0027s up-to-$3,000 heat pump water heater rebate with Bozeman\u0027s $500 rebate for up to $3,500 in rebates ($3,575 with Bozeman\u0027s survey payment). Missoula County\u0027s heat pump water heater rebate closed in October 2025. When HEAR launches, it will also stack with utility and local rebates for income-qualifying households, but under DOE Program Notice 26-2 it will require existing electric equipment or new construction.",
+          text: "Yes. Utility rebates from NorthWestern Energy or cooperatives can stack with local rebates. Bozeman has offered a $500 rebate for heat pump water heaters. The city\u0027s rebate page was gone when we checked on December 24, 2026, so call the city before you count on it. Missoula County\u0027s rebate has closed, and the county\u0027s page no longer lists it. When HEAR launches, it will also stack with utility and local rebates for income-qualifying households, but under DOE Program Notice 26-2 it will require existing electric equipment or new construction.",
         },
       },
       {
@@ -111,7 +111,7 @@ export default function MontanaPage() {
             water heaters replacing an electric water heater, while BPA-funded cooperatives in western Montana
             provide <strong>$600–$1,560</strong> for qualifying systems. This guide covers all major Montana heat
             pump incentives available in 2026, including NorthWestern Energy rebates, electric cooperative programs,
-            Bozeman&apos;s local rebate, state financing, and HEAR/HOMES status. Here&apos;s what&apos;s actually
+            city and county programs, state financing, and HEAR/HOMES status. Here&apos;s what&apos;s actually
             available.
           </p>
           <p className="text-sm text-gray-500">
@@ -161,9 +161,8 @@ export default function MontanaPage() {
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
               <p className="text-sm text-green-900">
                 <strong>$450–$1,560</strong> for air-source heat pumps depending on utility territory.
-                The strongest heat pump water heater stack is in Bozeman: NWE&apos;s up to $3,000 plus
-                the city&apos;s $500 reaches <strong>$3,500</strong> for homes replacing an electric
-                water heater.
+                For heat pump water heaters, NWE pays up to <strong>$3,000</strong> to homes replacing
+                an electric water heater.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -424,25 +423,22 @@ export default function MontanaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">City &amp; County Programs</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Bozeman offers a local heat pump water heater rebate that stacks with utility
-            incentives. Missoula County&apos;s rebate, which also stacked, closed in October 2025.
+            Bozeman has offered a local heat pump water heater rebate, but the city&apos;s rebate page
+            is gone. Missoula County&apos;s rebate has closed, and the county&apos;s page no longer
+            lists it.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">City of Bozeman — $500 HPWH Rebate</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">City of Bozeman — Rebate Page Gone</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Bozeman offers a <strong>$500</strong> rebate for qualifying electric heat pump water
-            heaters, plus <strong>$75</strong> for completing a satisfaction survey after
-            installation. It is open to City of Bozeman water customers, and equipment must be on
-            NEEA&apos;s Residential HPWH Qualified Products List. For NWE customers replacing an
-            electric water heater through a participating contractor, this stacks with NorthWestern
-            Energy&apos;s up to $3,000 HPWH rebate for a combined total of up
-            to <strong>$3,575</strong>.
+            Bozeman has offered a <strong>$500</strong> rebate for heat pump water heaters. The
+            city&apos;s rebate page was gone when we checked on December 24, 2026, so call the city
+            before you count on it.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Missoula County — Rebate Closed</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Missoula County&apos;s heat pump water heater rebate closed in October 2025 after all
-            funds were allocated. Missoula Electric Cooperative members can still get
+            Missoula County&apos;s rebate has closed, and the county&apos;s page no longer lists it.
+            Missoula Electric Cooperative members can still get
             <strong> $1,400–$1,800</strong> from the co-op for a heat pump water heater that
             replaces an existing electric storage water heater, and NWE electric customers in the
             county can use NWE&apos;s up to $3,000 program.
@@ -453,9 +449,8 @@ export default function MontanaPage() {
             <p className="text-sm text-blue-900">
               Heat pump water heaters are the one category where Montana incentives can cover most or
               all of the installed cost — if the home already has an electric water heater. A typical
-              HPWH costs $1,500–$3,500 installed. NWE&apos;s up to $3,000 (plus Bozeman&apos;s $500 for
-              city water customers) or Missoula Electric&apos;s $1,400–$1,800 can make the equipment close
-              to free. Homes with a gas water heater do not qualify for NWE&apos;s program.
+              HPWH costs $1,500–$3,500 installed. NWE&apos;s up to $3,000 or Missoula
+              Electric&apos;s $1,400–$1,800 can make the equipment close to free. Homes with a gas water heater do not qualify for NWE&apos;s program.
             </p>
           </div>
         </div>
@@ -516,8 +511,8 @@ export default function MontanaPage() {
               Until HEAR and HOMES launch, most Montana homeowners will pay <strong>$16,440–$17,550</strong> out
               of pocket for a typical $18,000 ducted cold-climate heat pump installation (after the $450–$1,560
               utility rebate depending on territory). The exception: heat pump water heaters replacing an
-              electric water heater, where NWE&apos;s or Missoula Electric&apos;s rebate (plus Bozeman&apos;s in
-              Bozeman) can cover most or all of the installed cost.
+              electric water heater, where NWE&apos;s or Missoula Electric&apos;s rebate
+              can cover most or all of the installed cost.
             </p>
           </div>
 
@@ -548,7 +543,7 @@ export default function MontanaPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Montana Geothermal Tax Credit — Repealed</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Montana&apos;s geothermal system credit (Form ENRG-A, up to $1,500) was repealed by the
+            Montana&apos;s geothermal system credit was repealed by the
             2021 Legislature and cannot be claimed after tax year 2021; only carryforwards from
             earlier installations remain. Some utility and third-party pages still mention it. For
             a ground-source system today, the options are cooperative rebates (such as Yellowstone
@@ -711,8 +706,8 @@ export default function MontanaPage() {
               <div>
                 <p className="font-semibold text-gray-900">Stack local rebates if eligible</p>
                 <p className="text-sm text-gray-700">
-                  Bozeman water customers: apply separately through the city&apos;s HPWH rebate program,
-                  using NEEA-listed equipment. Missoula Electric members: use the co-op&apos;s rebate forms.
+                  Bozeman residents: the city&apos;s rebate page was gone when we checked on December 24,
+                  2026, so call the city before you count on its $500 rebate. Missoula Electric members: use the co-op&apos;s rebate forms.
                   Yellowstone Valley Electric members: claim rebates within 90 days of purchase.
                 </p>
               </div>

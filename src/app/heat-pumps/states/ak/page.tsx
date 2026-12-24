@@ -47,7 +47,7 @@ export default function AlaskaPage() {
         name: "What heat pump rebates are available in Alaska in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Alaska heat pump incentives depend heavily on where you live. The ACES program offers $4,000\u2013$8,500 for 43 coastal communities from Ketchikan to Kodiak. The Fairbanks North Star Borough air quality change-out program provides $7,500\u2013$17,500 for replacing solid-fuel heating devices. Utility rebates range from $500 to $1,000 through Chugach Electric, Homer Electric, and Alaska Power & Telephone. Federal tax credits (25C/25D) expired December 31, 2025. The IRA-funded HEAR and HOMES programs have not launched in Alaska.",
+          text: "Alaska heat pump incentives depend heavily on where you live. The ACES program offers $4,000\u2013$8,500 for 43 coastal communities from Ketchikan to Kodiak. The Fairbanks North Star Borough air quality change-out program provides $7,500\u2013$17,500 for replacing solid-fuel heating devices. Utility rebates range from $900 to $1,000 through Chugach Electric and Homer Electric. Federal tax credits (25C/25D) expired December 31, 2025. The IRA-funded HEAR and HOMES programs have not launched in Alaska.",
         },
       },
       {
@@ -105,7 +105,8 @@ export default function AlaskaPage() {
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             Alaska heat pump incentives are region-dependent. The ACES program offers <strong>$4,000–$8,500</strong> for
             43 coastal communities, the Fairbanks change-out program covers up to <strong>$17,500</strong> for
-            replacing solid-fuel heating, and utility rebates add <strong>$500–$1,000</strong>. Federal
+            replacing solid-fuel heating, and utility rebates add <strong>$900–$1,000</strong>. Homer&apos;s
+            $1,000 is split: $500 to you and $500 to the installer. Federal
             tax credits ended December 31, 2025. The IRA-funded HEAR and HOMES programs
             have not launched. This guide covers all major Alaska heat pump incentives
             available in 2026, including the ACES program, Fairbanks change-out program,
@@ -410,8 +411,8 @@ export default function AlaskaPage() {
                 <tr className="border-b">
                   <td className="p-3">Alaska Power &amp; Telephone</td>
                   <td className="p-3">SE communities</td>
-                  <td className="p-3 font-semibold">$500–$1,000</td>
-                  <td className="p-3">$500 match for Sealaska shareholders</td>
+                  <td className="p-3 text-gray-500">None listed</td>
+                  <td className="p-3">AP&amp;T sends customers to the ACES program, which pays $4,000 to $8,500. Apply before you buy.</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Petersburg Municipal P&amp;L</td>
@@ -532,27 +533,27 @@ export default function AlaskaPage() {
               <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Coastal Community, Ducted System (~$14,000)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>ACES rebate: $4,000</li>
-                <li>Utility rebate (HEA/AP&amp;T): $500–$1,000</li>
+                <li>Utility rebate (Homer Electric): $1,000 ($500 to you, $500 to the installer)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,000, including the installer&apos;s $500</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — Coastal Community, Ducted System (~$14,000)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>ACES rebate: $6,000</li>
-                <li>Utility rebate (HEA/AP&amp;T): $500–$1,000</li>
+                <li>Utility rebate (Homer Electric): $1,000 ($500 to you, $500 to the installer)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,000, including the installer&apos;s $500</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI — Coastal Community OR Fairbanks Solid-Fuel Switch</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>Best case coastal: ACES $8,500 + utility $500–$1,000 = ~$9,500</li>
+                <li>Best case coastal: ACES $8,500 + utility $1,000 = ~$9,500</li>
                 <li>Best case Fairbanks: FNSB change-out up to $17,500 (hydronic heater)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,500 (coastal) or ~$17,500 (Fairbanks)</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,500 (coastal, including the installer&apos;s $500) or ~$17,500 (Fairbanks)</p>
             </div>
           </div>
 
