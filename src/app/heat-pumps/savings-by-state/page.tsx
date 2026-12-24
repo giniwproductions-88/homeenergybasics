@@ -723,7 +723,8 @@ export default function SavingsByStatePage() {
               >
                 Georgia
               </Link>{" "}
-              ($361/yr savings + up to $8,000 HEAR), and{" "}
+              ($361/yr savings + up to $16,000 HER for lower-income
+              households), and{" "}
               <Link
                 href="/heat-pumps/states/or"
                 className="hover:underline font-semibold"

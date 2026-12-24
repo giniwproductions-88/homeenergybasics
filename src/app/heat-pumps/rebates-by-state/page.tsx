@@ -47,7 +47,7 @@ const strongStates: StateTier[] = [
   { code: "NJ", name: "New Jersey", headlineAmount: "Up to $7,500+", primaryProgram: "Whole Home + utility rebates", note: "Cash-back plus 0% financing. Four utilities stack on top." },
   { code: "WA", name: "Washington", headlineAmount: "Up to $13,000", primaryProgram: "State HEAR + PSE", note: "State HEAR active (Climate Commitment Act, ~$103.6M, income-qualified); PSE up to $5,000; Seattle City Light $2,000. Federal HARP ($8,000/heat pump) in final preparation — not yet launched." },
   { code: "NC", name: "North Carolina", headlineAmount: "Up to $16,000", primaryProgram: "Energy Saver NC", note: "HEAR + HOMES live statewide. Duke Energy adds $500–$1,000." },
-  { code: "GA", name: "Georgia", headlineAmount: "Up to $16,000", primaryProgram: "HEAR + HER", note: "HEAR up to $8,000. HER whole-home up to $16,000 for ≤80% AMI." },
+  { code: "GA", name: "Georgia", headlineAmount: "Up to $16,000", primaryProgram: "HER", note: "HER whole-home up to $16,000 under 80% AMI, up to $4,000 at or above. HEAR now covers wiring and panels only." },
   { code: "IN", name: "Indiana", headlineAmount: "Up to $8,000+", primaryProgram: "Indiana Energy Saver (HEAR)", note: "HEAR and HOMES both active. Utility rebates add $275–$3,000." },
   { code: "AZ", name: "Arizona", headlineAmount: "Up to $8,000", primaryProgram: "Efficiency Arizona HEAR", note: "HEAR for ≤150% AMI. SRP Cool Cash adds $1,125. APS eliminated rebates." },
   { code: "DC", name: "Washington DC", headlineAmount: "Up to $9,800", primaryProgram: "DCSEU electrification", note: "Up to $5,000 for heat pumps + $3,200 electrification service rebates." },
@@ -120,7 +120,7 @@ const faqJsonLd = {
       name: "What is the HEAR program and which states have it?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and Washington. Two early launchers have since stopped taking new applications: Colorado closed single-family HEAR statewide in August 2026, and Georgia paused new HEAR applications on August 14, 2026. Many other states have received funding but have not launched consumer-facing programs.",
+        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and Washington. Two early launchers have since cut back: Colorado closed single-family HEAR statewide in August 2026, and Georgia's HEAR now covers only electrical wiring and panel upgrades. Many other states have received funding but have not launched consumer-facing programs.",
       },
     },
     {
@@ -283,7 +283,7 @@ export default function RebatesByStatePage() {
               { rank: 4, code: "wa", name: "Washington", amount: "Up to $13,000", detail: "State HEAR + PSE (up to $5,000); federal HARP pending" },
               { rank: 5, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
               { rank: 6, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
-              { rank: 7, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HEAR + HER whole-home + Georgia Power" },
+              { rank: 7, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HER whole-home + Georgia Power" },
               { rank: 8, code: "dc", name: "Washington DC", amount: "Up to $9,800", detail: "DCSEU electrification + AHEP for low-income" },
               { rank: 9, code: "me", name: "Maine", amount: "$1,000–$9,000", detail: "Efficiency Maine (Triennial Plan VI, $529M funded)" },
               { rank: 10, code: "ma", name: "Massachusetts", amount: "Up to $8,500", detail: "Mass Save whole-home rebate + 0% HEAT Loan" },

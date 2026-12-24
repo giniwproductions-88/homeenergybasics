@@ -135,9 +135,9 @@ export default function KentuckyPage() {
               <p className="font-semibold text-green-800 mb-1">✓ Utility rebates are active</p>
               <p className="text-sm text-green-900">$250–$1,500 for heat pump equipment, depending on your utility. TVA-served and EKPC cooperative areas offer the strongest rebates.</p>
             </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ HEAR rebates approved but not launched</p>
-              <p className="text-sm text-green-900">Up to $8,000 per heat pump for households below 80% of Area Median Income (AMI). Up to $4,000 for 80–150% AMI. Will stack with utility rebates once live — requires existing electric equipment or new construction.</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates have not launched</p>
+              <p className="text-sm text-amber-900">Up to $8,000 per heat pump for households below 80% of Area Median Income (AMI). Up to $4,000 for 80–150% AMI. Will stack with utility rebates once live — requires existing electric equipment or new construction.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $300–$9,000+</p>
@@ -149,7 +149,7 @@ export default function KentuckyPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR has no launch date — don&apos;t wait indefinitely</p>
-              <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is approved but has no confirmed launch date. If your heating system needs replacement now, utility rebates are available today. Waiting for HEAR is a gamble — political efforts to repeal IRA funding add uncertainty.</p>
+              <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is still waiting for full federal approval and has no launch date. If your heating system needs replacement now, utility rebates are available today. Waiting for HEAR is a gamble — political efforts to repeal IRA funding add uncertainty.</p>
             </div>
           </div>
         </div>
@@ -185,7 +185,7 @@ export default function KentuckyPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ Not yet launched</p>
-            <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is approved but not accepting applications. The official site at energyrebates.ky.gov states that anyone currently offering these rebates is misinformed. No launch date has been announced.</p>
+            <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is not accepting applications. The state is still waiting for full federal approval. The official site at energyrebates.ky.gov states that anyone currently offering these rebates is misinformed. No launch date has been announced.</p>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
             The Kentucky Energy and Environment Cabinet&apos;s Office of Energy Policy administers HEAR with a combined state allocation of approximately <strong>$134 million</strong> (HEAR plus HOMES). When launched, HEAR will offer point-of-sale rebates for individual equipment based on household income relative to Area Median Income (AMI).
@@ -673,7 +673,7 @@ export default function KentuckyPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR/HOMES launch timeline</p>
-              <p className="text-sm text-gray-600 mt-1">Kentucky&apos;s $134 million in IRA rebate funding is approved but has no confirmed launch date. The energyrebates.ky.gov site is the official source for updates. Once live, these rebates could cover $4,000–$8,000 per heat pump for qualifying households replacing existing electric equipment.</p>
+              <p className="text-sm text-gray-600 mt-1">Kentucky has not launched its $134 million in IRA rebates and is still waiting for full federal approval. The energyrebates.ky.gov site is the official source for updates. Once live, these rebates could cover $4,000–$8,000 per heat pump for qualifying households replacing existing electric equipment.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway and repeal risk</p>

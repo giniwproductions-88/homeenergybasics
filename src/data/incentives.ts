@@ -1142,16 +1142,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Georgia",
     status: "limited",
     lastVerified: "2026-08-23",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-24",
     summary:
-      "HEAR paused all new applications Aug 14, 2026, and stopped fuel-switching rebates Aug 10 under DOE Notice 26-2. HER whole-home rebates remain open: up to $4,000 (all incomes) or $16,000 (\u226480% AMI). Georgia Power HEIP up to $1,850. EMC rebates $100\u2013$600. Federal 25C/25D credits expired Dec 2025.",
+      "HEAR no longer covers heat pumps. It reopened only for electrical wiring and panel upgrades done alongside an HER project. HER whole-home rebates remain open: up to $4,000 (all incomes) or $16,000 (under 80% AMI). Georgia Power HEIP up to $1,850. EMC rebates $100\u2013$600. Federal 25C/25D credits expired Dec 2025.",
     sources: [
       {
         label: "Georgia\u2019s Home Energy Rebates (GEFA)",
         url: "https://energyrebates.georgia.gov/",
       },
       {
-        label: "GEFA \u2014 HEAR Program Updates (pause + fuel-switching deadline)",
+        label: "GEFA \u2014 HEAR Program Updates (reopened for wiring and panels only)",
         url: "https://energyrebates.georgia.gov/hear-program-updates",
       },
       {
@@ -1160,7 +1160,11 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "GEFA \u2014 HEAR Program Details",
-        url: "https://energyrebates.georgia.gov/home-electrification-and-appliance-rebates",
+        url: "https://energyrebates.georgia.gov/home-electric-appliance-rebates",
+      },
+      {
+        label: "GEFA \u2014 Rebates Dashboard",
+        url: "https://energyrebates.georgia.gov/rebates-dashboard",
       },
       {
         label: "GEFA \u2014 Home Energy Rebates FAQ",
@@ -2055,7 +2059,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-07-20",
     lastUpdated: "2026-12-24",
     summary:
-      "Kentucky utility heat pump rebates range from $250 to $1,500 depending on provider. TVA EnergyRight offers $500–$1,500; EKPC co-ops offer $500–$1,000 including a $1,000 cold-climate bonus. LG&E/KU offers $400. IRA-funded HEAR rebates (up to $8,000) are approved but not yet launched. Federal 25C/25D credits expired Dec 2025.",
+      "Kentucky utility heat pump rebates range from $250 to $1,500 depending on provider. TVA EnergyRight offers $500–$1,500; EKPC co-ops offer $500–$1,000 including a $1,000 cold-climate bonus. LG&E/KU offers $400. IRA-funded HEAR rebates (up to $8,000) have not launched; the state is waiting for full federal approval. Federal 25C/25D credits expired Dec 2025.",
     sources: [
       {
         label: "Kentucky Energy Rebates Program — energyrebates.ky.gov",
