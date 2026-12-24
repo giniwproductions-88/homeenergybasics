@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Ohio Heat Pump Rebates 2026: Almost None Available (HEAR $8,000 Pending) | Home Energy Basics",
+    "Ohio Heat Pump Rebates 2026: Almost None Open, $15,000 HELP Returns January 2027 | Home Energy Basics",
   description:
-    "Ohio&apos;s $249M IRA rebates haven&apos;t launched. Utility programs ended under HB 6. Here&apos;s every Ohio heat pump incentive in 2026.",
+    "Ohio Power's HELP can pay up to $15,000 toward a heat pump for lower-income electric-heat homes. It reopens January 2027. HEAR has not launched.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/oh",
   },
   openGraph: {
-    title: "Ohio Heat Pump Rebates 2026",
+    title: "Ohio Heat Pump Rebates 2026: Almost None Open, $15,000 HELP Returns January 2027",
     description:
-      "Ohio&apos;s $249M in IRA rebates remain pending and utility programs were dismantled — the complete guide to Ohio heat pump incentives after federal credits expired.",
+      "Ohio Power's HELP can pay up to $15,000 toward a heat pump for lower-income electric-heat homes. It reopens January 2027. HEAR has not launched.",
     url: "https://homeenergybasics.com/heat-pumps/states/oh",
     type: "article",
     publishedTime: "2026-03-23T17:39:46-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Ohio in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ohio has very limited heat pump rebates in 2026. Federal tax credits (Sections 25C and 25D) expired December 31, 2025. The state\u2019s $249 million IRA rebate programs (HEAR and HOMES) have not yet launched. Most utility rebate programs were dismantled by Ohio House Bill 6 in 2019. The strongest currently available incentives are the ECO-Link loan program (3% interest rate reduction on up to $50,000), AEP Ohio\u2019s income-qualified HELP program, and the statewide HWAP weatherization program for low-income households.",
+        text: "Very few. Ohio Power (formerly AEP Ohio) runs the largest program, HELP, which can pay up to $15,000 for a ducted heat pump or $20,000 for a mini-split. It is limited to customers at or below 300% of the federal poverty level who replace electric heat, and applications are paused until January 2027. HWAP offers free weatherization to households at or below 200% of the federal poverty level. It is taking applications, with a waiting list in each county. Ohio\u2019s $249 million in HEAR and HOMES rebates have not launched. ECO-Link loans are no longer listed on the Ohio Treasurer\u2019s website. Federal tax credits (Sections 25C and 25D) expired December 31, 2025.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack HEAR, HOMES, and utility rebates in Ohio?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Federal rules permit stacking HOMES, HEAR, and utility rebates on the same project, but HEAR and HOMES cannot both be applied to the same measure. They can be braided across different measures in one project. For example, HEAR could cover the heat pump while HOMES covers insulation. Total stacked incentives cannot exceed total project cost. However, Ohio\u2019s HEAR and HOMES programs have not yet launched as of June 2026.",
+        text: "Federal rules permit stacking HOMES, HEAR, and utility rebates on the same project, but HEAR and HOMES cannot both be applied to the same measure. They can be braided across different measures in one project. For example, HEAR could cover the heat pump while HOMES covers insulation. Total stacked incentives cannot exceed total project cost. However, Ohio\u2019s HEAR and HOMES programs had not launched as of December 2026.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "Why don\u2019t Ohio utilities offer heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ohio House Bill 6, enacted in 2019, dismantled mandated energy efficiency programs for all Ohio electric distribution utilities, ending them by December 31, 2020. This eliminated the framework for residential rebate programs at AEP Ohio, Duke Energy Ohio, AES Ohio, and FirstEnergy\u2019s Ohio subsidiaries. A bipartisan bill to reauthorize voluntary programs died in the Ohio Senate in December 2024. AEP Ohio\u2019s HELP program (income-qualified only) is the main surviving utility incentive.",
+        text: "Ohio House Bill 6, enacted in 2019, dismantled mandated energy efficiency programs for all Ohio electric distribution utilities, ending them by December 31, 2020. This eliminated the framework for residential rebate programs at AEP Ohio, Duke Energy Ohio, AES Ohio, and FirstEnergy\u2019s Ohio subsidiaries. A bipartisan bill to reauthorize voluntary programs died in the Ohio Senate in December 2024. The main surviving program is Ohio Power\u2019s (formerly AEP Ohio) income-qualified HELP program, which is paused until January 2027.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "When will Ohio\u2019s IRA rebate programs (HEAR and HOMES) launch?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ohio was awarded approximately $249 million in IRA rebate funding. The Ohio Department of Development designed the programs but has not announced a firm launch date. Industry sources expected launch sometime in 2026. IRA funding for these programs remains authorized through September 30, 2031. Monitor development.ohio.gov for official launch announcements.",
+        text: "Ohio was awarded approximately $249 million in IRA rebate funding. The Ohio Department of Development applied for federal approval on November 12, 2024 and says it is still waiting. It has not announced a launch date. IRA funding for these programs remains authorized through September 30, 2031. Monitor development.ohio.gov for official launch announcements.",
       },
     },
     {
@@ -72,7 +72,7 @@ const faqJsonLd = {
       name: "Is it worth installing a heat pump in Ohio in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on your income bracket and timing. Low-income homeowners (below 80% AMI) have the strongest path through HWAP and the upcoming HEAR program, which could cover the full cost. Middle-income homeowners (80\u2013150% AMI) should consider waiting for HEAR to launch, which would cover 50% of costs up to $8,000. Above-150% AMI homeowners face the thinnest incentive stack \u2014 mostly ECO-Link financing savings and potential HOMES rebates up to $4,000. If your furnace is failing and you cannot wait, ECO-Link plus a cold-climate heat pump is a sound investment for long-term energy savings. If you can wait 6\u201312 months, the HEAR/HOMES launch could significantly reduce your out-of-pocket cost.",
+        text: "It depends on how you heat now and on your income. If you have electric resistance heat, a heat pump can lower your bills even without a rebate. If you are also an Ohio Power customer at or below 300% of the federal poverty level, wait for HELP to reopen in January 2027, because it could cover most or all of the cost. Other electric-heat households below 150% AMI could get up to $8,000 from HEAR, but it has no launch date. If you heat with gas, propane, or oil, HEAR will not pay for the switch under current federal rules, so there is no reason to wait for it. HOMES has no fuel rule and could pay up to $4,000, or up to $8,000 below 80% AMI, for a project that cuts energy use by at least 35%. If your furnace is failing, compare heat pump and furnace quotes at full price.",
       },
     },
   ],
@@ -112,7 +112,7 @@ export default function OhioPage() {
             Ohio Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Most Ohio homeowners will see little to no direct rebates until federal IRA programs launch. Federal tax credits expired, Ohio&apos;s <strong>$249 million</strong> in IRA rebate funding remains pending, and utility rebate programs were dismantled by House Bill 6 in 2019. The strongest active incentive is the ECO-Link loan program, which provides a <strong>3% interest rate reduction</strong> on qualifying home improvement loans up to <strong>$50,000</strong>. For most homeowners, this is one of the weakest incentive environments in the country right now. This guide covers all major Ohio heat pump incentives available in 2026, including HEAR, HOMES, AEP Ohio HELP, ECO-Link, and HWAP. Here&apos;s what&apos;s actually available.
+            Most Ohio homeowners can&apos;t get a heat pump rebate right now. Federal tax credits expired, Ohio&apos;s <strong>$249 million</strong> in IRA rebate funding is still waiting on federal approval, and most utility rebates ended under House Bill 6. The biggest exception is Ohio Power (formerly AEP Ohio), whose HELP program can pay up to <strong>$15,000</strong> for a heat pump in a lower-income home with electric heat. Its applications are paused until January 2027. This guide covers all major Ohio heat pump incentives available in 2026, including HEAR, HOMES, HELP, and HWAP. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {ohIncentive.lastUpdated === ohIncentive.lastVerified ? (
@@ -139,17 +139,17 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ HEAR rebates: up to $8,000 for heat pumps</p>
-              <p className="text-sm text-green-900">Ohio&apos;s Home Electrification and Appliance Rebates (HEAR) program will cover up to $8,000 for heat pumps for households below 150% of Area Median Income (AMI). The program has not yet launched.</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates: up to $8,000, not open yet</p>
+              <p className="text-sm text-amber-900">HEAR is expected to cover up to $8,000 for households below 150% of Area Median Income (AMI). It requires existing electric equipment or new construction, so replacing a gas furnace won&apos;t qualify.</p>
+            </div>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ Ohio Power HELP: up to $15,000, reopens January 2027</p>
+              <p className="text-sm text-amber-900">For Ohio Power (formerly AEP Ohio) customers at or below 300% of the federal poverty level ($99,000 for a family of four) whose home has electric heat. Mini-splits are covered up to $20,000. Applications are paused for the rest of 2026.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ ECO-Link: 3% rate reduction on loans up to $50,000</p>
-              <p className="text-sm text-green-900">The ECO-Link program from the Ohio Treasurer provides a 3% interest rate reduction on qualifying home improvement loans, including heat pump installations. This is the strongest active incentive available to all Ohio homeowners.</p>
-            </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: up to $1,500 today, $8,000+ pending</p>
-              <p className="text-sm text-green-900">Up to $1,500 today via the Cincinnati-area GCEA rebate — most of Ohio has no active general-population rebate. Up to $8,000+ per heat pump (below 80% AMI) once HEAR launches, with a $14,000 HEAR household cap for full electrification packages.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Taking applications: free weatherization through HWAP</p>
+              <p className="text-sm text-green-900">Households at or below 200% of the federal poverty level ($66,000 for a family of four) can get insulation, air sealing, and heating system repair or replacement at no cost. Applicants go on a county waiting list.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -157,7 +157,7 @@ export default function OhioPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ Ohio&apos;s IRA programs have not launched yet</p>
-              <p className="text-sm text-amber-900">Ohio was awarded $249 million in HEAR and HOMES funding, but neither program is accepting applications as of June 2026. Homeowners who can wait may benefit from monitoring the Ohio Department of Development for launch announcements. Contractors claiming specific HEAR/HOMES rebate amounts are premature.</p>
+              <p className="text-sm text-amber-900">Ohio was awarded $249 million in HEAR and HOMES funding, but neither program is accepting applications as of December 23, 2026. Homeowners who can wait may benefit from monitoring the Ohio Department of Development for launch announcements. Contractors claiming specific HEAR/HOMES rebate amounts are premature.</p>
             </div>
           </div>
         </div>
@@ -189,7 +189,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR) — pending</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Ohio was awarded approximately <strong>$124.2 million</strong> in HEAR funding under the Inflation Reduction Act. The program is administered by the Ohio Department of Development. As of June 2026, the program has not launched. HEAR provides point-of-sale rebates exclusively for households below 150% of Area Median Income (AMI), verified at the county level using HUD income data.
+            Ohio was awarded approximately <strong>$124.2 million</strong> in HEAR funding under the Inflation Reduction Act. The program is administered by the Ohio Department of Development. As of December 23, 2026, the program has not launched. The department says it applied on November 12, 2024 and is still awaiting federal approval. HEAR rebates are only for households below 150% of Area Median Income (AMI), verified at the county level using HUD income data.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Expected HEAR rebate amounts</h3>
@@ -203,7 +203,7 @@ export default function OhioPage() {
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump (HVAC)</td>
+                  <td className="p-3">Heat pump (HVAC), requires existing electric equipment or new construction</td>
                   <td className="p-3 font-semibold">$8,000</td>
                 </tr>
                 <tr className="border-b">
@@ -239,7 +239,14 @@ export default function OhioPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
+            The federal rule behind that condition covers HVAC and appliances in general, not only heat pumps, so confirm eligibility before counting on the water heater, stove, or dryer amounts. It is not applied to insulation, air sealing, or wiring. The notice does not mention electrical panels.
+          </p>
+
+          <p className="text-gray-700 leading-relaxed mb-4">
             For households <strong>below 80% AMI</strong>: 100% of project costs covered up to per-item caps. For households at <strong>80–150% AMI</strong>: 50% of project costs covered up to per-item caps. Households <strong>above 150% AMI</strong> are not eligible for HEAR.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Under DOE Program Notice 26-2 (effective May 29, 2026), replacing a gas, propane, or oil heating system no longer qualifies for HEAR, and a program that hasn&apos;t launched must align with this before it opens. Eligibility now turns on new construction or on the home&apos;s existing heating equipment already being electric — replacing electric resistance heat with a heat pump is the clearest qualifying case. Programs differ on whether replacing an existing heat pump counts, so confirm with yours before committing. The notice also requires a home to use rebates for insulation and air sealing before a heating or cooling upgrade, unless it already meets a state-specified level. Fuel-switching projects can still route to HOMES, which sets no fuel condition.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
@@ -254,7 +261,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Efficiency Rebates (HOMES) — pending</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Ohio was also awarded approximately <strong>$124.6 million</strong> in HOMES funding. Unlike HEAR, HOMES is available to all income levels based on demonstrated whole-home energy savings via modeling or measurement. As of June 2026, this program has not launched either.
+            Ohio was also awarded approximately <strong>$124.6 million</strong> in HOMES funding. Unlike HEAR, HOMES is available to all income levels based on demonstrated whole-home energy savings via modeling or measurement. As of December 23, 2026, this program has not launched either.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Expected HOMES rebate amounts</h3>
@@ -286,7 +293,7 @@ export default function OhioPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed">
-            HOMES requires a whole-home energy audit to document savings. This makes it particularly relevant for Ohio homeowners combining a heat pump installation with insulation, air sealing, or window upgrades — a common approach in Ohio&apos;s older housing stock.
+            HOMES requires a whole-home energy audit to document savings. The state says the program will provide audits at no cost. The whole-home approach makes it particularly relevant for Ohio homeowners combining a heat pump installation with insulation, air sealing, or window upgrades — a common approach in Ohio&apos;s older housing stock.
           </p>
         </div>
       </section>
@@ -301,12 +308,12 @@ export default function OhioPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">Ohio&apos;s unique policy situation</p>
-            <p className="text-sm text-blue-900">Ohio is one of very few states where utility efficiency programs were eliminated by state law. The HB 6 scandal — which led to the imprisonment of the Ohio House Speaker — also removed renewable portfolio standards. This makes Ohio&apos;s incentive landscape unusually thin compared to neighboring states like Pennsylvania and Michigan, where utilities offer $500–$1,000+ in heat pump rebates.</p>
+            <p className="text-sm text-blue-900">Ohio is one of very few states where utility efficiency programs were eliminated by state law. This makes Ohio&apos;s incentive landscape unusually thin compared to neighboring Pennsylvania, where five utilities pay $80–$1,500 in heat pump rebates.</p>
           </div>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">AEP Ohio — HELP program (income-qualified only)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Ohio Power (formerly AEP Ohio) — HELP, paused until January 2027</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            AEP Ohio operates the High Efficiency for Low-Income Program (HELP), the only active utility heat pump program in Ohio with meaningful incentives. This is not a standard rebate open to all customers.
+            AEP Ohio changed its name to Ohio Power Company on October 1, 2026. Its High Efficiency for Low-Income Program (HELP) is the only Ohio utility program we found that pays for heat pumps. Under its 2026 manual, HELP covers the cost of a heat pump up to a cap, and you pay anything above it. Applications are paused for 2026 and reopen in January 2027. The program is scheduled to run through May 31, 2028, and 2027 amounts are not posted yet.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -318,32 +325,40 @@ export default function OhioPage() {
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Eligibility</td>
-                  <td className="p-3">AEP Ohio residential customer, household income ≤300% FPL</td>
+                  <td className="p-3">Who qualifies</td>
+                  <td className="p-3">Ohio Power residential customers at or below 300% of the federal poverty level ($99,000 for a family of four). Renters need the owner&apos;s permission.</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Below 200% FPL tier</td>
-                  <td className="p-3 font-semibold">Products/services at no cost</td>
+                  <td className="p-3">Ducted heat pump</td>
+                  <td className="p-3 font-semibold">Up to $15,000 (2026 cap)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">200–300% FPL tier</td>
-                  <td className="p-3 font-semibold">Products/services at low cost (~$2,000–$3,000)</td>
+                  <td className="p-3">Ductless mini-split</td>
+                  <td className="p-3 font-semibold">Up to $20,000 (2026 cap)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">ASHP requirements</td>
-                  <td className="p-3">≥16 SEER2, ≥8.5 HSPF2, below 65,000 Btu/h</td>
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">Up to $6,000–$8,000 by tank size (2026 cap)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Application</td>
-                  <td className="p-3">Through authorized contractors at aepohhelp.com</td>
+                  <td className="p-3">What it can replace</td>
+                  <td className="p-3">Electric heat, or a heat pump rated 10 SEER or lower. It can&apos;t replace a working gas heating system. Exceptions are case by case.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Equipment</td>
+                  <td className="p-3">ENERGY STAR, ≥16 SEER2, ≥8.5 HSPF2, below 65,000 Btu/h. A ducted system needs working ducts already in place.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">How to apply</td>
+                  <td className="p-3">aepohio.com/homeupgrades or 888-642-9363. Get preapproval before anything is installed.</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Ohio — no active program</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Ohio — no heat pump rebate</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Duke Energy&apos;s Ohio service territory residential rebate programs were discontinued following HB 6. Duke&apos;s national website displays HVAC rebate pages, but these serve other jurisdictions (the Carolinas, Florida, Indiana, and Kentucky) — not Ohio. As of July 2026, the Savings &amp; Solutions menu shown to Duke&apos;s Ohio customers lists no rebate offerings — only electric supplier choice and the GoGreen renewable-energy program. Duke serves approximately 730,000 electric customers in southwestern Ohio. For what Duke offers in its five other states — and why Ohio is the exception — see our{" "}
+            Duke Energy&apos;s Ohio service territory residential rebate programs were discontinued following HB 6. Duke&apos;s national website displays HVAC rebate pages, but these serve other jurisdictions (the Carolinas, Florida, Indiana, and Kentucky) — not Ohio. As of July 2026, the Savings &amp; Solutions menu shown to Duke&apos;s Ohio customers lists no rebate offerings — only electric supplier choice and the GoGreen renewable-energy program. State regulators approved a $7.2 million efficiency program for low-income Duke Energy Ohio customers for June 2025 through May 2028, but we found no heat pump rebate in it. Duke serves approximately 730,000 electric customers in southwestern Ohio. For what Duke offers in its five other states — and why Ohio is the exception — see our{" "}
             <Link href="/heat-pumps/utilities/duke-energy" className="text-brand-600 hover:underline">Duke Energy heat pump rebates</Link>{" "}
             breakdown.
           </p>
@@ -355,7 +370,7 @@ export default function OhioPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">FirstEnergy Ohio — previous program expired</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            FirstEnergy&apos;s Ohio subsidiaries (Ohio Edison, The Illuminating Company, Toledo Edison) operated a residential products rebate program from June 2023 to May 2024 that offered <strong>$500 heat pump water heater rebates</strong> but did not include air-source heat pump rebates. As of June 2026, only a smart thermostat rebate and the Community Connections program (free energy services for customers ≤200% FPG) remain active. In May 2026, FirstEnergy filed a new Three-Year Rate Plan with PUCO that continues those weatherization and smart-thermostat programs but does not propose a residential air-source heat pump rebate.
+            FirstEnergy&apos;s Ohio subsidiaries (Ohio Edison, The Illuminating Company, Toledo Edison) operated a residential products rebate program from June 2023 to May 2024 that offered <strong>$500 heat pump water heater rebates</strong> but did not include air-source heat pump rebates. As of December 23, 2026, FirstEnergy lists only an income-based smart thermostat offer and the Community Connections program (free energy services for customers ≤200% FPG). In May 2026, FirstEnergy filed a new Three-Year Rate Plan with PUCO that continues those weatherization and smart-thermostat programs but does not propose a residential air-source heat pump rebate.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Natural gas utilities — no heat pump programs</h3>
@@ -365,7 +380,7 @@ export default function OhioPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Cincinnati area: local resources</h3>
           <p className="text-gray-700 leading-relaxed">
-            The Cincinnati area has the most developed local heat pump ecosystem in Ohio. <strong>Electrify Cincy</strong>, administered by the City of Cincinnati, provides a network of city-certified heat pump contractors and education resources. The <strong>Greater Cincinnati Energy Alliance (GCEA)</strong> administers the City of Cincinnati Residential Rebate Program — up to <strong>$1,500</strong> (50% of costs, minimum $1,000 project) for energy efficiency improvements including HVAC upgrades. GCEA covers Hamilton, Butler, Warren, and Clermont counties. No other major Ohio city operates a direct heat pump incentive program.
+            <strong>Electrify Cincy</strong>, administered by the City of Cincinnati, provides a network of city-certified heat pump contractors and education resources. Electrify Cincy also lists two local loans: The Port&apos;s Legacy Home Improvement Loan ($5,000–$25,000 at a below-market rate) and LISC&apos;s Revive and Thrive loan ($5,000–$25,000 at 2% interest). Confirm either one is still open before you count on it. A $1,500 rebate from the Greater Cincinnati Energy Alliance still appears on some sites, but we could not confirm it, and the group&apos;s old web address now shows unrelated content.
           </p>
         </div>
       </section>
@@ -373,51 +388,14 @@ export default function OhioPage() {
       {/* 8. ECO-LINK + STATE FINANCING */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">ECO-Link and state financing</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">ECO-Link: no longer listed by the state</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The ECO-Link (Energy Conservation for Ohioans Linked Deposit Program), administered by the Ohio Treasurer of State, is the strongest currently available statewide incentive. It is not a rebate — it is a loan interest rate reduction that lowers the cost of financing a heat pump installation.
+            ECO-Link was an Ohio Treasurer program that cut the interest rate on home energy loans by up to 3%. As of December 23, 2026, the Treasurer&apos;s website no longer lists it, and its old page redirects to the home page. We found no announcement that it ended, and state law still provides for reduced-rate home improvement loans. Call the Treasurer&apos;s office at 800-228-1102 before you plan around it.
           </p>
 
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Detail</th>
-                  <th className="text-left p-3 font-semibold">ECO-Link</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Rate reduction</td>
-                  <td className="p-3 font-semibold">Up to 3% off market rate</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Maximum loan</td>
-                  <td className="p-3 font-semibold">$50,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Term</td>
-                  <td className="p-3">5 years (7 years for home equity loans over $25,000)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Eligibility</td>
-                  <td className="p-3">Ohio primary residence owner, ENERGY STAR products, certified contractor</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Eligible equipment</td>
-                  <td className="p-3">ASHP, geothermal, HPWH, insulation, windows, solar</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Application</td>
-                  <td className="p-3">Through participating banks at tos.ohio.gov</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">✓ Best candidates for ECO-Link</p>
-            <p className="text-sm text-green-900">Homeowners above 150% AMI who are not eligible for HEAR. A 3% rate reduction on a $15,000 heat pump loan saves approximately $1,200–$1,400 in interest over 5 years. With no general-population utility rebates left in Ohio, this financing reduction is the primary incentive path for middle- and upper-income Ohio homeowners in 2026.</p>
+            <p className="font-semibold text-green-800 mb-1">✓ Best candidates in Ohio right now</p>
+            <p className="text-sm text-green-900">Homes with electric resistance heat, where a heat pump cuts electricity use even without a rebate. If you are an Ohio Power customer at or below 300% of the federal poverty level, wait for HELP to reopen in January 2027 before you sign a contract, because it requires preapproval.</p>
           </div>
         </div>
       </section>
@@ -427,7 +405,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack in Ohio</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Federal rules permit combining HOMES, HEAR, and utility rebates on the same project, but HOMES and HEAR cannot both be applied to the same measure. They can be braided across different measures in a single project. Total stacked incentives cannot exceed total project cost. The stacking scenarios below assume eventual HEAR/HOMES availability.
+            Federal rules permit combining HOMES, HEAR, and utility rebates on the same project, but HOMES and HEAR cannot both be applied to the same measure. They can be braided across different measures in a single project. Total stacked incentives cannot exceed total project cost. The scenarios below assume HEAR and HOMES eventually launch, and that the home already heats with electricity, which HEAR and HELP both require.
           </p>
 
           <div className="space-y-4 mb-8">
@@ -438,10 +416,8 @@ export default function OhioPage() {
                 <li>HOMES (35%+ savings): up to $4,000</li>
                 <li>Section 25C: $0 (expired)</li>
                 <li>Utility rebate: $0 (no general-population programs remain)</li>
-                <li>Local rebate (Cincinnati-area GCEA): up to $1,500</li>
-                <li>ECO-Link: 3% rate reduction on loan (not a rebate)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$4,000 (HOMES, once launched) — up to $1,500 today in the Cincinnati area</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: $0 today, ~$4,000 from HOMES once it launches</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -450,9 +426,9 @@ export default function OhioPage() {
                 <li>HEAR (50% of costs): up to $7,500</li>
                 <li>HOMES (separate weatherization, 35%+ savings): up to $4,000</li>
                 <li>Section 25C: $0 (expired)</li>
-                <li>Utility rebate: $0 (no general-population programs remain)</li>
+                <li>Ohio Power HELP (at or below 300% of the federal poverty level): up to $15,000, reopens January 2027</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum (HP only): ~$7,500</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: up to $15,000 through HELP if you qualify, or ~$7,500 once HEAR launches</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -460,16 +436,16 @@ export default function OhioPage() {
               <ul className="text-sm text-green-900 space-y-1">
                 <li>HEAR (100% of costs): up to $8,000</li>
                 <li>HOMES (separate weatherization, 35%+ savings): up to $8,000</li>
-                <li>AEP Ohio HELP (if applicable): $2,000–$3,000 cost reduction</li>
-                <li>HWAP (if qualified): free system replacement</li>
+                <li>Ohio Power HELP (if applicable): up to $15,000, reopens January 2027</li>
+                <li>HWAP (if qualified): free weatherization and heating repair or replacement</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: near-zero out of pocket</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: near-zero out of pocket with HELP if you qualify, or ~$8,000 off once HEAR launches</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">For a typical $15,000 ducted heat pump installation: above-150% AMI homeowners should expect <strong>$11,000–$15,000 out of pocket</strong> — full price in most of the state today (minus ECO-Link financing savings), $13,500 in the Cincinnati-area GCEA counties, and $11,000 only once HOMES launches. Low-income homeowners (below 80% AMI) have a path to near-zero cost through HEAR + HWAP, but only after HEAR launches. Until then, most Ohio homeowners pay full price minus financing savings from ECO-Link.</p>
+            <p className="text-sm text-gray-700">For a typical $15,000 ducted heat pump installation, most Ohio homeowners pay the full <strong>$15,000 today</strong>. Ohio Power customers who qualify for HELP could pay little or nothing once it reopens in January 2027. If HEAR launches, a household with electric heat could pay about $7,000 below 80% AMI, or about $7,500 at 80–150% AMI. If HOMES launches, a household above 150% AMI could pay about $11,000 for a project that saves at least 35%.</p>
           </div>
 
           <p className="text-xs text-gray-400">
@@ -483,10 +459,10 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Ohio Home Weatherization Assistance Program (HWAP)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            HWAP provides <strong>free</strong> weatherization services — including potential heating system replacement — for households at or below 200% of the Federal Poverty Guidelines (e.g., <strong>$64,300</strong> for a family of four in 2025). The program is delivered through 35 Community Action Agencies across all 88 Ohio counties. Effective April 6, 2026, state administration moved from the Ohio Department of Development to the Ohio Department of Job and Family Services, with no interruption of service or change in the application process.
+            HWAP provides <strong>free</strong> weatherization services — including potential heating system replacement — for households at or below 200% of the Federal Poverty Guidelines (e.g., <strong>$66,000</strong> for a family of four in 2026). The program is delivered through 23 local agencies covering all 88 Ohio counties. Effective April 6, 2026, state administration moved from the Ohio Department of Development to the Ohio Department of Job and Family Services, with no interruption of service or change in the application process.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            HWAP can include heat pump installation if an energy audit determines it is the most cost-effective solution. Since 1977, the program has weatherized over <strong>304,000</strong> Ohio homes, with average energy bill reductions of 20–30%. The program is active year-round but has extensive waiting lists.
+            HWAP can repair or replace a heating system at no cost when the home inspection supports it. The state&apos;s 2026 plan does not mention heat pumps, so ask your local agency whether one is possible. Every applicant goes on a waiting list for their county, and the state planned to weatherize about 3,000 homes in the 2026 program year.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Apply at{" "}
@@ -501,7 +477,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Ohio climate and heat pump performance</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Ohio sits entirely in IECC Climate Zone 5A (Cold-Moist). ASHRAE heating design temperatures confirm the need for cold-climate-rated equipment across the state. Approximately 64% of Ohio homes heat with natural gas, meaning most heat pump installations displace gas furnaces — a fuel-switching scenario where incentives are especially important for driving adoption.
+            Ohio sits entirely in IECC Climate Zone 5A (Cold-Moist). ASHRAE heating design temperatures confirm the need for cold-climate-rated equipment across the state. About 64% of Ohio homes heated with natural gas as of 2020, so many heat pump projects here would replace a gas furnace, which HEAR no longer covers.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -565,7 +541,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to apply for Ohio incentives</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With federal credits gone and HEAR/HOMES pending, the application process in Ohio currently centers on ECO-Link financing and income-qualified programs.
+            Ohio has no rebate open to every homeowner, so your path depends on your income, your utility, and how you heat now.
           </p>
           <div className="space-y-4">
             <div className="flex gap-4">
@@ -574,7 +550,7 @@ export default function OhioPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Check your AMI bracket</p>
-                <p className="text-sm text-gray-700">Use HUD income limits for your Ohio county to determine whether you fall below 80%, between 80–150%, or above 150% of Area Median Income. This determines your eligibility for HEAR (when launched), HOMES tier, and HELP.</p>
+                <p className="text-sm text-gray-700">Use HUD income limits for your Ohio county to determine whether you fall below 80%, between 80–150%, or above 150% of Area Median Income. This sets your HEAR eligibility and HOMES tier once they launch. HELP and HWAP use the federal poverty level instead.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -582,8 +558,8 @@ export default function OhioPage() {
                 2
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Apply for ECO-Link pre-approval</p>
-                <p className="text-sm text-gray-700">Contact a participating bank listed at tos.ohio.gov to apply for an ECO-Link loan with the 3% interest rate reduction. Have your contractor provide an ENERGY STAR equipment specification and project estimate.</p>
+                <p className="font-semibold text-gray-900">Apply for HWAP now, and HELP in January</p>
+                <p className="text-sm text-gray-700">HWAP takes applications at energyhelp.ohio.gov from households at or below 200% of the federal poverty level. Expect a waiting list. Ohio Power customers at or below 300% can apply for HELP when it reopens in January 2027. Call 888-642-9363 with questions.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -591,8 +567,8 @@ export default function OhioPage() {
                 3
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Get a home energy audit</p>
-                <p className="text-sm text-gray-700">A whole-home energy audit establishes a baseline for HOMES program eligibility (which requires documented energy savings of 20%+ or 35%+). This positions you to claim HOMES rebates as soon as the program launches.</p>
+                <p className="font-semibold text-gray-900">Don&apos;t pay for an audit just to qualify for HOMES</p>
+                <p className="text-sm text-gray-700">HOMES will require an energy audit, but the state says the program will provide one at no cost and that audits must meet federal rules. An audit you pay for now may not count.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -601,7 +577,7 @@ export default function OhioPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Monitor HEAR/HOMES launch</p>
-                <p className="text-sm text-gray-700">Check the Ohio Department of Development at development.ohio.gov and energyhelp.ohio.gov for official launch announcements. If you can delay installation, waiting for HEAR could save up to $8,000 for income-qualified households.</p>
+                <p className="text-sm text-gray-700">Check the Ohio Department of Development at development.ohio.gov and energyhelp.ohio.gov for official launch announcements. If your home heats with electricity and you can wait, HEAR could cover up to $8,000 for income-qualified households. If you heat with gas, propane, or oil, watch HOMES instead.</p>
               </div>
             </div>
           </div>
@@ -619,15 +595,15 @@ export default function OhioPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR/HOMES launch timing</p>
-              <p className="text-sm text-gray-600 mt-1">The Ohio Department of Development has not announced a launch date. Industry sources expected launch sometime in 2026. When the programs go live, demand will likely be high — get your energy audit and contractor quotes prepared in advance.</p>
+              <p className="text-sm text-gray-600 mt-1">The Ohio Department of Development applied for federal approval on November 12, 2024 and says it is still waiting. It has not posted a launch date.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">FirstEnergy rate-plan proceedings</p>
-              <p className="text-sm text-gray-600 mt-1">FirstEnergy&apos;s Ohio utilities (Ohio Edison, The Illuminating Company, Toledo Edison) filed a new Three-Year Rate Plan with PUCO in May 2026. It continues income-eligible weatherization and smart-thermostat rebates but does not propose a residential heat pump rebate. A separate January 2026 PUCO settlement over the HB6 scandal directs $20 million to low-income weatherization and efficiency. No broad heat pump rebate is currently on the table for northeastern Ohio — monitor PUCO for changes.</p>
+              <p className="font-semibold text-gray-900">Utility changes in early 2027</p>
+              <p className="text-sm text-gray-600 mt-1">Ohio Power&apos;s HELP program reopens in January 2027, and new amounts could be posted then. FirstEnergy&apos;s three-year rate plan is before PUCO, which scheduled public hearings for December 2026. It continues income-based weatherization and thermostat programs but does not propose a heat pump rebate.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">State legislative action on efficiency mandates</p>
-              <p className="text-sm text-gray-600 mt-1">HB 79, which would have reauthorized voluntary utility efficiency programs, died in December 2024. Similar legislation could be reintroduced in the current General Assembly. If passed, it would allow Ohio utilities to voluntarily offer residential rebate programs again.</p>
+              <p className="text-sm text-gray-600 mt-1">HB 79, which would have reauthorized voluntary utility efficiency programs, died in December 2024. A new General Assembly convenes in January 2027, and similar legislation could be introduced there. If passed, it would allow Ohio utilities to voluntarily offer residential rebate programs again.</p>
             </div>
           </div>
         </div>
@@ -713,7 +689,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Ohio homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Ohio&apos;s HEAR and HOMES programs have not launched as of June 2026, and expected rebate amounts may change when programs are finalized. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with the Ohio Department of Development, your utility, and your contractor before making decisions.
+              <strong>Disclaimer:</strong> This page covers the main statewide, utility, and IRA heat pump incentives available to Ohio homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Ohio&apos;s HEAR and HOMES programs have not launched as of December 2026, and expected rebate amounts may change when programs are finalized. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with the Ohio Department of Development, your utility, and your contractor before making decisions.
             </p>
           </div>
               <p className="text-sm text-gray-600 mt-4">

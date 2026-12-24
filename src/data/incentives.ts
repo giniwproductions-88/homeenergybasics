@@ -1640,30 +1640,42 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "OH",
     stateName: "Ohio",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastVerified: "2026-12-23",
+    lastUpdated: "2026-12-23",
     summary:
-      "Ohio has almost no heat pump rebates in 2026. Federal credits expired, utility programs were dismantled by HB 6, and the state\u2019s $249M in IRA rebates (HEAR/HOMES) have not launched. ECO-Link offers 3% loan rate reductions up to $50,000. AEP Ohio\u2019s HELP covers low-income households.",
+      "Almost no heat pump money is open in Ohio right now. Ohio Power (formerly AEP Ohio) pays up to $15,000 through its income-qualified HELP program for homes with electric heat, but applications are paused until January 2027. The state\u2019s $249M in IRA rebates (HEAR/HOMES) have not launched, and most utility rebates ended under HB 6. HWAP weatherization is free for low-income households, with county waiting lists. Federal 25C/25D ended December 31, 2025.",
     sources: [
       {
-        label: "Ohio Department of Development",
-        url: "https://development.ohio.gov",
+        label: "Ohio Department of Development \u2014 Home Energy Savings Program",
+        url: "https://development.ohio.gov/individual/energy-assistance/energy-savings",
       },
       {
-        label: "Ohio Treasurer \u2014 ECO-Link Program",
-        url: "https://www.tos.ohio.gov/",
+        label: "Ohio Treasurer \u2014 Programs for Ohioans & Small Businesses",
+        url: "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/",
       },
       {
-        label: "AEP Ohio HELP Program",
+        label: "Ohio Power (formerly AEP Ohio) \u2014 HELP Program",
         url: "https://www.aepohio.com/homeupgrades",
       },
       {
-        label: "Ohio Energy Help (HWAP)",
-        url: "https://energyhelp.ohio.gov",
+        label: "Ohio Power \u2014 HELP Program Manual (February 2026)",
+        url: "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_Program-Manual_V3-1v1.pdf",
+      },
+      {
+        label: "Ohio Power \u2014 HELP Customer Fact Sheet",
+        url: "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_HELP-Program-Customer-Fact-Sheet_V2.pdf",
+      },
+      {
+        label: "Ohio Job & Family Services \u2014 Energy Assistance (HWAP)",
+        url: "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
       },
       {
         label: "AES Ohio \u2014 HB 6 Program End Notice",
         url: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
+      },
+      {
+        label: "PUCO \u2014 Duke Energy Ohio electric security plan",
+        url: "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio",
       },
       {
         label: "FirstEnergy Ohio Efficiency Programs",
@@ -1675,7 +1687,19 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "Ohio Consumers\u2019 Counsel \u2014 HWAP Factsheet",
-        url: "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program",
+        url: "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (HEAR rules)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Ohio JFS \u2014 2026 HWAP State Plan",
+        url: "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/Energy%20and%20Community%20Assistance/PY2026_OH-HWAP_State_Plan_-_APPROVED_1.pdf",
+      },
+      {
+        label: "U.S. EIA \u2014 Main Heating Fuel by State (2020)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
