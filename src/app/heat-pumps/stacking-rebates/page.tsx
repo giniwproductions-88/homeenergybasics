@@ -438,7 +438,7 @@ export default function StackingRebatesPage() {
             <Link href="/heat-pumps/states/nh" className="text-brand-600 hover:underline">
               New Hampshire
             </Link>{" "}
-            — Above 150% AMI (HEAR not yet available)
+            — Above 150% AMI (over the HEAR income limit)
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
@@ -449,11 +449,10 @@ export default function StackingRebatesPage() {
               Total stacked: ~$1,900–$6,650 (depending on system size and tier)
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              When HEAR launches (NH DOE expects Fall 2026), income-qualifying
-              households replacing existing electric equipment will be able to add up
-              to $8,000 on top — DOE Program Notice 26-2 removed fuel-switching
-              upgrades from HEAR, so an oil or propane replacement does not reach it.
-              Projects started before HEAR launches are not retroactively eligible.
+              New Hampshire opened HEAR in November 2026. Households at or below 150%
+              AMI can add up to $8,000, either by replacing electric heat or by adding
+              a heat pump and keeping their oil or propane system. HEAR isn&apos;t
+              retroactive, so apply before work starts.
             </p>
           </div>
 

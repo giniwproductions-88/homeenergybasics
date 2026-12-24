@@ -52,10 +52,10 @@ const strongStates: StateTier[] = [
   { code: "AZ", name: "Arizona", headlineAmount: "Up to $8,000", primaryProgram: "Efficiency Arizona HEAR", note: "HEAR for ≤150% AMI. SRP Cool Cash adds $1,125. APS eliminated rebates." },
   { code: "DC", name: "Washington DC", headlineAmount: "Up to $9,800", primaryProgram: "DCSEU electrification", note: "Up to $5,000 for heat pumps + $3,200 electrification service rebates." },
   { code: "VT", name: "Vermont", headlineAmount: "Up to $7,950", primaryProgram: "Efficiency VT + BED", note: "Burlington Electric pays up to $7,950 for income-qualified ducted systems." },
+  { code: "NH", name: "New Hampshire", headlineAmount: "Up to $14,000", primaryProgram: "Energy Saver NH (HEAR) + NHSaves", note: "HEAR open since November 2026: up to $8,000 for a heat pump at or below 150% AMI, including homes that keep oil or propane heat. NHSaves $250–$2,000/ton. R-410A banned from qualified list." },
 ];
 
 const moderateStates: StateTier[] = [
-  { code: "NH", name: "New Hampshire", headlineAmount: "$250–$2,000/ton", primaryProgram: "NHSaves + NE Accelerator", note: "$2,000/ton enhanced electric-resistance tier since March 2026. HEAR approved; NH DOE expects launch Fall 2026. R-410A banned from qualified list." },
   { code: "OR", name: "Oregon", headlineAmount: "$800–$3,000", primaryProgram: "Energy Trust + ODOE HP3", note: "Energy Trust $800–$3,000; ODOE HP3 adds up to $2,000. No state tax credit (RETC expired 2017). HEAR/HOMES not yet launched." },
   { code: "CT", name: "Connecticut", headlineAmount: "$250–$1,000/ton", primaryProgram: "Energize CT", note: "Smart-E Loan at 1.99% APR on 5-year terms, August 1–December 31, 2026. HEAR funded but not available." },
   { code: "MN", name: "Minnesota", headlineAmount: "Up to $2,600", primaryProgram: "Xcel + CenterPoint", note: "Save Energy MN (HEAR + $4,000 state rebate) has not launched." },

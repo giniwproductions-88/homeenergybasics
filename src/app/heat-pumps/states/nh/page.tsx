@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "New Hampshire Heat Pump Rebates 2026: $2,000/Ton NHSaves + $650 Accelerator | Home Energy Basics",
+    "New Hampshire Heat Pump Rebates 2026: Up to $8,000 HEAR + $2,000/Ton NHSaves | Home Energy Basics",
   description:
-    "NHSaves up to $2,000/ton, NE Accelerator $650. HEAR ($8,000, electric replacements only) expected Fall 2026. Federal credits ended. Every NH heat pump incentive.",
+    "HEAR is open: up to $8,000 for a heat pump, by income. NHSaves up to $2,000/ton, NE Accelerator $650. Federal credits ended. Every NH heat pump incentive.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/nh",
   },
   openGraph: {
     title: "New Hampshire Heat Pump Rebates 2026",
     description:
-      "NHSaves up to $2,000/ton plus $650 NE Accelerator — the complete guide to New Hampshire heat pump incentives after federal credits expired.",
+      "HEAR up to $8,000 by income, NHSaves up to $2,000/ton, and $650 from the NE Accelerator — the complete guide to New Hampshire heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/nh",
     type: "article",
     publishedTime: "2026-03-22T21:37:55-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in New Hampshire in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "NHSaves offers $250 per ton (standard) or up to $2,000 per ton (replacing electric resistance heat, Eversource/Liberty/Unitil as of March 23, 2026). NHEC offers up to $2,000 per ton for electric resistance replacement. The New England Heat Pump Accelerator adds $650 per outdoor unit. Heat pump water heaters receive $900 from NHSaves; the Accelerator offers $300 per HPWH, though NHSaves rules may prevent combining both on one unit. There is no federal tax credit for 2026 installations. HEAR rebates (up to $8,000, and limited by DOE's May 2026 rules to replacing existing electric equipment) are expected to launch Fall 2026.",
+        text: "NHSaves offers $250 per ton (standard) or up to $2,000 per ton (replacing electric resistance heat, Eversource/Liberty/Unitil as of March 23, 2026). NHEC offers up to $2,000 per ton for electric resistance replacement. The New England Heat Pump Accelerator adds $650 per outdoor unit. Heat pump water heaters receive $900 from NHSaves; the Accelerator offers $300 per HPWH, though NHSaves rules may prevent combining both on one unit. There is no federal tax credit for 2026 installations. HEAR, run as Energy Saver NH, opened to applications in November 2026 and covers up to $8,000 of a heat pump for households at or below 150% of Area Median Income.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack NHSaves and HEAR rebates in New Hampshire?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "NHSaves rebates (ratepayer-funded) can stack with HEAR (federally funded) since they come from different funding sources. However, the NE Heat Pump Accelerator (also federally funded via CPRG grants) likely will not stack with HEAR. Total combined incentives cannot exceed 100% of project cost.",
+        text: "NHSaves rebates (ratepayer-funded) can stack with HEAR (federally funded) since they come from different funding sources. HEAR can\u2019t be combined with another federal grant for the same upgrade, and the NE Heat Pump Accelerator is federally funded, so don\u2019t count on both. Total combined incentives cannot exceed 100% of project cost.",
       },
     },
     {
@@ -53,10 +53,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "Should I wait for HEAR before installing a heat pump in New Hampshire?",
+      name: "Can I get a HEAR rebate if I heat with oil or propane?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "If you heat with oil or propane, no \u2014 there is nothing to wait for. DOE Program Notice 26-2, effective May 29, 2026, removed fuel-switching upgrades from HEAR: rebates now apply only when replacing existing electric equipment with more efficient electric equipment. Replacing an oil or propane system does not qualify, so an oil or propane household should weigh the ~$1,400 available today from NHSaves plus the Accelerator against the cost of waiting, not against a HEAR rebate. If you are replacing electric resistance heat, up to $2,000/ton is available now at Eversource/Liberty/Unitil and HEAR could add to that for income-qualified households \u2014 but HEAR has not launched in New Hampshire, and projects started before it launches are not eligible.",
+        text: "Yes, if you keep your current system. Energy Saver NH says a home can keep its fossil fuel heating system and add a heat pump that still qualifies. HEAR won\u2019t pay for a heat pump that replaces an oil, propane, or gas system, because DOE Program Notice 26-2 ended rebates for fuel switching. Households below 80% of Area Median Income can get up to 100% of the cost, and households from 80% to 150% can get up to 50%, both up to $8,000. Your home must meet the program\u2019s insulation and air sealing standard first. Apply and sign a quote from a Registered Contractor before any work starts, because the rebate comes off the contractor\u2019s price.",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "Who administers New Hampshire\u2019s heat pump programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "NHSaves rebates are administered jointly by New Hampshire\u2019s four electric utilities: Eversource, Liberty, Unitil, and NH Electric Cooperative. The NE Heat Pump Accelerator is administered by the Northeast Energy Efficiency Partnerships (NEEP). HEAR will be administered by the NH Department of Energy when it launches.",
+        text: "NHSaves rebates are administered jointly by New Hampshire\u2019s four electric utilities: Eversource, Liberty, Unitil, and NH Electric Cooperative. The NE Heat Pump Accelerator is administered by the Northeast Energy Efficiency Partnerships (NEEP). HEAR is run by the NH Department of Energy through Energy Saver NH, with Everblue as its contractor.",
       },
     },
   ],
@@ -103,7 +103,7 @@ export default function NewHampshirePage() {
             New Hampshire Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            New Hampshire heat pump incentives have two layers active right now: NHSaves utility rebates (up to <strong>$2,000 per ton</strong> for electric resistance replacement) and the new <strong>$650</strong> NE Heat Pump Accelerator. Federal tax credits expired December 31, 2025, and the state&apos;s HEAR program has not launched yet. This guide covers all major New Hampshire heat pump incentives available in 2026, including NHSaves, the NE Accelerator, HEAR status, and financing options. Here&apos;s what&apos;s actually available.
+            New Hampshire heat pump incentives have three layers active right now: HEAR rebates of up to <strong>$8,000</strong> for households at or below 150% of Area Median Income, NHSaves utility rebates (up to <strong>$2,000 per ton</strong> for electric resistance replacement), and the <strong>$650</strong> NE Heat Pump Accelerator. Federal tax credits expired December 31, 2025. This guide covers all major New Hampshire heat pump incentives available in 2026, including NHSaves, the NE Accelerator, HEAR, and financing options. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {nhIncentive.lastUpdated === nhIncentive.lastVerified ? (
@@ -140,15 +140,15 @@ export default function NewHampshirePage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">&#10003; Total Potential Savings</p>
-              <p className="text-sm text-green-900">$1,400 (standard tier, 3-ton system with Accelerator) to $10,650 (5-ton electric-resistance replacement with Accelerator). If HEAR launches, income-qualified households replacing electric heat could reach ~$11,000+ total incentives.</p>
+              <p className="text-sm text-green-900">$1,400 (standard tier, 3-ton system with Accelerator) to $10,650 (5-ton electric-resistance replacement with Accelerator). With HEAR, households below 80% of Area Median Income could reach ~$8,750 by adding a heat pump to an oil or propane home, or ~$14,000 by replacing electric resistance heat.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">&#10007; Federal Tax Credits Expired</p>
               <p className="text-sm text-red-900">Section 25C ($2,000) and Section 25D (30% geothermal) both expired December 31, 2025. No replacement legislation exists.</p>
             </div>
-            <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; HEAR Approved But Not Launched &mdash; Projects Before Launch Don&apos;t Qualify</p>
-              <p className="text-sm text-amber-900">New Hampshire&apos;s $34.7 million HEAR allocation is approved but the program has not launched; NH DOE expects Fall 2026, and a program launching now would do so under DOE&apos;s May 2026 rules, which cover electric replacements only. Projects started before the official launch date are not eligible for retroactive rebates. R-410A systems are banned from the NHSaves Qualified Product List for 2026 &mdash; only R-32 or R-454B qualify.</p>
+            <div className="md:col-span-2 bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">&#10003; HEAR is open: up to $8,000 for a heat pump</p>
+              <p className="text-sm text-green-900">New Hampshire opened HEAR to applications in November 2026 as Energy Saver NH. It covers up to 100% of the cost below 80% of Area Median Income (AMI), or 50% from 80% to 150% AMI. You can keep an oil or propane system and add a heat pump. Work done before you are approved doesn&apos;t qualify. R-410A systems are banned from the NHSaves Qualified Product List for 2026 &mdash; only R-32 or R-454B qualify.</p>
             </div>
           </div>
         </div>
@@ -345,7 +345,7 @@ export default function NewHampshirePage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Heat pump incentives are limited to <strong>two per dwelling</strong> (or one HPWH incentive). For heat pumps, these <strong>stack with NHSaves rebates</strong> (different funding sources &mdash; ratepayer vs. federal CPRG grants). For water heaters, NHSaves eligibility rules bar units already receiving HPWH incentives through another program &mdash; so the $300 Accelerator discount and the $900 NHSaves rebate may not combine on the same unit. The Accelerator will also <strong>likely not stack with HEAR</strong> when it launches, since both are federally funded.
+            Heat pump incentives are limited to <strong>two per dwelling</strong> (or one HPWH incentive). For heat pumps, these <strong>stack with NHSaves rebates</strong> (different funding sources &mdash; ratepayer vs. federal CPRG grants). For water heaters, NHSaves eligibility rules bar units already receiving HPWH incentives through another program &mdash; so the $300 Accelerator discount and the $900 NHSaves rebate may not combine on the same unit. HEAR can&apos;t be combined with another federal grant for the same upgrade, so don&apos;t count on the Accelerator and HEAR together.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
@@ -358,13 +358,13 @@ export default function NewHampshirePage() {
       {/* 7. HEAR Status */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">HEAR Rebates: Approved But Not Yet Launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">HEAR Rebates: Open Since November 2026</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            New Hampshire&apos;s HEAR program (Home Electrification and Appliance Rebates) has been approved by the U.S. Department of Energy. The state&apos;s <strong>$34.7 million</strong> allocation has been received, and NH DOE has selected Everblue as its program implementer &mdash; the Governor and Council approved the contract on March 25, 2026, and work is now underway. NH DOE expects launch in <strong>Fall 2026</strong>.
+            New Hampshire&apos;s Home Electrification and Appliance Rebates (HEAR) program is open. The NH Department of Energy runs it as Energy Saver NH, with Everblue as its contractor, and began taking applications in mid-November 2026. The state was awarded <strong>$34.7 million</strong>, and about <strong>$27.8 million</strong> of that is for rebates. It is open to existing single-family homes that the owner lives in. Applications for multifamily buildings open in 2027, and new construction isn&apos;t offered yet.
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">&#9888; HEAR no longer covers switching off oil, propane, or gas</p>
-            <p className="text-sm text-amber-900">DOE Program Notice 26-2, effective May 29, 2026, removed fuel-switching upgrades from HEAR nationwide: rebates apply only when replacing existing electric equipment with more efficient electric equipment, and new construction remains eligible. New Hampshire has not launched HEAR and has narrowed nothing itself &mdash; 26-2 binds programs already running and requires the rest to align before they launch. When New Hampshire launches, the caps below will reach a household replacing electric resistance heat or an older heat pump, not one replacing an oil, propane, or gas system.</p>
+            <p className="font-semibold text-amber-800 mb-1">&#9888; You can add a heat pump, but HEAR won&apos;t pay to replace oil, propane, or gas</p>
+            <p className="text-sm text-amber-900">Energy Saver NH says a home can keep its fossil fuel heating system and still get a HEAR rebate for a heat pump. It won&apos;t fund removing that system and switching fuels, because DOE Program Notice 26-2 ended rebates for fuel switching. A heat pump can also replace existing electric heating or cooling, including an older heat pump. If you keep your current system, your electricity use may go up.</p>
           </div>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -398,6 +398,12 @@ export default function NewHampshirePage() {
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Before a heat pump goes in, your home must meet the program&apos;s insulation and air sealing standard. If it doesn&apos;t, you use HEAR&apos;s insulation and air sealing rebate (up to <strong>$1,600</strong>) first. HEAR also covers a heat pump water heater (up to <strong>$1,750</strong>), plus an electrical panel (up to <strong>$4,000</strong>) and wiring (up to <strong>$2,500</strong>) when the new equipment needs them.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            To apply, check your income at <a href="https://energysavernh.org/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">energysavernh.org</a>, get a quote from a Registered Contractor, and sign it before work starts. The rebate comes straight off the contractor&apos;s price. Call 1-959-456-0117 with questions.
+          </p>
         </div>
       </section>
 
@@ -442,7 +448,7 @@ export default function NewHampshirePage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            NHSaves (ratepayer-funded) stacks with the NE Accelerator (federal CPRG). When HEAR launches, it should stack with NHSaves but likely not with the Accelerator (both federally funded) &mdash; and only for households replacing existing electric equipment, since 26-2 took fuel switching out of HEAR. The scenarios below show a typical <strong>3-ton ducted cold-climate system</strong> installed for <strong>$15,000</strong>.
+            NHSaves (ratepayer-funded) stacks with the NE Accelerator (federal CPRG). HEAR can be used with NHSaves, but not alongside another federal grant for the same upgrade, so don&apos;t count on the Accelerator too. The scenarios below show a typical <strong>3-ton ducted cold-climate system</strong> installed for <strong>$15,000</strong>.
           </p>
 
           <div className="space-y-4 mb-8">
@@ -452,28 +458,29 @@ export default function NewHampshirePage() {
                 <li>NHSaves standard tier (3 &#215; $250): $750</li>
                 <li>NE Heat Pump Accelerator (1 outdoor unit): $650</li>
                 <li>Federal tax credit: $0 (expired)</li>
-                <li>HEAR: $0 (above 150% AMI, and an oil replacement is outside HEAR either way)</li>
+                <li>HEAR: $0 (above 150% AMI)</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,400</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Replacing Oil (Today, and after HEAR launches)</p>
+              <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Adding a Heat Pump, Keeping Oil</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR: $0 &mdash; 26-2 removed fuel-switching upgrades, so an oil replacement does not qualify at any income level</li>
+                <li>HEAR (50% of the $15,000 cost): $7,500</li>
                 <li>NHSaves standard tier (3 &#215; $250): $750</li>
-                <li>NE Heat Pump Accelerator (1 outdoor unit): $650</li>
+                <li>NE Heat Pump Accelerator: $0 (not counted with HEAR)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,400 &mdash; unchanged by a HEAR launch</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,250</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI, replacing electric heat &mdash; After HEAR Launches (Best Case)</p>
+              <p className="font-semibold text-green-800 mb-2">Below 80% AMI &mdash; Replacing Electric Resistance Heat (Best Case)</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>HEAR (100% of costs, up to $8,000): $8,000 &mdash; requires replacing existing electric equipment</li>
-                <li>NHSaves standard tier (3 &#215; $250): $750</li>
+                <li>HEAR (100% of cost, up to $8,000): $8,000</li>
+                <li>NHSaves enhanced tier (3 &#215; $2,000): $6,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,750+</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$14,000</p>
+              <p className="text-sm text-green-800 mt-1">Adding a heat pump to an oil or propane home instead: $8,000 + $750 from NHSaves = ~$8,750.</p>
               <p className="text-sm text-green-800 mt-1">NHSaves Income-Eligible services (up to $15,000) may cover remaining costs for lowest-income households through Community Action Agencies.</p>
             </div>
           </div>
@@ -481,7 +488,7 @@ export default function NewHampshirePage() {
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
             <p className="text-sm text-gray-700">
-              For a 3-ton system installed for $15,000: most homeowners above 150% AMI pay <strong>$13,600 out of pocket</strong> today (NHSaves + Accelerator only). Electric resistance replacements at Eversource/Liberty/Unitil pay as little as <strong>$8,350</strong> ($6,000 enhanced rebate + $650 Accelerator). When HEAR launches, income-qualifying households replacing existing electric equipment could see costs drop to <strong>$6,100&ndash;$6,750</strong> or less; oil and propane replacements do not reach HEAR at all.
+              For a 3-ton system installed for $15,000: most homeowners above 150% AMI pay <strong>$13,600 out of pocket</strong> today (NHSaves + Accelerator only). Electric resistance replacements at Eversource/Liberty/Unitil pay as little as <strong>$8,350</strong> ($6,000 enhanced rebate + $650 Accelerator). With HEAR, households below 80% AMI could pay about <strong>$6,250</strong> to add a heat pump to an oil or propane home, or about <strong>$1,000</strong> to replace electric resistance heat. From 80% to 150% AMI, adding a heat pump to an oil or propane home would cost about <strong>$6,750</strong>.
             </p>
           </div>
         </div>
@@ -500,7 +507,7 @@ export default function NewHampshirePage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">&#10003; Best Candidates for a Heat Pump in New Hampshire</p>
-            <p className="text-sm text-green-900">Homeowners replacing oil or propane heating (58% of NH households &mdash; highest fuel cost savings). Homeowners replacing electric resistance heat ($2,000/ton enhanced rebate at Eversource/Liberty/Unitil). Income-qualifying households replacing electric heat, who can wait for HEAR (up to $8,000). Anyone with a failed system who needs immediate replacement &mdash; $1,400+ available today.</p>
+            <p className="text-sm text-green-900">Homeowners replacing oil or propane heating (58% of NH households &mdash; highest fuel cost savings). Homeowners replacing electric resistance heat ($2,000/ton enhanced rebate at Eversource/Liberty/Unitil). Households at or below 150% AMI, who can get up to $8,000 from HEAR by replacing electric heat or by adding a heat pump alongside oil or propane. Anyone with a failed system who needs immediate replacement &mdash; $1,400+ available today.</p>
           </div>
         </div>
       </section>
@@ -596,8 +603,12 @@ export default function NewHampshirePage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">What to Watch</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HEAR Launch Date</p>
-              <p className="text-sm text-gray-600 mt-1">NH DOE targets Fall 2026; whenever it launches, it will do so under DOE&apos;s 26-2 rules, which pay only on electric-to-electric upgrades. Monitor energy.nh.gov for the official announcement. Projects started before launch don&apos;t qualify for retroactive rebates.</p>
+              <p className="font-semibold text-gray-900">HEAR Wait Times</p>
+              <p className="text-sm text-gray-600 mt-1">Energy Saver NH says wait times are longer than expected while it reviews applications and trains more contractors. Apply early, and don&apos;t let work start until you have signed a quote that shows the discount.</p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">NHSaves Rates End December 30, 2026</p>
+              <p className="text-sm text-gray-600 mt-1">NHSaves heat pump rebates require installation by December 30, 2026, with the form postmarked by January 30, 2027. NHSaves has not posted its 2027 amounts, so check the new rates before you sign for a 2027 installation.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA Funding Runway</p>

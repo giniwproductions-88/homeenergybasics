@@ -318,7 +318,7 @@ export default function OklahomaPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             There is no launch date. The state expects to post a timeline in
-            late 2027. More than twenty states have launched HEAR programs
+            late 2027. Other states have launched HEAR programs
             — Oklahoma is not yet among them. Homeowners with urgent
             replacements should secure utility rebates now. Those with
             flexibility may benefit from waiting for HEAR launch announcements on

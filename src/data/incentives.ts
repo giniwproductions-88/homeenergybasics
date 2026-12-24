@@ -1078,9 +1078,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "New Hampshire",
     status: "open",
     lastVerified: "2026-09-06",
-    lastUpdated: "2026-09-06",
+    lastUpdated: "2026-12-24",
     summary:
-      "NHSaves rebates of $250–$2,000/ton are the primary incentive ($2,000/ton enhanced electric-resistance tier effective March 23, 2026), plus a $650/unit NE Heat Pump Accelerator. HEAR rebates (up to $8,000) are not yet launched — implementer Everblue is contracted, NH DOE expects launch Fall 2026, and 26-2 limits HEAR to electric-to-electric upgrades. Federal 25C/25D expired Dec 31, 2025. Projects started before HEAR launch are not eligible. R-410A banned from NHSaves qualified list for 2026.",
+      "HEAR is open as Energy Saver NH: up to $8,000 for a heat pump for households at or below 150% AMI, including homes that keep an oil or propane system. NHSaves pays $250–$2,000/ton ($2,000/ton for replacing electric resistance heat, installed by December 30, 2026). The NE Heat Pump Accelerator adds $650/unit but shouldn't be counted with HEAR. Federal 25C/25D expired Dec 31, 2025. R-410A banned from NHSaves qualified list for 2026.",
     sources: [
       {
         label: "NHSaves — Heat Pumps & Central A/C",
@@ -1093,6 +1093,18 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "NH DOE — HEAR Program",
         url: "https://www.energy.nh.gov/funding-opportunities/funding-opportunities-homeowners/home-electrification-and-appliance-rebates",
+      },
+      {
+        label: "Energy Saver NH — HEAR program rules",
+        url: "https://energysavernh.org/about-the-program/home-electrification-and-appliance-rebates-hear/",
+      },
+      {
+        label: "Energy Saver NH — FAQ",
+        url: "https://energysavernh.org/frequently-asked-questions/",
+      },
+      {
+        label: "New Hampshire Bulletin — HEAR applications open (December 11, 2026)",
+        url: "https://newhampshirebulletin.com/2026/12/11/state-now-accepting-applications-for-home-electrification-rebate-program/",
       },
       {
         label: "NH DOE — HOMES Program",

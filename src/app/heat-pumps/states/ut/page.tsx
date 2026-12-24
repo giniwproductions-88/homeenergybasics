@@ -497,7 +497,7 @@ export default function UtahPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$12,000–$18,000</strong> ducted dual-fuel heat pump installation along the Wasatch Front, most homeowners above 150% AMI will pay <strong>$9,350–$15,550 out of pocket</strong> after current utility rebates. If HEAR launches for income-qualified households, out-of-pocket costs could drop to <strong>$1,600–$7,550</strong> depending on income tier and system scope.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$12,000–$18,000</strong> ducted dual-fuel heat pump installation along the Wasatch Front, most homeowners above 150% AMI will pay <strong>$9,350–$15,550 out of pocket</strong> after current utility rebates. If HEAR launches for income-qualified households, out-of-pocket costs could drop to <strong>$1,350–$7,550</strong> depending on income tier and system scope.</p>
           </div>
 
           <p className="text-sm text-gray-500 mt-4">

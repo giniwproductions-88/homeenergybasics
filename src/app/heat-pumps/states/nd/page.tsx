@@ -576,7 +576,7 @@ export default function NorthDakotaPage() {
                 <li>OTP ccASHP rebate (4 tons × $1,000 with QI): $4,000</li>
                 <li>OTP heat pump water heater rebate: $200</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Theoretical maximum if HEAR launches: ~$17,950 (capped at $14,000 HEAR + $4,200 utility)</p>
+              <p className="font-semibold text-green-700 mt-2">Theoretical maximum if HEAR launches: ~$17,950 ($13,750 HEAR + $4,200 utility)</p>
               <p className="text-sm text-green-800 mt-1">Without HEAR (current reality): utility rebates only — ~$4,200 in OTP territory.</p>
             </div>
           </div>
