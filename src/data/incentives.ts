@@ -374,7 +374,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "WA",
     stateName: "Washington",
     status: "open",
-    lastVerified: "2026-08-22",
+    lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
       "Washington has a state program, a federal program on the way, and utility rebates. The state HEAR program (Climate Commitment Act, ~$103.6M) is open for households at or below 150% AMI, with amounts set by local administrators. The federal HARP/HOMES rebates (up to $8,000) were approved on December 2, 2026, and applications are expected in February 2027. PSE pays $1,500, or up to $4,000 income-qualified, through a PSE Trade Ally or REP contractor. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations completed by May 30, 2027). Federal tax credits (25C/25D) ended December 31, 2025.",
@@ -408,8 +408,32 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/ira-home-energy-rebates/",
       },
       {
-        label: "United Hub — WA HEAR administrator (Clark, King, Pierce, Thurston, Yakima)",
-        url: "https://www.wahear.com/",
+        label: "Spokane County — HEAR rebates",
+        url: "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H",
+      },
+      {
+        label: "Energy Smart Eastside — Boost Program (closed)",
+        url: "https://www.energysmarteastside.org/boost",
+      },
+      {
+        label: "Northwest Native Chamber — Vancouver HEAR",
+        url: "https://nwnc.org/hear/",
+      },
+      {
+        label: "Seattle HomeWise — Weatherization Program",
+        url: "https://www.seattle.gov/housing/homeowners/weatherization",
+      },
+      {
+        label: "WA Commerce — Weatherization",
+        url: "https://www.commerce.wa.gov/weatherization/",
+      },
+      {
+        label: "Avista — Heat pump discounts through contractors",
+        url: "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
+      },
+      {
+        label: "Clark Public Utilities — Heat pump program",
+        url: "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/",
       },
       {
         label: "IRS 25C (expired)",
@@ -1910,8 +1934,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://thda.org/weatherization",
       },
       {
-        label: "THDA \u2014 Weatherization Master File (income limit)",
-        url: "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
+        label: "DOE \u2014 How to Apply for Weatherization Assistance",
+        url: "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
       },
       {
         label: "DOE \u2014 Tennessee energy code status",
@@ -2300,17 +2324,13 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "SD",
     stateName: "South Dakota",
     status: "limited",
-    lastVerified: "2026-06-11",
+    lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
-      "South Dakota has no statewide heat pump program and was the first state to decline IRA HEAR/HOMES rebates outright ($68.56M). Federal credits expired. Utility rebates range from $0 (NorthWestern Energy) to $4,000 (Otter Tail Power) depending on provider.",
+      "South Dakota has no statewide heat pump program and was the first state to decline IRA HEAR/HOMES rebates outright ($68.56M). Federal credits expired. Utility rebates range from $0 (Xcel Energy and NorthWestern Energy) to $4,000 (Otter Tail Power) depending on provider.",
     sources: [
       {
-        label: "SD Bureau of Administration \u2014 Energy Management",
-        url: "https://boa.sd.gov/state-engineer/energy-management.aspx",
-      },
-      {
-        label: "SD Public Utilities Commission \u2014 Energy Efficiency",
+        label: "SD Public Utilities Commission \u2014 Geothermal property tax exemption (its tax credit section is out of date)",
         url: "https://puc.sd.gov/energyefficiency/default.aspx",
       },
       {
@@ -2335,15 +2355,55 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "Black Hills Energy \u2014 SD Electric Residential Rebates",
-        url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/south-dakota-electric-residential-rebates",
+        url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/electric-residential-rebates-south-dakota-and-weston",
       },
       {
-        label: "MRES Bright Energy Solutions",
-        url: "https://www.brightenergysolutions.com",
+        label: "Bright Energy Solutions \u2014 2026 home rebates (PDF)",
+        url: "https://www.brightenergysolutions.com/general-uploads/BES_2026_Home_TriFold_Brochure.pdf",
       },
       {
         label: "SD Dept. of Social Services \u2014 Weatherization",
-        url: "https://dss.sd.gov/economicassistance/energyassistance/weatherization.aspx",
+        url: "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx",
+      },
+      {
+        label: "Xcel Energy \u2014 South Dakota home rebates",
+        url: "https://sd.my.xcelenergy.com/s/residential/home-rebates",
+      },
+      {
+        label: "Xcel Energy \u2014 South Dakota heating rates",
+        url: "https://sd.my.xcelenergy.com/s/residential/heating-cooling/heating-upgrade-rebates",
+      },
+      {
+        label: "Sioux Falls Development Foundation \u2014 Local utilities",
+        url: "https://siouxfallsdevelopment.com/doing-business/infrastructure/utilities/",
+      },
+      {
+        label: "Central Electric Cooperative \u2014 Rebates",
+        url: "https://www.centralec.coop/rebates-incentives",
+      },
+      {
+        label: "Bright Energy Solutions \u2014 Member utilities",
+        url: "https://www.brightenergysolutions.com/members",
+      },
+      {
+        label: "NorthWestern Energy \u2014 Ways to save",
+        url: "https://www.northwesternenergy.com/billing-payment/ways-to-save",
+      },
+      {
+        label: "SDCL 10-4-44 \u2014 Geothermal property tax exemption",
+        url: "https://sdlegislature.gov/Statutes/10-4-44",
+      },
+      {
+        label: "HARDI \u2014 South Dakota rejects IRA rebate funds (August 2024)",
+        url: "https://hardinet.org/posts/advocacy/south-dakota-rejects-ira-funds-for-statewide-electrification-rebate-programs",
+      },
+      {
+        label: "KORN News Radio \u2014 South Dakota\u2019s rebate allocation (October 2024)",
+        url: "https://kornradio.com/latestnews/advocates-turn-in-petition-urging-acceptance-of-69m-for-energy-rebates-no-response-from-noem/",
+      },
+      {
+        label: "WOWT \u2014 Black Hills and NorthWestern complete merger (November 2026)",
+        url: "https://www.wowt.com/2026/11/16/black-hills-northwestern-energy-complete-merger-bright-horizon-energy/",
       },
     ],
   },

@@ -63,7 +63,7 @@ export default function WashingtonPage() {
         name: "How do I apply for Washington\u2019s state HEAR program?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The state HEAR program operates through local community administrators, not a single statewide portal. Email HomeRebates@commerce.wa.gov to find your local administrator. Known administrators include United Hub (wahear.com) serving Clark, King, Pierce, Thurston, and Yakima counties, and Spokane County Housing and Community Development.",
+          text: "The state HEAR program runs through local administrators, not one statewide portal. Commerce listed 32 of them as of December 2, 2026, including the City of Seattle, Energy Smart Eastside, the Metropolitan Development Council in Tacoma, South Puget Sound Habitat for Humanity, and Spokane County. Each sets its own amounts and income limit. If your area isn\u2019t listed, email HomeRebates@commerce.wa.gov.",
         },
       },
       {
@@ -140,7 +140,7 @@ export default function WashingtonPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ State HEAR — Active Now</p>
-              <p className="text-sm text-green-900">~$103.6M from Climate Commitment Act. For households ≤150% AMI. Apply through local community administrators. Equipment must be ENERGY STAR or AHRI certified (ask your administrator about other equipment rules).</p>
+              <p className="text-sm text-green-900">~$103.6M from Climate Commitment Act. For households ≤150% AMI, though some administrators set a lower limit. Apply through local community administrators. Equipment must be ENERGY STAR or AHRI certified (ask your administrator about other equipment rules).</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates — Active</p>
@@ -148,7 +148,7 @@ export default function WashingtonPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$1,500–$2,000 (above 150% AMI) from utility rebates alone — the largest amounts (PSE&apos;s $4,000 gas-to-heat-pump rebate, Seattle&apos;s $6,000 Clean Heat total) are income-qualified. Income-qualified households may be able to add state HEAR, but check first, because PSE limits combining its rebates with others. Costs could approach zero for some households once HARP opens.</p>
+              <p className="text-sm text-green-900">$300–$2,500 at any income from utility rebates alone, depending on your utility — the largest amounts (PSE&apos;s $4,000 gas-to-heat-pump rebate, Seattle&apos;s $6,000 Clean Heat total) are income-qualified. Income-qualified households may be able to add state HEAR, but check first, because PSE limits combining its rebates with others. Costs could approach zero for some households once HARP opens.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -189,37 +189,166 @@ export default function WashingtonPage() {
             The program is expanding: Commerce&apos;s most recent award round distributed roughly <strong>$39.3 million</strong> to <strong>40 local third-party administrators</strong> — counties, cities, PUDs, tribal governments, and community organizations, from King County ($3.8M) to Yakama Nation Housing Authority ($1.65M) — funded through the 2025 biennial and 2026 supplemental budgets. Beyond households, eligibility extends to small businesses and nonprofits with 50 or fewer employees and to DSHS-licensed adult family homes.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Rebate levels and application processes are set by each administrator, and not every administrator offers every rebate or uses identical eligibility criteria — confirm with your local administrator. United Hub, for example, funds <strong>50%</strong> of qualified equipment purchase and installation costs for homeowners below 150% AMI, and <strong>100%</strong> for homeowners below 80% AMI, in its five counties. Commerce lists each administrator once its contract is final. If none is listed for your area, the contract may still be pending, or no organization was funded to serve it.
+            Each administrator sets its own rebate amounts, income limit and application steps, so confirm them with yours before you sign a contract. Commerce lists 32 administrators as of December 2, 2026, and adds each one once its contract is final. The 29 in the table work with households. The other three serve only businesses or nonprofits. If none is listed for your area, the contract may still be pending, or no organization was funded to serve it.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Known Active Administrators</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Who to Contact, by Area</h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Administrator</th>
-                  <th className="text-left p-3 font-semibold">Counties Served</th>
-                  <th className="text-left p-3 font-semibold">Apply</th>
+                  <th className="text-left p-3 font-semibold">Where you live</th>
+                  <th className="text-left p-3 font-semibold">Who to contact</th>
+                  <th className="text-left p-3 font-semibold">Income limit</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">United Hub</td>
-                  <td className="p-3">Clark, King, Pierce, Thurston, Yakima</td>
-                  <td className="p-3"><a href="https://www.wahear.com/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">wahear.com</a></td>
+                  <td className="p-3">Seattle</td>
+                  <td className="p-3">City of Seattle</td>
+                  <td className="p-3">150% AMI</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Spokane County HCD</td>
+                  <td className="p-3">Bellevue, Issaquah, Kirkland, Mercer Island, Redmond, Sammamish</td>
+                  <td className="p-3">Energy Smart Eastside</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Shoreline</td>
+                  <td className="p-3">City of Shoreline</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Duvall</td>
+                  <td className="p-3">King County</td>
+                  <td className="p-3">120% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">King County</td>
+                  <td className="p-3">Seattle 2030 District</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Tacoma</td>
+                  <td className="p-3">Metropolitan Development Council</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">South Pierce County (Ohop Mutual customers only)</td>
+                  <td className="p-3">Ohop Mutual</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Thurston County, including Olympia, Lacey and Tumwater</td>
+                  <td className="p-3">South Puget Sound Habitat for Humanity</td>
+                  <td className="p-3">120% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Vancouver (city limits)</td>
+                  <td className="p-3">Northwest Native Chamber, for the City of Vancouver</td>
+                  <td className="p-3">80% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Snohomish, Kitsap and Island counties</td>
+                  <td className="p-3">For The People</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Whatcom, Skagit, San Juan and Island counties</td>
+                  <td className="p-3">Opportunity Council</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Skagit County</td>
+                  <td className="p-3">Triumph Teen Life Center</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Clallam County (Clallam PUD customers only)</td>
+                  <td className="p-3">Clallam PUD</td>
+                  <td className="p-3">80% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Mason County, plus Mason PUD 1 customers in Jefferson County</td>
+                  <td className="p-3">Mason PUD 1</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Grays Harbor and Pacific counties</td>
+                  <td className="p-3">Coastal Community Action</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Cowlitz County</td>
+                  <td className="p-3">Cowlitz PUD</td>
+                  <td className="p-3">80% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Klickitat County, plus Klickitat PUD customers in Benton, Skamania and Yakima counties</td>
+                  <td className="p-3">Klickitat PUD</td>
+                  <td className="p-3">80% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Kittitas County</td>
+                  <td className="p-3">HopeSource</td>
+                  <td className="p-3">80% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Yakima and Klickitat counties</td>
+                  <td className="p-3">Yakima Valley Farm Workers Clinic</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Yakima, Grant and Adams counties</td>
+                  <td className="p-3">Opportunities Industrialization Center</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Yakima, Walla Walla, Benton, Columbia and Franklin counties</td>
+                  <td className="p-3">Sustainable Living Center</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Richland</td>
+                  <td className="p-3">City of Richland</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Stevens County</td>
+                  <td className="p-3">Stevens County</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
                   <td className="p-3">Spokane County</td>
-                  <td className="p-3"><a href="https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">spokanecounty.gov</a></td>
+                  <td className="p-3">Spokane County, through SNAP (waitlist)</td>
+                  <td className="p-3">150% AMI</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3 text-gray-500">Other counties</td>
-                  <td className="p-3 text-gray-500" colSpan={2}>Email HomeRebates@commerce.wa.gov to find your local administrator</td>
+                  <td className="p-3">Spokane&apos;s East Central neighborhood</td>
+                  <td className="p-3">Ready 2 Serve Ministries</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Adams, Asotin, Benton, Columbia, Franklin, Garfield, Grant, Klickitat, Lincoln, Spokane, Walla Walla, Whitman and Yakima counties</td>
+                  <td className="p-3">WOW Women of Wisdom Tricities</td>
+                  <td className="p-3">150% AMI</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Tribal members</td>
+                  <td className="p-3">Jamestown S&apos;Klallam Tribe, Skokomish Tribe, or Suquamish Tribe (elder households only)</td>
+                  <td className="p-3">150% AMI for Jamestown S&apos;Klallam and Skokomish; ask Suquamish</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Anywhere else</td>
+                  <td className="p-3">Email HomeRebates@commerce.wa.gov</td>
+                  <td className="p-3">—</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Phone numbers and emails are on Commerce&apos;s contact list, linked from its <a href="https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/hear/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">State HEAR page</a>. Spokane County&apos;s first round of money is spent or committed. It has new funding for 2026 and asks residents to contact SNAP and join the waitlist.
+          </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">What is AMI and do I qualify?</p>
@@ -328,7 +457,7 @@ export default function WashingtonPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Seattle City Light</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Standard rebates of <strong>$300–$600</strong>, with a <strong>$2,000</strong> instant rebate at any income for oil-to-heat-pump conversions under the city&apos;s Clean Heat program (targeting oil-free Seattle by 2030). Moderate-income households (81–150% AMI) get a <strong>$4,000 bonus</strong> on top — up to <strong>$6,000 total</strong> — for installations completed by <strong>May 30, 2027</strong>; the bonus is funded by the state HEAR program. Clean Heat currently applies to qualifying Mitsubishi heat pumps installed by participating contractors, and lower-income households may qualify for a free conversion through the Office of Housing. The <strong>HomeWise Program</strong> provides free heat pump installations for income-eligible Seattle households. The <strong>Energy Smart Eastside</strong> collaborative (Bellevue, Issaquah, Kirkland, Mercer Island, Redmond, Sammamish) offers a Boost Program that fully covers heat pump costs for households at ≤80% AMI, stackable with PSE utility incentives.
+            Standard rebates of <strong>$300–$600</strong>, with a <strong>$2,000</strong> instant rebate at any income for oil-to-heat-pump conversions under the city&apos;s Clean Heat program (targeting oil-free Seattle by 2030). Moderate-income households (81–150% AMI) get a <strong>$4,000 bonus</strong> on top — up to <strong>$6,000 total</strong> — for installations completed by <strong>May 30, 2027</strong>; the bonus is funded by the state HEAR program. Clean Heat currently applies to qualifying Mitsubishi heat pumps installed by participating contractors, and lower-income households may qualify for a free conversion through the Office of Housing. The <strong>HomeWise Program</strong> gives income-eligible households free energy upgrades, which can include a ductless heat pump in a home with electric heat, or an oil-to-heat-pump conversion inside city limits. The <strong>Energy Smart Eastside</strong> collaborative (Bellevue, Issaquah, Kirkland, Mercer Island, Redmond, Sammamish) has its own heat pump rebates, which can be combined with utility incentives. Its Boost Program, which pays the full cost for homeowners below 80% AMI, is closed to new applications in all six cities.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Other Utilities</h3>
@@ -349,7 +478,7 @@ export default function WashingtonPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Clark Public Utilities</td>
-                  <td className="p-3 font-semibold">$500–$1,250</td>
+                  <td className="p-3 font-semibold">$500–$1,250 ducted; $900 ductless</td>
                   <td className="p-3">Clark County</td>
                 </tr>
                 <tr className="border-b">
@@ -359,14 +488,14 @@ export default function WashingtonPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Avista</td>
-                  <td className="p-3 font-semibold">$500–$1,000</td>
+                  <td className="p-3 font-semibold">$300–$600</td>
                   <td className="p-3">Eastern WA (Spokane area)</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            All utility rebate amounts are subject to change and should be confirmed before purchasing. Avista amounts may change — verify at 1-800-227-9187 or rebates@myavista.com.
+            All utility rebate amounts are subject to change and should be confirmed before purchasing. Avista pays through participating distributors, not a customer form. Questions: 1-800-227-9187 or rebates@myavista.com.
           </p>
         </div>
       </section>
@@ -409,7 +538,7 @@ export default function WashingtonPage() {
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — PSE Territory (Current)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>PSE income-qualified (electric resistance → HP): $2,400</li>
-                <li>State HEAR (through local administrator): varies — United Hub pays 50% of qualified project costs in its five counties</li>
+                <li>State HEAR: amount set by your local administrator</li>
                 <li>Federal HARP: $0 (applications expected February 2027)</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,400, plus state HEAR if both programs allow it</p>
@@ -419,7 +548,7 @@ export default function WashingtonPage() {
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI — PSE Territory (Once HARP Opens)</p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>PSE income-qualified (electric resistance → HP): $2,400</li>
-                <li>State HEAR: varies by administrator — United Hub funds 100% of qualified costs below 80% AMI in its five counties</li>
+                <li>State HEAR: amount set by your local administrator</li>
                 <li>Federal HARP: up to $8,000 (replacing electric heat)</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">Some households could see near-zero out-of-pocket costs if the programs can be combined</p>
@@ -428,7 +557,7 @@ export default function WashingtonPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$6,000–$13,500 out of pocket</strong> after utility rebates ($1,500–$2,000 depending on utility). Income-qualified households in PSE territory with active state HEAR can cut that significantly if both programs allow it. Once federal HARP opens, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$5,500–$14,700 out of pocket</strong> after utility rebates ($300–$2,500 depending on utility). Income-qualified households in PSE territory with active state HEAR can cut that significantly if both programs allow it. Once federal HARP opens, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
           </div>
         </div>
       </section>
@@ -438,15 +567,15 @@ export default function WashingtonPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization Assistance</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Washington&apos;s Weatherization Assistance Program provides free energy efficiency upgrades for income-qualified households. Contact the Washington Department of Commerce at <a href="https://www.commerce.wa.gov/weatherization/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">commerce.wa.gov/weatherization</a> for more information.
+            Washington&apos;s Weatherization Assistance Program provides free energy efficiency upgrades for income-qualified households. It is open to homeowners and renters who earn up to 200% of the federal poverty level, 60% of state median income or 80% of area median income. An energy audit decides what gets done, so a heat pump isn&apos;t guaranteed. Contact the Washington Department of Commerce at <a href="https://www.commerce.wa.gov/weatherization/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">commerce.wa.gov/weatherization</a> for more information.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The City of Seattle&apos;s HomeWise Program and Energy Smart Eastside&apos;s Boost Program both provide no-cost heat pump installations for income-eligible households, effectively serving as enhanced weatherization pathways.
+            Seattle&apos;s HomeWise Program does similar work for free and can include a heat pump.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Washington Heat Pump Incentives</p>
-            <p className="text-sm text-green-900">Income-qualified PSE customers replacing electric resistance heating — $2,400 utility rebate, plus state HEAR if both programs allow it. Seattle residents heating with oil — $2,000 Clean Heat rebate at any income, up to $6,000 for moderate-income households (installations completed by May 30, 2027). Eastside residents (Bellevue, Kirkland, Redmond, etc.) at ≤80% AMI — Energy Smart Eastside Boost covers full cost plus PSE stacks. Any household at ≤150% AMI — apply to state HEAR through your local administrator now. Federal HARP applications are expected in February 2027.</p>
+            <p className="text-sm text-green-900">Income-qualified PSE customers replacing electric resistance heating — $2,400 utility rebate, plus state HEAR if both programs allow it. Seattle residents heating with oil — $2,000 Clean Heat rebate at any income, up to $6,000 for moderate-income households (installations completed by May 30, 2027). Eastside residents (Bellevue, Kirkland, Redmond and nearby cities) — ask Energy Smart Eastside about its rebates, which combine with utility ones. Households at or below 150% AMI — find your area&apos;s administrator in the table above and check its income limit, which can be as low as 80% AMI. Federal HARP applications are expected in February 2027.</p>
           </div>
         </div>
       </section>
@@ -504,7 +633,7 @@ export default function WashingtonPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Avista customers in Eastern WA — federal HARP will be especially important</p>
-            <p className="text-sm text-blue-900">Avista rebates are more modest ($500–$1,000) than western Washington utilities. Federal HARP applications are expected in February 2027. HARP could be a major funding source for Eastern Washington households replacing electric resistance heating with cold-climate heat pumps, but it won&apos;t pay to replace a gas system.</p>
+            <p className="text-sm text-blue-900">Avista pays $300–$600 per outdoor unit, less than PSE, Tacoma Power or Snohomish PUD. They reach you as a discount through your contractor, who can choose whether to pass it on, so ask for it in the quote. Federal HARP applications are expected in February 2027. HARP could be a major funding source for Eastern Washington households replacing electric resistance heating with cold-climate heat pumps, but it won&apos;t pay to replace a gas system.</p>
           </div>
         </div>
       </section>
@@ -529,7 +658,7 @@ export default function WashingtonPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">For state HEAR (CCA-funded, active now)</p>
-                <p className="text-sm text-gray-700">Contact your local administrator. Email <strong>HomeRebates@commerce.wa.gov</strong> to find yours, or visit <a href="https://www.wahear.com/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">wahear.com</a> for Clark, King, Pierce, Thurston, and Yakima counties.</p>
+                <p className="text-sm text-gray-700">Find your area in the table above and contact that administrator. If your area isn&apos;t listed, email <strong>HomeRebates@commerce.wa.gov</strong> or check the <a href="https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/hear/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">State HEAR page</a>.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -538,7 +667,7 @@ export default function WashingtonPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">For federal HARP/HOMES (expected February 2027)</p>
-                <p className="text-sm text-gray-700">Applications aren&apos;t open yet. Guidehouse will run them statewide. Sign up for updates at <a href="https://www.commerce.wa.gov/energy-incentives/ira-home-energy-rebates/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">WA Commerce IRA page</a>.</p>
+                <p className="text-sm text-gray-700">Applications aren&apos;t open yet. Guidehouse will run them statewide. Sign up for updates at <a href="https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/ira-home-energy-rebates/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">WA Commerce IRA page</a>.</p>
               </div>
             </div>
             <div className="flex gap-4">
