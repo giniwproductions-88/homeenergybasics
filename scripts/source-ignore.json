@@ -144,11 +144,6 @@
     "note": "Muted 2026-07-21 in 136be40 (\"mute tos.ohio.gov\"). The subject records the action, not the reason. No reason found in the commit history or CLAUDE.md.",
     "review": "2026-10-19"
   },
-  "https://coloradosun.com/2026/02/19/heat-pump-colorado-rebates-contractors/": {
-    "reason": "UNKNOWN - needs adjudication",
-    "note": "Muted 2026-07-24 in ab071ea (\"scraper maintenance: ... mutes\"). The subject records no per-URL reason. No reason found in the commit history or CLAUDE.md.",
-    "review": "2026-10-22"
-  },
   "https://www.wyomingpublicmedia.org/natural-resources-energy/2025-04-11/a-wyoming-program-to-help-people-save-on-electric-bills-is-held-up-in-federal-funds-freeze": {
     "reason": "UNKNOWN - needs adjudication",
     "note": "Muted 2026-07-24 in ab071ea (\"scraper maintenance: ... mutes\"). The subject records no per-URL reason. No reason found in the commit history or CLAUDE.md.",

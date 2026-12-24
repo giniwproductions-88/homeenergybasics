@@ -94,6 +94,9 @@ const HUMAN_VERIFY_HOSTS = [
   // behind the wall). Host-level match catches exactly the two Commerce
   // pages; minneapolismn.gov does NOT match (different host suffix).
   "mn.gov",
+  // my.salesforce.com: Xcel's Colorado rebate sheet only loads through a script
+  // viewer, so a plain fetch never sees the amounts.
+  "my.salesforce.com",
 ];
 
 function isHumanVerify(url) {
