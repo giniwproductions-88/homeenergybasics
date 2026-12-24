@@ -63,7 +63,7 @@ export default function MississippiPage() {
         name: "Do I need a cold-climate heat pump in Mississippi?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. Mississippi sits in IECC Climate Zones 2A and 3A (Hot-Humid), with winter design temperatures ranging from about 19\u00b0F in Tupelo to 32\u00b0F on the Gulf Coast. Standard air-source heat pumps operate efficiently year-round across the entire state. Cold-climate rated systems are unnecessary and may cost more without meaningful benefit.",
+          text: "No. Most of Mississippi is in IECC Climate Zone 3A, and the counties nearest the Gulf Coast are in Zone 2A, with winter design temperatures ranging from about 19\u00b0F in Tupelo to 32\u00b0F on the Gulf Coast. Standard air-source heat pumps operate efficiently year-round across the entire state. Cold-climate rated systems are unnecessary and may cost more without meaningful benefit.",
         },
       },
       {
@@ -633,8 +633,9 @@ export default function MississippiPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Climate context</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Mississippi sits in IECC Climate Zones 2A (southern) and 3A (northern) — both classified
-            as Hot-Humid. Standard air-source heat pumps operate efficiently year-round across the
+            The counties nearest the Gulf Coast, including the Gulfport area, are in IECC Climate Zone
+            2A (Hot-Humid). The rest of Mississippi, including Jackson, Hattiesburg and Tupelo, is in
+            the slightly cooler Zone 3A. Standard air-source heat pumps operate efficiently year-round across the
             entire state. Cold-climate rated heat pumps are unnecessary and may cost more without
             meaningful benefit. A properly sized system should rarely need backup electric resistance
             heat, even in Tupelo&apos;s coldest nights.

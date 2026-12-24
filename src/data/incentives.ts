@@ -2049,7 +2049,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Louisiana",
     status: "limited",
     lastVerified: "2026-06-10",
-    lastUpdated: "2026-06-10",
+    lastUpdated: "2026-12-23",
     summary:
       "Utility rebates up to $3,500 from SWEPCO and Cleco. Entergy Louisiana offers $500. Energy Smart (New Orleans) offers $200\u2013$500. Federal 25C/25D credits expired. IRA-funded HEAR ($8,000) and HOMES ($2,000\u2013$4,000) programs allocated but not yet launched.",
     sources: [
@@ -2084,6 +2084,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "DOE Building America \u2014 Climate zones by county",
+        url: "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
+      },
+      {
+        label: "Louisiana Administrative Code 17:I.117 \u2014 Energy code climate zones",
+        url: "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-17-SS-I-117",
       },
     ],
   },
@@ -2228,7 +2236,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Mississippi",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastUpdated: "2026-12-23",
     summary:
       "No statewide rebate program. Entergy Mississippi offers up to $1,100 for heat pumps. TVA EnergyRight provides up to $800 air-source ($1,500 geothermal; $800 ductless mini split) in northeast MS. Mississippi Power offers $160\u2013$200/ton. Federal 25C/25D expired. IRA HEAR/HOMES ($104.8M) not yet launched.",
     sources: [
@@ -2263,6 +2271,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "DOE Building America \u2014 Climate zones by county",
+        url: "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
       },
     ],
   },

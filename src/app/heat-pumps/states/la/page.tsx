@@ -65,7 +65,7 @@ export default function LouisianaPage() {
         name: "Why do heat pumps make sense in Louisiana\u2019s hot climate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Louisiana sits entirely in IECC Climate Zone 2A (Hot-Humid), making it ideal for heat pumps. Heat pumps are essentially high-efficiency air conditioners that reverse for heating. With winter design temperatures of 23\u201334\u00b0F across the state, standard air-source heat pumps handle Louisiana winters easily without cold-climate ratings. Variable-speed models are especially valuable because they run longer cycles at lower speeds, removing far more humidity \u2014 critical in a state where outdoor humidity regularly exceeds 80%. About 62% of Louisiana homes already heat with electricity, mostly inefficient resistance heating that heat pumps can replace with 50\u201360% energy savings.",
+          text: "Louisiana\u2019s energy code treats the whole state as Climate Zone 2A (Hot-Humid). The national code table puts 27 northern and central parishes, including the Shreveport and Monroe areas, in the slightly cooler Zone 3A. Heat pumps suit both. Heat pumps are essentially high-efficiency air conditioners that reverse for heating. With winter design temperatures of 23\u201334\u00b0F across the state, standard air-source heat pumps handle Louisiana winters easily without cold-climate ratings. Variable-speed models are especially valuable because they run longer cycles at lower speeds, removing far more humidity \u2014 critical in a state where outdoor humidity regularly exceeds 80%. About 62% of Louisiana homes already heat with electricity, mostly inefficient resistance heating that heat pumps can replace with 50\u201360% energy savings.",
         },
       },
       {
@@ -518,7 +518,7 @@ export default function LouisianaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Climate Context</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Louisiana sits entirely within IECC Climate Zone 2A (Hot-Humid). The state is overwhelmingly cooling-dominant, which makes heat pumps — essentially high-efficiency air conditioners that reverse direction for heating — the natural HVAC choice. Standard air-source heat pumps handle Louisiana winters without cold-climate ratings.
+            Louisiana&apos;s energy code treats the whole state as Climate Zone 2A (Hot-Humid). The national code table puts 27 northern and central parishes, including the Shreveport and Monroe areas, in the slightly cooler Zone 3A. The state is mostly cooling-dominant, which makes heat pumps — essentially high-efficiency air conditioners that reverse direction for heating — the natural HVAC choice. Standard air-source heat pumps handle Louisiana winters without cold-climate ratings.
           </p>
 
           <div className="overflow-x-auto mb-6">
