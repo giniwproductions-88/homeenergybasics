@@ -503,6 +503,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyoffice.colorado.gov/home-energy-rebates",
       },
       {
+        label: "Colorado single-family and manufactured home rebates — Colorado Energy Office",
+        url: "https://energyoffice.colorado.gov/home-energy-rebates-single-family",
+      },
+      {
         label: "Colorado HEAR FAQ — Colorado Energy Office",
         url: "https://energyoffice.colorado.gov/ira-rebate-faq",
       },

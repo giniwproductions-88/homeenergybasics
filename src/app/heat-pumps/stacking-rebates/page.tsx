@@ -679,7 +679,7 @@ export default function StackingRebatesPage() {
                 <tr className="border-b bg-green-50">
                   <td className="p-3">HEAR + utility rebate</td>
                   <td className="p-3 font-semibold">✓ Yes</td>
-                  <td className="p-3">Different funding sources. Explicitly allowed.</td>
+                  <td className="p-3">Different funding sources. Allowed in most states; check your state&apos;s rules.</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">HEAR + HOMES (same project)</td>

@@ -55,7 +55,7 @@ export default function ColoradoPage() {
         name: "Can I stack HEAR with Xcel Energy rebates and the Colorado state tax credit?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "For households that already hold a HEAR reservation: yes. The Colorado Energy Office explicitly permits stacking HEAR rebates with utility rebates and the state heat pump tax credit \u2014 for the tax credit, CEO notes your contractor must be registered with both programs. The main restriction is that HEAR cannot be combined with other federal grants or the HER/HOMES program on the same measure, and total incentives cannot exceed the project cost. HEAR also cannot stack with the DRCOG Power Ahead rebate because both are federally funded. HEAR closed to single-family applications on August 1, 2026.",
+          text: "Often, if you already hold a HEAR reservation. The Colorado Energy Office allows HEAR with the state heat pump tax credit if your contractor is registered with both programs. For other incentives, including utility rebates, it says only that they can be combined in some cases, so confirm with your contractor. The main restriction is that HEAR cannot be combined with other federal grants or the HER/HOMES program on the same measure, and total incentives cannot exceed the project cost. HEAR also cannot stack with the DRCOG Power Ahead rebate because both are federally funded. HEAR closed to single-family applications on August 1, 2026.",
         },
       },
       {
@@ -188,9 +188,10 @@ export default function ColoradoPage() {
               </p>
               <p className="text-sm text-green-900">
                 $5,500 (above 150% AMI) to $13,500 (at or below 150% AMI with
-                an existing HEAR reservation) for a 3-ton cold-climate system on
-                Xcel. Denver metro homes can add $1,500 from Power Ahead, but
-                not on top of HEAR.
+                an existing HEAR reservation, if it can be combined with
+                Xcel&apos;s rebate) for a 3-ton cold-climate system on Xcel.
+                Denver metro homes can add $1,500 from Power Ahead, but not on
+                top of HEAR.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -369,9 +370,12 @@ export default function ColoradoPage() {
               buildings of 50,000 square feet or more that are covered by the
               state&apos;s Building Performance Colorado program. As of December
               2026, CEO listed $5.2 million for manufactured and mobile homes,
-              with 100% remaining. HER does not apply to site-built
-              single-family homes. HEAR and HER cannot be combined on the same
-              upgrade.
+              with 100% remaining. Manufactured-home rebates run up to $16,000
+              below 80% of area median income and up to $4,000 at or above it,
+              depending on energy savings. A home energy audit is required, and
+              single upgrades alone don&apos;t qualify. HER does not apply to
+              site-built single-family homes. HEAR and HER cannot be combined on
+              the same upgrade.
             </p>
           </div>
         </div>
@@ -711,11 +715,12 @@ export default function ColoradoPage() {
             How incentives stack in Colorado
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Colorado residents can stack HEAR rebates + utility rebates + the
-            state tax credit on a single heat pump installation. The Colorado
-            Energy Office explicitly permits this (for the state tax credit,
-            your contractor must be registered with both programs). Key
-            restrictions: HEAR cannot be combined with other federal grants
+            Colorado households with a HEAR reservation may be able to combine
+            it with utility rebates and the state tax credit. The Colorado
+            Energy Office allows HEAR with the tax credit if your contractor is
+            registered with both programs. For other incentives it says only
+            that rebates can be combined in some cases, so confirm with your
+            contractor. Key restrictions: HEAR cannot be combined with other federal grants
             (including HER/HOMES and Power Ahead) on the same measure, HEAR is
             only available at or below 150% AMI, and total incentives cannot
             exceed project cost. Single-family HEAR is closed statewide, so the
@@ -813,7 +818,9 @@ export default function ColoradoPage() {
           </div>
 
           <p className="text-sm text-gray-500">
-            Scenarios assume Xcel gas-to-electric replacement tier. Non-Xcel
+            Scenarios assume Xcel gas-to-electric replacement tier. The HEAR
+            scenarios also assume your HEAR and Xcel rebates can be combined, so
+            confirm with your contractor. Non-Xcel
             utility customers will have different rebate amounts. Power Ahead
             and HEAR cannot be combined on the same project. Xcel Whole Home
             Efficiency bonus and Mountain Energy Project could increase savings
