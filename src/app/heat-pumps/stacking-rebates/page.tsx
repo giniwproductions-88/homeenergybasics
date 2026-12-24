@@ -242,8 +242,9 @@ export default function StackingRebatesPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             Some cities and counties add their own incentives on top. Ann Arbor&apos;s
             A2ZERO adds <strong>$4,000–$5,500</strong>, Montgomery County&apos;s Electrify
-            MC adds <strong>$2,500</strong>, and Minneapolis Green Cost Share stacks up to{" "}
-            <strong>$14,000</strong>. These are the most commonly overlooked layer.
+            MC adds <strong>$2,500</strong>, and Minneapolis Green Cost Share paid up to{" "}
+            <strong>$5,000</strong> toward a heat pump in its Green Zones in 2026. These are
+            the most commonly overlooked layer.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
@@ -446,7 +447,7 @@ export default function StackingRebatesPage() {
               <li>NE Heat Pump Accelerator: <strong>$650/unit</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$1,900–$6,650 (depending on system size and tier)
+              Total stacked: ~$1,400–$6,650 for a 3-ton system (depending on tier)
             </p>
             <p className="text-sm text-gray-600 mt-1">
               New Hampshire opened HEAR in November 2026. Households at or below 150%
@@ -568,8 +569,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-amber-900">
                 City and county rebates are the most overlooked stacking layer. Programs
                 like Ann Arbor A2ZERO ($4,000–$5,500), Montgomery County Electrify MC
-                ($2,500), and Minneapolis Green Cost Share (up to $14,000) can dramatically
-                change the math. These are not listed in state or federal databases —
+                ($2,500), and Minneapolis Green Cost Share (up to $5,000 for a Green Zone
+                heat pump in 2026) can dramatically change the math. These are not listed in state or federal databases —
                 check with your city directly.
               </p>
             </div>

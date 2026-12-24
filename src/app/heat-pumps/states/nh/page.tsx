@@ -562,32 +562,39 @@ export default function NewHampshirePage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to Apply</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Since utility rebates are the primary active incentive, the application process depends on your electric utility:
+            HEAR and NHSaves are separate applications. If your household is at or below 150% AMI, start with HEAR, because it has to approve you before any work begins.
           </p>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+              <div>
+                <p className="font-semibold text-gray-900">If You Qualify by Income: Apply for HEAR First</p>
+                <p className="text-sm text-gray-700">Apply at <a href="https://energysavernh.org/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">energysavernh.org</a> if your household is at or below 150% of Area Median Income. Once you&apos;re approved, get a quote from a Registered Contractor. Don&apos;t let work start until you have signed a quote that shows the discount.</p>
+              </div>
+            </div>
+            <div className="flex gap-4">
+              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
                 <p className="font-semibold text-gray-900">Check Your Utility</p>
                 <p className="text-sm text-gray-700">Your electric utility determines your rebate structure. Find your utility on your electric bill or at nhsaves.com. Eversource, Liberty, and Unitil share an identical structure; NHEC uses a different adder-based system.</p>
               </div>
             </div>
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
                 <p className="font-semibold text-gray-900">If Replacing Electric Resistance: Pre-Verify</p>
                 <p className="text-sm text-gray-700">Go to NHSaves.com/GetVerified before installation to qualify for the enhanced tier ($2,000/ton for electric-resistance replacement at all four utilities &mdash; Eversource, Liberty, Unitil, and NHEC).</p>
               </div>
             </div>
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
                 <p className="font-semibold text-gray-900">Choose a Qualifying System</p>
                 <p className="text-sm text-gray-700">Confirm the system uses R-32 or R-454B refrigerant and appears on the NHSaves Heat Pump Qualified Product List. Ask your contractor about the NE Accelerator $650 discount at nehpa.org.</p>
               </div>
             </div>
             <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
+              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">5</div>
               <div>
                 <p className="font-semibold text-gray-900">Submit Your Rebate Form</p>
                 <p className="text-sm text-gray-700">After installation, file your NHSaves rebate online or by mail. Processing takes 6&ndash;8 weeks. The Accelerator discount should already be applied at purchase.</p>

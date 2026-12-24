@@ -8,16 +8,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Minnesota Heat Pump Rebates 2026: $2,000–$14,000+ Xcel + CenterPoint + HEAR | Home Energy Basics",
+    "Minnesota Heat Pump Rebates 2026: Up to $2,600 With Xcel, HEAR Expected Early 2027 | Home Energy Basics",
   description:
-    "Xcel Energy offers up to $2,600 for cold-climate heat pumps. CenterPoint adds $1,100 dual-fuel. Federal credits ended. Here's every Minnesota incentive.",
+    "Xcel and CenterPoint pay up to $2,600 together. HEAR won federal approval, with applications expected in early 2027. Every Minnesota heat pump incentive.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/mn",
   },
   openGraph: {
     title: "Minnesota Heat Pump Rebates 2026",
     description:
-      "Xcel Energy, CenterPoint, Minnesota Power, Minneapolis Green Cost Share, and pending HEAR — the complete guide to Minnesota heat pump incentives after federal credits expired.",
+      "Xcel and CenterPoint pay up to $2,600 together. HEAR and a $4,000 state rebate are approved, with applications expected in early 2027.",
     url: "https://homeenergybasics.com/heat-pumps/states/mn",
     type: "article",
     publishedTime: "2026-02-18T18:04:10-06:00",
@@ -49,7 +49,7 @@ export default function MinnesotaPage() {
         name: "What heat pump rebates are available in Minnesota in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utility rebates are the primary incentive. Xcel Energy offers up to $2,000 for cold-climate air-source heat pumps (plus a $600 insulation bonus). CenterPoint offers $1,100 for ducted heat pumps paired with a gas furnace. Minnesota Power offers $1,000 for cold-climate heat pumps. Minneapolis residents can stack up to $14,000 in additional city rebates. Federal 25C/25D tax credits ended December 31, 2025. The state HEAR program and MN Residential Heat Pump Rebate ($4,000) have not launched.",
+          text: "Utility rebates are the primary incentive. Xcel Energy offers up to $2,000 for cold-climate air-source heat pumps (plus a $600 insulation bonus). CenterPoint offers $1,100 for ducted heat pumps paired with a gas furnace. Minnesota Power offers $1,000 for cold-climate heat pumps. Otter Tail Power pays up to $800 per ton for cold-climate heat pumps. Federal 25C/25D tax credits ended December 31, 2025. The state HEAR program and a $4,000 state heat pump rebate are approved, with applications expected in early 2027 for households below 80% AMI.",
         },
       },
       {
@@ -57,7 +57,7 @@ export default function MinnesotaPage() {
         name: "Can I combine Xcel and CenterPoint heat pump rebates in Minnesota?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes — if you have Xcel electric service and CenterPoint gas service, you can stack both utility rebates on a qualifying dual-fuel system for up to $3,100 combined. The system must meet both programs' requirements, including CenterPoint's dual-fuel pairing with a 92%+ AFUE gas furnace with switchover at 40°F or lower.",
+          text: "Yes. If you have Xcel electric service and CenterPoint gas service, a cold-climate dual-fuel system can earn $2,000 combined: $900 from Xcel and $1,100 from CenterPoint. Xcel's $2,000 ducted rebate is only for homes that buy their gas from Xcel. The system must meet both programs' requirements, including CenterPoint's dual-fuel pairing with a 92%+ AFUE gas furnace with switchover at 40°F or lower.",
         },
       },
       {
@@ -65,7 +65,7 @@ export default function MinnesotaPage() {
         name: "Has Minnesota's HEAR rebate program launched?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. As of our July 15, 2026 verification, the Minnesota Department of Commerce states that Save Energy Minnesota has not launched, the state is waiting for formal DOE approval, and there is no estimated launch date. DOE has also issued new program rules that change how the HEAR and HOMES rebates will work in Minnesota, and the state is updating its program documents in response. Federal guidelines do not allow retroactive rebates for installations before launch. A separate state Residential Heat Pump Rebate of up to $4,000 is designed to stack with HEAR but also has not launched.",
+          text: "Not statewide yet. The U.S. Department of Energy approved it in November 2026, and the state is running a pilot with 5 to 10 households in Crow Wing, Morrison, and Todd counties. It expects to open applications in early 2027 for single-family households below 80% of Area Median Income. Rebates are not retroactive, so don't buy a heat pump before you are approved. A separate state rebate of up to $4,000 opens at the same time.",
         },
       },
       {
@@ -81,7 +81,7 @@ export default function MinnesotaPage() {
         name: "What is the Minneapolis Green Cost Share program?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Minneapolis offers bonus rebates through the Green Cost Share program that stack on top of Xcel and CenterPoint utility rebates. Homes in a designated Green Zone can receive up to $14,000 for energy improvements. Homes outside a Green Zone can receive up to $5,000. Projects must qualify for a CenterPoint or Xcel rebate first. Only 1-4 unit residential properties in Minneapolis qualify.",
+          text: "It is a city program that has added bonus rebates on top of Xcel and CenterPoint rebates for 1-4 unit homes in Minneapolis. In 2026 a cold-climate heat pump could earn up to $5,000 in a Green Zone or $1,000 elsewhere. The 2026 deadline was December 15, 2026, so check with the Center for Energy and Environment for 2027 funding.",
         },
       },
       {
@@ -89,7 +89,7 @@ export default function MinnesotaPage() {
         name: "Who administers Minnesota's heat pump rebate programs?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utility rebates are administered directly by Xcel Energy, CenterPoint Energy, and Minnesota Power. Minneapolis city rebates are administered through the Center for Energy and Environment (CEE). The pending Save Energy Minnesota program (HEAR + state HP rebate) will be administered by the Minnesota Department of Commerce. Weatherization assistance is coordinated through local community action agencies.",
+          text: "Utility rebates are administered directly by Xcel Energy, CenterPoint Energy, Minnesota Power, and Otter Tail Power. Minneapolis city rebates are administered through the Center for Energy and Environment (CEE). Save Energy Minnesota (HEAR + state HP rebate) is administered by the Minnesota Department of Commerce. Weatherization assistance is coordinated through local community action agencies.",
         },
       },
     ],
@@ -113,7 +113,7 @@ export default function MinnesotaPage() {
             Minnesota Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal heat pump tax credits ended December 31, 2025. Utility rebates from Xcel Energy (up to <strong>$2,600</strong> with insulation bonus), CenterPoint (<strong>$1,100</strong> dual-fuel), and Minnesota Power (<strong>$1,000</strong> cold-climate) are what&apos;s available now, plus up to <strong>$14,000</strong> in Minneapolis city rebates. Save Energy Minnesota (HEAR + a <strong>$4,000</strong> state rebate) has not launched. This guide covers all major Minnesota heat pump incentives available in 2026, including Xcel Energy, CenterPoint Energy, Minnesota Power, Minneapolis Green Cost Share, and the pending Save Energy Minnesota program. Here&apos;s what&apos;s actually available.
+            Federal heat pump tax credits ended December 31, 2025. What&apos;s available now is utility money: up to <strong>$2,000</strong> from Xcel Energy, <strong>$1,100</strong> from CenterPoint for a dual-fuel system, <strong>$1,000</strong> from Minnesota Power, and up to <strong>$800 per ton</strong> from Otter Tail Power. A home with Xcel electricity and CenterPoint gas can reach <strong>$2,600</strong> with Xcel&apos;s insulation bonus. Save Energy Minnesota (HEAR plus a <strong>$4,000</strong> state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% of Area Median Income. This guide covers all major Minnesota heat pump incentives available in 2026, including Xcel Energy, CenterPoint Energy, Minnesota Power, Otter Tail Power, Minneapolis Green Cost Share, and Save Energy Minnesota. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {mnIncentive.lastUpdated === mnIncentive.lastVerified ? (
@@ -142,23 +142,23 @@ export default function MinnesotaPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Xcel Energy rebates</p>
-              <p className="text-sm text-green-900">Up to $2,000 for cold-climate heat pumps + $600 insulation bonus. $400–$500 for heat pump water heaters.</p>
+              <p className="text-sm text-green-900">Up to $2,000 for cold-climate heat pumps, plus a $600 insulation bonus. If your gas comes from another utility, the ducted rebate is $900. $400–$500 for heat pump water heaters.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ CenterPoint + Minneapolis</p>
-              <p className="text-sm text-green-900">CenterPoint adds $1,100 for dual-fuel systems. Minneapolis Green Cost Share stacks up to $14,000 for Green Zone homes.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ CenterPoint: $1,100 for dual-fuel</p>
+              <p className="text-sm text-green-900">Paid when a ducted heat pump works with a 92%+ AFUE gas furnace. 2026 applications are due December 31, 2026. Minneapolis has also offered city bonus rebates, but its 2026 deadline was December 15.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total potential savings</p>
-              <p className="text-sm text-green-900">$3,100–$3,700 (above 150% AMI) to ~$15,000 (below 80% AMI, after HEAR launches). Full electrification packages with Minneapolis rebates can reach ~$17,000+ total incentives.</p>
+              <p className="text-sm text-green-900">$900–$2,600 today for a ducted cold-climate system with Xcel electricity, depending on who supplies your gas and whether you earn the insulation bonus. Once HEAR opens, households below 80% AMI could reach ~$14,000 on a $15,000 system.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
               <p className="text-sm text-red-900">Both Section 25C ($2,000) and Section 25D (30% geothermal) ended December 31, 2025. No replacement exists.</p>
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
-              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR + state heat pump rebate not launched</p>
-              <p className="text-sm text-amber-900">Save Energy Minnesota (up to $8,000 HEAR + $4,000 state rebate) has no launch date. Projects completed before launch will not qualify for retroactive rebates. Utility rebates are the only option today.</p>
+              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR approved, applications expected early 2027</p>
+              <p className="text-sm text-amber-900">Minnesota won federal approval in November 2026 and is testing the program with 5 to 10 households. Statewide applications come next, for single-family households below 80% AMI. Rebates are not retroactive, so don&apos;t buy before you are approved.</p>
             </div>
           </div>
         </div>
@@ -186,14 +186,14 @@ export default function MinnesotaPage() {
       {/* 5. HEAR / Primary — Save Energy Minnesota */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Save Energy Minnesota: Not Yet Launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Save Energy Minnesota: Approved, Expected Early 2027</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            As of our July 15, 2026 verification, the Minnesota Department of Commerce states that Save Energy Minnesota has not launched. The state is waiting for formal DOE approval, and there is <strong>no estimated program launch date</strong>. DOE has recently issued new program rules that change how the HEAR and HOMES rebates will work in Minnesota, and the state is updating its program documents in response. When the program does launch, two programs will be available.
+            The U.S. Department of Energy approved Minnesota&apos;s HEAR program in November 2026. The state now calls it the High-Efficiency Electric Home Rebate (HEEHR). It is starting with a pilot of 5 to 10 low-income households in Crow Wing, Morrison, and Todd counties. You can&apos;t apply for the pilot, because the local agency contacts households directly. The state expects to open applications statewide in early 2027 for single-family households below 80% of Area Median Income (AMI). It hasn&apos;t given a date for households at 80–150% AMI. A separate whole-home program, HOMES, will come later.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Home Electrification and Appliance Rebates (HEAR)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            HEAR will provide point-of-sale rebates for heat pumps, heat pump water heaters, electric stoves, and electrical panel upgrades. Heat pump rebates will reach up to <strong>$8,000</strong> per unit.
+            HEAR will take the rebate off your bill at installation. It covers heat pumps, heat pump water heaters, electric stoves, wiring, insulation, and electrical panels. Heat pump rebates will reach up to <strong>$8,000</strong> per unit.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -228,14 +228,18 @@ export default function MinnesotaPage() {
             Minnesota set its moderate-income (80&ndash;150% AMI) rebate levels below the federal maximum &mdash; <strong>$4,000</strong> for a heat pump rather than $8,000 &mdash; to direct more funding to households below 80% AMI. The full <strong>$8,000</strong> heat pump rebate applies only to households below 80% AMI.
           </p>
 
+          <p className="text-gray-700 leading-relaxed mb-4">
+            You can keep a gas, propane, or oil heating system and add a heat pump, and the state says that qualifies. HEAR won&apos;t pay to replace that system. The heat pump must be ENERGY STAR certified and cold-climate rated, and your home must meet the state&apos;s insulation and air sealing standard first. HEAR can pay up to <strong>$1,600</strong> toward that work below 80% AMI, or up to <strong>$800</strong> at 80–150% AMI.
+          </p>
+
           <h3 className="text-lg font-semibold text-gray-900 mb-3">MN Residential Heat Pump Rebate</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            A separate state-funded rebate of up to <strong>$4,000</strong> for cold-climate air-source heat pumps. This is designed to stack with HEAR. You must qualify for HEAR first. Like HEAR, this program has not launched.
+            A separate state rebate pays up to <strong>$4,000</strong> for a cold-climate air-source heat pump, and it is designed to stack with HEAR. You must be approved for a HEAR heat pump rebate first, own and live in the home, and have had an energy audit in the last 18 months. It pays <strong>$4,000</strong> or whatever cost is left after your other rebates, whichever is less. It opens at the same time as HEAR.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ No retroactive rebates</p>
-            <p className="text-sm text-amber-900">Federal guidelines do not allow retroactive rebates. Any heat pump installed before Save Energy Minnesota officially launches will not qualify for HEAR or the state HP rebate. The Department of Commerce does not recommend delaying necessary repairs, but if your system still works and you may qualify by income, waiting could save $11,000–$12,000.</p>
+            <p className="text-sm text-amber-900">Federal guidelines do not allow retroactive rebates. Any heat pump installed before you are approved will not qualify for HEAR or the state HP rebate. The Department of Commerce does not recommend delaying necessary repairs, but if your system still works and you may qualify by income, waiting could save up to $12,000 below 80% AMI.</p>
           </div>
         </div>
       </section>
@@ -245,7 +249,7 @@ export default function MinnesotaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility Rebates — Available Now</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebates are the primary incentive available to Minnesota homeowners today. Your electric utility (Xcel Energy, Minnesota Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.
+            Utility rebates are the primary incentive available to Minnesota homeowners today. Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.
           </p>
 
           {/* Xcel Energy */}
@@ -266,12 +270,12 @@ export default function MinnesotaPage() {
                 <tr className="border-b">
                   <td className="p-3">Central ASHP</td>
                   <td className="p-3 font-semibold">$1,600</td>
-                  <td className="p-3 font-semibold">$1,100</td>
+                  <td className="p-3 font-semibold">$500</td>
                 </tr>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Cold-climate ASHP</td>
                   <td className="p-3 font-semibold">$2,000</td>
-                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3 font-semibold">$900</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ductless mini-split</td>
@@ -289,16 +293,25 @@ export default function MinnesotaPage() {
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold" colSpan={2}>$400 (ENERGY STAR) / $500 (with Demand Mgmt)</td>
                 </tr>
+                <tr className="border-b">
+                  <td className="p-3">Electrical panel upgrade</td>
+                  <td className="p-3 font-semibold" colSpan={2}>Up to $1,500 (Xcel electric customers)</td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            &quot;Combo&quot; customers have both Xcel electric and Xcel gas. &quot;Electric Only&quot; customers have Xcel electric but heat with propane, fuel oil, or another non-Xcel fuel. Combo/Gas customers receive higher rebates. Central ASHP and ground-source rebates require installation by an Xcel participating contractor. Mini-split rebates do not require a participating contractor.
+            &quot;Combo&quot; customers have both Xcel electric and Xcel gas. &quot;Electric Only&quot; customers have Xcel electric but get their heating fuel elsewhere: gas from another utility such as CenterPoint, propane, or fuel oil. They receive less for ducted systems but the same amount for mini-splits. Central ASHP and ground-source rebates require installation by an Xcel participating contractor. Mini-split rebates do not require a participating contractor.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">Insulation bonus: $600 extra</p>
             <p className="text-sm text-blue-900">Xcel offers a $600 bonus if you install qualifying insulation and air sealing followed by a qualifying heat pump within two years. Applied automatically when you submit the heat pump rebate. That brings a cold-climate ASHP to $2,600 total for Combo/Gas customers.</p>
+          </div>
+
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">⚠ These amounts end December 31, 2026</p>
+            <p className="text-sm text-amber-900">Xcel requires installation and invoicing by December 31, 2026, and accepts applications through September 30, 2027. CenterPoint&apos;s 2026 applications are due December 31, 2026. Minnesota Power&apos;s 2026 heat pump rebates also run through December 31. We haven&apos;t found 2027 amounts for any of them, so confirm the rate before you sign for a 2027 installation.</p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
@@ -388,12 +401,61 @@ export default function MinnesotaPage() {
                 <tr className="border-b">
                   <td className="p-3">Ground-source (geothermal)</td>
                   <td className="p-3 font-semibold">$800–$1,000/ton</td>
-                  <td className="p-3">Must replace electric heat or new construction</td>
+                  <td className="p-3">$1,000/ton with a certified Master Installer, $800/ton otherwise; up to 50% of installation cost</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold">$300</td>
                   <td className="p-3">Must replace electric water heater</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          {/* Otter Tail Power */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Otter Tail Power — Western Minnesota</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Otter Tail Power pays by the ton, so larger systems earn more. A 3-ton cold-climate ducted system earns <strong>$2,400</strong>, or <strong>$3,000</strong> with a certified quality installation.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Cold-climate heat pump (ducted)</td>
+                  <td className="p-3 font-semibold">$800/ton</td>
+                  <td className="p-3">SEER2 ≥ 16.0, HSPF2 ≥ 8.0</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Cold-climate heat pump (ductless)</td>
+                  <td className="p-3 font-semibold">$600/ton</td>
+                  <td className="p-3">SEER2 ≥ 16.0, HSPF2 ≥ 8.0</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Standard heat pump</td>
+                  <td className="p-3 font-semibold">$300/ton</td>
+                  <td className="p-3">SEER2 ≥ 14.3, HSPF2 ≥ 7.5</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ground-source (geothermal)</td>
+                  <td className="p-3 font-semibold">$1,200/ton</td>
+                  <td className="p-3">Residential</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Quality installation bonus</td>
+                  <td className="p-3 font-semibold">$200/ton</td>
+                  <td className="p-3">Certified contractor required</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">$200</td>
+                  <td className="p-3">—</td>
                 </tr>
               </tbody>
             </table>
@@ -406,33 +468,33 @@ export default function MinnesotaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Minneapolis Green Cost Share</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Minneapolis offers bonus rebates through the Green Cost Share program that stack on top of Xcel and CenterPoint utility rebates. These are administered through the Center for Energy and Environment (CEE). Only 1–4 unit residential properties in Minneapolis qualify. Funds are first come, first served.
+            Minneapolis has offered bonus rebates through its Green Cost Share program, on top of Xcel and CenterPoint rebates. The Center for Energy and Environment (CEE) runs them for 1–4 unit homes in the city. The 2026 deadline was December 15, 2026. The city still lists the program, but we couldn&apos;t confirm 2027 funding, so check with CEE at 612-335-5858 before you count on it.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Location</th>
-                  <th className="text-left p-3 font-semibold">Max City Rebate</th>
-                  <th className="text-left p-3 font-semibold">Requirements</th>
+                  <th className="text-left p-3 font-semibold">Cold-climate heat pump</th>
+                  <th className="text-left p-3 font-semibold">All projects combined</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Minneapolis — Green Zone</td>
-                  <td className="p-3 font-semibold">Up to $14,000</td>
-                  <td className="p-3">Must qualify for Xcel or CenterPoint rebate first</td>
+                  <td className="p-3 font-semibold">Up to $5,000</td>
+                  <td className="p-3">Up to $20,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Minneapolis — non-Green Zone</td>
-                  <td className="p-3 font-semibold">Up to $5,000</td>
-                  <td className="p-3">Same — must qualify for utility rebate first</td>
+                  <td className="p-3">Minneapolis — elsewhere</td>
+                  <td className="p-3 font-semibold">Up to $1,000</td>
+                  <td className="p-3">Up to $6,000</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            Combined city + utility rebate cannot exceed total project cost. Check if you&apos;re in a Green Zone at{" "}
+            These are the 2026 amounts. Combined city + utility rebate cannot exceed total project cost. Check if you&apos;re in a Green Zone at{" "}
             <a href="https://www.minneapolismn.gov/government/programs-initiatives/environmental-programs/green-cost-share/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">minneapolismn.gov</a>.
           </p>
         </div>
@@ -443,57 +505,58 @@ export default function MinnesotaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Most Minnesota homeowners outside Minneapolis will see <strong>$3,100–$3,700</strong> in utility rebates today (depending on Xcel insulation bonus eligibility). If Save Energy Minnesota launches, income-qualifying households could see <strong>$10,000–$15,000+</strong>. Minneapolis residents can stack city rebates on top of everything. Below are realistic scenarios for a 3-ton cold-climate ducted system at <strong>$15,000</strong> installed cost in Xcel + CenterPoint territory.
+            Homes with Xcel electricity and either Xcel or CenterPoint gas will see <strong>$2,000–$2,600</strong> in utility rebates today, depending on the Xcel insulation bonus. Once Save Energy Minnesota opens, income-qualifying households could see <strong>$10,000–$14,000</strong>. Below are realistic scenarios for a 3-ton cold-climate ducted system at <strong>$15,000</strong> installed cost in Xcel + CenterPoint territory.
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Utilities Only (Available Now)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Xcel cold-climate ASHP (Combo/Gas): $2,000</li>
+                <li>Xcel cold-climate ASHP (Electric Only rate): $900</li>
                 <li>CenterPoint dual-fuel: $1,100</li>
                 <li>Xcel insulation bonus (if eligible): $600</li>
                 <li>Federal tax credit: $0</li>
                 <li>HEAR / state HP rebate: not eligible above 150% AMI</li>
+                <li>Same total if Xcel supplies both: $2,000 + $600</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,700</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,600</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">80–150% AMI — After HEAR Launches (Not Yet Available)</p>
+              <p className="font-semibold text-gray-900 mb-2">80–150% AMI — Once HEAR Opens to This Group (No Date Yet)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Xcel cold-climate ASHP (Combo/Gas): $2,000</li>
+                <li>Xcel cold-climate ASHP (Electric Only rate): $900</li>
                 <li>CenterPoint dual-fuel: $1,100</li>
                 <li>HEAR heat pump (80–150% AMI cap): up to $4,000</li>
                 <li>MN State HP Rebate: up to $4,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,100</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,000</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — After HEAR Launches (Not Yet Available)</p>
+              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — Once HEAR Opens (Expected Early 2027)</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>Xcel cold-climate ASHP (Combo/Gas): $2,000</li>
+                <li>Xcel cold-climate ASHP (Electric Only rate): $900</li>
                 <li>CenterPoint dual-fuel: $1,100</li>
                 <li>HEAR (up to $8,000 per HP, $14,000 household cap): up to $8,000</li>
                 <li>MN State HP Rebate: up to $4,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$15,100</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$14,000</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">On a $15,000 installed system: <strong>$11,300 to $11,900 out of pocket</strong> with today&apos;s utility rebates. If HEAR launches and you qualify at 80–150% Area Median Income (AMI), that drops to roughly <strong>$3,900</strong>. Below 80% AMI, the system could be free or near-free. Minneapolis Green Zone residents can stack an additional $5,000–$14,000 on top of any scenario above.</p>
+            <p className="text-sm text-gray-700">On a $15,000 installed system: <strong>$12,400 to $13,000 out of pocket</strong> with today&apos;s utility rebates, if Xcel supplies your electricity and Xcel or CenterPoint supplies your gas. Once HEAR opens, a household below 80% Area Median Income (AMI) could pay about <strong>$1,000</strong>. At 80–150% AMI it could be about <strong>$5,000</strong>, but the state hasn&apos;t said when that group can apply.</p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mt-6 mb-4">
-            Final stacking rules between HEAR, the state HP rebate, and utility rebates have not been confirmed. The state program is &quot;designed to be stacked&quot; per the Department of Commerce, but specific rules depend on final DOE approval. No state loan program or state tax credit for heat pumps exists in Minnesota.
+            Final stacking rules between HEAR, the state HP rebate, and utility rebates have not been confirmed. The state program is &quot;designed to be stacked&quot; per the Department of Commerce, and the state rebate shrinks if your other rebates already cover most of the cost. No state loan program or state tax credit for heat pumps exists in Minnesota.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best candidates for installing now</p>
-            <p className="text-sm text-green-900">Homeowners with failed or failing HVAC systems who can&apos;t wait for HEAR. Minneapolis residents who can stack Green Cost Share ($5,000–$14,000) with Xcel/CenterPoint. Xcel Combo/Gas customers switching to dual-fuel who also qualify for the insulation bonus ($3,700 available today). Propane or fuel oil users in Minnesota Power territory where operating cost savings are highest.</p>
+            <p className="text-sm text-green-900">Homeowners with failed or failing HVAC systems who can&apos;t wait for HEAR. Homes with Xcel electricity and either Xcel or CenterPoint gas that also qualify for the insulation bonus ($2,600 available today for a ducted cold-climate system). Propane or fuel oil users in Minnesota Power territory where operating cost savings are highest. Households below 80% AMI with a working system should consider waiting for HEAR.</p>
           </div>
         </div>
       </section>
@@ -565,7 +628,7 @@ export default function MinnesotaPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
                 <p className="font-semibold text-gray-900">Identify your utilities</p>
-                <p className="text-sm text-gray-700">Your electric utility (Xcel Energy, Minnesota Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.</p>
+                <p className="text-sm text-gray-700">Your electric utility (Xcel Energy, Minnesota Power, Otter Tail Power, or a co-op) and gas utility (CenterPoint, Xcel Gas, or propane) determine which rebates you can access.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -586,14 +649,14 @@ export default function MinnesotaPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
                 <p className="font-semibold text-gray-900">Submit rebates after installation</p>
-                <p className="text-sm text-gray-700">Xcel: apply at <a href="https://www.xcelenergy.com/digital_application" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">xcelenergy.com/digital_application</a> (deadline: Sept 30 of the following year). CenterPoint: dealer submits via form CNP-1375 (deadline: Dec 31 of installation year). Minnesota Power: contractor files on your behalf (8–10 weeks processing).</p>
+                <p className="text-sm text-gray-700">Xcel: apply at <a href="https://www.xcelenergy.com/digital_application" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">xcelenergy.com/digital_application</a> (deadline: Sept 30 of the following year). CenterPoint: submitted with your dealer on form CNP-1375 by December 31 of the installation year. Minnesota Power: contractor files on your behalf (8–10 weeks processing).</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">5</div>
               <div>
                 <p className="font-semibold text-gray-900">Minneapolis residents: apply through CEE for city bonus</p>
-                <p className="text-sm text-gray-700">The Green Cost Share bonus is applied after your utility rebate qualifies. Contact CEE at <a href="https://www.mncee.org/minneapolis-bonus-rebate-program" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">mncee.org</a>.</p>
+                <p className="text-sm text-gray-700">The 2026 round closed December 15, 2026. The Green Cost Share bonus is applied after your utility rebate qualifies. Contact CEE at <a href="https://www.mncee.org/minneapolis-bonus-rebate-program" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">mncee.org</a>.</p>
               </div>
             </div>
           </div>
@@ -607,19 +670,19 @@ export default function MinnesotaPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Save Energy Minnesota launch</p>
-              <p className="text-sm text-gray-600 mt-1">No date set as of our July 15, 2026 check. Monitor <a href="https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">mn.gov/commerce</a> for the official announcement. Projects before launch don&apos;t qualify for HEAR.</p>
+              <p className="text-sm text-gray-600 mt-1">Approved in November 2026, with statewide applications expected in early 2027 for households below 80% AMI. Monitor <a href="https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">mn.gov/commerce</a> for the official announcement. Work done before you are approved doesn&apos;t qualify for HEAR.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">MN Residential Heat Pump Rebate ($4,000)</p>
-              <p className="text-sm text-gray-600 mt-1">Designed to stack with HEAR. Expected to launch at the same time or shortly after Save Energy Minnesota goes live.</p>
+              <p className="text-sm text-gray-600 mt-1">Designed to stack with HEAR. It opens at the same time as HEAR, and you need HEAR approval first.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway</p>
-              <p className="text-sm text-gray-600 mt-1">Federal HEAR and HOMES funding was appropriated under the IRA. If political conditions change or funding is redirected, programs that have not yet launched could be affected. Monitor federal developments alongside state announcements.</p>
+              <p className="text-sm text-gray-600 mt-1">Federal HEAR and HOMES funding was appropriated under the IRA. If political conditions change or funding is redirected, programs that have not fully opened could be affected. Monitor federal developments alongside state announcements.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Minneapolis Green Cost Share funding</p>
-              <p className="text-sm text-gray-600 mt-1">Funds are first come, first served. If you&apos;re in Minneapolis, check availability before committing to a project timeline.</p>
+              <p className="text-sm text-gray-600 mt-1">The 2026 deadline was December 15, 2026. Check with CEE for 2027 funding before committing to a project timeline.</p>
             </div>
           </div>
         </div>

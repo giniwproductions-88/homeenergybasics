@@ -2,13 +2,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const LAST_UPDATED = "June 16, 2026";
+const LAST_UPDATED = "December 24, 2026";
+const LAST_VERIFIED = "June 16, 2026";
 
 export const metadata: Metadata = {
   title:
     "Federal Heat Pump Tax Credits Ended in 2025 — What Still Works in 2026 | Home Energy Basics",
   description:
-    "Section 25C and 25D residential energy tax credits ended Dec 31, 2025 under OBBBA. Here's what homeowners can still use in 2026: utility rebates, city programs, and upcoming HEAR/HOMES rebates.",
+    "Section 25C and 25D residential energy tax credits ended Dec 31, 2025 under OBBBA. Here's what homeowners can still use in 2026: utility rebates, city programs, and HEAR/HOMES rebates in some states.",
   alternates: {
     canonical: "https://homeenergybasics.com/federal-heat-pump-tax-credit-expired",
   },
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     title:
       "Federal Heat Pump Tax Credits Ended in 2025 — What Still Works in 2026",
     description:
-      "25C and 25D ended after Dec 31, 2025. Utility rebates and city programs still exist. HEAR/HOMES rebates are funded but state-administered — launch timing varies.",
+      "25C and 25D ended after Dec 31, 2025. Utility rebates and city programs still exist. HEAR/HOMES rebates are funded but state-administered — open in some states, not yet in others.",
     url: "https://homeenergybasics.com/federal-heat-pump-tax-credit-expired",
     type: "article",
   },
@@ -65,7 +66,7 @@ export default function FederalCreditExpiredPage() {
         name: "What incentives still exist in 2026 if federal tax credits are gone?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Utility rebates, city and county programs, and state incentives (where active) are still available. Additionally, HEAR and HOMES rebate programs — funded by the Inflation Reduction Act but administered by states — will launch on a state-by-state basis.",
+          text: "Utility rebates, city and county programs, and state incentives (where active) are still available. Additionally, HEAR and HOMES rebate programs — funded by the Inflation Reduction Act but administered by states — are available in states that have opened them.",
         },
       },
       {
@@ -81,7 +82,7 @@ export default function FederalCreditExpiredPage() {
         name: "Is the Minnesota HEAR/HOMES program available yet?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No. As of June 2026, Minnesota's Save Energy Minnesota program still has not launched. Per the Minnesota Department of Commerce, the state is waiting for formal approval from the US Department of Energy, with no estimated launch date. HEAR rebates cannot be applied retroactively.",
+          text: "Not statewide yet. The U.S. Department of Energy approved Minnesota's HEAR program in November 2026, and a small pilot comes first. The state expects to open applications in early 2027 for single-family households below 80% of Area Median Income. HOMES will come later. HEAR rebates cannot be applied retroactively, so don't install before you are approved.",
         },
       },
     ],
@@ -155,7 +156,7 @@ export default function FederalCreditExpiredPage() {
               </div>
               <div>
                 <h3 className="font-semibold text-amber-600 mb-3">
-                  ⏳ Funded but pending
+                  ⏳ Depends on your state
                 </h3>
                 <ul className="space-y-2 text-sm text-gray-700">
                   <li>
@@ -164,7 +165,7 @@ export default function FederalCreditExpiredPage() {
                   <li>
                     <strong>HOMES</strong> rebates (savings-based)
                   </li>
-                  <li>Launch timing varies by state</li>
+                  <li>Open in some states, not yet in others</li>
                 </ul>
               </div>
             </div>
@@ -279,7 +280,7 @@ export default function FederalCreditExpiredPage() {
               </li>
               <li>
                 HEAR rebates generally cannot be applied retroactively — do not
-                install before your state's program launches
+                install before you are approved
               </li>
             </ul>
           </div>
@@ -294,19 +295,19 @@ export default function FederalCreditExpiredPage() {
             <p className="text-gray-700 mb-4">
               Minnesota's "Save Energy Minnesota" umbrella — which covers HEAR,
               HOMES, the state heat pump rebate, and residential electrical panel
-              grants — <strong>has not launched</strong>.
+              grants — <strong>has not opened statewide</strong>.
             </p>
             <p className="text-gray-700 mb-4">
-              As of June 2026, the program still has not launched. The
-              Minnesota Department of Commerce states: "Minnesota is waiting
-              for formal approval from US Department of Energy to launch the
-              program. There is{" "}
-              <strong>no estimated program launch date</strong>."
+              The U.S. Department of Energy approved the state's HEAR program in
+              November 2026. A pilot with 5 to 10 households comes first. The
+              state expects to open applications in early 2027 for single-family
+              households below 80% of Area Median Income. It hasn't given a date
+              for households at 80–150%, and HOMES will come later.
             </p>
             <p className="text-gray-700 mb-4">
               The state heat pump rebate requires HEAR approval first, and HEAR
-              does not allow retroactive rebates. If you install before the
-              program launches, you will not be eligible.
+              does not allow retroactive rebates. If you install before you
+              are approved, you will not be eligible.
             </p>
             <div className="mt-6 pt-4 border-t">
               <p className="text-sm text-gray-500 mb-3">What's active now in Minnesota:</p>
@@ -396,9 +397,9 @@ export default function FederalCreditExpiredPage() {
               </h3>
               <p className="text-gray-600">
                 Utility rebates, city and county programs, state incentives
-                (where active), and upcoming HEAR/HOMES rebate programs. These
-                are separate from federal tax credits and are administered
-                locally or by states.
+                (where active), and HEAR/HOMES rebates in states that have
+                opened them. These are separate from federal tax credits and are
+                administered locally or by states.
               </p>
             </div>
             <div className="border-b pb-6">
@@ -417,10 +418,12 @@ export default function FederalCreditExpiredPage() {
                 Is the Minnesota HEAR/HOMES program available yet?
               </h3>
               <p className="text-gray-600">
-                No. As of June 2026, Minnesota's Save Energy Minnesota
-                program still has not launched. The state is waiting for formal DOE
-                approval. There is no estimated launch date, and HEAR rebates
-                cannot be applied retroactively.
+                Not statewide yet. The U.S. Department of Energy approved
+                Minnesota's HEAR program in November 2026, and a small pilot comes
+                first. The state expects to open applications in early 2027 for
+                single-family households below 80% of Area Median Income. HOMES
+                will come later. HEAR rebates cannot be applied retroactively, so
+                don't install before you are approved.
               </p>
             </div>
           </div>
@@ -474,17 +477,16 @@ export default function FederalCreditExpiredPage() {
               </p>
             </a>
             <a
-              href="https://mn.gov/commerce/energy/consumer/energy-programs/hear.jsp"
+              href="https://mn.gov/commerce/energy/consumer/energy-programs/heehr.jsp"
               target="_blank"
               rel="noopener noreferrer"
               className="card block hover:shadow-md transition-shadow"
             >
               <p className="font-semibold text-brand-600">
-                MN Dept. of Commerce — HEAR Program ↗
+                MN Dept. of Commerce — HEEHR (HEAR) Program ↗
               </p>
               <p className="text-sm text-gray-500 mt-1">
-                Minnesota HEAR status, eligibility, and "no estimated launch
-                date" notice (MN Commerce; still no launch date as of June 2026)
+                Minnesota HEAR status, amounts and eligibility
               </p>
             </a>
             <a
@@ -502,7 +504,7 @@ export default function FederalCreditExpiredPage() {
             </a>
           </div>
           <p className="mt-6 text-sm text-gray-500">
-            Last verified: {LAST_UPDATED}
+            Last verified: {LAST_VERIFIED}
           </p>
         </div>
       </section>

@@ -58,7 +58,7 @@ const strongStates: StateTier[] = [
 const moderateStates: StateTier[] = [
   { code: "OR", name: "Oregon", headlineAmount: "$800–$3,000", primaryProgram: "Energy Trust + ODOE HP3", note: "Energy Trust $800–$3,000; ODOE HP3 adds up to $2,000. No state tax credit (RETC expired 2017). HEAR/HOMES not yet launched." },
   { code: "CT", name: "Connecticut", headlineAmount: "$250–$1,000/ton", primaryProgram: "Energize CT", note: "Smart-E Loan at 1.99% APR on 5-year terms, August 1–December 31, 2026. HEAR funded but not available." },
-  { code: "MN", name: "Minnesota", headlineAmount: "Up to $2,600", primaryProgram: "Xcel + CenterPoint", note: "Save Energy MN (HEAR + $4,000 state rebate) has not launched." },
+  { code: "MN", name: "Minnesota", headlineAmount: "Up to $3,000", primaryProgram: "Xcel + CenterPoint, Otter Tail", note: "Xcel + CenterPoint up to $2,600; Otter Tail up to $3,000 on a 3-ton system. Save Energy MN (HEAR + $4,000 state rebate) approved November 2026; applications expected early 2027 below 80% AMI." },
   { code: "NV", name: "Nevada", headlineAmount: "$510–$3,400", primaryProgram: "NV Energy PowerShift", note: "First-come first-served. HEAR/HOMES approved but not launched." },
   { code: "NM", name: "New Mexico", headlineAmount: "Up to $8,000", primaryProgram: "HEAR + geothermal credit", note: "HEAR applications open but restricted to ≤80% AMI. PNM adds $550–$700. Sustainable Building Tax Credit adds $1,000–$2,000." },
   { code: "DE", name: "Delaware", headlineAmount: "$800–$2,200", primaryProgram: "Energize Delaware", note: "HPwES program. DEMEC customers can stack Efficiency Smart rebates." },

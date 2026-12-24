@@ -178,26 +178,38 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "MN",
     stateName: "Minnesota",
     status: "open",
-    lastVerified: "2026-07-15",
-    lastUpdated: "2026-07-15",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-24",
     summary:
-      "Xcel Energy offers up to $2,000 for cold-climate heat pumps (plus $600 insulation bonus). CenterPoint adds $1,100 for dual-fuel systems. Minnesota Power offers $1,000 for cold-climate heat pumps. Minneapolis Green Cost Share stacks up to $14,000. Federal 25C/25D expired Dec 31, 2025. Save Energy Minnesota (HEAR + $4,000 state HP rebate) has not launched — no date set.",
+      "Xcel Energy pays up to $2,000 for cold-climate heat pumps, or $900 for ducted systems when another utility supplies the gas, plus a $600 insulation bonus. CenterPoint adds $1,100 for dual-fuel systems. Minnesota Power pays $1,000 and Otter Tail Power up to $800/ton for cold-climate heat pumps. Save Energy Minnesota (HEAR + $4,000 state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% AMI. Federal 25C/25D expired Dec 31, 2025.",
     sources: [
       {
-        label: "Xcel Energy — MN 2024-2026 Rebate Summary (PDF)",
-        url: "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf",
+        label: "Xcel Energy — MN 2025–2026 Rebate Summary",
+        url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000A6W2f/n3Pt0UyBVKUXs_OoLdTt0myfgOCAQ_NV3f0MMGXy5To",
+      },
+      {
+        label: "Xcel Energy — Minnesota Heat Pumps",
+        url: "https://mn.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
       },
       {
         label: "CenterPoint Energy — MN Ducted ASHP Rebate",
-        url: "https://www.centerpointenergy.com/en-us/SaveEnergyandMoney/Pages/Residential-Ducted-Air-Source-Heat-Pump-Rebate.aspx?sa=mn&au=res",
+        url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump",
       },
       {
         label: "Minnesota Power — ASHP Rebates",
         url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
       },
       {
+        label: "Otter Tail Power — 2026 Minnesota Rebates (PDF)",
+        url: "https://www.otpco.com/media/4avh2i0f/2026april_rebates_mn.pdf",
+      },
+      {
         label: "MN Commerce — Save Energy Minnesota",
         url: "https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp",
+      },
+      {
+        label: "MN Commerce — HEEHR (HEAR) amounts and rules",
+        url: "https://mn.gov/commerce/energy/consumer/energy-programs/heehr.jsp",
       },
       {
         label: "MN Commerce — Residential Heat Pump Rebate",
@@ -208,8 +220,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.minneapolismn.gov/government/programs-initiatives/environmental-programs/green-cost-share/energy-efficiency/energy-rebates/",
       },
       {
-        label: "CEE — Minneapolis Bonus Rebate Program",
-        url: "https://www.mncee.org/minneapolis-bonus-rebate-program",
+        label: "CEE — Minneapolis 2026 Bonus Rebate Amounts (PDF)",
+        url: "https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf",
       },
       {
         label: "IRS 25C (expired)",

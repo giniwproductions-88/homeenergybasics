@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates does Xcel Energy offer in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Xcel Energy offers residential heat pump rebates in three of its eight states. Colorado pays $750 per heating ton standard, or $1,500 per heating ton with the bonus for homes with a fuel-burning system. Colorado payments are paused until 2027. Minnesota pays up to $2,000 per cold-climate system ($1,500 for electric-only customers), plus a $600 insulation bundle bonus. New Mexico offers rebates through participating installers, with amounts quoted by the installer rather than published. Xcel customers in Wisconsin use the statewide Focus on Energy program instead, and there is no Xcel heat pump purchase rebate in North Dakota, South Dakota, Texas, or Michigan.",
+        text: "Xcel Energy offers residential heat pump rebates in three of its eight states. Colorado pays $750 per heating ton standard, or $1,500 per heating ton with the bonus for homes with a fuel-burning system. Colorado payments are paused until 2027. Minnesota pays up to $2,000 per cold-climate system ($900 for electric-only customers), plus a $600 insulation bundle bonus. New Mexico offers rebates through participating installers, with amounts quoted by the installer rather than published. Xcel customers in Wisconsin use the statewide Focus on Energy program instead, and there is no Xcel heat pump purchase rebate in North Dakota, South Dakota, Texas, or Michigan.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "Why does Xcel pay $1,500 per ton in Colorado but a flat $2,000 in Minnesota?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Xcel Energy is one company, but its efficiency programs are separate state programs approved by each state's regulators and funded by each state's ratepayers. Colorado's program is structured per heating ton of capacity at 5 degrees F, while Minnesota's pays a flat amount per system under its 2024-2026 program cycle. The same heat pump model can earn very different rebates depending on which Xcel state it is installed in.",
+        text: "Xcel Energy is one company, but its efficiency programs are separate state programs approved by each state's regulators and funded by each state's ratepayers. Colorado's program is structured per heating ton of capacity at 5 degrees F, while Minnesota's pays a flat amount per system under its 2025-2026 rebate summary. The same heat pump model can earn very different rebates depending on which Xcel state it is installed in.",
       },
     },
     {
@@ -173,7 +173,7 @@ export default function XcelEnergyPage() {
               </p>
               <p className="text-sm text-green-900">
                 Cold-climate ASHPs earn <strong>$2,000</strong> for combined or
-                gas-only customers ($1,500 electric-only), with a{" "}
+                gas-only customers ($900 electric-only), with a{" "}
                 <strong>$600</strong> bonus for pairing insulation and air
                 sealing with the heat pump.
               </p>
@@ -273,8 +273,8 @@ export default function XcelEnergyPage() {
               program is approved by that state&apos;s regulators and funded by
               that state&apos;s ratepayers. Colorado pays per heating ton of
               cold-weather capacity; Minnesota pays flat amounts per system.
-              Identical equipment can earn $2,000 in Minneapolis and roughly
-              $4,500 in Denver.
+              Identical equipment can earn $2,000 in St. Paul, where Xcel
+              supplies both gas and electricity, and roughly $4,500 in Denver.
             </p>
           </div>
         </div>
@@ -368,12 +368,15 @@ export default function XcelEnergyPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Minnesota</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Minnesota rebates run under Xcel&apos;s 2024–2026 program cycle.
+            Minnesota rebates follow Xcel&apos;s 2025–2026 rebate summary.
             Amounts depend on the equipment and on your customer type: homes
             with Xcel gas service (or both gas and electric) earn the higher
-            tier, while electric-only customers earn a reduced tier on ducted
-            systems. Applications must be postmarked by September 30 of the
-            year following installation.
+            tier, while electric-only customers, including homes with
+            CenterPoint gas, earn a reduced tier on ducted systems.
+            Applications must be postmarked by September 30 of the year
+            following installation. Installations must be completed by
+            December 31, 2026. Minnesota amounts were checked December 24,
+            2026.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -388,12 +391,12 @@ export default function XcelEnergyPage() {
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Cold-climate ASHP (ducted)</td>
                   <td className="p-3">15.2 SEER2, 10 EER2, 8.1 HSPF2; COP ≥ 1.75 at 5°F; NEEP-listed</td>
-                  <td className="p-3 font-semibold">$2,000 combo/gas · $1,500 electric-only</td>
+                  <td className="p-3 font-semibold">$2,000 combo/gas · $900 electric-only</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Standard ASHP (ducted)</td>
                   <td className="p-3">15.2 SEER2, 9.6 EER2, 7.8 HSPF2; quality installation</td>
-                  <td className="p-3 font-semibold">$1,600 combo/gas · $1,100 electric-only</td>
+                  <td className="p-3 font-semibold">$1,600 combo/gas · $500 electric-only</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Cold-climate mini-split</td>
@@ -414,6 +417,11 @@ export default function XcelEnergyPage() {
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3">ENERGY STAR rated</td>
                   <td className="p-3 font-semibold">$400–$500</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Electrical panel upgrade</td>
+                  <td className="p-3">Xcel electric customers</td>
+                  <td className="p-3 font-semibold">Up to $1,500</td>
                 </tr>
               </tbody>
             </table>
@@ -642,8 +650,9 @@ export default function XcelEnergyPage() {
                 <p className="font-semibold text-gray-900">Submit before the deadline</p>
                 <p className="text-sm text-gray-700">
                   Your contractor typically files for you, or use Xcel&apos;s
-                  digital application for DIY installs. Minnesota applications
-                  are due by Sept. 30 of the year after installation; Colorado
+                  digital application for DIY installs. Minnesota installations
+                  must be completed and invoiced by December 31, 2026, and
+                  applications are due by September 30, 2027; Colorado
                   installations must be completed by Dec. 31, 2026, with
                   applications accepted through Sept. 30, 2027; New Mexico
                   installers submit on your behalf.
@@ -677,8 +686,8 @@ export default function XcelEnergyPage() {
                 Minnesota&apos;s program cycle runs through 2026
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Current amounts come from Xcel&apos;s 2024–2026 rebate summary.
-                Rebate levels for the next program cycle have not been
+                Current amounts come from Xcel&apos;s 2025–2026 rebate summary
+                and cover installations through December 31, 2026. Rebate levels for the next program cycle have not been
                 published, so installations planned for 2027 should not assume
                 today&apos;s amounts.
               </p>
