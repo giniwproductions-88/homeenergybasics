@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-09-26T01:22:05.735Z",
+ "generatedAt": "2026-12-24T00:05:16.407Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -1958,10 +1958,10 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:00.560Z",
-   "length": 451811,
+   "fetchedAt": "2026-12-24T00:05:10.901Z",
+   "length": 439036,
    "kind": "html",
-   "textHash": "dee34f3dce5f8d4e",
+   "textHash": "36ffc00da992eb46",
    "dollars": [
     "$3",
     "$4",
@@ -1988,12 +1988,14 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:00.129Z",
-   "length": 227362,
+   "fetchedAt": "2026-12-24T00:05:10.863Z",
+   "length": 370238,
    "kind": "html",
-   "textHash": "261c7514084ea8e6",
+   "textHash": "cbb508df6273cd04",
    "dollars": [],
-   "keywords": {}
+   "keywords": {
+    "coming soon": 3
+   }
   },
   "https://www.phfa.org/programs/repairs/heelp.aspx": {
    "url": "https://www.phfa.org/programs/repairs/heelp.aspx",
@@ -2003,10 +2005,10 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:00.344Z",
-   "length": 59100,
+   "fetchedAt": "2026-12-24T00:05:10.740Z",
+   "length": 59772,
    "kind": "html",
-   "textHash": "d422d2eed11d5230",
+   "textHash": "6a79b6973e8616c0",
    "dollars": [
     "$0",
     "$44",
@@ -2032,21 +2034,21 @@
     "$111,950"
    ],
    "keywords": {
-    "closed": 1
+    "closed": 2
    }
   },
   "https://www.eap.org/rebate/2026-hvac-rebate": {
    "url": "https://www.eap.org/rebate/2026-hvac-rebate",
    "finalUrl": "https://www.eap.org/rebate/2026-hvac-rebate",
-   "label": "EAP Residential HVAC Rebate Program (2026, incl. Fall program)",
+   "label": "EAP Residential HVAC Rebate Program (fall 2026 round, closed)",
    "states": [
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:00.378Z",
-   "length": 223872,
+   "fetchedAt": "2026-12-24T00:05:10.745Z",
+   "length": 227472,
    "kind": "html",
-   "textHash": "f1ba56eb3a769071",
+   "textHash": "b65f416af9a684fe",
    "dollars": [
     "$200",
     "$250",
@@ -2066,10 +2068,10 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:02.404Z",
-   "length": 149440,
+   "fetchedAt": "2026-12-24T00:05:13.900Z",
+   "length": 173934,
    "kind": "html",
-   "textHash": "63ee48180d93fa80",
+   "textHash": "f83197fa3b098557",
    "dollars": [
     "$25",
     "$50",
@@ -2098,10 +2100,10 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:05.121Z",
-   "length": 151121,
+   "fetchedAt": "2026-12-24T00:05:16.073Z",
+   "length": 150557,
    "kind": "html",
-   "textHash": "dc7f0a5c58be1192",
+   "textHash": "536ee0615cdb0a50",
    "dollars": [
     "$175",
     "$250",
@@ -2110,6 +2112,7 @@
     "$1,500"
    ],
    "keywords": {
+    "closed": 1,
     "now available": 1
    }
   },
@@ -2143,10 +2146,10 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:01.456Z",
-   "length": 49394,
+   "fetchedAt": "2026-12-24T00:05:13.053Z",
+   "length": 49758,
    "kind": "html",
-   "textHash": "1f71b6bc802492ea",
+   "textHash": "f9f7fe2c40009c8f",
    "dollars": [
     "$1"
    ],
@@ -3466,8 +3469,8 @@
     "ID"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:53.037Z",
-   "length": 77470,
+   "fetchedAt": "2026-12-24T00:05:08.139Z",
+   "length": 78432,
    "kind": "html",
    "textHash": "b360bd9ac1c31160",
    "dollars": [
@@ -3547,7 +3550,7 @@
     "ID"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-07-09T15:14:54.141Z",
+   "fetchedAt": "2026-12-24T00:05:09.193Z",
    "length": 548,
    "error": "HTTP 403"
   },
@@ -3559,10 +3562,10 @@
     "ID"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:53.083Z",
-   "length": 31238,
+   "fetchedAt": "2026-12-24T00:05:08.080Z",
+   "length": 31187,
    "kind": "html",
-   "textHash": "b9859e11c811a49d",
+   "textHash": "e540ba51806e15bc",
    "dollars": [
     "$25",
     "$450.00",
@@ -3584,8 +3587,8 @@
     "ID"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:53.749Z",
-   "length": 79467,
+   "fetchedAt": "2026-12-24T00:05:09.248Z",
+   "length": 80309,
    "kind": "html",
    "textHash": "071890718014ad6f",
    "dollars": [
@@ -3602,8 +3605,8 @@
     "ID"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-07-09T15:14:55.179Z",
-   "length": 6115,
+   "fetchedAt": "2026-12-24T00:05:09.919Z",
+   "length": 5881,
    "error": "HTTP 403"
   },
   "https://efficiencyarizona.com/the-hear-program/": {
@@ -7805,23 +7808,23 @@
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:01.703Z",
-   "length": 228022,
+   "fetchedAt": "2026-12-24T00:05:12.462Z",
+   "length": 498938,
    "kind": "pdf",
-   "bytesHash": "bc7be9a2e2e0709d"
+   "bytesHash": "274d9a090bedfa75"
   },
   "https://dlcenergyrebates.com/": {
    "url": "https://dlcenergyrebates.com/",
    "finalUrl": "https://dlcenergyrebates.com/",
-   "label": "Duquesne Light — Energy Rebates hub (program being refreshed)",
+   "label": "Duquesne Light — Energy Rebates hub",
    "states": [
     "PA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-18T15:18:00.782Z",
-   "length": 94863,
+   "fetchedAt": "2026-12-24T00:05:11.487Z",
+   "length": 95430,
    "kind": "html",
-   "textHash": "83a4c08582f795a2",
+   "textHash": "4f14fdda1f484a85",
    "dollars": [
     "$50"
    ],
@@ -9138,6 +9141,325 @@
    ],
    "fetchedAt": "2026-09-26T01:21:25.259Z",
    "error": "fetch failed"
+  },
+  "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/": {
+   "url": "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/",
+   "finalUrl": "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/",
+   "label": "Idaho Power — Heating and Cooling Efficiency Program",
+   "states": [
+    "ID"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:07.291Z",
+   "length": 54969,
+   "kind": "html",
+   "textHash": "4c7248f8c39afd69",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/": {
+   "url": "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/",
+   "finalUrl": "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/",
+   "label": "Idaho Power — Ducted Air-Source Heat Pump, Existing Homes",
+   "states": [
+    "ID"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:07.300Z",
+   "length": 56416,
+   "kind": "html",
+   "textHash": "122caf6277d5a0ee",
+   "dollars": [
+    "$800"
+   ],
+   "keywords": {}
+  },
+  "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts": {
+   "url": "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
+   "finalUrl": "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
+   "label": "Avista Utilities — HVAC and Water Heating Incentives (Washington and Idaho)",
+   "states": [
+    "ID"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:07.597Z",
+   "length": 106289,
+   "kind": "html",
+   "textHash": "c155b22284f478df",
+   "dollars": [
+    "$40",
+    "$75",
+    "$100",
+    "$150",
+    "$180",
+    "$250",
+    "$300",
+    "$350",
+    "$400",
+    "$475",
+    "$500",
+    "$550",
+    "$600",
+    "$650"
+   ],
+   "keywords": {
+    "no longer": 3
+   }
+  },
+  "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-id/": {
+   "url": "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-id/",
+   "finalUrl": "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-id/",
+   "label": "Rocky Mountain Power — Wattsmart Homes Idaho Heat Pump Water Heaters",
+   "states": [
+    "ID"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-24T00:05:09.194Z",
+   "length": 548,
+   "error": "HTTP 403"
+  },
+  "https://www.ifpower.org/accounts-and-services/energy-efficiency/your-home/water-heating/": {
+   "url": "https://www.ifpower.org/accounts-and-services/energy-efficiency/your-home/water-heating/",
+   "finalUrl": "https://www.ifpower.org/accounts-and-services/energy-efficiency/your-home/water-heating/",
+   "label": "Idaho Falls Power — Water Heating Rebates",
+   "states": [
+    "ID"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:07.825Z",
+   "length": 21892,
+   "kind": "html",
+   "textHash": "b4ce9d7c20bd054d",
+   "dollars": [
+    "$1,260.00",
+    "$1,440.00",
+    "$1,620.00",
+    "$1,980.00"
+   ],
+   "keywords": {}
+  },
+  "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/": {
+   "url": "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/",
+   "finalUrl": "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/",
+   "label": "Pittsburgh Post-Gazette — Penn Energy Savers pilot and spring 2027 launch",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:10.887Z",
+   "length": 414670,
+   "kind": "html",
+   "textHash": "e4c29f367f3332b9",
+   "dollars": [
+    "$54",
+    "$55",
+    "$60",
+    "$82",
+    "$88",
+    "$137.99",
+    "$144.11",
+    "$146.61",
+    "$200",
+    "$360",
+    "$400",
+    "$600",
+    "$1,000",
+    "$1,124",
+    "$116,000"
+   ],
+   "keywords": {}
+  },
+  "https://neifund.org/keepenergyloan": {
+   "url": "https://neifund.org/keepenergyloan",
+   "finalUrl": "https://www.neifund.org/keepenergyloan/",
+   "label": "KEEP Home Energy Loan (NEIF)",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.465Z",
+   "length": 166355,
+   "kind": "html",
+   "textHash": "773e57c3e26e5bf5",
+   "dollars": [
+    "$2,500",
+    "$10,000",
+    "$15,000",
+    "$20,000",
+    "$25,000"
+   ],
+   "keywords": {
+    "exhausted": 1
+   }
+  },
+  "https://pecohomerebateprogram.com/heating-cooling-rebates.html": {
+   "url": "https://pecohomerebateprogram.com/heating-cooling-rebates.html",
+   "finalUrl": "https://pecohomerebateprogram.com/heating-cooling-rebates.html",
+   "label": "PECO Heating & Cooling Rebates",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.333Z",
+   "length": 16837,
+   "kind": "html",
+   "textHash": "5d674978226f51f9",
+   "dollars": [
+    "$25",
+    "$50",
+    "$100",
+    "$150",
+    "$200",
+    "$250",
+    "$300",
+    "$400",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://pecohomerebateprogram.com/water-heating-rebates.html": {
+   "url": "https://pecohomerebateprogram.com/water-heating-rebates.html",
+   "finalUrl": "https://pecohomerebateprogram.com/water-heating-rebates.html",
+   "label": "PECO Water Heating Rebates",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.460Z",
+   "length": 5939,
+   "kind": "html",
+   "textHash": "a50b4feed07dab80",
+   "dollars": [
+    "$50",
+    "$200",
+    "$350"
+   ],
+   "keywords": {}
+  },
+  "https://dlcinstantdiscount.com/": {
+   "url": "https://dlcinstantdiscount.com/",
+   "finalUrl": "https://dlcinstantdiscount.com/",
+   "label": "Duquesne Light — Residential Instant Discounts",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.888Z",
+   "length": 73660,
+   "kind": "html",
+   "textHash": "2d9cace85e86fdfe",
+   "dollars": [],
+   "keywords": {
+    "exhausted": 2
+   }
+  },
+  "https://dlcinstantdiscount.com/wp-content/uploads/2026/08/DLC-Residential-HVAC-Product-Incentives-Customers-v260806.pdf": {
+   "url": "https://dlcinstantdiscount.com/wp-content/uploads/2026/08/DLC-Residential-HVAC-Product-Incentives-Customers-v260806.pdf",
+   "finalUrl": "https://dlcinstantdiscount.com/wp-content/uploads/2026/08/DLC-Residential-HVAC-Product-Incentives-Customers-v260806.pdf",
+   "label": "Duquesne Light — Residential HVAC Discount Table (August 6, 2026)",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.914Z",
+   "length": 71010,
+   "kind": "pdf",
+   "bytesHash": "46074b332ebd7f2a"
+  },
+  "https://firstenergy.clearesult.com/rebates/hvac": {
+   "url": "https://firstenergy.clearesult.com/rebates/hvac",
+   "finalUrl": "https://firstenergy.clearesult.com/rebates/hvac",
+   "label": "FirstEnergy PA — HVAC Rebates",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:16.195Z",
+   "length": 238158,
+   "kind": "html",
+   "textHash": "4040c7f1179364e8",
+   "dollars": [
+    "$10",
+    "$50",
+    "$75",
+    "$250",
+    "$375",
+    "$500",
+    "$750",
+    "$1000",
+    "$1,500",
+    "$3,750"
+   ],
+   "keywords": {}
+  },
+  "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf": {
+   "url": "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
+   "finalUrl": "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
+   "label": "FirstEnergy PA — HVAC Rebate Form (Rev. 12/01/2026)",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:11.952Z",
+   "length": 775521,
+   "kind": "pdf",
+   "bytesHash": "214e7650b7716c2e"
+  },
+  "https://philaenergy.org/programs/residents-communities/built-to-last/": {
+   "url": "https://philaenergy.org/programs/residents-communities/built-to-last/",
+   "finalUrl": "https://philaenergy.org/programs/residents-communities/built-to-last/",
+   "label": "Philadelphia Energy Authority — Built to Last",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:12.258Z",
+   "length": 248658,
+   "kind": "html",
+   "textHash": "806ffc6349f2bb66",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf": {
+   "url": "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf",
+   "finalUrl": "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf",
+   "label": "Philadelphia Energy Authority — FY26 Q2 Board Update",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:13.150Z",
+   "length": 7609010,
+   "kind": "pdf",
+   "bytesHash": "30517df369a36ee3"
+  },
+  "https://www.puc.pa.gov/electricity/voluntary-electric-eec-programs/": {
+   "url": "https://www.puc.pa.gov/electricity/voluntary-electric-eec-programs/",
+   "finalUrl": "https://www.puc.pa.gov/electricity/voluntary-electric-eec-programs/",
+   "label": "PA PUC — Voluntary Electric Efficiency Programs (UGI Electric)",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:13.239Z",
+   "length": 54147,
+   "kind": "html",
+   "textHash": "6758be21d95f598c",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/liheap-vendors/2026-2027-liheap-important-facts-for-customers.pdf": {
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/liheap-vendors/2026-2027-liheap-important-facts-for-customers.pdf",
+   "finalUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/liheap-vendors/2026-2027-liheap-important-facts-for-customers.pdf",
+   "label": "PA DHS — LIHEAP 2026–27 Facts for Customers",
+   "states": [
+    "PA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-24T00:05:13.503Z",
+   "length": 210575,
+   "kind": "pdf",
+   "bytesHash": "28173a4a2823f0d1"
   }
  }
 }
