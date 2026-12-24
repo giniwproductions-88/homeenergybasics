@@ -642,8 +642,8 @@ export default function AlabamaPage() {
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             Alabama spans IECC Climate Zone 3A (warm-humid) across most of the state,
-            with Zone 2A (hot-humid) along the Gulf Coast in Baldwin County. Northern
-            counties near the Tennessee border approach Zone 4A. Heating loads are
+            with Zone 2A (hot-humid) along the Gulf Coast in Mobile and Baldwin counties.
+            Northern counties near the Tennessee border approach Zone 4A. Heating loads are
             modest, and standard air-source heat pumps perform efficiently year-round.
             Cold-climate models are not required but eliminate the need for backup heat
             during rare cold snaps below 25°F in the northern part of the state.

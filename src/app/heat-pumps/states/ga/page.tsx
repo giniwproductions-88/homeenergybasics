@@ -477,7 +477,7 @@ export default function GeorgiaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Georgia&apos;s climate and heat pump performance</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Georgia sits in IECC Climate Zones 2A (southern/coastal) and 3A (northern/Atlanta metro) {"\u2014"} a mixed-humid, cooling-dominant climate where heat pumps deliver exceptional year-round performance. Cold-climate heat pumps are unnecessary for the vast majority of Georgia.
+            Georgia&apos;s energy code uses the 2015 national county map. It puts the coast and far south, including Savannah, in Climate Zone 2A, most of the state, including Atlanta and Augusta, in Zone 3A, and 22 north Georgia counties in Zone 4A. Georgia has a humid, cooling-dominant climate where heat pumps deliver exceptional year-round performance. Cold-climate heat pumps are unnecessary for the vast majority of Georgia.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">ASHRAE design temperatures</h3>

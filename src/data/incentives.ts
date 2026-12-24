@@ -39,7 +39,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Alabama",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastUpdated: "2026-12-23",
     summary:
       "Alabama has no statewide heat pump rebate. TVA EnergyRight offers $500\u2013800 for air-source heat pumps ($1,500 geothermal) in northern Alabama. Alabama Power offers $1,000 for gas-to-electric conversions. Rural co-ops offer $300\u2013400/ton. Federal tax credits expired. IRA HEAR rebates not yet launched.",
     sources: [
@@ -78,6 +78,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "Southface \u2014 Alabama Residential Energy Code field guide",
+        url: "https://www.southface.org/wp-content/uploads/2020/07/FINAL_Alabama_2020-Residential-Field-Guide.pdf",
       },
     ],
   },
@@ -1134,7 +1138,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Georgia",
     status: "limited",
     lastVerified: "2026-08-23",
-    lastUpdated: "2026-08-23",
+    lastUpdated: "2026-12-23",
     summary:
       "HEAR paused all new applications Aug 14, 2026, and stopped fuel-switching rebates Aug 10 under DOE Notice 26-2. HER whole-home rebates remain open: up to $4,000 (all incomes) or $16,000 (\u226480% AMI). Georgia Power HEIP up to $1,850. EMC rebates $100\u2013$600. Federal 25C/25D credits expired Dec 2025.",
     sources: [
@@ -1181,6 +1185,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS 25C (expired)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "DOE Building America \u2014 Climate zones by county",
+        url: "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
+      },
+      {
+        label: "Georgia DCA \u2014 Current state minimum codes for construction",
+        url: "https://dca.georgia.gov/community-assistance/construction-codes/current-state-minimum-codes-construction",
       },
     ],
   },

@@ -638,7 +638,7 @@ export default function MississippiPage() {
             the slightly cooler Zone 3A. Standard air-source heat pumps operate efficiently year-round across the
             entire state. Cold-climate rated heat pumps are unnecessary and may cost more without
             meaningful benefit. A properly sized system should rarely need backup electric resistance
-            heat, even in Tupelo&apos;s coldest nights.
+            heat, even on Tupelo&apos;s coldest nights.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
