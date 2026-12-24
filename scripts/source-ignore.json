@@ -109,11 +109,6 @@
     "note": "403/bot-walled at mute time. Muted 2026-07-09 in 048bc4e (\"commit baseline (326/361 OK) + ignore list for 23 bot-blocked URLs\").",
     "review": "2026-10-07"
   },
-  "https://rebates.energysavepa.com/": {
-    "reason": "bot-wall",
-    "note": "Bot-blocked FirstEnergy URL; the reader-facing link was verified live at mute time. Muted 2026-07-18 in 1b43143.",
-    "review": "2026-10-16"
-  },
   "https://www.duke-energy.com/Home/Products/Home-Energy-Improvement/HVAC-Replacement?jur=FL01": {
     "reason": "bot-wall",
     "note": "403-walled. Muted 2026-07-20 in 88a7603 (\"mute Duke x4 (403-walled)\").",
@@ -132,11 +127,6 @@
   "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater": {
     "reason": "bot-wall",
     "note": "403-walled. Muted 2026-07-20 in 88a7603 (\"mute Duke x4 (403-walled)\").",
-    "review": "2026-10-18"
-  },
-  "https://philaenergy.org": {
-    "reason": "homepage-churn",
-    "note": "PA homepage churner. Muted 2026-07-20 in 88a7603 (\"OH/PA homepage churners\").",
     "review": "2026-10-18"
   },
   "https://www.oklahomanaturalgas.com/save-money/rebates-and-incentives/residential-rebates/residential-rebates-heating-system": {

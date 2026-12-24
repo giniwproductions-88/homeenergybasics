@@ -1189,9 +1189,12 @@ async function main() {
     // All three were un-muted under this rule; the CT DEEP / Energize CT split is
     // the same shape. Churn on a channel is a reason to watch a deeper path, never
     // a reason to stop watching the channel — and if no deeper path is cited, the
-    // fix is to cite one, not to mute the only watch. philaenergy.org is the live
-    // example of that second form: it stays muted for genuine churn, and PA's
-    // Built to Last has no other source, so the program is currently unwatched.
+    // fix is to cite one, not to mute the only watch. philaenergy.org was the
+    // example of that second form: the homepage was muted for genuine churn while
+    // it was PA's only source for Built to Last. PA now cites the program page and
+    // a board update instead (087abbf), so the homepage and its mute are gone.
+    // Citing is not watching: a new URL has nothing to diff against until it has a
+    // baseline entry, and `unbaselined` lists the ones that don't.
     //
     // Shape: {url: {reason, note, review}} — every mute states why and when it is
     // next looked at, because a mute with no expiry is indistinguishable from
