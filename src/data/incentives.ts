@@ -1702,6 +1702,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
       },
       {
+        label: "Ohio Administrative Code 4101:8-11-01 \u2014 Climate zones by county",
+        url: "https://law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01",
+      },
+      {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
       },

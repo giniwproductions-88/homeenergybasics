@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "Do cold-climate heat pumps work well in Ohio?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Ohio is in IECC Climate Zone 5A with ASHRAE heating design temperatures ranging from about -2\u00b0F in Toledo to 5\u00b0F in Cincinnati. Modern cold-climate heat pumps rated to ENERGY STAR Cold Climate specifications maintain at least 70% of rated heating capacity at 5\u00b0F and are well-suited for Ohio winters. For northern Ohio cities like Toledo and Cleveland, cold-climate-rated equipment is essential rather than optional.",
+        text: "Yes. Most of Ohio is in Climate Zone 5A, with ASHRAE heating design temperatures ranging from about -2\u00b0F in Toledo to 5\u00b0F in Cincinnati. Modern cold-climate heat pumps rated to ENERGY STAR Cold Climate specifications maintain at least 70% of rated heating capacity at 5\u00b0F and are well-suited for Ohio winters. For northern Ohio cities like Toledo and Cleveland, cold-climate-rated equipment is essential rather than optional.",
       },
     },
     {
@@ -239,14 +239,13 @@ export default function OhioPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            The federal rule behind that condition covers HVAC and appliances in general, not only heat pumps, so confirm eligibility before counting on the water heater, stove, or dryer amounts. It is not applied to insulation, air sealing, or wiring. The notice does not mention electrical panels.
-          </p>
-
-          <p className="text-gray-700 leading-relaxed mb-4">
             For households <strong>below 80% AMI</strong>: 100% of project costs covered up to per-item caps. For households at <strong>80–150% AMI</strong>: 50% of project costs covered up to per-item caps. Households <strong>above 150% AMI</strong> are not eligible for HEAR.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             Under DOE Program Notice 26-2 (effective May 29, 2026), replacing a gas, propane, or oil heating system no longer qualifies for HEAR, and a program that hasn&apos;t launched must align with this before it opens. Eligibility now turns on new construction or on the home&apos;s existing heating equipment already being electric — replacing electric resistance heat with a heat pump is the clearest qualifying case. Programs differ on whether replacing an existing heat pump counts, so confirm with yours before committing. The notice also requires a home to use rebates for insulation and air sealing before a heating or cooling upgrade, unless it already meets a state-specified level. Fuel-switching projects can still route to HOMES, which sets no fuel condition.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The notice covers HVAC and appliances in general, not only heat pumps, so confirm eligibility before counting on the water heater, stove, or dryer amounts. It is not applied to insulation, air sealing, or wiring, and it does not mention electrical panels.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
@@ -477,7 +476,7 @@ export default function OhioPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Ohio climate and heat pump performance</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Ohio sits entirely in IECC Climate Zone 5A (Cold-Moist). ASHRAE heating design temperatures confirm the need for cold-climate-rated equipment across the state. About 64% of Ohio homes heated with natural gas as of 2020, so many heat pump projects here would replace a gas furnace, which HEAR no longer covers.
+            Most of Ohio is in Climate Zone 5A under the state&apos;s residential code. Some southern counties, including Cincinnati&apos;s Hamilton County, are in the milder Zone 4A. ASHRAE heating design temperatures confirm the need for cold-climate-rated equipment across most of the state. About 64% of Ohio homes heated with natural gas as of 2020, so many heat pump projects here would replace a gas furnace, which HEAR no longer covers.
           </p>
 
           <div className="overflow-x-auto mb-6">
