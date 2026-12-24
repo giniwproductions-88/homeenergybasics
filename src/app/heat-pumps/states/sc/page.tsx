@@ -140,8 +140,8 @@ export default function SouthCarolinaPage() {
               <p className="text-sm text-green-900">South Carolina offers a <strong>25% state income tax credit up to $3,500</strong> for geothermal heat pump installations. Air-source heat pumps do not qualify. Unused credit carries forward up to 10 years.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $2,000 to $22,500+</p>
-              <p className="text-sm text-green-900">$2,000 (above 150% AMI) to $22,500+ (below 80% AMI, when HEAR/HOMES launch). Full electrification packages can reach ~$22,500 total incentives for income-qualified households upgrading existing electric equipment.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $2,000 to $14,250, plus HOMES</p>
+              <p className="text-sm text-green-900">$2,000 (above 150% AMI) to $14,250 (below 80% AMI, when HEAR/HOMES launch). Full electrification packages can reach ~$14,250, plus up to $8,000 from HOMES for other upgrades, for income-qualified households upgrading existing electric equipment.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -254,7 +254,7 @@ export default function SouthCarolinaPage() {
                 <tr className="border-b">
                   <td className="p-3">80–150% AMI</td>
                   <td className="p-3 font-semibold">50% of costs</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">Up to $8,000</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Above 150% AMI</td>
@@ -542,12 +542,12 @@ export default function SouthCarolinaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — ducted heat pump + HPWH</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate (electric-to-electric): up to $4,000</li>
-                <li>HEAR HPWH rebate: up to $875</li>
-                <li>HOMES rebate (separate measures, 35%+): up to $4,000</li>
+                <li>HEAR heat pump rebate (electric-to-electric, 50% of cost): $4,000–$7,500</li>
+                <li>HEAR HPWH rebate (50% of cost): up to $1,750</li>
+                <li>HOMES (35%+ savings, for other upgrades): up to $4,000</li>
                 <li>Utility rebate (Dominion Energy SC): $650 HP + $750 HPWH</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,275</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,650, plus up to $4,000 from HOMES for other upgrades</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -557,16 +557,16 @@ export default function SouthCarolinaPage() {
                 <li>HEAR HPWH: $1,750</li>
                 <li>HEAR electrical panel: $4,000</li>
                 <li>HEAR household cap applies: $14,000</li>
-                <li>HOMES (separate whole-home measures, 35%+): $8,000</li>
+                <li>HOMES (35%+ savings, for other upgrades): up to $8,000</li>
                 <li>Duke Smart $aver — HPWH: $500 (Duke has no rebate tier for gas-furnace-to-heat-pump conversions)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$22,500</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$14,250, plus up to $8,000 from HOMES for other upgrades</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5 mb-4">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$6,000–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,000</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
+            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$6,000–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,850</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
           </div>
           <p className="text-sm text-gray-500">
             South Carolina has no state air-source heat pump tax credit and no state residential loan program. The geothermal tax credit ($3,500) applies only to ground-source systems.

@@ -504,10 +504,10 @@ export default function KansasPage() {
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — Evergy Customer</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Evergy ASHP rebate (SEER2 17+): $900</li>
-                <li>HEAR heat pump (when launched, 50% of cost): up to $4,000</li>
-                <li>HOMES (when launched, 35%+ savings): up to $4,000</li>
+                <li>HEAR heat pump (when launched, 50% of cost): up to $6,000</li>
+                <li>HOMES (when launched, 35%+ savings, for other upgrades): up to $4,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,900</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$6,900 for the heat pump, plus up to $4,000 from HOMES for other upgrades</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI — Evergy Customer (Best Case)</p>

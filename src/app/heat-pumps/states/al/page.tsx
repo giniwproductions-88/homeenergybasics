@@ -259,7 +259,7 @@ export default function AlabamaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">80–150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">Up to $8,000</td>
                   <td className="p-3">50% of project costs</td>
                 </tr>
                 <tr className="border-b">
@@ -771,8 +771,8 @@ export default function AlabamaPage() {
                 <p className="font-semibold text-gray-900">Register for ADECA updates</p>
                 <p className="text-sm text-gray-700">
                   If you are below 150% AMI, sign up at rebates@adeca.alabama.gov for
-                  HEAR launch notifications. When the program opens, you may be able to
-                  claim additional rebates retroactively depending on program rules.
+                  HEAR launch notifications. Don&apos;t count on a HEAR rebate for work you
+                  finish before the program opens.
                 </p>
               </div>
             </div>

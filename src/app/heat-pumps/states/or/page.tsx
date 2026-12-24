@@ -514,7 +514,7 @@ export default function OregonPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Check ODOE programs and monitor HEAR launch</p>
-                <p className="text-sm text-gray-700">Use Oregon HIPPO at incentives.oregon.gov to navigate all available state programs. Monitor ODOE&apos;s Home Energy Rebates page for HOMES/HEAR launch announcements. If you can delay installation, waiting for HEAR could add $4,000&#8211;$8,000 for income-qualified households.</p>
+                <p className="text-sm text-gray-700">Use Oregon HIPPO at incentives.oregon.gov to navigate all available state programs. Monitor ODOE&apos;s Home Energy Rebates page for HOMES/HEAR launch announcements. If you can delay installation, waiting for HEAR could add up to $8,000 for income-qualified households.</p>
               </div>
             </div>
           </div>

@@ -137,7 +137,7 @@ export default function KentuckyPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates have not launched</p>
-              <p className="text-sm text-amber-900">Up to $8,000 per heat pump for households below 80% of Area Median Income (AMI). Up to $4,000 for 80–150% AMI. Will stack with utility rebates once live — requires existing electric equipment or new construction.</p>
+              <p className="text-sm text-amber-900">Up to $8,000 per heat pump for households below 80% of Area Median Income (AMI). At 80–150% AMI, 50% of the cost, up to $8,000. Will stack with utility rebates once live — requires existing electric equipment or new construction.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $300–$9,000+</p>
@@ -217,7 +217,7 @@ export default function KentuckyPage() {
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Heat pump (HVAC)</td>
                   <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
@@ -248,7 +248,7 @@ export default function KentuckyPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Low-income households (≤80% AMI) receive <strong>100% of costs</strong> up to item caps. Moderate-income households (80–150% AMI) receive <strong>50% of costs</strong> up to item caps. Households above 150% AMI are not eligible for HEAR.
+            Low-income households (≤80% AMI) receive <strong>100% of costs</strong> up to item caps. Moderate-income households (80–150% AMI) receive <strong>50% of costs</strong> up to item caps. Households above 150% AMI are not eligible for HEAR. Kentucky has not set its final rebate amounts, so these are the federal limits.
           </p>
           <p className="text-gray-700 leading-relaxed">
             AMI thresholds vary by county and are determined using HUD income limits. Categorical eligibility through LIHEAP, Medicaid, SNAP, or SSI may allow automatic qualification without income documentation.
@@ -511,10 +511,10 @@ export default function KentuckyPage() {
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — once HEAR launches</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Utility rebate: $300–$1,000</li>
-                <li>HEAR: up to $4,000 (50% of remaining cost)</li>
+                <li>HEAR: $4,500–$4,850 (50% of remaining cost)</li>
                 <li>Federal credit: expired</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$4,300–$5,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,150–$5,500</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -532,7 +532,7 @@ export default function KentuckyPage() {
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
             <p className="text-sm text-gray-700">
-              For a typical <strong>$8,000–$12,000</strong> ducted heat pump installation: above 150% AMI homeowners pay <strong>$7,000–$11,700 out of pocket</strong> today (utility rebate only). Once HEAR launches, 80–150% AMI homeowners could pay roughly <strong>$3,500–$7,700</strong>, and below 80% AMI homeowners could pay <strong>$0–$3,700</strong> — at the lower end of project costs, HEAR&apos;s $8,000 cap can cover the entire post-rebate balance for income-qualified households, for projects that meet HEAR&apos;s existing-electric-equipment or new-construction condition.
+              For a typical <strong>$8,000–$12,000</strong> ducted heat pump installation: above 150% AMI homeowners pay <strong>$7,000–$11,700 out of pocket</strong> today (utility rebate only). Once HEAR launches, 80–150% AMI homeowners could pay roughly <strong>$3,500–$5,850</strong>, and below 80% AMI homeowners could pay <strong>$0–$3,700</strong> — at the lower end of project costs, HEAR&apos;s $8,000 cap can cover the entire post-rebate balance for income-qualified households, for projects that meet HEAR&apos;s existing-electric-equipment or new-construction condition.
             </p>
           </div>
           <p className="text-sm text-gray-500">
@@ -673,7 +673,7 @@ export default function KentuckyPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR/HOMES launch timeline</p>
-              <p className="text-sm text-gray-600 mt-1">Kentucky has not launched its $134 million in IRA rebates and is still waiting for full federal approval. The energyrebates.ky.gov site is the official source for updates. Once live, these rebates could cover $4,000–$8,000 per heat pump for qualifying households replacing existing electric equipment.</p>
+              <p className="text-sm text-gray-600 mt-1">Kentucky has not launched its $134 million in IRA rebates and is still waiting for full federal approval. The energyrebates.ky.gov site is the official source for updates. Once live, these rebates could cover up to $8,000 per heat pump for qualifying households replacing existing electric equipment.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway and repeal risk</p>

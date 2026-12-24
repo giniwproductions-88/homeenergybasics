@@ -60,6 +60,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://adeca.alabama.gov/ira-rebates/",
       },
       {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
         label: "ADECA \u2014 Weatherization Assistance Program",
         url: "https://adeca.alabama.gov/weatherization/",
       },
@@ -319,7 +323,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Oregon",
     status: "open",
     lastVerified: "2026-07-09",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2026-12-24",
     summary:
       "Energy Trust of Oregon is the primary rebate — $800–$1,000 for most homeowners, up to $3,000 income-qualified. ODOE's HP3 program adds up to $2,000 (owner-occupied funding reserved; rental and new construction still open). Oregon has no state tax credit (RETC expired 2017). Federal 25C/25D credits ended December 31, 2025. The state's $113M HEAR/HOMES rebates have not launched and have no announced launch date — ODOE's planned spring 2026 start did not happen and it now awaits U.S. DOE approval.",
     sources: [
@@ -458,7 +462,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Connecticut",
     status: "open",
     lastVerified: "2026-09-18",
-    lastUpdated: "2026-09-18",
+    lastUpdated: "2026-12-24",
     summary:
       "Connecticut heat pump incentives are active through Energize CT. Rebates range from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. A new Smart-E Loan offer provides 1.99% APR heat pump financing on 5-year terms, August 1–December 31, 2026.",
     sources: [
@@ -481,6 +485,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "CT DEEP — IRA Home Energy Rebate Programs (HEAR/HOMES status)",
         url: "https://portal.ct.gov/deep/energy/inflation-reduction-act-home-energy-rebate-programs",
+      },
+      {
+        label: "ENERGY STAR — Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "Energize CT — IRA FAQ",
@@ -914,13 +922,17 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Virginia",
     status: "limited",
     lastVerified: "2026-06-03",
-    lastUpdated: "2026-06-03",
+    lastUpdated: "2026-12-24",
     summary:
       "Federal tax credits expired Dec 31, 2025. Virginia's $188M in IRA-funded HOMES and HEAR rebates remain pending — Virginia Energy is assessing the impact of federal funding freezes. Utility rebates are the primary incentive: Washington Gas offers up to $2,000 for dual-fuel heat pumps in Northern Virginia, Dominion Energy offers HPWH rebates of $250–$400 and central HP rebates through its Home Retrofit Program, and Appalachian Power provides $300–$400 for mini-splits. Most electric cooperatives offer no direct rebates. Low-income households can access free upgrades through WAP and Dominion's EnergyShare program.",
     sources: [
       {
         label: "Virginia Energy — Home Energy Rebates FAQ",
         url: "https://www.energy.virginia.gov/energy-efficiency/HomeEnergyRebatesFrequentlyAskedQuestions.shtml",
+      },
+      {
+        label: "ENERGY STAR — Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "IRS — OBBBA FAQ (25C/25D Expiration)",
@@ -958,7 +970,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Rhode Island",
     status: "open",
     lastVerified: "2026-07-14",
-    lastUpdated: "2026-07-14",
+    lastUpdated: "2026-12-24",
     summary:
       "Clean Heat RI covers up to 60% of heat pump costs (max $11,500) and is the primary incentive available in 2026. Rhode Island Energy adds smaller per-ton rebates. Federal tax credits are gone, and HEAR does not cover heat pump HVAC systems in Rhode Island (only electrical upgrades and appliances).",
     sources: [
@@ -977,6 +989,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "HEAR/HOMES — RI OER",
         url: "https://energy.ri.gov/energy-incentives/home-energy-rebate-programs",
+      },
+      {
+        label: "RI OER — Moderate-income HEAR pilot announcement (May 11, 2026)",
+        url: "https://energy.ri.gov/press-releases/rhode-island-office-energy-resources-announces-expansion-home-electrification-and",
+      },
+      {
+        label: "RI OER — HOMES program (multifamily)",
+        url: "https://energy.ri.gov/incentives/home-owner-managing-energy-savings-homes-program",
       },
       {
         label: "IRS — 25C/25D Expiration (OBBBA FAQ)",
@@ -1577,13 +1597,17 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "North Dakota",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
       "Utility rebates only. Otter Tail Power offers $300\u2013$1,040/ton for heat pumps with adders. Xcel Energy provides $1,600\u20132,000 flat-rate rebates. Minnkota co-ops offer $150/ton. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
     sources: [
       {
         label: "ND Commerce \u2014 Home Energy Rebates Program",
         url: "https://www.commerce.nd.gov/community-services/energy-efficiency-program/home-energy-rebates-program",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "ND Commerce \u2014 Weatherization Assistance",
@@ -1737,7 +1761,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Indiana",
     status: "open",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastUpdated: "2026-12-24",
     summary:
       "Indiana Energy Saver Program (HEAR) offers up to $8,000 for heat pumps for households below 150% AMI; under DOE Program Notice 26-2, HEAR reaches only upgrades from existing electric equipment. HOMES rebates cover up to $4,000 for other homeowners and remain fuel-neutral. Utility rebates add $275\u2013$3,000. Federal tax credits expired Dec 31, 2025.",
     sources: [
@@ -1861,7 +1885,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "South Carolina",
     status: "limited",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastUpdated: "2026-12-24",
     summary:
       "Utility rebates of $300\u2013$2,500 from Duke Energy (Smart $aver), Dominion Energy, and Santee Cooper. SC geothermal tax credit covers 25% up to $3,500. HEAR/HOMES rebates (up to $16,000) pending launch. Federal tax credits expired.",
     sources: [
@@ -1872,6 +1896,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "SC Energy Office \u2014 Home Energy Rebate Programs",
         url: "https://energy.sc.gov/programs/funding/home-energy-rebate-programs",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "Duke Energy \u2014 Smart $aver Rebates",
@@ -1901,13 +1929,17 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Missouri",
     status: "limited",
     lastVerified: "2026-06-10",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-24",
     summary:
       "No statewide rebate or state tax credit. Utility rebates range $200\u2013$5,000: Ameren offers $2,000 for ducted ASHPs, Evergy $650\u2013$1,200, Columbia W&L up to $2,600. HEAR/HOMES ($151M) pending. Federal credits expired.",
     sources: [
       {
         label: "Missouri DNR \u2014 IRA Home Energy Rebates Programs",
         url: "https://dnr.mo.gov/energy/what-were-doing/inflation-reduction-act-home-energy-rebates-programs",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "Ameren Missouri \u2014 PAYS 2026 Incentive Chart (PDF)",
@@ -2070,6 +2102,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyrebates.ky.gov/faq-resources/",
       },
       {
+        label: "ENERGY STAR — Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
         label: "LG&E and KU — Residential Rebates",
         url: "https://lge-ku.com/residential-rebates",
       },
@@ -2161,7 +2197,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Utah",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
       "Rocky Mountain Power Wattsmart offers $450\u20131,700 for heat pumps. Enbridge Gas ThermWise adds $700\u20131,200 for dual-fuel systems. Stack both for $2,450\u20132,650. Federal 25C/25D credits expired Dec 2025. Utah\u2019s $101M IRA rebates (HEAR/HOMES) on hold pending DOE approval \u2014 not launched.",
     sources: [
@@ -2180,6 +2216,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Utah Office of Energy Development \u2014 Energy Efficiency",
         url: "https://energy.utah.gov/homepage/technology/energy-efficiency/",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "Provo City Power \u2014 RenewChoice Conserve Program",
@@ -2325,6 +2365,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://mississippi.org/community-resources/office-of-energy/",
       },
       {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
         label: "MDHS \u2014 Weatherization Assistance Program",
         url: "https://www.mdhs.ms.gov/wap/",
       },
@@ -2347,7 +2391,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Montana",
     status: "limited",
     lastVerified: "2026-09-22",
-    lastUpdated: "2026-09-22",
+    lastUpdated: "2026-12-24",
     summary:
       "NorthWestern Energy offers $450 per air-source heat pump (Aug 2026\u2013Jun 2027 cycle) and up to $3,000 for a heat pump water heater replacing an electric water heater. Cooperatives pay more: Flathead Electric $600\u2013$1,560 for variable-speed systems, Missoula Electric $1,400\u2013$1,800 for HPWHs. Bozeman adds $500 for HPWHs; Missoula County\u2019s rebate closed in 2025. Federal 25C/25D expired Dec 2025 and Montana\u2019s geothermal credit was repealed. HEAR and HOMES have not launched.",
     sources: [
@@ -2482,7 +2526,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Oklahoma",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
       "PSO rebates ($600\u2013$1,400) are the primary active incentive \u2014 OG&E\u2019s program (up to $3,000) has temporarily closed Oklahoma applications. Rural co-ops offer $200\u2013$1,050/ton. Oklahoma\u2019s $129M in IRA-funded HEAR/HOMES rebates have not launched. Federal 25C/25D expired Dec 2025. ONG offers no heat pump rebates.",
     sources: [
@@ -2534,13 +2578,17 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Kansas",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
       "Evergy offers $500\u2013$1,000 for air-source heat pumps under KEEIA. KEPCo co-ops add $300\u2013$600. Midwest Energy offers on-bill financing. No state tax credits or state rebates. Federal 25C/25D expired Dec 2025. Kansas\u2019s $105.6M IRA-funded HEAR/HOMES program has not launched.",
     sources: [
       {
         label: "KCC \u2014 Kansas Home Rebates (HEAR/HOMES Status)",
         url: "https://www.kcc.ks.gov/kansas-energy-office/kansas-home-rebates",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "Evergy \u2014 Kansas Rebate Incentive Chart (PDF)",
@@ -2574,7 +2622,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "West Virginia",
     status: "limited",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-08-22",
+    lastUpdated: "2026-12-24",
     summary:
       "West Virginia\u2019s $88.2M IRA programs (HEAR up to $8,000, HOMES up to $20,000) entered a pilot phase in 2026 \u2014 statewide waitlist registration is open via WVOE\u2019s Neighborly portal, installations begin after the pilot, and DOE\u2019s June 2026 rules ban fuel switching (like-for-like upgrades only). Appalachian Power offers $300\u2013$400 for mini-splits and HPWHs. Mon Power and Potomac Edison offer no rebates. Federal 25C/25D expired Dec 2025.",
     sources: [
@@ -2609,13 +2657,17 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Arkansas",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastUpdated: "2026-12-24",
     summary:
       "Arkansas heat pump incentives are limited to utility rebates. SWEPCO offers $250\u2013$600/ton (up to ~$2,500\u2013$3,000 per address). OG\u0026E offers up to $3,000 in the Fort Smith area. Entergy Arkansas has no central HP rebate. Federal 25C/25D expired Dec 2025. The state\u2019s $105M HEAR/HOMES allocation has not launched.",
     sources: [
       {
         label: "Arkansas DEQ \u2014 Home Energy Rebates Program",
         url: "https://www.adeq.state.ar.us/energy/assistance/home-energy-rebates.aspx",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
         label: "SWEPCO \u2014 Residential Energy Improvement Incentives",

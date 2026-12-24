@@ -368,8 +368,7 @@ export default function WhenNotToPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               Critically: <strong>HEAR rebates are not retroactive.</strong> If you
               install before the program launches, you cannot claim the rebate later.
-              States where HEAR is approved but not yet available include{" "}
-              <Link href="/heat-pumps/states/nh" className="text-brand-600 hover:underline">New Hampshire</Link> (NH DOE expects Fall 2026),{" "}
+              States where HEAR has not launched yet include{" "}
               <Link href="/heat-pumps/states/ct" className="text-brand-600 hover:underline">Connecticut</Link>,{" "}
               <Link href="/heat-pumps/states/pa" className="text-brand-600 hover:underline">Pennsylvania</Link>,{" "}
               <Link href="/heat-pumps/states/nv" className="text-brand-600 hover:underline">Nevada</Link>, and{" "}
@@ -453,7 +452,8 @@ export default function WhenNotToPage() {
               <p className="font-semibold text-green-800 mb-1">✓ You qualify for HEAR (below 150% AMI)</p>
               <p className="text-sm text-green-900">
                 If your income is below 150% AMI and your state has launched HEAR, the
-                rebate alone can cover $4,000–$8,000 of the cost. Below 80% AMI, some
+                rebate alone can cover up to $8,000 of the cost if your state includes
+                heat pumps and you&apos;re replacing electric equipment. Below 80% AMI, some
                 states cover 100%. At those rebate levels, a heat pump is almost always
                 worth it financially.{" "}
                 <Link href="/heat-pumps/stacking-rebates" className="text-brand-600 hover:underline">

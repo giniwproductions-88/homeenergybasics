@@ -175,7 +175,7 @@ export default function ArkansasPage() {
       {/* 5. HEAR (PRIMARY IRA PROGRAM) */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">IRA HEAR Rebates &mdash; Approved but Not Launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">IRA HEAR Rebates &mdash; Not Launched</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             The Home Electrification and Appliance Rebates (HEAR) program is the largest potential incentive for Arkansas homeowners. The Arkansas Energy Office (AEO), part of the Division of Environmental Quality, is the administering agency. Arkansas was allocated roughly <strong>$52.4 million</strong> in HEAR funding. As of {formattedDate}, the program has not launched &mdash; the AEO states the Home Energy Rebates Program is not yet available in Arkansas.
           </p>
@@ -200,9 +200,9 @@ export default function ArkansasPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">80&ndash;150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
-                  <td className="p-3 font-semibold">Up to $1,750</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">50% of cost, up to $8,000</td>
+                  <td className="p-3 font-semibold">50% of cost, up to $1,750</td>
+                  <td className="p-3 font-semibold">50% of cost, up to $4,000</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Above 150% AMI</td>
@@ -215,7 +215,7 @@ export default function ArkansasPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            The total HEAR cap per household is <strong>$14,000</strong>. Projects initiated after August 16, 2022 may be eligible for retroactive rebates, though this is not guaranteed. Contact: Home.Energy.Rebates@arkansas.gov.
+            The total HEAR cap per household is <strong>$14,000</strong>. Don&apos;t count on a HEAR rebate for work you finish before the program opens. Contact: Home.Energy.Rebates@arkansas.gov.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
@@ -415,10 +415,10 @@ export default function ArkansasPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Ducted heat pump replacement (when HEAR launches)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate (50% of cost): up to $4,000</li>
+                <li>HEAR heat pump rebate (50% of cost): $6,000&ndash;$8,000</li>
                 <li>SWEPCO or OG&amp;E utility rebate: $1,500&ndash;$3,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,000</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -433,7 +433,7 @@ export default function ArkansasPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, with utility rebates only, expect <strong>$9,000 to $15,000 out of pocket</strong>. If you qualify for HEAR when it launches, that drops to <strong>$1,000 to $7,000 out of pocket</strong> depending on income and utility territory. Entergy customers have the least support &mdash; plan for higher out-of-pocket costs.</p>
+            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, with utility rebates only, expect <strong>$9,000 to $15,000 out of pocket</strong>. If you qualify for HEAR when it launches, that drops to <strong>$1,000 to $10,000 out of pocket</strong> depending on income and utility territory. Entergy customers have the least support &mdash; plan for higher out-of-pocket costs.</p>
           </div>
 
           <p className="text-sm text-gray-700 mt-4">
@@ -551,7 +551,7 @@ export default function ArkansasPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
                 <p className="font-semibold text-gray-900">Watch for HEAR launch</p>
-                <p className="text-sm text-gray-700">If your household earns below 150% of Area Median Income (AMI), the HEAR program could add $4,000&ndash;$8,000 when it launches. Monitor the AEO website or email Home.Energy.Rebates@arkansas.gov for updates.</p>
+                <p className="text-sm text-gray-700">If your household earns below 150% of Area Median Income (AMI), the HEAR program could add up to $8,000 when it launches. Monitor the AEO website or email Home.Energy.Rebates@arkansas.gov for updates.</p>
               </div>
             </div>
           </div>

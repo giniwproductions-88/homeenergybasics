@@ -211,43 +211,43 @@ export default function MissouriPage() {
                 <tr className="border-b">
                   <td className="p-3">Heat pump (space heating/cooling)</td>
                   <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold">Up to $1,750</td>
-                  <td className="p-3 font-semibold">Up to $875</td>
+                  <td className="p-3 font-semibold">Up to $1,750</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Electrical panel upgrade</td>
                   <td className="p-3 font-semibold">Up to $4,000</td>
-                  <td className="p-3 font-semibold">Up to $2,000</td>
+                  <td className="p-3 font-semibold">Up to $4,000</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Insulation, air sealing, ventilation</td>
                   <td className="p-3 font-semibold">Up to $1,600</td>
-                  <td className="p-3 font-semibold">Up to $800</td>
+                  <td className="p-3 font-semibold">Up to $1,600</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Electric wiring</td>
                   <td className="p-3 font-semibold">Up to $2,500</td>
-                  <td className="p-3 font-semibold">Up to $1,250</td>
+                  <td className="p-3 font-semibold">Up to $2,500</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Household maximum</td>
                   <td className="p-3 font-semibold">$14,000</td>
-                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$14,000</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-500">Households ≤80% AMI receive 100% of project costs up to per-item caps. Households at 80–150% AMI receive 50% of costs. Households above 150% AMI are not eligible for HEAR.</p>
+          <p className="text-sm text-gray-500">Households ≤80% AMI receive 100% of project costs up to per-item caps. Households at 80–150% AMI receive 50% of costs, up to the limits above. These are the federal limits. Missouri has not finalized its own rules. Households above 150% AMI are not eligible for HEAR.</p>
         </div>
       </section>
 
@@ -578,10 +578,10 @@ export default function MissouriPage() {
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — Evergy customer (when HEAR launches)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Evergy rebate (17.0+ SEER2): $1,200</li>
-                <li>HEAR heat pump rebate (50% of costs): up to $4,000 — requires existing electric equipment or new construction</li>
-                <li>HEAR panel upgrade if needed: up to $2,000</li>
+                <li>HEAR heat pump rebate (50% of costs): $5,000–$7,500 — requires existing electric equipment or new construction</li>
+                <li>HEAR panel upgrade if needed: 50% of its cost, up to $4,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,200–$7,200</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,700, plus the panel rebate if you need one</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -720,7 +720,7 @@ export default function MissouriPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Sign up for HEAR/HOMES notifications</p>
-                <p className="text-sm text-gray-700">Visit the Missouri DNR IRA rebates page or email energy@dnr.mo.gov to be notified when these programs launch. If you qualify by income, it may be worth waiting for the additional $4,000–$8,000 in HEAR rebates.</p>
+                <p className="text-sm text-gray-700">Visit the Missouri DNR IRA rebates page or email energy@dnr.mo.gov to be notified when these programs launch. If you qualify by income, HEAR could add up to $8,000, but the state says rebates may not be available until 2027 at the earliest, and possibly 2028.</p>
               </div>
             </div>
           </div>
@@ -734,7 +734,7 @@ export default function MissouriPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR and HOMES launch timeline</p>
-              <p className="text-sm text-gray-600 mt-1">Missouri&apos;s $151 million IRA allocation could launch at any time. Low-income homeowners who can wait may benefit from delaying their purchase until HEAR is available, as it could cover 100% of heat pump costs. Monitor dnr.mo.gov for updates.</p>
+              <p className="text-sm text-gray-600 mt-1">Missouri&apos;s $151 million IRA allocation may not launch until 2027 or 2028. Low-income homeowners who can wait may benefit from delaying their purchase until HEAR is available, as it could cover 100% of heat pump costs. Monitor dnr.mo.gov for updates.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway</p>

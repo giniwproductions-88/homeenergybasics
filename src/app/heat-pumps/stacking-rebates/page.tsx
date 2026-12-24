@@ -534,7 +534,7 @@ export default function StackingRebatesPage() {
                 but the program has not launched yet, installing a heat pump now means you
                 cannot claim HEAR later. In states like Pennsylvania, where the
                 program lists a spring 2027 launch, waiting could save you
-                $4,000–$8,000.
+                up to $8,000.
               </p>
             </div>
 
@@ -619,8 +619,9 @@ export default function StackingRebatesPage() {
               </p>
               <p className="text-sm text-green-900">
                 Households at 80–150% AMI in states with HEAR + strong utility programs.
-                The partial HEAR rebate (50% up to cap) plus utility rebates typically
-                covers $4,000–$8,000 of a $15,000 project.
+                In most states, HEAR pays 50% of the cost at this income level, up to
+                $8,000. That is about $7,500 of a $15,000 project, and utility rebates
+                can add to it.
               </p>
             </div>
 
@@ -814,8 +815,8 @@ export default function StackingRebatesPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR launches in more states</p>
               <p className="text-sm text-gray-600 mt-1">
-                As of June 2026, about a dozen states have launched HEAR. Dozens more
-                have approved funding. Each new launch adds an $8,000 stacking layer for
+                As of June 2026, about a dozen states have launched HEAR. Many others
+                have federal funding but no open program yet. Each new launch adds an $8,000 stacking layer for
                 income-qualifying households. Check your state guide for the latest status.
               </p>
             </div>

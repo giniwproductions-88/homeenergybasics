@@ -206,7 +206,7 @@ export default function ConnecticutPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">80&ndash;150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 font-semibold">50% of cost, up to $8,000</td>
                   <td className="p-3 font-semibold">$14,000</td>
                 </tr>
                 <tr className="border-b">

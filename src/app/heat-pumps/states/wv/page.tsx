@@ -236,8 +236,9 @@ export default function WestVirginiaPage() {
             rebates applied directly to project costs, through certified
             contractors, for specific appliance upgrades. It is restricted
             to households at or below <strong>150% of Area Median Income (AMI)</strong>.
-            Households below 80% AMI receive 100% of rebate amounts; those between
-            80–150% AMI receive 50%. Renters may participate with a signed
+            Households below 80% AMI can have up to 100% of the project cost
+            covered; those between 80–150% AMI can have up to 50%, up to the
+            limits below. Renters may participate with a signed
             landlord authorization form. The program is administered by the West
             Virginia Office of Energy with a <strong>$44 million</strong> allocation.
           </p>
@@ -519,12 +520,12 @@ export default function WestVirginiaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI &mdash; Ducted Heat Pump + HPWH</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate: $4,000 (50% tier)</li>
-                <li>HEAR HPWH rebate: $875 (50% tier)</li>
-                <li>HEAR panel upgrade: $2,000 (50% tier)</li>
+                <li>HEAR heat pump rebate (50% of cost): $6,000–$8,000</li>
+                <li>HEAR HPWH rebate (50% of cost): up to $1,750</li>
+                <li>HEAR panel upgrade if needed: 50% of its cost, up to $4,000</li>
                 <li>Appalachian Power HPWH rebate: $400</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic total: ~$7,275 on a typical project (at 50% of cost, larger projects can reach the $14,000 household cap)</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic total: up to ~$10,150, plus the panel rebate if you need one</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">

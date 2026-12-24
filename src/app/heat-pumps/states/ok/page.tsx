@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "When will Oklahoma\u2019s IRA HEAR rebates launch?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of June 2026, Oklahoma\u2019s HEAR and HOMES programs have not launched for consumers. The Oklahoma Department of Commerce originally estimated an 18\u201324-month development timeline. A solicitation for implementation contractors was issued in late September 2024. No specific launch date has been announced. Households below 150% of Area Median Income will be eligible for up to $8,000 per heat pump once the program goes live.",
+        text: "As of December 2026, Oklahoma\u2019s HEAR and HOMES programs have not launched for consumers. The state is still seeking a vendor and expects to post a timeline in late 2027. A solicitation for implementation contractors was issued in late September 2024. No specific launch date has been announced. Households below 150% of Area Median Income will be eligible for up to $8,000 per heat pump once the program goes live.",
       },
     },
     {
@@ -254,8 +254,10 @@ export default function OklahomaPage() {
             Oklahoma received <strong>$129 million</strong> in combined HEAR and
             HOMES funding through the Inflation Reduction Act. The Oklahoma
             Department of Commerce (ODOC) administers both programs through its
-            State Energy Office. As of June 2026,{" "}
-            <strong>neither program has launched for consumers</strong>.
+            State Energy Office. As of December 2026,{" "}
+            <strong>neither program has launched</strong>. The Oklahoma
+            Department of Commerce is still seeking a vendor and expects to
+            post a timeline in late 2027.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             ODOC originally estimated an 18–24-month development timeline,
@@ -315,9 +317,8 @@ export default function OklahomaPage() {
             When Will Oklahoma&apos;s HEAR Rebates Launch?
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            No specific date has been announced. Based on ODOC&apos;s original
-            18–24-month timeline from late 2024, the earliest realistic window
-            is mid-to-late 2026. More than twenty states have launched HEAR programs
+            There is no launch date. The state expects to post a timeline in
+            late 2027. More than twenty states have launched HEAR programs
             — Oklahoma is not yet among them. Homeowners with urgent
             replacements should secure utility rebates now. Those with
             flexibility may benefit from waiting for HEAR launch announcements on
@@ -386,7 +387,7 @@ export default function OklahomaPage() {
             can apply to different measures within the same home — for example,
             HEAR for a heat pump and HOMES for a whole-house insulation and air
             sealing project. Like HEAR, the HOMES program has not launched in
-            Oklahoma as of June 2026.
+            Oklahoma as of December 2026.
           </p>
         </div>
       </section>
@@ -663,10 +664,10 @@ export default function OklahomaPage() {
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>OG&amp;E utility rebate (when applications reopen): $1,500</li>
-                <li>HEAR (when launched, 50% of cost): up to $4,000–$5,000</li>
+                <li>HEAR (when launched, 50% of cost): $4,000–$6,000</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$6,500
+                Realistic maximum: ~$7,500
               </p>
             </div>
 
@@ -870,8 +871,9 @@ export default function OklahomaPage() {
                 <p className="text-sm text-gray-700">
                   Check the Oklahoma Department of Commerce State Energy Office
                   website for HEAR and HOMES launch announcements. If you
-                  qualify by income, waiting for HEAR could add $4,000–$8,000 to
-                  your total rebates.
+                  qualify by income, HEAR could add up to $8,000, but there is no
+                  launch date and the state doesn&apos;t expect a timeline until
+                  late 2027.
                 </p>
               </div>
             </div>

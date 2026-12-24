@@ -740,7 +740,7 @@ export default function VsFurnacePage() {
               <div>
                 <p className="font-semibold text-gray-900">Check if HEAR is coming to your state</p>
                 <p className="text-sm text-gray-700">
-                  If HEAR is approved but not launched, waiting could save you $4,000–$8,000.
+                  If HEAR is approved but not launched, waiting could save you up to $8,000.
                   But HEAR is not retroactive — projects started before launch are not eligible.{" "}
                   <Link href="/heat-pumps/stacking-rebates" className="text-brand-600 hover:underline">
                     Stacking rules →

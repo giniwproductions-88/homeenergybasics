@@ -242,7 +242,7 @@ export default function MississippiPage() {
           </div>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: waiting for HEAR to replace your failing system</p>
-            <p className="text-sm text-amber-900">If your current HVAC system is failing, do not wait for HEAR — there is no confirmed launch date. Install now using available utility rebates. If HEAR launches retroactive provisions, you may still qualify, but this is not guaranteed. A broken system costs more in emergency repairs and discomfort than the potential rebate difference.</p>
+            <p className="text-sm text-amber-900">If your current HVAC system is failing, do not wait for HEAR — there is no confirmed launch date. Install now using available utility rebates. Don&apos;t count on a HEAR rebate for work you finish before the program opens. A broken system costs more in emergency repairs and discomfort than the potential rebate difference.</p>
           </div>
         </div>
       </section>
@@ -574,10 +574,10 @@ export default function MississippiPage() {
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — ducted HP + HPWH (TVA territory)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>TVA 17+ SEER2 ASHP: $800</li>
-                <li>HEAR HP (50% of cost, up to): $4,000</li>
-                <li>HEAR HPWH (50% of cost, up to): $875</li>
+                <li>HEAR HP (50% of cost): $6,000–$8,000</li>
+                <li>HEAR HPWH (50% of cost): up to $1,750</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Projected maximum: ~$5,675</p>
+              <p className="font-semibold text-green-700 mt-2">Projected maximum: ~$10,550</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI — full electrification (TVA territory)</p>

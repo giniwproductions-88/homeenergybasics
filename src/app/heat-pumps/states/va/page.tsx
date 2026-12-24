@@ -177,7 +177,7 @@ export default function VirginiaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Virginia was allocated approximately <strong>$94 million</strong> in HEAR funding through the Inflation Reduction Act. Virginia Energy administers the program. As of March 2026, the program has not launched — Virginia Energy says it is assessing the impact of federal funding freezes and executive orders.
+            Virginia was allocated approximately <strong>$94 million</strong> in HEAR funding through the Inflation Reduction Act. Virginia Energy administers the program. As of December 2026, the program has not launched — Virginia Energy says it is assessing the impact of federal funding freezes and executive orders.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR Rebate Structure (When Launched)</h3>
@@ -198,7 +198,7 @@ export default function VirginiaPage() {
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Heat pump (space)</td>
                   <td className="p-3 font-semibold">Up to $8,000 (100% of cost)</td>
-                  <td className="p-3 font-semibold">Up to $4,000 (50% of cost)</td>
+                  <td className="p-3 font-semibold">Up to $8,000 (50% of cost)</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
@@ -468,7 +468,7 @@ export default function VirginiaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$10,000–$16,000</strong> heat pump installation, most Virginia homeowners above 150% AMI will pay <strong>$8,000–$14,000 out of pocket</strong> after current utility rebates — and homeowners in co-op territory or with Appalachian Power face even higher costs. If HEAR launches for income-qualified households upgrading existing electric equipment, out-of-pocket costs could drop to <strong>$2,000–$6,000</strong> depending on income tier and system scope; gas, propane, and oil replacements would not reach HEAR.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$10,000–$16,000</strong> heat pump installation, most Virginia homeowners above 150% AMI will pay <strong>$8,000–$14,000 out of pocket</strong> after current utility rebates — and homeowners in co-op territory or with Appalachian Power face even higher costs. If HEAR launches for income-qualified households upgrading existing electric equipment, out-of-pocket costs could drop to <strong>$2,000–$8,000</strong> depending on income tier and system scope; gas, propane, and oil replacements would not reach HEAR.</p>
           </div>
 
           <p className="text-sm text-gray-500 mt-4">

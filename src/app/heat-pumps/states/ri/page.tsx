@@ -265,22 +265,22 @@ export default function RhodeIslandPage() {
                 <tr className="border-b">
                   <td className="p-3">Electrical panel upgrade</td>
                   <td className="p-3 font-semibold">Up to $4,000</td>
-                  <td className="p-3">Up to $2,000</td>
+                  <td className="p-3">50% of cost, up to $4,000</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Electrical wiring</td>
                   <td className="p-3 font-semibold">Up to $2,500</td>
-                  <td className="p-3">Up to $1,250</td>
+                  <td className="p-3">50% of cost, up to $2,500</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">ENERGY STAR electric stove/induction</td>
                   <td className="p-3">Up to $840</td>
-                  <td className="p-3">Up to $420</td>
+                  <td className="p-3">50% of cost, up to $840</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">ENERGY STAR HP clothes dryer</td>
                   <td className="p-3">Up to $840</td>
-                  <td className="p-3">Up to $420</td>
+                  <td className="p-3">50% of cost, up to $840</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Gas-line capping (with an eligible appliance)</td>
@@ -552,8 +552,8 @@ export default function RhodeIslandPage() {
               <p className="text-sm text-gray-600 mt-1">The original $25M ARPA market-rate funding is already exhausted. The new $10M RGGI round prioritizes income-qualified households. Once all funds are spent, the program ends with no guaranteed replacement. Act while funding lasts.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HOMES program</p>
-              <p className="text-sm text-gray-600 mt-1">RI submitted its application to DOE, but launch has not been confirmed. If approved, it could add $2,000&ndash;$8,000 for whole-home energy improvements depending on income.</p>
+              <p className="font-semibold text-gray-900">HOMES is open, but only for larger multifamily buildings</p>
+              <p className="text-sm text-gray-600 mt-1">Rhode Island launched HOMES on September 23, 2026. It only covers buildings with five or more attached units where at least half the units are occupied by low-income residents. Single-family homes don&apos;t qualify.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Clean Heat Standard legislation (S2654)</p>

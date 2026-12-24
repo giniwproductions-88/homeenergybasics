@@ -407,9 +407,9 @@ export default function RebatesByStatePage() {
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Watch these states</p>
             <p className="text-sm text-amber-900">
-              New Hampshire, Connecticut, Nevada, and Pennsylvania all have approved IRA
-              funding that has not launched yet. When those programs go live, rebates in
-              those states could jump by $4,000–$8,000. Check individual state guides for
+              Connecticut, Nevada, and Pennsylvania all have IRA funding for programs
+              that have not launched yet. When those programs go live, rebates in
+              those states could jump by up to $8,000. Check individual state guides for
               the latest status.
             </p>
           </div>
@@ -469,8 +469,8 @@ export default function RebatesByStatePage() {
                 This is the single biggest factor. States that have launched IRA-funded HEAR
                 programs offer up to <strong>$8,000 per heat pump</strong> for households below
                 150% AMI. HOMES adds up to <strong>$4,000–$10,000</strong> for whole-home
-                projects. About a dozen states have active programs. The rest have approved
-                funding sitting unused — some by choice, some waiting for federal approval.
+                projects. About a dozen states have active programs. The rest have
+                funding that hasn&apos;t reached homeowners yet — some by choice, some waiting for federal approval.
               </p>
             </div>
 

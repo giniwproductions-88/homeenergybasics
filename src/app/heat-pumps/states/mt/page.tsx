@@ -729,7 +729,7 @@ export default function MontanaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Montana DEQ HEAR/HOMES Launch</p>
               <p className="text-sm text-gray-600 mt-1">
-                Montana&apos;s HEAR and HOMES programs could add $4,000–$8,000 in rebates for eligible
+                Montana&apos;s HEAR and HOMES programs could add up to $8,000 in rebates for eligible
                 households; under DOE Program Notice 26-2, HEAR will require existing electric equipment
                 or new construction. DOE issued initial revised guidance on June 1, 2026, and DEQ must
                 revise and resubmit its application before launch. No timeline has been announced.

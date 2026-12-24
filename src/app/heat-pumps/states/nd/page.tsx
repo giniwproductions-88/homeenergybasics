@@ -147,7 +147,7 @@ export default function NorthDakotaPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$900 (Minnkota co-op territory) to $4,200 (Otter Tail Power territory with QI) from utility rebates alone. If HEAR launches, income-qualified households could reach ~$18,200 total incentives.</p>
+              <p className="text-sm text-green-900">$900 (Minnkota co-op territory) to $4,200 (Otter Tail Power territory with QI) from utility rebates alone. If HEAR launches, income-qualified households could reach ~$17,950 total incentives.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -557,12 +557,12 @@ export default function NorthDakotaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80–150% AMI — 4-Ton Cold-Climate ASHP + HPWH (if HEAR Launches)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate (50% coverage): up to $4,000</li>
-                <li>HEAR heat pump water heater (50%): up to $875</li>
+                <li>HEAR heat pump rebate (50% of cost): up to $8,000</li>
+                <li>HEAR heat pump water heater (50% of cost): up to $1,750</li>
                 <li>OTP ccASHP rebate (4 tons × $1,000 with QI): $4,000</li>
                 <li>OTP heat pump water heater rebate: $200</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum if HEAR launches: ~$9,075</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum if HEAR launches: ~$13,950</p>
               <p className="text-sm text-gray-500 mt-1">Without HEAR (current reality): same as above 150% AMI — utility rebates only.</p>
             </div>
 

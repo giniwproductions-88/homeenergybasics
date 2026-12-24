@@ -499,12 +499,11 @@ export default function IndianaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Ducted ASHP + HPWH ($18,000 installed)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate (50% of cost): $4,000</li>
-                <li>HEAR HPWH rebate (50% of cost): $875</li>
+                <li>HEAR rebates (50% of cost, heat pump and water heater together): up to $9,000</li>
                 <li>NIPSCO ducted ASHP rebate: $1,000</li>
                 <li>NIPSCO HPWH rebate: $750</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$6,625</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,750</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -522,7 +521,7 @@ export default function IndianaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">For a typical <strong>$12,000&ndash;$15,000</strong> ducted heat pump installation: above 150% AMI homeowners should expect <strong>$8,500&ndash;$12,700 out of pocket</strong> after HOMES + utility rebates. Homeowners at 80&ndash;150% AMI upgrading existing electric equipment can bring that down to <strong>$5,000&ndash;$9,000</strong> with HEAR. Below 80% AMI, out-of-pocket costs can be <strong>$0</strong> for qualifying projects.</p>
+            <p className="text-sm text-gray-700">For a typical <strong>$12,000&ndash;$15,000</strong> ducted heat pump installation: above 150% AMI homeowners should expect <strong>$8,500&ndash;$12,700 out of pocket</strong> after HOMES + utility rebates. Homeowners at 80&ndash;150% AMI upgrading existing electric equipment can bring that down to <strong>$6,000&ndash;$7,500</strong> with HEAR, before utility rebates. Below 80% AMI, out-of-pocket costs can be <strong>$0</strong> for qualifying projects.</p>
           </div>
           <p className="text-sm text-gray-500 mt-4">
             Indiana has no state income tax credit for heat pumps. The Indiana Energy Independence Fund (PowerSave Indiana) offers below-market financing to cover remaining out-of-pocket costs.
