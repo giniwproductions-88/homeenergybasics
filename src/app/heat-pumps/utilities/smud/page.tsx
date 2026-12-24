@@ -53,7 +53,7 @@ export default function SmudPage() {
         name: "Do I have to switch from gas to get the biggest SMUD rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. The headline amounts are for gas-to-electric conversions. Replacing an existing electric heat pump or electric resistance system with a new heat pump earns $1,000 for HVAC and $1,000 for a water heater, not $3,000 to $4,000. Go Electric rebates of up to $5,500 (up to $2,000 of it for a subpanel and circuits) also require replacing an existing gas furnace or gas water heater with a qualifying heat pump.",
+          text: "Yes. The headline amounts are for gas-to-electric conversions. Replacing an existing electric heat pump or electric resistance system with a new heat pump earns $1,000 for HVAC and $1,000 for a water heater, not $3,000 to $4,000. Some Go Electric rebates also require switching from gas: the ones for the meter panel, a subpanel and new circuits. The smart panel rebates don't.",
         },
       },
       {

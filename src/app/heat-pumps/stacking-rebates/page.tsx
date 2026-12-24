@@ -646,8 +646,9 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-gray-600 mt-1">
                 Households in states without HEAR and with small utility rebates (Texas,
                 Ohio, Florida, Idaho, South Dakota). Expect $0–$1,500 total rebates, with
-                two exceptions. The Idaho Falls city utility pays up to $2,400, and Ohio
-                Power&apos;s income-qualified HELP program can pay up to $15,000 for homes
+                a few exceptions. The Idaho Falls city utility pays up to $2,400, Rocky Mountain
+                Power pays up to $2,000 for a dual-fuel system in eastern Idaho, Otter Tail
+                Power pays up to $4,000 in South Dakota, and Ohio Power&apos;s income-qualified HELP program can pay up to $15,000 for homes
                 with electric heat once it reopens in January 2027.
                 The decision to install a heat pump in these states depends on energy
                 savings, not incentives.

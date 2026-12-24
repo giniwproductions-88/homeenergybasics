@@ -1402,9 +1402,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Idaho",
     status: "limited",
     lastVerified: "2026-12-22",
-    lastUpdated: "2026-12-22",
+    lastUpdated: "2026-12-24",
     summary:
-      "Federal tax credits ended Dec 31, 2025. Idaho rejected IRA-funded HEAR and HOMES rebates. Only utility rebates remain: Idaho Power $800 for a ducted heat pump replacing electric heat (or propane or oil where natural gas isn\u2019t available), Avista $300\u2013$600, Rocky Mountain Power $450\u2013$650, Idaho Falls Power up to $2,400 or a zero-interest loan instead. No state tax credit for air-source heat pumps.",
+      "Federal tax credits ended Dec 31, 2025. Idaho rejected IRA-funded HEAR and HOMES rebates. Only utility rebates remain: Idaho Power $800 for a ducted heat pump replacing electric heat (or propane or oil where natural gas isn\u2019t available), Avista $300\u2013$600, Rocky Mountain Power $450\u2013$2,000 (with the top amount for a heat pump paired with a gas furnace), Idaho Falls Power up to $2,400 or a zero-interest loan instead. No state tax credit for air-source heat pumps.",
     sources: [
       {
         label: "Idaho Office of Energy and Mineral Resources \u2014 Programs & Incentives",
@@ -1419,12 +1419,32 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/",
       },
       {
+        label: "Idaho Power \u2014 Ductless Heat Pump, Existing Homes",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ductless-heat-pump-existing-homes/",
+      },
+      {
+        label: "Idaho Power \u2014 Heat Pump Water Heater",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/heat-pump-water-heater/",
+      },
+      {
         label: "Avista Utilities \u2014 HVAC and Water Heating Incentives (Washington and Idaho)",
         url: "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
       },
       {
         label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Heat Pumps",
         url: "https://wattsmarthomes.com/rebates/air-source-heat-pumps-id/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Dual-Fuel Heat Pumps",
+        url: "https://wattsmarthomes.com/rebates/dual-fuel-heat-pumps-id/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Ductless Heat Pumps",
+        url: "https://wattsmarthomes.com/rebates/ductless-heat-pumps-id/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Ground-Source Heat Pumps",
+        url: "https://wattsmarthomes.com/rebates/ground-source-heat-pumps-id/",
       },
       {
         label: "Rocky Mountain Power \u2014 Wattsmart Homes Idaho Heat Pump Water Heaters",
@@ -2428,14 +2448,34 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "WY",
     stateName: "Wyoming",
     status: "limited",
-    lastVerified: "2026-06-11",
-    lastUpdated: "2026-06-11",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-24",
     summary:
-      "Rocky Mountain Power Wattsmart offers up to $1,700 for cold-climate heat pumps and $600 for HPWHs (electric resistance conversions only). Several co-ops offer $500\u20131,800. Black Hills Energy suspended all rebates in 2026. Federal tax credits expired. Wyoming\u2019s $69.2M IRA rebate program (HESP) has not launched.",
+      "Rocky Mountain Power\u2019s Wattsmart program pays up to $2,000 for a heat pump, including dual-fuel systems with a gas furnace, and up to $600 for a heat pump water heater. Enbridge Gas pays $700 to $1,200 for dual-fuel systems. Rural co-ops pay $500 to $3,000. Black Hills Energy has no efficiency rebates right now. The federal tax credits have ended, and Wyoming\u2019s $69.2M rebate program (HESP) hasn\u2019t opened.",
     sources: [
       {
         label: "Rocky Mountain Power \u2014 Wattsmart ASHP Rebates (WY)",
         url: "https://wattsmarthomes.com/rebates/air-source-heat-pumps-wy/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Dual-Fuel Heat Pumps (WY)",
+        url: "https://wattsmarthomes.com/rebates/dual-fuel-heat-pumps-wy/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Ductless Heat Pumps (WY)",
+        url: "https://wattsmarthomes.com/rebates/ductless-heat-pumps-wy/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Heat Pump and Window Bundle (WY)",
+        url: "https://wattsmarthomes.com/rebates/air-source-heat-pump-window-bundle-wy/",
+      },
+      {
+        label: "Rocky Mountain Power \u2014 Wattsmart Heat Pump Water Heaters (WY)",
+        url: "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-wy/",
+      },
+      {
+        label: "Enbridge Gas \u2014 ThermWise Wyoming 2026 (PDF)",
+        url: "https://www.enbridgegas.com/-/media/Extranet-Pages/utidwy/save-money/thermwise/appliance-rebates/Appl_HVAC-SF_WY.pdf",
       },
       {
         label: "Wyoming Energy Authority \u2014 Home Energy Savings Program",
@@ -2447,11 +2487,35 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "Black Hills Energy \u2014 Wyoming Residential Rebates",
-        url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/wyoming-gas-llc-residential-rebates-0",
+        url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/cheyenne-electric-laramie-county-residential-rebates",
       },
       {
         label: "Carbon Power & Light \u2014 Rebates",
-        url: "https://www.carbonpower.com/rebates-2020",
+        url: "https://www.carbonpower.com/rebates-2025",
+      },
+      {
+        label: "High West Energy \u2014 Residential Rebates",
+        url: "https://www.highwest.coop/rebates/residential",
+      },
+      {
+        label: "Wyrulec \u2014 Rebates",
+        url: "https://www.wyrulec.com/rebates",
+      },
+      {
+        label: "Big Horn REA \u2014 Rebates",
+        url: "https://www.bighornrea.com/rebates",
+      },
+      {
+        label: "Lower Valley Energy \u2014 Residential Conservation",
+        url: "https://www.lvenergy.com/energy-efficiency/conservation-residential/",
+      },
+      {
+        label: "Lower Valley Energy \u2014 Residential Incentive Amounts (PDF)",
+        url: "https://www.lvenergy.com/wp-content/uploads/FY27-Residential-Incentive-Chart.pdf",
+      },
+      {
+        label: "Wheatland REA \u2014 Rebates",
+        url: "https://www.wheatlandrea.com/rebates",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
@@ -2460,6 +2524,18 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Wyoming Public Media \u2014 HESP Funding Freeze",
         url: "https://www.wyomingpublicmedia.org/natural-resources-energy/2025-04-11/a-wyoming-program-to-help-people-save-on-electric-bills-is-held-up-in-federal-funds-freeze",
+      },
+      {
+        label: "Wyoming Public Media \u2014 HESP Restarted by DOE (June 17, 2026)",
+        url: "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-06-17/wyoming-energy-savings-program-rebooted-by-the-department-of-energy",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "WOWT \u2014 Black Hills and NorthWestern complete merger (November 2026)",
+        url: "https://www.wowt.com/2026/11/16/black-hills-northwestern-energy-complete-merger-bright-horizon-energy/",
       },
     ],
   },

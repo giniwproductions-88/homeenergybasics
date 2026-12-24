@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Idaho in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Idaho heat pump rebates in 2026 come exclusively from utility programs. Idaho Power offers $800 for ducted air-source heat pumps replacing electric heat, or propane or oil heat where natural gas isn\u2019t readily available. Avista offers $300\u2013$600 through its midstream program. Rocky Mountain Power offers $450\u2013$650. Idaho Falls Power offers the most at $2,000\u2013$2,400 for air-source systems. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Idaho rejected IRA-funded HEAR and HOMES rebates.",
+        text: "Idaho heat pump rebates in 2026 come exclusively from utility programs. Idaho Power offers $800 for ducted air-source heat pumps replacing electric heat, or propane or oil heat where natural gas isn\u2019t readily available. Avista offers $300\u2013$600 through its midstream program. Rocky Mountain Power offers $450\u2013$2,000, including $2,000 for a dual-fuel system with a gas furnace. Idaho Falls Power offers the most at $2,000\u2013$2,400 for air-source systems. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Idaho rejected IRA-funded HEAR and HOMES rebates.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Do Idaho Power heat pump rebates work for homes with gas heat?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Idaho Power\u2019s $800 rebate for a ducted air-source heat pump in an existing home applies only when replacing an electric forced-air furnace, electric baseboard, ceiling cable or wall units, or a propane or oil furnace in an area where natural gas isn\u2019t readily available. Homes heated by natural gas from Intermountain Gas do not qualify, which is a significant limitation in the Boise metro area.",
+        text: "No. Idaho Power\u2019s $800 rebate for a ducted air-source heat pump in an existing home applies only when replacing an electric forced-air furnace, electric baseboard, ceiling cable or wall units, or a propane or oil furnace in an area where natural gas isn\u2019t readily available. Homes heated by natural gas from Intermountain Gas do not qualify, which is a significant limitation in the Boise metro area. Rocky Mountain Power customers in eastern Idaho do have an option: $2,000 for a dual-fuel system with a gas furnace.",
       },
     },
     {
@@ -143,15 +143,16 @@ export default function IdahoPage() {
                 Idaho Power offers <strong>$800</strong> for ducted heat pumps replacing
                 electric heat (or propane or oil where gas isn&apos;t available). Avista
                 offers <strong>$300–$600</strong>. Rocky Mountain Power
-                offers <strong>$450–$650</strong>.
+                offers <strong>$450–$2,000</strong>, with the top amount for a heat pump paired
+                with a gas furnace.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Idaho Falls Power — Best in State</p>
               <p className="text-sm text-green-900">
                 Idaho Falls Power offers <strong>$2,000–$2,400</strong> for air-source heat pumps,
-                or a zero-interest on-bill loan up to $10,000 instead of the rebate. By far the
-                strongest program in Idaho.
+                or a zero-interest on-bill loan up to $10,000 instead of the rebate. The
+                highest air-source heat pump rebate in Idaho.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -365,6 +366,18 @@ export default function IdahoPage() {
                   <td className="p-3 font-semibold">$1,000</td>
                   <td className="p-3">3.5 COP</td>
                 </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless heat pump (existing home)</td>
+                  <td className="p-3">Electric baseboard, ceiling cable or wall units as the main heat in the living room</td>
+                  <td className="p-3 font-semibold">$400</td>
+                  <td className="p-3">7.6 HSPF2</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3">Electric storage water heater; in new homes, only where gas isn&apos;t available</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Tier 2, 55 gallons or less</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -415,11 +428,15 @@ export default function IdahoPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             Rocky Mountain Power serves eastern Idaho including Rexburg, Preston and parts of the
-            Idaho Falls area. Equipment must be the primary heat source serving at least 80% of
-            conditioned space. Heat pump rebates are for existing single-family homes only (not new
-            construction or manufactured homes), and conversions from gas, propane, oil or wood
-            heat do not qualify. Heat pump water heater rebates require replacing an electric
-            storage water heater.
+            Idaho Falls area. Its heat pump rebates are for existing single-family homes only, not
+            new construction or manufactured homes. The air-source, ductless and ground-source
+            conversion rebates are for homes with electric resistance heat. An air-source heat pump
+            must be the main heat source and serve at least 80% of the living space. Homes heated with
+            natural gas have two options: a dual-fuel system, or a supplemental ductless unit for a
+            new room or an area the main system doesn&apos;t serve well. Oil, wood and pellet stove
+            conversions don&apos;t qualify for any of them. The rebate page doesn&apos;t mention
+            propane furnaces, so ask before you buy if you heat with propane. Heat pump water heater
+            rebates require replacing an electric storage water heater.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -442,6 +459,41 @@ export default function IdahoPage() {
                   <td className="p-3 font-semibold">$650</td>
                 </tr>
                 <tr className="border-b">
+                  <td className="p-3">Dual-fuel heat pump with a gas furnace, matched AHRI rating</td>
+                  <td className="p-3">8.5 HSPF2 / 15.2 SEER2 with an 80 AFUE furnace, or 7.5 HSPF2 / 14.3 SEER2 with a 90 AFUE furnace</td>
+                  <td className="p-3 font-semibold">$2,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Dual-fuel heat pump, no matched AHRI rating</td>
+                  <td className="p-3">Furnace 80 AFUE or higher</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless, multi-head, replacing electric resistance heat</td>
+                  <td className="p-3">8.1 HSPF2 / 16 SEER2</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless, single-head, replacing electric resistance heat</td>
+                  <td className="p-3">8.1 HSPF2 / 16 SEER2</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Supplemental ductless in a gas-heated home</td>
+                  <td className="p-3">8.1 HSPF2 / 16 SEER2; gas heat must stay in service</td>
+                  <td className="p-3 font-semibold">$600</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ground-source conversion</td>
+                  <td className="p-3">3.5 COP / 16 EER</td>
+                  <td className="p-3 font-semibold">$2,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ground-source upgrade</td>
+                  <td className="p-3">3.5 COP / 16 EER</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                </tr>
+                <tr className="border-b">
                   <td className="p-3">HPWH Tier 1</td>
                   <td className="p-3">Qualified products list</td>
                   <td className="p-3 font-semibold">$400</td>
@@ -461,8 +513,8 @@ export default function IdahoPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             Idaho Falls Power, the municipal utility serving Idaho Falls, offers the strongest
-            heat pump incentive program in the state. Rebates are substantially higher than any
-            investor-owned utility, and a zero-interest on-bill loan is available instead of the
+            heat pump incentive program in the state. Its rebates for replacing electric heat are
+            the highest on this page, and a zero-interest on-bill loan is available instead of the
             rebate.
           </p>
           <div className="overflow-x-auto mb-6">
@@ -540,9 +592,10 @@ export default function IdahoPage() {
                 <li>Federal tax credit (25C): $0 (expired)</li>
                 <li>HEAR rebate: $0 (Idaho rejected funding)</li>
                 <li>Idaho Power rebate: $0 (gas-heated homes do not qualify)</li>
+                <li>Heat pump water heater, only if it replaces an electric storage one: $300</li>
                 <li>State tax credit: $0 (none for air-source HP)</li>
               </ul>
-              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: ~$0</p>
+              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: $0 for a heat pump, or $300 for a water heater</p>
             </div>
 
             {/* Above 150% AMI — Idaho Power territory, electric heat */}
@@ -552,9 +605,10 @@ export default function IdahoPage() {
                 <li>Federal tax credit (25C): $0 (expired)</li>
                 <li>HEAR rebate: $0 (Idaho rejected funding)</li>
                 <li>Idaho Power rebate: $800</li>
+                <li>Heat pump water heater, if it replaces an electric storage one: $300</li>
                 <li>State tax credit: $0</li>
               </ul>
-              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: ~$800</p>
+              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: ~$1,100</p>
             </div>
 
             {/* Idaho Falls Power — best case */}
@@ -568,6 +622,17 @@ export default function IdahoPage() {
               </ul>
               <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,000–$2,400 rebate, or zero-interest financing in its place</p>
             </div>
+
+            {/* Rocky Mountain Power territory, gas heat */}
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900 mb-2">Rocky Mountain Power Territory (Gas Heat)</p>
+              <ul className="text-sm text-gray-700 space-y-1">
+                <li>Dual-fuel heat pump rebate: $2,000</li>
+                <li>Heat pump water heater, only if it replaces an electric one: up to $550</li>
+                <li>State and federal incentives: $0</li>
+              </ul>
+              <p className="font-semibold text-gray-900 mt-2">Realistic maximum: $2,000 to $2,550</p>
+            </div>
           </div>
 
           {/* What you'll pay */}
@@ -576,8 +641,9 @@ export default function IdahoPage() {
             <p className="text-sm text-gray-700">
               For a typical <strong>$15,000–$18,000</strong> whole-home ducted heat pump system,
               most Idaho homeowners will pay <strong>$14,200–$17,700 out of pocket</strong> after
-              utility rebates. Idaho Falls Power customers are the exception, with net costs
-              of <strong>$12,600–$16,000</strong>. Gas-heated homes in Boise may qualify
+              utility rebates. Idaho Falls Power customers are one exception, with net costs
+              of <strong>$12,600–$16,000</strong>. Rocky Mountain Power&apos;s <strong>$2,000</strong>{" "}
+              dual-fuel rebate is the other large one. Gas-heated homes in Boise may qualify
               for <strong>$0 in rebates</strong> from Idaho Power. There are no state tax credits,
               no HEAR/HOMES rebates, and no federal credits to stack.
             </p>
@@ -680,6 +746,10 @@ export default function IdahoPage() {
             for the Boise metro area, where Intermountain Gas Company serves the majority of
             homes. This configuration lets the heat pump handle heating efficiently down to
             approximately 25–35°F while the gas furnace covers the coldest periods.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Idaho Power doesn&apos;t list a dual-fuel rebate. In eastern Idaho, Rocky Mountain Power
+            pays up to <strong>$2,000</strong> for one.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Pairing a heat pump with a{" "}
