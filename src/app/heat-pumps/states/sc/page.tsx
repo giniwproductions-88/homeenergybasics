@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   title:
     "South Carolina Heat Pump Rebates 2026: What You Can Actually Get ($300–$2,500 + HEAR Coming) | Home Energy Basics",
   description:
-    "Duke Smart $aver pays $350\u2013$2,500. Dominion covers up to $750. Federal tax credits ended. Here\u2019s every South Carolina heat pump incentive in 2026.",
+    "Duke pays $350\u2013$2,500 and Dominion pays $1,500 to replace an electric furnace. Federal credits ended. See South Carolina rebates by utility, plus the 25% geothermal credit.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/sc",
   },
   openGraph: {
     title: "South Carolina Heat Pump Rebates 2026",
     description:
-      "Utility rebates of $300–$2,500 plus pending HEAR/HOMES rebates up to $14,000 — the complete guide to South Carolina heat pump incentives after federal credits expired.",
+      "Utility rebates of $300–$2,500, a 25% geothermal tax credit, and where the state\u2019s HEAR and HOMES rebates stand.",
     url: "https://homeenergybasics.com/heat-pumps/states/sc",
     type: "article",
     publishedTime: "2026-03-23T20:13:51-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in South Carolina in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "South Carolina homeowners can access utility rebates of $300\u2013$2,500 from Duke Energy, Dominion Energy, and Santee Cooper for air-source heat pumps. A state geothermal tax credit covers 25% of costs up to $3,500. Federal HEAR rebates (up to $8,000 for heat pumps) and HOMES rebates (up to $8,000 for whole-home efficiency) are expected to launch later in 2026 but are not yet available. Federal Section 25C and 25D tax credits expired December 31, 2025.",
+        text: "South Carolina homeowners can access utility rebates of $300\u2013$2,500 from Duke Energy, Dominion Energy, and Santee Cooper for air-source heat pumps. A state geothermal tax credit covers 25% of the cost, and you can use up to $3,500 of it a year. Federal HEAR rebates (up to $8,000 for heat pumps) and HOMES rebates (up to $8,000 for whole-home efficiency) haven\u2019t launched, and the state hasn\u2019t given a date. Federal Section 25C and 25D tax credits expired December 31, 2025.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Which South Carolina utility offers the best heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Duke Energy Progress and Duke Energy Carolinas share the Smart $aver program and offer the highest rebates in South Carolina \u2014 $1,500 for switching from electric resistance to a heat pump, and $2,000\u2013$2,500 for converting an existing heat pump to a dual-fuel, cold-climate, or geothermal system. For heat pump water heaters, Dominion Energy SC leads at $750 (Duke pays a flat $500). Santee Cooper offers lower rebates but uniquely provides low-interest loans up to $20,000 for qualifying equipment.",
+        text: "It depends on what you\u2019re replacing. Duke Energy and Dominion Energy both pay $1,500 to replace an electric furnace with a heat pump. Duke also pays $2,000\u2013$2,500 to convert an existing heat pump to a dual-fuel, cold-climate, or geothermal system. For heat pump water heaters, Dominion pays $750 and Duke pays $500. Santee Cooper pays $300\u2013$400 for a standard heat pump and up to $700 for a hybrid heat pump, and it has loans of up to $20,000.",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "Who administers South Carolina\u2019s HEAR and HOMES rebate programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The South Carolina Energy Office, part of the Office of Regulatory Staff (energy.sc.gov), administers both the Home Electrification and Appliance Rebates (HEAR) and Home Efficiency Rebates (HOMES) programs. South Carolina\u2019s total allocation exceeds $137 million. The programs are expected to launch in 2026 but exact dates have not been announced.",
+        text: "The South Carolina Energy Office, part of the Office of Regulatory Staff (energy.sc.gov), administers both the Home Electrification and Appliance Rebates (HEAR) and Home Efficiency Rebates (HOMES) programs. South Carolina\u2019s total allocation exceeds $137 million. As of December 25, 2026, neither has launched, and the state hasn\u2019t announced a date.",
       },
     },
   ],
@@ -104,7 +104,7 @@ export default function SouthCarolinaPage() {
             South Carolina Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            South Carolina heat pump incentives are limited in 2026 but not nonexistent. With federal tax credits gone and state HEAR/HOMES rebate programs still pending launch, most homeowners rely on <strong>utility rebates worth $300–$2,500</strong> from Duke Energy, Dominion Energy, or Santee Cooper, plus a <strong>$3,500 geothermal tax credit</strong> if applicable. This guide covers all major South Carolina heat pump incentives available in 2026, including utility rebates, pending federal rebates, electric cooperative programs, and the state geothermal credit. Here&apos;s what&apos;s actually available.
+            South Carolina heat pump incentives are limited in 2026 but not nonexistent. With federal tax credits gone and state HEAR/HOMES rebate programs still pending launch, most homeowners rely on <strong>utility rebates worth $300–$2,500</strong> from Duke Energy, Dominion Energy, or Santee Cooper, plus a <strong>25% geothermal tax credit</strong>. This guide covers all major South Carolina heat pump incentives available in 2026, including utility rebates, pending federal rebates, electric cooperative programs, and the state geothermal credit. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {scIncentive.lastUpdated === scIncentive.lastVerified ? (
@@ -136,12 +136,12 @@ export default function SouthCarolinaPage() {
               <p className="text-sm text-green-900">Duke Energy, Dominion Energy SC, and Santee Cooper offer <strong>$300–$2,500</strong> for air-source heat pumps and <strong>$400–$750</strong> for heat pump water heaters. Available to all income levels.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ SC geothermal tax credit: up to $3,500</p>
-              <p className="text-sm text-green-900">South Carolina offers a <strong>25% state income tax credit up to $3,500</strong> for geothermal heat pump installations. Air-source heat pumps do not qualify. Unused credit carries forward up to 10 years.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ SC geothermal tax credit: 25% of the cost</p>
+              <p className="text-sm text-green-900">South Carolina&apos;s income tax credit covers <strong>25% of the cost</strong> of a geothermal heat pump. You can use up to <strong>$3,500 a year</strong>, or half your state income tax if that&apos;s less, and carry the rest forward for up to 10 years. Air-source heat pumps don&apos;t qualify.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $2,000 to $14,250, plus HOMES</p>
-              <p className="text-sm text-green-900">$2,000 (above 150% AMI) to $14,250 (below 80% AMI, when HEAR/HOMES launch). Full electrification packages can reach ~$14,250, plus up to $8,000 from HOMES for other upgrades, for income-qualified households upgrading existing electric equipment.</p>
+              <p className="text-sm text-green-900">$2,000–$2,250 (above 150% AMI) to $14,250 (below 80% AMI, when HEAR/HOMES launch). Full electrification packages can reach ~$14,250, plus up to $8,000 from HOMES for other upgrades, for income-qualified households upgrading existing electric equipment.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -149,7 +149,7 @@ export default function SouthCarolinaPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR/HOMES rebates have not launched in South Carolina</p>
-              <p className="text-sm text-amber-900">South Carolina&apos;s $137 million in IRA-funded HEAR and HOMES rebates remain in development. When they launch they will do so under DOE Program Notice 26-2, which limits HEAR to upgrades from existing electric equipment — and about 71% of SC homes already heat with electricity, so most households fall inside that rule rather than outside it. HEAR could cover up to <strong>$8,000</strong> for a heat pump, subject to the income limits.</p>
+              <p className="text-sm text-amber-900">South Carolina&apos;s $137 million in federally funded HEAR and HOMES rebates still aren&apos;t available, and the state&apos;s page gives no launch date. When they launch they will do so under DOE Program Notice 26-2, which limits HEAR to upgrades from existing electric equipment — and about 71% of SC homes already heat with electricity, so most households fall inside that rule rather than outside it. HEAR could cover up to <strong>$8,000</strong> for a heat pump, subject to the income limits.</p>
             </div>
           </div>
         </div>
@@ -181,7 +181,7 @@ export default function SouthCarolinaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The SC Energy Office (within the Office of Regulatory Staff) administers HEAR, which is funded through the IRA with approximately <strong>$69 million</strong> allocated to South Carolina. The program has not launched yet — SC submitted its full application in January 2025 and the program remains in development as of June 2026 — the SC Energy Office is finalizing program software and contractor enrollment, with launch anticipated later in 2026.
+            The SC Energy Office (within the Office of Regulatory Staff) administers HEAR, which is funded through the IRA with approximately <strong>$69 million</strong> allocated to South Carolina. As of December 25, 2026, it hasn&apos;t launched. The state&apos;s page says the rebates aren&apos;t available yet and gives no launch date.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
@@ -327,13 +327,13 @@ export default function SouthCarolinaPage() {
             Utility rebates are the primary active incentives for South Carolina homeowners right now. Four major utilities serve the state, each with different programs, amounts, and requirements.
           </p>
           <p className="text-sm text-gray-500 mb-6">
-            Duke Energy&apos;s shared Smart $aver program offers the highest rebates — up to $2,500 for system conversions — while Dominion Energy SC leads on heat pump water heater incentives ($750).
+            Duke Energy&apos;s Smart $aver program pays up to $2,500 to convert an existing heat pump. Duke and Dominion Energy SC both pay $1,500 to replace an electric furnace. Dominion pays the most for a heat pump water heater, at $750.
           </p>
 
           {/* Duke Energy — shared Smart $aver (DEC + DEP) */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Progress and Duke Energy Carolinas — Smart $aver</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Duke Energy Carolinas serves the Upstate (Greenville, Spartanburg, Anderson, Rock Hill); Duke Energy Progress serves parts of the Pee Dee, Florence, and some coastal areas. Both share the <strong>Smart $aver</strong> rebate program with identical amounts — the same program Duke runs in North Carolina — effective for HVAC equipment installed after August 1, 2025. There is no assessment prerequisite (Duke&apos;s free Home Energy House Call is optional), and there is no homeowner application to file for HVAC rebates: your Smart $aver participating contractor completes the work and submits the rebate application within 60 days. Rebates arrive as a prepaid Mastercard.
+            Duke Energy Carolinas serves the Upstate (Greenville, Spartanburg, Anderson); Duke Energy Progress serves parts of the Pee Dee, Florence, and some coastal areas. Both share the <strong>Smart $aver</strong> rebate program with identical amounts — the same program Duke runs in North Carolina. There is no assessment prerequisite (Duke&apos;s free Home Energy House Call is optional), and there is no homeowner application to file for HVAC rebates: your Smart $aver participating contractor completes the work and submits the rebate application within 60 days. Rebates arrive as a prepaid Mastercard.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             Most tiers pay two rates depending on timing: a <strong>Replace on Failure</strong> rate when your existing equipment has failed, and a higher <strong>Early Replacement</strong> rate when you proactively replace a working system.
@@ -352,7 +352,7 @@ export default function SouthCarolinaPage() {
                   <td className="p-3 font-semibold">$350–$900</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Electric resistance → heat pump</td>
+                  <td className="p-3">Electric resistance → heat pump or mini-split</td>
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
                 <tr className="border-b bg-green-50">
@@ -364,22 +364,30 @@ export default function SouthCarolinaPage() {
                   <td className="p-3 font-semibold">$2,100 (Replace on Failure) / $2,400 (Early Replacement)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump → geothermal</td>
+                  <td className="p-3">Heat pump → geothermal (20.7+ EER2)</td>
                   <td className="p-3 font-semibold">$2,300 (Replace on Failure) / $2,500 (Early Replacement)</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Mini-split, 18+ SEER2</td>
                   <td className="p-3 font-semibold">$700 (Replace on Failure) / $900 (Early Replacement)</td>
                 </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump → ducted mini-split, 15.2+ SEER2 (duct sealing required)</td>
+                  <td className="p-3 font-semibold">$500–$700 (Replace on Failure) / $1,000–$1,200 (Early Replacement)</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump → ductless mini-split, 15.2+ SEER2</td>
+                  <td className="p-3 font-semibold">$800–$1,000 (Replace on Failure) / $1,400–$1,600 (Early Replacement)</td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Heat pump water heater rebate: a flat <strong>$500</strong> for units installed after August 1, 2025 (ENERGY STAR certified, UEF 3.3 or higher; tankless and standard electric models excluded; the unit must be installed and operable before applying, and self-purchased units can use the retail path at smartsaverincentives.com). HVAC systems must be AHRI-matched with an ECM blower motor, and duct sealing is included with replacements. The dual-fuel, cold-climate, and geothermal conversion rebates require an existing heat pump with electric resistance strip heat serving at least 1,000 square feet; mini-splits must condition at least 1,000 square feet. A <strong>$125</strong> smart thermostat rebate is also available.
+            Heat pump water heater rebate: a flat <strong>$500</strong> (ENERGY STAR certified, UEF 3.3 or higher; tankless and standard electric models excluded; the unit must be installed and operable before applying, and self-purchased units can use the retail path at smartsaverincentives.com). HVAC systems must be AHRI-matched with an ECM blower motor, and duct sealing is included with replacements. The dual-fuel, cold-climate, mini-split, and geothermal conversion rebates require an existing heat pump with electric resistance strip heat serving at least 1,000 square feet; mini-splits must condition at least 1,000 square feet. A <strong>$125</strong> smart thermostat rebate is also available.
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Greenwood-area customers: HPWH rebate excluded</p>
-            <p className="text-sm text-amber-900">Duke&apos;s own FAQ states that some customers in the Greenwood area are not eligible for the heat pump water heater rebate. Duke doesn&apos;t explain why, so Greenwood-area customers should confirm eligibility with Duke before purchasing.</p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ Some Greenwood customers don&apos;t qualify</p>
+            <p className="text-sm text-amber-900">Duke&apos;s pages for both its heating rebates and its water heater rebate say some customers in Greenwood aren&apos;t eligible. If you live there, call Duke before you buy.</p>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
             Duke&apos;s rebates differ significantly across the six states it serves — South Carolina and North Carolina share these amounts, while Florida, Indiana, and Kentucky customers get different programs entirely. For the full state-by-state breakdown, see our{" "}
@@ -404,8 +412,8 @@ export default function SouthCarolinaPage() {
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Electric furnace → heat pump</td>
-                  <td className="p-3 font-semibold">$650</td>
+                  <td className="p-3">All-electric furnace → heat pump</td>
+                  <td className="p-3 font-semibold">$1,500</td>
                   <td className="p-3">ENERGY STAR qualified</td>
                 </tr>
                 <tr className="border-b">
@@ -427,7 +435,7 @@ export default function SouthCarolinaPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Dominion Energy SC has a unique rule: <strong>no fuel switching allowed</strong>. Heat pumps must replace heat pumps, and ACs must replace ACs. Since 26-2, HEAR points the same way — it too reaches only upgrades from existing electric equipment — so a Dominion customer replacing electric equipment can pursue both rather than choosing between them.
+            Dominion Energy SC doesn&apos;t pay for <strong>fuel switching</strong>, so a heat pump that replaces gas heat doesn&apos;t qualify. Replacing an electric furnace does, and it pays the most. HEAR will also cover only electric-to-electric upgrades when it launches, so a Dominion customer replacing electric equipment may be able to use both.
           </p>
 
           {/* Santee Cooper */}
@@ -446,9 +454,24 @@ export default function SouthCarolinaPage() {
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Ducted HP — split system</td>
-                  <td className="p-3 font-semibold">$300/system</td>
-                  <td className="p-3">15.2 SEER2 / 7.8 HSPF2</td>
+                  <td className="p-3">Heat pump, standard</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Split: 15.2 SEER2 / 7.8 HSPF2. Packaged: 14.4 / 6.9</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump, higher efficiency</td>
+                  <td className="p-3 font-semibold">$400</td>
+                  <td className="p-3">Split: 16.3 SEER2 / 8.0 HSPF2. Packaged: 15.2 / 6.9</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Hybrid heat pump</td>
+                  <td className="p-3 font-semibold">$500 or $700</td>
+                  <td className="p-3">16.7 SEER2 / 8.3 HSPF2, or 19.3 / 8.7</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Geothermal, single-family homes</td>
+                  <td className="p-3 font-semibold">$600</td>
+                  <td className="p-3">ENERGY STAR certified</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Mini-split HP — Tier 1</td>
@@ -469,13 +492,13 @@ export default function SouthCarolinaPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper uniquely offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill.
+            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper also offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill. The rate was 5.0% in December 2026. Don&apos;t start work until Santee Cooper approves your proposal.
           </p>
 
           {/* Electric Cooperatives */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Electric cooperatives</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            South Carolina&apos;s 20 distribution cooperatives set rebate programs independently. Most co-ops emphasize dual-fuel systems (heat pump plus gas furnace backup). Several participate in the <strong>Help My House</strong> on-bill financing program (5% interest, up to $12,500, funded by USDA) for whole-house efficiency including HVAC replacement.
+            South Carolina&apos;s 20 distribution cooperatives set rebate programs independently. Most co-ops emphasize dual-fuel systems (heat pump plus gas furnace backup). Four of them (Aiken, Black River, Santee, and Tri-County) offer <strong>Help My House</strong>, a loan of up to $15,000 for whole-house work, including heating and cooling. You repay it on your electric bill, and you pay for the energy audit.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -499,7 +522,7 @@ export default function SouthCarolinaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Laurens Electric</td>
-                  <td className="p-3 font-semibold">$1,000</td>
+                  <td className="p-3 font-semibold">$100–$500</td>
                   <td className="p-3 text-gray-500">—</td>
                 </tr>
                 <tr className="border-b">
@@ -509,12 +532,20 @@ export default function SouthCarolinaPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Blue Ridge Electric</td>
+                  <td className="p-3">Loan only, $1,000–$15,000</td>
                   <td className="p-3 text-gray-500">—</td>
-                  <td className="p-3 font-semibold">$500/ton</td>
                 </tr>
               </tbody>
             </table>
           </div>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">City utilities</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            <strong>Rock Hill</strong> runs its own electric utility. It pays <strong>$400</strong> when you replace your heating system with an electric heat pump rated 16 SEER or better, and $225 for a new 40-gallon electric water heater. You need a mechanical permit and the city&apos;s load management device, and you apply within six months. The city also has a 6% loan for up to 60 months. Call 803-325-2640.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            Camden, Bennettsville, Union, Westminster, and Clinton have no home heat pump rebate, according to the state&apos;s 2025 utility report.
+          </p>
         </div>
       </section>
 
@@ -545,9 +576,9 @@ export default function SouthCarolinaPage() {
                 <li>HEAR heat pump rebate (electric-to-electric, 50% of cost): $4,000–$7,500</li>
                 <li>HEAR HPWH rebate (50% of cost): up to $1,750</li>
                 <li>HOMES (35%+ savings, for other upgrades): up to $4,000</li>
-                <li>Utility rebate (Dominion Energy SC): $650 HP + $750 HPWH</li>
+                <li>Utility rebate (Dominion Energy SC): $1,500 HP + $750 HPWH</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,650, plus up to $4,000 from HOMES for other upgrades</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,500, plus up to $4,000 from HOMES for other upgrades</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -566,10 +597,10 @@ export default function SouthCarolinaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-4">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$6,000–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,850</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
+            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$6,000–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,000</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
           </div>
           <p className="text-sm text-gray-500">
-            South Carolina has no state air-source heat pump tax credit and no state residential loan program. The geothermal tax credit ($3,500) applies only to ground-source systems.
+            South Carolina has no state air-source heat pump tax credit and no state residential loan program. The 25% geothermal tax credit applies only to ground-source systems.
           </p>
         </div>
       </section>
@@ -587,7 +618,7 @@ export default function SouthCarolinaPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best candidates for SC incentives in 2026</p>
-            <p className="text-sm text-green-900">Homes replacing electric resistance (strip heat) or an older heat pump &mdash; the case HEAR will cover when it launches, and the majority of SC housing stock. Low-income households below 200% FPG (WAP) or below 150% AMI (HEAR, when it launches). Duke Energy customers — Progress or Carolinas — where Smart $aver pays the state&apos;s highest utility rebates. Geothermal system installers (state tax credit still active).</p>
+            <p className="text-sm text-green-900">Homes replacing electric resistance (strip heat) or an older heat pump &mdash; the case HEAR will cover when it launches, and the majority of SC housing stock. Low-income households below 200% FPG (WAP) or below 150% AMI (HEAR, when it launches). Duke and Dominion customers replacing an electric furnace, who get $1,500 from either one. Geothermal system installers (state tax credit still active).</p>
           </div>
         </div>
       </section>
@@ -597,7 +628,7 @@ export default function SouthCarolinaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">South Carolina climate and heat pump performance</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            All 46 South Carolina counties fall within IECC Climate Zone 3A (Warm-Humid). The state is cooling-dominant along the coast and approaches mixed climate in the Upstate, but standard air-source heat pumps handle both conditions well. Cold-climate heat pump ratings are unnecessary in South Carolina — even Greenville&apos;s design temperature of ~19°F is far above the ~5°F threshold where cold-climate models become relevant.
+            All 46 South Carolina counties fall within IECC Climate Zone 3A (Warm-Humid). The state is cooling-dominant along the coast and approaches mixed climate in the Upstate, but standard air-source heat pumps handle both conditions well. Cold-climate heat pump ratings are unnecessary in South Carolina — even Greenville&apos;s design temperature of about 22–24°F is far above the ~5°F threshold where cold-climate models become relevant.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">ASHRAE design temperatures</h3>
@@ -697,7 +728,7 @@ export default function SouthCarolinaPage() {
 
           <div className="mt-6 bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: assuming Dominion allows fuel switching</p>
-            <p className="text-sm text-amber-900">Dominion Energy SC requires that new equipment match the type being replaced — heat pumps must replace heat pumps, ACs must replace ACs. If you&apos;re switching from a gas furnace to a heat pump in Dominion territory, the utility rebate does not apply &mdash; and HEAR will not cover it either, since 26-2 removed fuel-switching upgrades. Check whether your cooperative offers a dual-fuel incentive, or look to HOMES, which is fuel-neutral.</p>
+            <p className="text-sm text-amber-900">Dominion Energy SC won&apos;t pay for fuel switching. If you&apos;re replacing a gas furnace with a heat pump in Dominion territory, its rebate doesn&apos;t apply, and HEAR won&apos;t cover it either. Replacing an all-electric furnace does qualify, for $1,500. If you heat with gas, check whether your cooperative has a dual-fuel rebate, or look to HOMES when it launches, because it doesn&apos;t depend on fuel type.</p>
           </div>
         </div>
       </section>
@@ -720,8 +751,8 @@ export default function SouthCarolinaPage() {
               <p className="text-sm text-gray-600 mt-1">Duke Energy increased SC rebates effective August 2025 with SC Public Service Commission approval. Further changes are possible as Duke files updated demand-side management plans. Duke also runs income-qualified assistance programs whose amounts and eligibility change — verify current terms with Duke directly.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">SC geothermal credit sunset</p>
-              <p className="text-sm text-gray-600 mt-1">The SC geothermal tax credit (25%, up to $3,500) is currently authorized through 2032. With federal 25D credits gone, this state credit is now the only remaining tax-based incentive for geothermal installations in South Carolina.</p>
+              <p className="font-semibold text-gray-900">SC geothermal credit end date</p>
+              <p className="text-sm text-gray-600 mt-1">The state&apos;s 25% geothermal tax credit is set to end on January 1, 2032. With the federal 25D credit gone, it&apos;s the only tax credit left for geothermal installations in South Carolina.</p>
             </div>
           </div>
         </div>

@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "New Jersey Heat Pump Rebates 2026: $7,500 Whole Home + $10,000 PSE&G Decarb | Home Energy Basics",
+    "New Jersey Heat Pump Rebates 2026: Up to $10,000 to Replace Gas, Oil, or Propane | Home Energy Basics",
   description:
-    "NJ Whole Home offers up to $7,500. PSE&G Decarb adds $10,000+. All 4 utilities have rebates. Federal credits ended. Every NJ heat pump incentive in 2026.",
+    "All four New Jersey electric utilities pay up to $10,000 to replace gas, oil, or propane heat with a heat pump. See amounts, rules, and who qualifies.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/nj",
   },
   openGraph: {
     title: "New Jersey Heat Pump Rebates 2026",
     description:
-      "Whole Home up to $7,500 plus utility rebates from PSE&G, JCP&L, ACE, and RECO — the complete guide to NJ heat pump incentives after federal credits expired.",
+      "New Jersey\u2019s electric utilities pay up to $10,000 to replace gas, oil, or propane heat with a heat pump, and $300–$2,000 for a standard rebate.",
     url: "https://homeenergybasics.com/heat-pumps/states/nj",
     type: "article",
     publishedTime: "2026-03-22T15:44:19-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in New Jersey in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The NJ Whole Home program offers up to $7,500 in cash-back incentives plus 0% financing. Each electric utility (PSE&G, JCP&L, Atlantic City Electric, RECO) offers additional HVAC rebates of $300\u2013$2,000 depending on equipment efficiency, with ACE paying up to $2,000 for cold-climate heat pumps through June 30, 2027. PSE&G\u2019s Building Decarbonization program offers up to $10,000\u2013$12,000 for full fossil fuel displacement. These programs stack. Federal tax credits are not available for 2026 installations.",
+        text: "It depends on how you heat now. If you replace gas, oil, or propane heat with a cold-climate heat pump, your electric utility (PSE&G, JCP&L, Atlantic City Electric, or Rockland Electric) pays up to $10,000 or half the project cost, whichever is less. Most of them raise that to $12,000 or 60% for low- and moderate-income homes. If you already heat with electricity, standard rebates from PSE&G, JCP&L, and Atlantic City Electric run $300\u2013$2,000 for an air-source heat pump. The Whole Home program pays $2,000\u2013$7,500 for a package of upgrades, based on your total energy savings. Federal tax credits aren\u2019t available for 2026 installations.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack NJ Whole Home rebates with utility rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. The NJ Whole Home program and utility HVAC equipment rebates are explicitly stackable. A homeowner can receive up to $7,500 from Whole Home plus $600\u2013$2,000 from their electric utility, plus gas utility rebates where available (NJNG offers up to $1,000).",
+        text: "Yes on the same project, but not twice for the same heat pump. A Whole Home rebate depends on your home\u2019s total energy savings. If your utility\u2019s electrification program pays for the heat pump, the heat pump\u2019s savings are left out of that total. Your insulation, air sealing, and other work can still earn a Whole Home rebate if they save at least 5% on their own. You also can\u2019t claim the same heat pump from both your gas and your electric utility.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "What is PSE&G\u2019s Building Decarbonization program?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "PSE&G offers enhanced rebates for customers who fully replace fossil fuel heating with cold-climate heat pumps. The conversion rebate is the lesser of $10,000 or 50% of project cost ($12,000 or 60% for LMI households). Additional rebates cover decommissioning (up to $2,000), re-ducting (up to $2,000), and extra heat pump units ($2,000 each). PSE&G also offers 0% on-bill repayment up to $75,000 with no credit check.",
+        text: "PSE&G offers enhanced rebates for customers who fully replace fossil fuel heating with cold-climate heat pumps. The conversion rebate is the lesser of $10,000 or 50% of project cost ($12,000 or 60% for LMI households). Additional rebates cover decommissioning (up to $2,000), re-ducting (up to $2,000), and extra heat pump units ($2,000 each). PSE&G also offers 0% on-bill repayment up to $75,000 with no credit check. JCP&L, Atlantic City Electric, and Rockland Electric run similar electrification programs.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Has New Jersey launched the IRA HEAR/HOMES rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. As of July 2026, New Jersey has not launched consumer-facing HEAR or HOMES rebates. The state received over $185 million in IRA funding, but program design is still in progress. NJ\u2019s plan directs funds toward low-income households through two planned programs \u2014 M-RISE (low-income multifamily housing) and CP-HEAR (an electrification adder to the Comfort Partners program) \u2014 rather than broad single-family rebates.",
+        text: "No. As of December 25, 2026, New Jersey has not launched consumer-facing HEAR or HOMES rebates. The state received over $185 million in IRA funding, but program design is still in progress. NJ\u2019s plan directs funds toward low-income households through two planned programs \u2014 M-RISE (low-income multifamily housing) and CP-HEAR (an electrification adder to the Comfort Partners program) \u2014 rather than broad single-family rebates. The state expected CP-HEAR to start in early 2027.",
       },
     },
     {
@@ -112,7 +112,7 @@ export default function NewJerseyPage() {
             New Jersey Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            New Jersey has some of the strongest heat pump incentives in the country in 2026. The statewide Whole Home program offers up to <strong>$7,500</strong> in cash-back rebates, and all four electric utilities run their own programs on top. PSE&amp;G&apos;s Building Decarbonization program adds up to <strong>$10,000&ndash;$12,000</strong> for full fossil fuel displacement. Federal tax credits expired December 31, 2025. This guide covers all major New Jersey heat pump incentives available in 2026, including Whole Home, PSE&amp;G, JCP&amp;L, Atlantic City Electric, RECO, NJNG, and IRA program status. Here&apos;s what&apos;s actually available.
+            All four New Jersey electric utilities pay up to <strong>$10,000</strong> to replace gas, oil, or propane heat with a cold-climate heat pump. If you already heat with electricity, standard rebates from PSE&amp;G, JCP&amp;L, and Atlantic City Electric run <strong>$300&ndash;$2,000</strong> for an air-source heat pump. The Whole Home program pays up to <strong>$7,500</strong> for a package of upgrades. You can use more than one program on a project, but each heat pump only gets paid for once. This guide covers PSE&amp;G, JCP&amp;L, Atlantic City Electric, Rockland Electric (RECO), New Jersey Natural Gas, Whole Home, and the status of the federal rebates.
           </p>
           <p className="text-sm text-gray-500">
             {njIncentive.lastUpdated === njIncentive.lastVerified ? (
@@ -144,12 +144,12 @@ export default function NewJerseyPage() {
               <p className="text-sm text-green-900">Offered through each NJ utility. Cash-back rebates scale with energy savings achieved (5&ndash;33% TES). Plus 0% financing up to $25,000.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Utility Rebates: $300&ndash;$2,000</p>
-              <p className="text-sm text-green-900">All four electric utilities (PSE&amp;G, JCP&amp;L, ACE, RECO) have active HVAC rebate programs. ACE pays up to <strong>$2,000</strong> for cold-climate heat pumps through June 30, 2027. Stack with Whole Home. LMI adders available.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Standard Rebates: $300&ndash;$2,000</p>
+              <p className="text-sm text-green-900">For homes that already heat with electricity or a heat pump. Atlantic City Electric pays the most, <strong>$2,000</strong> for a cold-climate heat pump. Low- and moderate-income (LMI) homes get more. JCP&amp;L tightened its rules on September 2, 2026.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Total Potential: $8,100&ndash;$9,500+</p>
-              <p className="text-sm text-green-900">$8,100&ndash;$9,500 for typical above-150% AMI homeowners. PSE&amp;G Building Decarb customers replacing gas can reach <strong>$17,500+</strong> with Whole Home stacked.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Replacing Gas, Oil, or Propane: Up to $10,000</p>
+              <p className="text-sm text-green-900">PSE&amp;G, JCP&amp;L, Atlantic City Electric, and RECO each pay up to <strong>$10,000</strong> or half the project cost, whichever is less. The heat pump has to cover all of your heating, and the old system has to be shut down for good.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">&#10007; Federal Tax Credits Expired</p>
@@ -157,7 +157,7 @@ export default function NewJerseyPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">&#9888; $185M IRA Funding Not Yet Launched</p>
-              <p className="text-sm text-amber-900">New Jersey received over $185 million for HEAR/HOMES rebates but has not launched consumer-facing programs. NJ&apos;s plan directs funds toward low-income households via M-RISE (multifamily) and a planned Comfort Partners electrification adder (CP-HEAR) rather than broad single-family rebates. Do not sign contracts contingent on HEAR funding.</p>
+              <p className="text-sm text-amber-900">New Jersey received over $185 million for HEAR/HOMES rebates but has not launched consumer-facing programs. NJ&apos;s plan directs funds toward low-income households via M-RISE (multifamily) and a planned Comfort Partners electrification adder (CP-HEAR) rather than broad single-family rebates. The state expected the Comfort Partners part to start in early 2027. Do not sign contracts contingent on HEAR funding.</p>
             </div>
           </div>
         </div>
@@ -185,7 +185,7 @@ export default function NewJerseyPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">NJ Whole Home Program: Up to $7,500 Cash Back</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The NJ Whole Home Energy Efficiency Incentive Program (formerly Home Performance with ENERGY STAR) is the largest single incentive available statewide. Offered through New Jersey&apos;s regulated utilities and delivered by BPI-certified participating contractors, it provides cash-back rebates plus 0% interest on-bill financing for comprehensive home energy upgrades.
+            The NJ Whole Home Energy Efficiency Incentive Program (formerly Home Performance with ENERGY STAR) pays for home energy upgrades as a package. Offered through New Jersey&apos;s regulated utilities and delivered by BPI-certified participating contractors, it provides cash-back rebates plus 0% interest on-bill financing for comprehensive home energy upgrades.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             Rebates scale with projected Total Energy Savings (TES): <strong>$2,000</strong> base at 5% TES, plus <strong>$200</strong> per additional percentage point, up to <strong>$7,500</strong> at 33% TES. Eligible measures include air-source and ground-source heat pumps, ductless mini-splits, heat pump water heaters, insulation, and air sealing. A home energy assessment is required, and all work must be performed by a BPI-certified contractor participating in your utility&apos;s program. No income requirements for eligibility. 0% financing up to <strong>$25,000</strong> is available.
@@ -243,7 +243,7 @@ export default function NewJerseyPage() {
             LMI customers receive an additional <strong>$300</strong> per measure. Rebates are delivered as instant point-of-sale discounts through participating contractors.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Building Decarbonization Program (PSE&amp;G Only)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">PSE&amp;G Building Decarbonization Program</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             PSE&amp;G offers enhanced rebates for customers who fully replace fossil fuel heating with NEEP-listed cold-climate heat pumps. Requires ACCA Manual J load calculations and Manual S equipment selection.
           </p>
@@ -287,9 +287,12 @@ export default function NewJerseyPage() {
           <p className="text-gray-700 leading-relaxed mb-4">
             Partial-displacement paths also qualify: <strong>Dual Heat</strong> (keep the fossil fuel system, add a cold-climate heat pump with integrated controls) pays the lesser of <strong>$5,000</strong> or 50% of project cost ($6,000 or 60% for LMI) plus up to <strong>$1,500</strong> per integrated control unit (limit two). <strong>Hybrid Heat</strong> (replace the cooling system, keep existing heating) pays the lesser of <strong>$2,000</strong> or 30% ($3,000 or 40% for LMI). Replacing a fossil fuel water heater with a heat pump water heater earns a <strong>$750</strong> conversion rebate.
           </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            <strong>Ground-source (geothermal)</strong> systems that replace gas heat pay $3,000 per 10,000 BTUh, or $4,000 if they replace oil or propane, up to half the project cost. PSE&amp;G also pays $300 for each new 240-volt circuit (up to four) or $300 for a new electrical panel. LMI homes can get up to $4,000 for a panel and $2,500 for wiring.
+          </p>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">PSE&amp;G Decarb + Whole Home = Strongest Stack in NJ</p>
-            <p className="text-sm text-blue-900">A PSE&amp;G customer who fully replaces gas heating could receive <strong>$10,000+</strong> from Building Decarb plus up to <strong>$7,500</strong> from Whole Home &mdash; a realistic <strong>$17,500+</strong> in combined incentives for a whole-home cold-climate heat pump project. This is among the best incentive stacks in any state.</p>
+            <p className="font-semibold text-blue-800 mb-1">One heat pump, one program</p>
+            <p className="text-sm text-blue-900">You can use Building Decarbonization and Whole Home on the same project, but the heat pump&apos;s energy savings don&apos;t count toward Whole Home once decarbonization pays for it. Insulation and air sealing still count if they save at least 5% on their own. So don&apos;t expect to add the full $7,500 on top of the $10,000.</p>
           </div>
         </div>
       </section>
@@ -299,7 +302,7 @@ export default function NewJerseyPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Other Electric Utility Rebates</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            All four NJ electric utilities have active HVAC rebate programs that stack with Whole Home.
+            PSE&amp;G, JCP&amp;L, and Atlantic City Electric (ACE) each have a standard rebate program and a larger one for replacing gas, oil, or propane heat. For heat pumps, Rockland Electric (RECO) currently lists only the larger program.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">JCP&amp;L (FirstEnergy) &mdash; Central &amp; Western NJ</h3>
@@ -338,11 +341,23 @@ export default function NewJerseyPage() {
                   <td className="p-3 font-semibold">$750</td>
                   <td className="p-3">ENERGY STAR certified</td>
                 </tr>
+                <tr className="border-b">
+                  <td className="p-3">Geothermal heat pump</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3">ENERGY STAR certified; replaces a heat pump, electric furnace, or central AC</td>
+                </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            LMI customers receive an additional <strong>$200</strong> per unit. Rebates are post-installation, submitted via CLEAResult. 0% APR financing available through NEIF ($2,500&ndash;$25,000, 36&ndash;84 months).
+            LMI customers receive an additional <strong>$300</strong> per unit. Rebates are post-installation, submitted via CLEAResult. 0% APR financing available through NEIF ($2,500&ndash;$25,000, 36&ndash;84 months).
+          </p>
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">&#9888; JCP&amp;L changed its rules on September 2, 2026</p>
+            <p className="text-sm text-amber-900">To get these rebates, you now have to be replacing an existing heat pump, or your home has to be heated mainly with electricity. Adding a heat pump that covers only part of the heating next to a gas, oil, or propane system no longer qualifies.</p>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            <strong>JCP&amp;L Clean Comfort</strong> is the program for replacing gas, oil, or propane heat. A cold-climate heat pump that covers all of your heating pays up to <strong>$10,000</strong> or half the project cost ($12,000 or 60% for LMI). The old system has to be decommissioned, and JCP&amp;L pays up to $2,000 toward that and up to $2,000 toward re-ducting. If the heat pump can heat the whole home but you keep the old system as backup, with integrated controls, the limit is $5,000 or half. Geothermal pays $4,000 per 10,000 BTUh for gas homes or $5,000 for oil and propane homes, up to half the cost. It covers invoices dated February 1, 2026, through June 30, 2027.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Atlantic City Electric (Exelon) &mdash; Southern NJ &amp; Shore</h3>
@@ -390,17 +405,20 @@ export default function NewJerseyPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            LMI customers receive an additional <strong>$300</strong> per qualified unit (geothermal excluded). The <strong>$2,000</strong> cold-climate rebate is an enhanced limited-time amount that ACE lists as running April 1, 2026 through June 30, 2027. NEIF 0% financing available up to $25,000.
+            LMI customers receive an additional <strong>$300</strong> per qualified unit (geothermal excluded). The <strong>$2,000</strong> cold-climate rebate is a limited-time amount. ACE&apos;s website says it runs through June 30, 2027, but its application form says December 31, 2026, so confirm the date before you buy. NEIF 0% financing available up to $25,000.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            <strong>ACE Residential Electrification</strong> is the program for replacing gas, oil, or propane heat. A cold-climate heat pump that covers all of your heating pays up to <strong>$10,000</strong> or half the project cost ($12,000 or 60% for LMI). ACE also pays half the cost of decommissioning the old system and half the cost of re-ducting, up to $2,000 each. Keeping the old system as backup with integrated controls pays up to $5,000 or half. Geothermal pays $3,000 per 10,000 BTUh for gas homes or $4,000 for oil and propane homes, up to half the cost. A participating contractor has to do the work, and ACE needs the application within 90 days of installation.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Rockland Electric (RECO) &mdash; Bergen, Passaic &amp; Sussex Counties</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            RECO&apos;s Clean Heat Program offers heat pump rebates with base incentives plus LMI adders for fuel-switching projects. 0% APR financing through NEIF ($2,500&ndash;$25,000), with 120-month terms for LMI households versus 84 months standard. Contact RECO directly for current rebate amounts.
+            RECO&apos;s Clean Heat Program pays half the project cost, up to <strong>$10,000</strong>, for a cold-climate heat pump when the old fossil fuel system is decommissioned. Without decommissioning, the limit is <strong>$5,000</strong>. A hybrid system that works alongside your gas furnace gets 30%, up to <strong>$2,000</strong>. A participating contractor has to do the work. 0% APR financing through NEIF runs $2,500&ndash;$25,000, with 120-month terms for LMI households versus 84 months standard.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">NJ Natural Gas (NJNG) &mdash; Gas Utility</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            NJNG offers heat pump rebates through its SAVEGREEN&#174; program: <strong>$500</strong> (Tier 1) to <strong>$1,000</strong> (cold-climate) for ASHPs and mini-splits, with a <strong>$300</strong> LMI adder per qualifying unit. Its Building Decarbonization Hybrid Heating offer pairs a heat pump with gas backup and pays up to <strong>$2,000</strong> for a single-zone system or up to <strong>$4,000</strong> for a two-zone system. 0% on-bill repayment up to $25,000 is available; all loans are net of NJNG rebates. Current offers apply to qualifying equipment installed by June 30, 2027. South Jersey Gas and Elizabethtown Gas do not currently offer direct heat pump rebates.
+            NJNG pays for a heat pump in two cases. If you also buy a qualifying gas furnace, boiler, or water heater, a heat pump gets <strong>$500</strong> to <strong>$1,000</strong>. Its Hybrid Heating offer, which pairs a heat pump with your gas system, pays 30% of the cost, up to <strong>$2,000</strong> for a one-zone home (40%, up to $3,000, for LMI) or up to <strong>$4,000</strong> for a two-zone home. Equipment has to be installed by June 30, 2027, and you apply within 120 days of buying it. 0% on-bill repayment up to $25,000 is available. South Jersey Gas and Elizabethtown Gas do not currently offer direct heat pump rebates.
           </p>
         </div>
       </section>
@@ -413,7 +431,7 @@ export default function NewJerseyPage() {
             New Jersey received over <strong>$185 million</strong> from the DOE under the Inflation Reduction Act: approximately $91.6 million for HOMES (Home Efficiency Rebates), $91.3 million for HEAR (Home Electrification and Appliance Rebates), and $3.5 million for contractor training.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            As of {formattedDate}, these programs have not launched. NJ&apos;s design directs funds toward low-income households through two planned programs: &ldquo;M-RISE,&rdquo; supporting whole-building efficiency projects in low-income multifamily housing, and &ldquo;CP-HEAR,&rdquo; an electrification adder to the existing Comfort Partners program &mdash; rather than broad single-family homeowner rebates.
+            As of {formattedDate}, these programs have not launched. NJ&apos;s design directs funds toward low-income households through two planned programs: &ldquo;M-RISE,&rdquo; supporting whole-building efficiency projects in low-income multifamily housing, and &ldquo;CP-HEAR,&rdquo; an electrification adder to the existing Comfort Partners program &mdash; rather than broad single-family homeowner rebates. In its June 2026 budget order, the state expected M-RISE in the third quarter of 2026, pending federal approval, and CP-HEAR in early 2027.
           </p>
         </div>
       </section>
@@ -423,47 +441,47 @@ export default function NewJerseyPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            NJ&apos;s incentive layers are explicitly stackable. Whole Home and utility HVAC rebates stack by design. Gas utility rebates (NJNG) stack where applicable. Scenarios below assume a <strong>$18,000</strong> whole-home cold-climate heat pump installation.
+            You can combine programs on one project, but each heat pump gets paid for once. Your gas and electric utilities won&apos;t both pay for it, and a heat pump paid for by an electrification program doesn&apos;t count toward your Whole Home rebate. These examples use an <strong>$18,000</strong> whole-home cold-climate heat pump.
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI &mdash; JCP&amp;L or ACE Territory</p>
+              <p className="font-semibold text-gray-900 mb-2">You already heat with electricity &mdash; standard rebate</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Whole Home cash-back (assuming ~25% TES): ~$6,000</li>
-                <li>Electric utility cold-climate ASHP rebate: $1,000 (JCP&amp;L) or $2,000 (ACE, through June 30, 2027)</li>
-                <li>Federal tax credit: $0 (expired)</li>
-                <li>HEAR: $0 (not launched)</li>
+                <li>Atlantic City Electric: $2,000</li>
+                <li>JCP&amp;L: $1,000</li>
+                <li>PSE&amp;G: $600</li>
+                <li>LMI homes: $300 more</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,000&ndash;$8,000</p>
+              <p className="font-semibold text-green-700 mt-2">You pay about $16,000&ndash;$17,400</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI &mdash; PSE&amp;G Territory (Standard Rebate)</p>
+              <p className="font-semibold text-gray-900 mb-2">Whole Home package &mdash; heat pump plus insulation and air sealing</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Whole Home cash-back (assuming ~25% TES): ~$6,000</li>
-                <li>PSE&amp;G cold-climate ASHP instant rebate: $600</li>
-                <li>NJNG SAVEGREEN (if applicable): up to $1,000</li>
+                <li>Whole Home rebate at 25% energy savings: $6,000</li>
+                <li>0% financing: up to $25,000</li>
+                <li>Don&apos;t count on a separate utility rebate for the same heat pump</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,600</p>
+              <p className="font-semibold text-green-700 mt-2">You pay about $12,000, plus the insulation work</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">PSE&amp;G Building Decarbonization &mdash; Full Fossil Fuel Displacement (Best Case)</p>
+              <p className="font-semibold text-green-800 mb-2">Replacing gas, oil, or propane heat &mdash; electrification program</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>PSE&amp;G Decarb conversion rebate: up to $10,000</li>
-                <li>Decommissioning + re-ducting: up to $4,000</li>
-                <li>Whole Home cash-back (stacked): up to $7,500</li>
+                <li>Half of $18,000: $9,000 (the limit is $10,000)</li>
+                <li>PSE&amp;G, JCP&amp;L, and ACE: up to $2,000 more each for decommissioning and duct work</li>
+                <li>Whole Home rebate: only for other work that saves at least 5% on its own</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$17,500&ndash;$21,500+</p>
-              <p className="text-sm text-green-800 mt-1">LMI customers qualify for $12,000 conversion cap instead of $10,000, plus $300 LMI adders on standard measures.</p>
+              <p className="font-semibold text-green-700 mt-2">You pay about $9,000</p>
+              <p className="text-sm text-green-800 mt-1">LMI homes get 60%, up to $12,000, at PSE&amp;G, JCP&amp;L, and ACE. That brings this example to about $7,200.</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
             <p className="text-sm text-gray-700">
-              For a $18,000 whole-home cold-climate system: most homeowners in JCP&amp;L territory pay <strong>$11,000&ndash;$12,000 out of pocket</strong>; ACE customers pay <strong>$10,000&ndash;$11,000</strong> while the $2,000 cold-climate rebate runs (through June 30, 2027). PSE&amp;G standard customers pay <strong>$10,400&ndash;$12,000</strong>. PSE&amp;G Building Decarb customers who fully displace fossil fuel may pay <strong>under $5,000</strong> after all incentives. 0% financing stretches remaining costs over 7&ndash;10 years.
+              For an $18,000 system, a home replacing gas, oil, or propane heat pays about <strong>$9,000</strong>, or <strong>$7,200</strong> at the LMI rate. A home that already heats with electricity pays about <strong>$16,000&ndash;$17,400</strong> after a standard rebate. Through Whole Home at 25% savings, the heat pump comes to about <strong>$12,000</strong>, plus the other work. 0% financing can spread out the rest.
             </p>
           </div>
         </div>
@@ -481,7 +499,7 @@ export default function NewJerseyPage() {
           </p>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">&#10003; Best Candidates for a Heat Pump in New Jersey</p>
-            <p className="text-sm text-green-900">PSE&amp;G customers replacing gas or oil heating (Building Decarb + Whole Home = $17,500+). Homeowners with aging AC who need both heating and cooling replacement (dual-purpose value). Oil or propane customers in any utility territory (highest fuel cost savings). LMI households eligible for Comfort Partners (free) or enhanced utility adders.</p>
+            <p className="text-sm text-green-900">Homes replacing gas, oil, or propane heat, because every electric utility pays up to $10,000. Homes that need a new air conditioner anyway, because one heat pump does both jobs. LMI households, which can get free work through Comfort Partners or a higher utility rebate.</p>
           </div>
         </div>
       </section>
@@ -549,7 +567,7 @@ export default function NewJerseyPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
                 <p className="font-semibold text-gray-900">Check Your Electric Utility&apos;s Rebate Program</p>
-                <p className="text-sm text-gray-700">Visit your utility&apos;s energy efficiency website. PSE&amp;G: homeenergy.pseg.com. JCP&amp;L: residential.energysavenj.com. ACE: homeenergysavings.atlanticcityelectric.com. RECO: oru.com. Confirm current rebate amounts and equipment requirements.</p>
+                <p className="text-sm text-gray-700">Visit your utility&apos;s energy efficiency website. PSE&amp;G: homeenergy.pseg.com. JCP&amp;L: energysavenj.com/HVAC, or energysavenj.com/CleanComfort if you&apos;re replacing gas, oil, or propane. ACE: homeenergysavings.atlanticcityelectric.com. RECO: oru.com. Confirm current rebate amounts and equipment requirements.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -585,7 +603,7 @@ export default function NewJerseyPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Utility Program Renewals</p>
-              <p className="text-sm text-gray-600 mt-1">NJ utility energy efficiency programs operate on multi-year triennium cycles approved by the BPU. Rebate amounts and program structures can change at renewal.</p>
+              <p className="text-sm text-gray-600 mt-1">NJ utility energy efficiency programs operate on multi-year triennium cycles approved by the BPU. The current programs cover equipment installed through June 30, 2027, and amounts and rules can change after that.</p>
             </div>
           </div>
         </div>
@@ -671,7 +689,7 @@ export default function NewJerseyPage() {
               homeowners in 2026. It does not calculate savings, guarantee
               eligibility, or represent any incentive program. Utility rebate
               amounts differ by territory (PSE&amp;G vs. JCP&amp;L vs. ACE vs.
-              RECO) and PSE&amp;G Building Decarbonization incentives require full
+              RECO) and PSE&amp;G&apos;s $10,000 rebate requires full
               fossil fuel displacement and Manual J/S documentation. We verify
               status regularly but programs can change without notice. Always
               confirm current amounts and eligibility with your utility and your

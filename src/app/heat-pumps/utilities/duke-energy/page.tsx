@@ -216,7 +216,7 @@ export default function DukeEnergyPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Rebate details by state</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             Every table below was verified on Duke&apos;s own program pages
-            with the site set to that state. Smart $aver rebates pay two
+            with the site set to that state. We checked the North Carolina and South Carolina amounts again on December 25, 2026. Smart $aver rebates pay two
             amounts per measure: a lower <strong>Replace on Failure</strong>{" "}
             value when your old system has already died, and a higher{" "}
             <strong>Early Replacement</strong> value for proactively replacing
@@ -231,86 +231,147 @@ export default function DukeEnergyPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3 mt-8">North Carolina — Smart $aver</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Duke Energy Carolinas and Duke Energy Progress offer the same
-            Smart $aver rebates across North Carolina for projects completed
-            after August 1, 2025. Your participating contractor completes the
-            work and submits the rebate application for you; the rebate
-            arrives as a physical card or digital Mastercard. Equipment must
-            be AHRI certified with ECM motors, and conversion rebates require
-            an existing heat pump with electric resistance strip heat serving
-            at least 1,000 sq. ft.
+            Smart $aver rebates across North Carolina. Your participating
+            contractor completes the work and submits the rebate application
+            for you, and the rebate arrives as a physical card or digital
+            Mastercard. Equipment must be AHRI certified with ECM motors, and
+            conversion rebates require an existing heat pump with electric
+            resistance strip heat serving at least 1,000 sq. ft.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Measure</th>
-                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
+                  <th className="text-left p-3 font-semibold">Measure and minimum efficiency</th>
                   <th className="text-left p-3 font-semibold">Replace on Failure</th>
                   <th className="text-left p-3 font-semibold">Early Replacement</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$350</td>
                   <td className="p-3 font-semibold">$700</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">16 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">16 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$450</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">&ge;17 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">&ge;17 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$700</td>
                   <td className="p-3 font-semibold">$900</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini/multi split (min. 1,000 sq. ft.)</td>
-                  <td className="p-3">&ge;18 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Mini/multi split (min. 1,000 sq. ft.){" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$700</td>
                   <td className="p-3 font-semibold">$900</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Electric furnace/baseboard &rarr; heat pump</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Electric furnace/baseboard &rarr; heat pump or mini-split{" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$1,500</td>
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; dual fuel (&ge;80% AFUE)</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; dual fuel (&ge;80% AFUE){" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,000</td>
                   <td className="p-3 font-semibold">$2,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; cold-climate heat pump (COP &ge;2.0)</td>
-                  <td className="p-3">&ge;21 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; cold-climate heat pump or ducted mini-split (COP &ge;2.0){" "}
+                    <span className="block text-gray-500">&ge;21 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,100</td>
                   <td className="p-3 font-semibold">$2,400</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; geothermal heat pump</td>
-                  <td className="p-3">&ge;20.7 EER2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; geothermal heat pump{" "}
+                    <span className="block text-gray-500">&ge;20.7 EER2</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,300</td>
                   <td className="p-3 font-semibold">$2,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater (after 1/1/2025)</td>
-                  <td className="p-3">ENERGY STAR, UEF &ge;3.3</td>
+                  <td className="p-3">
+                    Heat pump &rarr; geothermal, lower tier{" "}
+                    <span className="block text-gray-500">&ge;19 EER2 full load</span>
+                  </td>
+                  <td className="p-3 font-semibold">$700</td>
+                  <td className="p-3 font-semibold">$900</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump &rarr; ducted mini-split (duct sealing required){" "}
+                    <span className="block text-gray-500">15.2 SEER2 / 7.8 HSPF2</span>
+                  </td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump &rarr; ducted mini-split (duct sealing required){" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.3 HSPF2</span>
+                  </td>
+                  <td className="p-3 font-semibold">$700</td>
+                  <td className="p-3 font-semibold">$1,200</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump &rarr; ductless mini-split{" "}
+                    <span className="block text-gray-500">15.2 SEER2 / 7.8 HSPF2</span>
+                  </td>
+                  <td className="p-3 font-semibold">$800</td>
+                  <td className="p-3 font-semibold">$1,400</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump &rarr; ductless mini-split{" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.0 HSPF2</span>
+                  </td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                  <td className="p-3 font-semibold">$1,600</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump water heater{" "}
+                    <span className="block text-gray-500">ENERGY STAR, UEF &ge;3.3</span>
+                  </td>
                   <td className="p-3 font-semibold" colSpan={2}>$500</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat (with eligible HVAC)</td>
-                  <td className="p-3 text-gray-500">&mdash;</td>
                   <td className="p-3 font-semibold" colSpan={2}>$125</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Mini-splits show up in several rows. The &quot;Mini/multi
+            split&quot; row is Duke&apos;s regular rebate. The mini-split rows
+            that start with &quot;Heat pump &rarr;&quot; are for replacing a
+            heat pump that has electric strip heat.
+          </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             North Carolina customers can stack these with Energy Saver NC HEAR
             rebates — see the stacking section below. Full state context:{" "}
@@ -319,65 +380,89 @@ export default function DukeEnergyPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3 mt-8">South Carolina — Smart $aver</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            South Carolina&apos;s Smart $aver rebate values are identical to
-            North Carolina&apos;s, line for line, for projects completed after
-            August 1, 2025 — including the heat pump water heater rebate,
-            which in South Carolina also applies to projects after August 1,
-            2025. The application flow is the same: a participating contractor
-            submits for you, and the rebate arrives as a Mastercard.
+            South Carolina&apos;s Smart $aver rebates are identical to North
+            Carolina&apos;s, line for line, including the heat pump water
+            heater rebate. The application flow is the same: a participating
+            contractor submits for you, and the rebate arrives as a
+            Mastercard.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Measure</th>
-                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
+                  <th className="text-left p-3 font-semibold">Measure and minimum efficiency</th>
                   <th className="text-left p-3 font-semibold">Replace on Failure</th>
                   <th className="text-left p-3 font-semibold">Early Replacement</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump (three tiers)</td>
-                  <td className="p-3">15.2 to &ge;17 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump (three tiers){" "}
+                    <span className="block text-gray-500">15.2 to &ge;17 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$350&ndash;$700</td>
                   <td className="p-3 font-semibold">$700&ndash;$900</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini/multi split (min. 1,000 sq. ft.)</td>
-                  <td className="p-3">&ge;18 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Mini/multi split (min. 1,000 sq. ft.){" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$700</td>
                   <td className="p-3 font-semibold">$900</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Electric furnace/baseboard &rarr; heat pump</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Electric furnace/baseboard &rarr; heat pump or mini-split{" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$1,500</td>
                   <td className="p-3 font-semibold">$1,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Conversions (dual fuel, cold-climate, geothermal)</td>
-                  <td className="p-3">varies by measure</td>
+                  <td className="p-3">
+                    Conversions (dual fuel, cold-climate, geothermal){" "}
+                    <span className="block text-gray-500">varies by measure</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,000&ndash;$2,300</td>
                   <td className="p-3 font-semibold">$2,400&ndash;$2,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater (after 8/1/2025)</td>
-                  <td className="p-3">ENERGY STAR, UEF &ge;3.3</td>
+                  <td className="p-3">
+                    Heat pump &rarr; geothermal, lower tier{" "}
+                    <span className="block text-gray-500">&ge;19 EER2 full load</span>
+                  </td>
+                  <td className="p-3 font-semibold">$700</td>
+                  <td className="p-3 font-semibold">$900</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump &rarr; mini-split (ducted or ductless){" "}
+                    <span className="block text-gray-500">15.2 to &ge;18 SEER2</span>
+                  </td>
+                  <td className="p-3 font-semibold">$500&ndash;$1,000</td>
+                  <td className="p-3 font-semibold">$1,000&ndash;$1,600</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Heat pump water heater{" "}
+                    <span className="block text-gray-500">ENERGY STAR, UEF &ge;3.3</span>
+                  </td>
                   <td className="p-3 font-semibold" colSpan={2}>$500</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat (with eligible HVAC)</td>
-                  <td className="p-3 text-gray-500">&mdash;</td>
                   <td className="p-3 font-semibold" colSpan={2}>$125</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            One territory caveat: Duke&apos;s own FAQ notes that some
-            customers in the Greenwood, S.C. area are not eligible for the
-            heat pump water heater rebate — confirm with Duke if you&apos;re
+            One territory caveat: Duke&apos;s pages for both its heating
+            rebates and its water heater rebate say some customers in
+            Greenwood, S.C. aren&apos;t eligible. Confirm with Duke if
+            you&apos;re
             in that area. Full state context:{" "}
             <Link href="/heat-pumps/states/sc" className="text-brand-600 hover:underline">South Carolina heat pump incentives</Link>.
           </p>
@@ -395,62 +480,76 @@ export default function DukeEnergyPage() {
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Measure</th>
-                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
+                  <th className="text-left p-3 font-semibold">Measure and minimum efficiency</th>
                   <th className="text-left p-3 font-semibold">Replace on Failure</th>
                   <th className="text-left p-3 font-semibold">Early Replacement</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$400</td>
                   <td className="p-3 font-semibold">$600</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">&ge;16 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">&ge;16 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$700</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini/multi split (min. 1,000 sq. ft.)</td>
-                  <td className="p-3">&ge;18 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Mini/multi split (min. 1,000 sq. ft.){" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$700</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Electric furnace/baseboard &rarr; heat pump</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Electric furnace/baseboard &rarr; heat pump{" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$800</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; dual fuel (&ge;80% AFUE)</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; dual fuel (&ge;80% AFUE){" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,500</td>
                   <td className="p-3 font-semibold">$3,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; cold-climate heat pump (COP &ge;2.0)</td>
-                  <td className="p-3">&ge;21 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; cold-climate heat pump (COP &ge;2.0){" "}
+                    <span className="block text-gray-500">&ge;21 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$2,000</td>
                   <td className="p-3 font-semibold">$2,500</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump &rarr; geothermal (COP &ge;3.6)</td>
-                  <td className="p-3">&ge;17.1 EER2</td>
+                  <td className="p-3">
+                    Heat pump &rarr; geothermal (COP &ge;3.6){" "}
+                    <span className="block text-gray-500">&ge;17.1 EER2</span>
+                  </td>
                   <td className="p-3 font-semibold" colSpan={2}>$2,300</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3">ENERGY STAR, UEF &ge;3.3</td>
+                  <td className="p-3">
+                    Heat pump water heater{" "}
+                    <span className="block text-gray-500">ENERGY STAR, UEF &ge;3.3</span>
+                  </td>
                   <td className="p-3 font-semibold" colSpan={2}>$350</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat (with eligible HVAC)</td>
-                  <td className="p-3 text-gray-500">&mdash;</td>
                   <td className="p-3 font-semibold" colSpan={2}>$65</td>
                 </tr>
               </tbody>
@@ -535,52 +634,62 @@ export default function DukeEnergyPage() {
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Measure</th>
-                  <th className="text-left p-3 font-semibold">Minimum efficiency</th>
+                  <th className="text-left p-3 font-semibold">Measure and minimum efficiency</th>
                   <th className="text-left p-3 font-semibold">Replace on Failure</th>
                   <th className="text-left p-3 font-semibold">Early Replacement</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$300</td>
                   <td className="p-3 font-semibold">$600</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">16 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">16 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$400</td>
                   <td className="p-3 font-semibold">$700</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3">&ge;17 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Air-source heat pump{" "}
+                    <span className="block text-gray-500">&ge;17 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini/multi split (min. 1,000 sq. ft.)</td>
-                  <td className="p-3">&ge;18 SEER2 / 9.0 HSPF2</td>
+                  <td className="p-3">
+                    Mini/multi split (min. 1,000 sq. ft.){" "}
+                    <span className="block text-gray-500">&ge;18 SEER2 / 9.0 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Electric furnace/baseboard &rarr; heat pump</td>
-                  <td className="p-3">&ge;15.2 SEER2 / 7.5 HSPF2</td>
+                  <td className="p-3">
+                    Electric furnace/baseboard &rarr; heat pump{" "}
+                    <span className="block text-gray-500">&ge;15.2 SEER2 / 7.5 HSPF2</span>
+                  </td>
                   <td className="p-3 font-semibold">$800</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3">&ge;19 EER2 full load</td>
+                  <td className="p-3">
+                    Geothermal heat pump{" "}
+                    <span className="block text-gray-500">&ge;19 EER2 full load</span>
+                  </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat (with eligible HVAC)</td>
-                  <td className="p-3 text-gray-500">&mdash;</td>
                   <td className="p-3 font-semibold" colSpan={2}>$65</td>
                 </tr>
               </tbody>

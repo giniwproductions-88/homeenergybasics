@@ -142,10 +142,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "CA",
     stateName: "California",
     status: "limited",
-    lastVerified: "2026-07-06",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "Most California statewide heat pump rebates are fully reserved. TECH Clean California single-family incentives and HEEHRA single-family rebates are exhausted statewide. Federal tax credits (25C/25D) ended December 31, 2025. Utility rebates remain — SMUD offers up to $3,000–$4,000 and LADWP up to $2,500/ton. HOMES (~$291M) and HEEHRA Phase II ($152M) are funded but not yet launched.",
+      "California's state heat pump programs are closed for single-family homes: TECH Clean California since November 2025, and HEEHRA Phase I in 2026. Local utilities still pay, including up to $3,000 from SMUD, $2,500 per ton from LADWP, and $10,000 in Santa Clara. HOMES (~$291M) and HEEHRA Phase II ($152M) haven't opened. Federal tax credits ended December 31, 2025.",
     sources: [
       {
         label: "TECH Clean California",
@@ -174,6 +174,58 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS 25C (expired)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "Silicon Valley Power — HVAC rebates",
+        url: "https://www.siliconvalleypower.com/residents/rebates/hvac-rebates",
+      },
+      {
+        label: "City of Palo Alto — Rebate Hub",
+        url: "https://www.paloalto.gov/Departments/Utilities/Electrification/Electrify-My-Home/Choose-Your-Own-Contractor/Rebate-Hub",
+      },
+      {
+        label: "Silicon Valley Clean Energy — Home rebates",
+        url: "https://svcleanenergy.org/home-rebates/",
+      },
+      {
+        label: "San José Clean Energy — EcoHome rebate",
+        url: "https://sanjosecleanenergy.org/ecohome-rebate/",
+      },
+      {
+        label: "Alameda Municipal Power — Rebates",
+        url: "https://www.alamedamp.com/407/Rebates-and-Incentives",
+      },
+      {
+        label: "MCE — Heat pump rebates",
+        url: "https://mcecleanenergy.org/heat-pump-rebates/",
+      },
+      {
+        label: "CleanPowerSF — Electrify your home",
+        url: "https://www.cleanpowersf.org/electrify-your-home",
+      },
+      {
+        label: "Sonoma Clean Power — Heating and cooling",
+        url: "https://sonomacleanpower.org/heating-cooling",
+      },
+      {
+        label: "Burbank Water and Power — Electrify your home",
+        url: "https://www.burbankwaterandpower.com/electrify-your-home",
+      },
+      {
+        label: "Riverside Public Utilities — Heat pump rebates",
+        url: "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+      },
+      {
+        label: "South Coast AQMD — GO ZERO funding, October 2026 (PDF)",
+        url: "https://www.aqmd.gov/docs/default-source/news-archive/2026/south-coast-aqmd-expands-popular-go-zero-program-with-new-funding---october-2-2026.pdf",
+      },
+      {
+        label: "SCE Home Performance Plus — Rebates",
+        url: "https://homeperformanceplusca.com/sce/rebates",
+      },
+      {
+        label: "EPA — Refrigerant rule fact sheet, May 2026 (PDF)",
+        url: "https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf",
       },
     ],
   },
@@ -937,10 +989,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "NJ",
     stateName: "New Jersey",
     status: "open",
-    lastVerified: "2026-08-22",
-    lastUpdated: "2026-08-22",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "New Jersey heat pump rebates are active through the statewide Whole Home program (up to $7,500 cash-back plus 0% financing) and all four electric utilities (PSE&G, JCP&L, Atlantic City Electric, RECO); ACE pays up to $2,000 for cold-climate heat pumps through June 30, 2027. Programs stack. Federal tax credits (25C/25D) ended December 31, 2025. The state's $185 million in IRA HEAR/HOMES funding has not launched consumer-facing programs as of July 20, 2026.",
+      "All four electric utilities (PSE&G, JCP&L, Atlantic City Electric, and RECO) pay up to $10,000 to replace gas, oil, or propane heat with a heat pump. At PSE&G, JCP&L, and Atlantic City Electric, homes that already heat with electricity get $300–$2,000 for an air-source heat pump. Whole Home pays up to $7,500 for a package of upgrades, but each heat pump only gets paid for once. Federal HEAR/HOMES rebates haven't launched. Federal tax credits ended December 31, 2025.",
     sources: [
       {
         label: "PSE&G Whole Home Energy Solutions",
@@ -963,8 +1015,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://homeenergysavings.atlanticcityelectric.com/residential/rebates/hvac-efficiency-program",
       },
       {
-        label: "RECO Heat Pump Guide (NJ)",
-        url: "https://www.oru.com/en/save-money/rebates-incentives-credits/new-jersey-customers/incentives-for-residential-customers-nj/clean-heating-cooling-with-heat-pumps/heat-pump-guide",
+        label: "Rockland Electric — Heat Pump Rebates (New Jersey tab)",
+        url: "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/air-source",
       },
       {
         label: "NJ BPU — IRA HEAR/HOMES Funding ($185M)",
@@ -981,6 +1033,34 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS — 25C/25D Expiration (OBBBA FAQ)",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "JCP&L — HVAC rebate application, September 2026 (PDF)",
+        url: "https://residential.energysavenj.com/jersey-central/sites/jersey-central/files/2026-10/rebate-hvac-application.pdf",
+      },
+      {
+        label: "JCP&L — Clean Comfort application, June 2026 (PDF)",
+        url: "https://jcpl.clearesult.com/media/wysiwyg/JCPL/0925_JCP_L_Res_Bldg_Decarb-Rebate_Application_2026.pdf",
+      },
+      {
+        label: "Atlantic City Electric — Residential Electrification",
+        url: "https://homeenergysavings.atlanticcityelectric.com/residential/electrification",
+      },
+      {
+        label: "Atlantic City Electric — Electrification rebate application (PDF)",
+        url: "https://homeenergysavings.atlanticcityelectric.com/sites/default/files/60395_ACE_Bldg_Decarb_Elec_App_Ph1_v4_RELEASE_508.pdf",
+      },
+      {
+        label: "Snugg Pro — How NJ decarbonization and Whole Home rebates combine",
+        url: "https://support.snuggpro.com/en/articles/12771909-nj-building-decarbonization-phase-1",
+      },
+      {
+        label: "NJNG — Hybrid heating rebates (PDF)",
+        url: "https://www.savegreen.com/pdf/01.31-t2-hybrid-decarb-flyer.pdf",
+      },
+      {
+        label: "NJ BPU — FY2027 clean energy budget order (PDF)",
+        url: "https://nj.gov/bpu/pdf/boardorders/2026/20260630/8B%20ORDER%20NJCEP%20Compliance%20Filings%20and%20Budgets%20FY27.pdf",
       },
     ],
   },
@@ -1904,10 +1984,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "NC",
     stateName: "North Carolina",
     status: "open",
-    lastVerified: "2026-09-06",
-    lastUpdated: "2026-09-06",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "Energy Saver NC is live statewide: up to $8,000 through HEAR or $16,000 through HOMES for income-qualifying households (above 150% AMI: utility rebates only). DOE Notice 26-2 removed fuel-switching upgrades from HEAR; Energy Saver NC's published rules still require upgrading from a non-electric appliance and show no notice of change \u2014 confirm eligibility before starting. Duke Smart $aver adds $350\u2013$2,500. Federal 25C/25D credits expired Dec 2025.",
+      "Energy Saver NC pays up to $8,000 through HEAR or $16,000 through HOMES for income-eligible households. Since September 1, 2026, HEAR only pays for a heat pump that replaces electric equipment, not gas, propane, or oil. Duke pays $350\u2013$2,500, Dominion pays up to $1,500 to replace electric baseboard heat, and many co-ops and cities pay $100\u2013$600. Federal 25C/25D credits expired December 31, 2025.",
     sources: [
       {
         label: "Energy Saver NC \u2014 Program Portal",
@@ -1946,8 +2026,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://news.duke-energy.com/releases/new-year-bigger-incentives-as-temperatures-fall-in-the-carolinas-duke-energy-increases-financial-incentives-for-customer-energy-efficiency-and-demand-response-programs",
       },
       {
-        label: "Dominion Energy NC \u2014 Save Energy",
-        url: "https://www.dominionenergy.com/north-carolina-electric/save-energy/my-home",
+        label: "Dominion Energy NC \u2014 Home Energy Evaluation",
+        url: "https://domsavings.com/home-program/home-energy-evaluation",
       },
       {
         label: "Piedmont Electric \u2014 Heat Pump Rebate",
@@ -1968,6 +2048,62 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "NC DEQ \u2014 Energy Saver NC program changes (September 2026)",
+        url: "https://www.deq.nc.gov/energy-climate/state-energy-office/energy-saver-north-carolina/program-changes",
+      },
+      {
+        label: "Dominion Energy NC \u2014 Rebate chart, July 2026 (PDF)",
+        url: "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
+      },
+      {
+        label: "Brunswick Electric \u2014 Rebates",
+        url: "https://www.bemc.org/rebates/",
+      },
+      {
+        label: "Four County EMC \u2014 Rebates",
+        url: "https://www.fourcty.org/energy-efficiency/rebates/",
+      },
+      {
+        label: "South River EMC \u2014 Heating and cooling rebates",
+        url: "https://www.sremc.com/index.php/energy-star-heating-cooling",
+      },
+      {
+        label: "Central Electric \u2014 Loans and rebates",
+        url: "https://www.cemcpower.com/member-services/loans-and-rebates",
+      },
+      {
+        label: "Fayetteville PWC \u2014 HVAC incentive",
+        url: "https://www.faypwc.com/hvac-incentive-program/",
+      },
+      {
+        label: "City of High Point \u2014 Appliance rebates",
+        url: "https://www.highpointnc.gov/531/Appliance-Rebates",
+      },
+      {
+        label: "City of Statesville \u2014 Heat pump rebates",
+        url: "https://www.statesvillenc.net/electric-heat-pump-rebates/",
+      },
+      {
+        label: "City of Concord \u2014 Heat pump rebate",
+        url: "https://concordnc.gov/Departments/Electric-Systems/Electric-Heat-Pump-Rebate",
+      },
+      {
+        label: "Tideland EMC \u2014 Rebates",
+        url: "https://www.tidelandemc.com/member-service/products-services/rebates",
+      },
+      {
+        label: "City of Gastonia \u2014 Rebate programs",
+        url: "https://gastonianc.gov/rebate-programs",
+      },
+      {
+        label: "City of New Bern \u2014 Energy rebate program",
+        url: "https://www.newbernnc.gov/departments/utilities/electric/energy_rebate_program.php",
+      },
+      {
+        label: "Town of Apex \u2014 Heat pump and water heater rebates",
+        url: "https://apexnc.org/253",
       },
     ],
   },
@@ -2440,10 +2576,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "SC",
     stateName: "South Carolina",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "Utility rebates of $300\u2013$2,500 from Duke Energy (Smart $aver), Dominion Energy, and Santee Cooper. SC geothermal tax credit covers 25% up to $3,500. HEAR/HOMES rebates (up to $16,000) pending launch. Federal tax credits expired.",
+      "Utility rebates of $300\u2013$2,500 are open. Duke and Dominion both pay $1,500 to replace an electric furnace, and Santee Cooper pays $300\u2013$700. The state's geothermal tax credit covers 25% of the cost, up to $3,500 a year. HEAR and HOMES rebates haven't launched and have no date. Federal tax credits expired December 31, 2025.",
     sources: [
       {
         label: "SC Energy Office \u2014 Rebates",
@@ -2471,11 +2607,31 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "SC DOR Form TC-38 (Geothermal Credit)",
-        url: "https://dor.sc.gov/forms-site/Forms/TC38.pdf",
+        url: "https://dor.sc.gov/sites/dor/files/forms/TC38.pdf",
       },
       {
         label: "Electric Cooperatives of SC \u2014 Help My House",
         url: "https://www.ecsc.org/help-my-house",
+      },
+      {
+        label: "Dominion Energy SC \u2014 Electric furnace replacement",
+        url: "https://www.dominionenergy.com/south-carolina/save-energy/heating-and-cooling-rebates/electric-furnace",
+      },
+      {
+        label: "SC Energy Office \u2014 2025 utility program report (PDF)",
+        url: "https://energy.sc.gov/sites/energy/files/Documents/Reports/2025_Demand_Side_Management_Report.pdf",
+      },
+      {
+        label: "City of Rock Hill \u2014 SmartChoice rebates and loans",
+        url: "https://www.cityofrockhill.com/departments/utilities/residential-services/smartchoice-rebates-loans",
+      },
+      {
+        label: "Berkeley Electric \u2014 Dual fuel rebate",
+        url: "https://www.berkeleyelectric.coop/dual-fuel-heating-system",
+      },
+      {
+        label: "Palmetto Electric \u2014 Dual fuel rebate",
+        url: "https://www.palmetto.coop/dual-fuel-heat-pumps",
       },
     ],
   },
