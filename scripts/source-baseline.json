@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:18:49.780Z",
+ "generatedAt": "2026-12-25T20:21:24.156Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -4198,7 +4198,7 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-25T16:30:13.789Z",
+   "fetchedAt": "2026-12-25T20:19:49.382Z",
    "length": 135813,
    "kind": "pdf",
    "bytesHash": "7010aaedafe2dc1b"
@@ -7806,14 +7806,13 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.394Z",
-   "length": 76633,
+   "fetchedAt": "2026-12-25T20:19:49.364Z",
+   "length": 72431,
    "kind": "html",
-   "textHash": "ca8ab0962bdb90c0",
+   "textHash": "f8237c3c43572469",
    "dollars": [
     "$90",
-    "$200",
-    "$5,000"
+    "$200"
    ],
    "keywords": {}
   },
@@ -7825,7 +7824,7 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.464Z",
+   "fetchedAt": "2026-12-25T20:19:49.674Z",
    "length": 133643,
    "kind": "pdf",
    "bytesHash": "ec6464d4325e9f88"
@@ -7839,7 +7838,7 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-25T16:30:13.762Z",
+   "fetchedAt": "2026-12-25T20:19:49.420Z",
    "length": 74485,
    "kind": "html",
    "textHash": "93b06dedd57a1d2e",
@@ -7857,23 +7856,23 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.679Z",
-   "length": 115988,
+   "fetchedAt": "2026-12-25T20:19:49.560Z",
+   "length": 105634,
    "kind": "html",
-   "textHash": "dc269222405a8e19",
+   "textHash": "c20eb381e912593e",
    "dollars": [
     "$0",
     "$1.50",
     "$2.75",
     "$6",
     "$90",
-    "$91.75",
     "$100",
     "$200",
-    "$220",
-    "$5,000"
+    "$220"
    ],
-   "keywords": {}
+   "keywords": {
+    "temporarily": 1
+   }
   },
   "https://www.fpl.com/save/programs.html": {
    "url": "https://www.fpl.com/save/programs.html",
@@ -7883,15 +7882,14 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.699Z",
-   "length": 102624,
+   "fetchedAt": "2026-12-25T20:19:49.994Z",
+   "length": 91152,
    "kind": "html",
-   "textHash": "61703f2f1a1264d1",
+   "textHash": "fca90b3457c45ab5",
    "dollars": [
     "$90",
     "$200",
-    "$220",
-    "$5,000"
+    "$220"
    ],
    "keywords": {}
   },
@@ -7903,8 +7901,8 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.642Z",
-   "length": 49487,
+   "fetchedAt": "2026-12-25T20:19:49.991Z",
+   "length": 49489,
    "kind": "html",
    "textHash": "60dfd1f63e542a5d",
    "dollars": [],
@@ -9913,10 +9911,11 @@
    "finalUrl": "https://www.talgov.com/you/you-products-home-hvac-rebates",
    "label": "City of Tallahassee — AC and Heat Pump Rebates",
    "states": [
-    "FL"
+    "FL",
+    "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-25T16:30:15.892Z",
+   "fetchedAt": "2026-12-25T20:19:50.029Z",
    "length": 117203,
    "kind": "html",
    "textHash": "bbe09eb31c38d86c",
@@ -10558,6 +10557,106 @@
    "textHash": "afc1430b73d7b3a8",
    "dollars": [],
    "keywords": {}
+  },
+  "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/ROC%20Terms%20and%20Conditions.pdf": {
+   "url": "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/ROC%20Terms%20and%20Conditions.pdf",
+   "finalUrl": "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/ROC%20Terms%20and%20Conditions.pdf",
+   "label": "FPL — On Call Terms and Conditions (PDF)",
+   "states": [
+    "FL",
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:49.371Z",
+   "length": 46929,
+   "kind": "pdf",
+   "bytesHash": "b623f96715b2f7ea"
+  },
+  "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf": {
+   "url": "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf",
+   "finalUrl": "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf",
+   "label": "FPL — Low-Income Renter Pilot Program Standards (PDF)",
+   "states": [
+    "FL",
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:49.444Z",
+   "length": 132267,
+   "kind": "pdf",
+   "bytesHash": "379e8d9e2121c877"
+  },
+  "https://www.fpl.com/northwest/save/programs.html": {
+   "url": "https://www.fpl.com/northwest/save/programs.html",
+   "finalUrl": "https://www.fpl.com/northwest/save/programs.html",
+   "label": "FPL — Northwest Florida Programs",
+   "states": [
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:49.536Z",
+   "length": 94077,
+   "kind": "html",
+   "textHash": "eab38a74c1c5b634",
+   "dollars": [
+    "$200",
+    "$220"
+   ],
+   "keywords": {}
+  },
+  "https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/residential-low-income-program-standards.pdf": {
+   "url": "https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/residential-low-income-program-standards.pdf",
+   "finalUrl": "https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/residential-low-income-program-standards.pdf",
+   "label": "FPL — Residential Low-Income Weatherization Program Standards (PDF)",
+   "states": [
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:49.734Z",
+   "length": 155488,
+   "kind": "pdf",
+   "bytesHash": "25dabfced0786264"
+  },
+  "https://www.fpl.com/community/community-power-save.html": {
+   "url": "https://www.fpl.com/community/community-power-save.html",
+   "finalUrl": "https://www.fpl.com/community/community-power-save.html",
+   "label": "FPL — Community Energy Saver",
+   "states": [
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:49.668Z",
+   "length": 39106,
+   "kind": "html",
+   "textHash": "2d414dd10ef96e62",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.psc.state.fl.us/library/FILINGS/2025/06985-2025/06985-2025.pdf": {
+   "url": "https://www.psc.state.fl.us/library/FILINGS/2025/06985-2025/06985-2025.pdf",
+   "finalUrl": "https://www.psc.state.fl.us/library/FILINGS/2025/06985-2025/06985-2025.pdf",
+   "label": "Florida PSC — Order approving FPL's 2025 programs (PDF)",
+   "states": [
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:52.267Z",
+   "length": 1219026,
+   "kind": "pdf",
+   "bytesHash": "822f0bed98420762"
+  },
+  "https://www.floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf": {
+   "url": "https://www.floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf",
+   "finalUrl": "https://www.floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf",
+   "label": "Florida PSC — FPL program status, May 2026 (PDF)",
+   "states": [
+    "FPL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T20:19:52.176Z",
+   "length": 1773524,
+   "kind": "pdf",
+   "bytesHash": "e8babcc32b646519"
   }
  }
 }
