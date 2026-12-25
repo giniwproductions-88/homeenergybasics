@@ -1401,10 +1401,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "GA",
     stateName: "Georgia",
     status: "limited",
-    lastVerified: "2026-08-23",
+    lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
-      "HEAR no longer covers heat pumps. It reopened only for electrical wiring and panel upgrades done alongside an HER project. HER whole-home rebates remain open: up to $4,000 (all incomes) or $16,000 (under 80% AMI). Georgia Power HEIP up to $1,850. EMC rebates $100\u2013$600. Federal 25C/25D credits expired Dec 2025.",
+      "HER whole-home rebates are open to every income: up to $4,000, or up to $16,000 under 80% AMI. HEAR no longer covers heat pumps, only wiring and panels done with an HER project. Georgia Power pays up to $1,500 to replace an electric furnace with a heat pump and up to $500 for a mini split. Co-op rebates run about $100\u2013$600. Federal 25C/25D credits expired Dec 2025.",
     sources: [
       {
         label: "Georgia\u2019s Home Energy Rebates (GEFA)",
@@ -1423,6 +1423,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyrebates.georgia.gov/home-electric-appliance-rebates",
       },
       {
+        label: "GEFA \u2014 Home Efficiency Rebates (HER)",
+        url: "https://energyrebates.georgia.gov/home-efficiency-rebates",
+      },
+      {
         label: "GEFA \u2014 Rebates Dashboard",
         url: "https://energyrebates.georgia.gov/rebates-dashboard",
       },
@@ -1435,6 +1439,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.georgiapower.com/residential/solutions/home-solutions/heip.html",
       },
       {
+        label: "Georgia Power \u2014 HEIP requirements and terms (PDF)",
+        url: "https://www.georgiapower.com/content/dam/georgia-power/pdfs/programs/heip/HEIP_Preconditions_Requirements_2026.pdf",
+      },
+      {
         label: "Jackson EMC \u2014 Heat Pump Rebate",
         url: "https://www.jacksonemc.com/member-services/home-services/rebates-incentives-loans/heat-pump-rebate",
       },
@@ -1445,6 +1453,54 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Sawnee EMC \u2014 Rebates and Incentives",
         url: "https://sawnee.coop/rebates-and-incentives",
+      },
+      {
+        label: "Central Georgia EMC \u2014 Residential Rebates",
+        url: "https://www.cgemc.com/residential-rebates",
+      },
+      {
+        label: "Walton EMC \u2014 Rebates",
+        url: "https://www.waltonemc.com/residential/rebates/",
+      },
+      {
+        label: "Cobb EMC \u2014 Energy Efficiency Incentive",
+        url: "https://www.cobbemc.com/energy-efficiency-incentive",
+      },
+      {
+        label: "Coweta-Fayette EMC \u2014 Home Rebates",
+        url: "https://utility.org/energy-savings/",
+      },
+      {
+        label: "Snapping Shoals EMC \u2014 Energy Efficiency Rebates",
+        url: "https://ssemc.com/energy-efficiency-rebates",
+      },
+      {
+        label: "Diverse Power \u2014 Rebates",
+        url: "https://www.diversepower.com/energy-tools/rebates/",
+      },
+      {
+        label: "Southern Rivers Energy \u2014 Rebates",
+        url: "https://www.southernriversenergy.com/rebates",
+      },
+      {
+        label: "Mitchell EMC \u2014 Consumer Rebates",
+        url: "https://mitchellemc.com/customer-service/consumer-rebates",
+      },
+      {
+        label: "Habersham EMC \u2014 Rebates",
+        url: "https://www.habershamemc.com/energy-efficiency/energy-management/rebates/",
+      },
+      {
+        label: "Jefferson Energy Cooperative \u2014 Products and rebates",
+        url: "https://www.jec.coop/member-services/products/",
+      },
+      {
+        label: "Marietta Power \u2014 Rebates & Incentives",
+        url: "https://www.mariettaga.gov/765/Rebates-Incentives",
+      },
+      {
+        label: "EPB \u2014 Home Energy Improvement Rebates",
+        url: "https://epb.com/energy/save-energy-and-money/rebates-incentives/home-energy-improvement-rebates/",
       },
       {
         label: "GEFA \u2014 Weatherization Assistance Program",
