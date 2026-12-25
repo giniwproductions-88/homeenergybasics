@@ -1984,18 +1984,30 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "FL",
     stateName: "Florida",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
+    lastVerified: "2026-12-24",
+    lastUpdated: "2026-12-25",
     summary:
-      "No federal credits or state tax incentives. Utility rebates of $40\u2013$1,150 from FPL, Duke Energy, TECO, JEA, and OUC are the primary incentives. Florida\u2019s $346M HEAR/HOMES allocation is being administered by FDACS (HEAR first phase, up to $14,000) but remains pending U.S. DOE approval and has not launched.",
+      "No state rebate or federal credit is open. Utility rebates run $40\u2013$1,750 for most homes: Duke Energy up to $1,000 to replace strip heat, OUC $45\u2013$1,150, Tampa Electric $40 or $550, Lakeland $450, FPL and JEA $200, and Panhandle co-ops about $350 a ton for dual-fuel and mini-split systems. Florida\u2019s $346M for HEAR and HOMES hasn\u2019t launched and has no date.",
     sources: [
       {
         label: "FDACS \u2014 Florida Energy Saver Program",
         url: "https://floridaenergysaverprogram.fdacs.gov/en-US/",
       },
       {
+        label: "FDACS \u2014 HEEHR Program",
+        url: "https://floridaenergysaverprogram.fdacs.gov/en-US/heehr-program/",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
         label: "FPL \u2014 Residential HVAC Program Standards",
         url: "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/residential-air-conditioning-program-standards.pdf",
+      },
+      {
+        label: "FPL \u2014 Ceiling Insulation Rebate",
+        url: "https://www.fpl.com/save/resources/ceiling-insulation.html",
       },
       {
         label: "Duke Energy Florida \u2014 HVAC Replacement Rebates",
@@ -2014,8 +2026,100 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.jea.com/residential_customers/residential_rebates/heating_and_cooling_rebates/",
       },
       {
+        label: "JEA \u2014 Heat Pump Water Heaters",
+        url: "https://www.jea.com/residential_customers/residential_rebates/heat_pump_water_heaters/",
+      },
+      {
         label: "OUC \u2014 Residential Rebates",
         url: "https://www.ouc.com/residential/save-energy-water-money/rebates",
+      },
+      {
+        label: "OUC \u2014 Heat Pump Rebate",
+        url: "https://www.ouc.com/solutions-programs/savings/rebates/heat-pump-ac/",
+      },
+      {
+        label: "OUC \u2014 Efficiency Delivered",
+        url: "https://www.ouc.com/solutions-programs/savings/efficiency-delivered/",
+      },
+      {
+        label: "Lakeland Electric \u2014 Energy Rebates",
+        url: "https://lakelandelectric.com/programs-and-services/energy",
+      },
+      {
+        label: "Florida Public Utilities \u2014 Residential Electric Rebates",
+        url: "https://fpuc.com/residential-electric/residential-electric-rebates/",
+      },
+      {
+        label: "City of Tallahassee \u2014 AC and Heat Pump Rebates",
+        url: "https://www.talgov.com/you/you-products-home-hvac-rebates",
+      },
+      {
+        label: "Fort Pierce Utilities Authority \u2014 Ways to Save",
+        url: "https://fpua.com/ways-to-save/",
+      },
+      {
+        label: "Kissimmee Utility Authority \u2014 Rebates",
+        url: "https://kua.com/energy-conservation/rebates",
+      },
+      {
+        label: "Ocala Electric Utility \u2014 Rebates",
+        url: "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates",
+      },
+      {
+        label: "Beaches Energy \u2014 Energy Rebates",
+        url: "https://www.beachesenergy.com/energy-savings/energy-rebates",
+      },
+      {
+        label: "Green Cove Springs \u2014 Energy Efficiency Rebates",
+        url: "https://www.greencovesprings.com/215/Energy-Efficiency-Programs-Rebates",
+      },
+      {
+        label: "City of Homestead \u2014 Rebate Programs",
+        url: "https://www.homesteadfl.gov/452/Rebate-Programs",
+      },
+      {
+        label: "City of Leesburg \u2014 Electric Rebate Forms",
+        url: "https://leesburgflorida.gov/services/forms.php",
+      },
+      {
+        label: "Clay Electric \u2014 Energy Rebates",
+        url: "https://clayelectric.com/energy-rebates-loans",
+      },
+      {
+        label: "Escambia River Electric \u2014 Heat Pump Program",
+        url: "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/",
+      },
+      {
+        label: "CHELCO \u2014 Heat Pump Rebate Program",
+        url: "https://www.chelco.com/heat-pump-rebate-program",
+      },
+      {
+        label: "West Florida Electric \u2014 Heat Pump Rebates",
+        url: "https://www.westflorida.coop/heat-pump-rebates",
+      },
+      {
+        label: "Gulf Coast Electric \u2014 Manufactured Home Rebate",
+        url: "https://www.gcec.com/resources/residential-energy-savings/manufactured-home-rebate/",
+      },
+      {
+        label: "Gainesville Regional Utilities \u2014 Rebates for Homes",
+        url: "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes",
+      },
+      {
+        label: "Florida Weatherization State Plan, 2025 (PDF)",
+        url: "https://nascsp.org/wp-content/uploads/2025/12/PY25_WAP-State-Plan_Florida.pdf",
+      },
+      {
+        label: "Florida Building Code, Energy Conservation 2026 \u2014 climate zones by county (PDF)",
+        url: "https://shop.iccsafe.org/media/wysiwyg/material/5681L26-Sample.pdf",
+      },
+      {
+        label: "ENERGY STAR \u2014 Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "EIA \u2014 Florida energy profile",
+        url: "https://www.eia.gov/state/?sid=FL",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",

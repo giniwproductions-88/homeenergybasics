@@ -363,7 +363,7 @@ export default function TrackerContent() {
               </p>
               <p className="text-sm text-blue-900">
                 Even in states marked &quot;limited,&quot; most homeowners can
-                access some utility rebate. Amounts vary widely: $40 from FPL in
+                access some utility rebate. Amounts vary widely: $40 from Tampa Electric in
                 Florida, but up to $4,000 from Puget Sound Energy in Washington
                 for income-qualified homes. Check your specific utility on the state page.
               </p>

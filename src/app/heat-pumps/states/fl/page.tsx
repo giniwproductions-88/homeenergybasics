@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Florida Heat Pump Rebates 2026: $40–$1,150 Available (No Federal Credits) | Home Energy Basics",
+    "Florida Heat Pump Rebates 2026: $40–$1,750 Available (No Federal Credits) | Home Energy Basics",
   description:
-    "Duke Energy offers up to $1,000. FPL, TECO, JEA offer $40–$550. Federal tax credits ended. Here's every Florida heat pump incentive in 2026.",
+    "Duke Energy pays up to $1,000 and Panhandle co-ops up to $1,750 for most homes. FPL pays $200. What Florida homeowners can get in 2026, by utility.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/fl",
   },
   openGraph: {
     title: "Florida Heat Pump Rebates 2026",
     description:
-      "Utility rebates of $40–$1,150 are the primary incentive after federal credits expired — the complete guide to Florida heat pump incentives in 2026.",
+      "Utility rebates of $40–$1,750 are the main incentive after federal credits expired. A guide to Florida heat pump incentives in 2026.",
     url: "https://homeenergybasics.com/heat-pumps/states/fl",
     type: "article",
     publishedTime: "2026-03-23T17:21:12-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Florida in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Florida heat pump incentives in 2026 come almost entirely from utility companies. Duke Energy Florida offers up to $1,000 for strip-heat-to-heat-pump conversions. FPL offers a $200 flat rebate. Tampa Electric (TECO) offers $40–$550 depending on efficiency tier. JEA offers $200 per heat pump. OUC offers $45–$1,150 scaled by tonnage and SEER2 rating. Federal Section 25C and 25D tax credits expired December 31, 2025. Florida has no state income tax and no state-level credits. The IRA-funded HEAR and HOMES programs remain unlaunched.",
+        text: "Florida heat pump incentives in 2026 come from electric utilities. Duke Energy Florida pays up to $1,000 to replace strip heat with a heat pump. FPL and JEA pay $200. Tampa Electric pays $40 or $550, depending on efficiency. OUC in Orlando pays $45 to $1,150 by system size and SEER2 rating. Lakeland Electric pays $450. Several city utilities pay $100 to $500, and Panhandle co-ops pay about $350 a ton for dual-fuel and mini-split systems, up to $1,750 at Escambia River Electric. Three Panhandle co-ops also pay $400 a ton for heat pumps in manufactured homes. Florida has no state heat pump rebate open and no state tax credit. HEAR (which Florida calls HEEHR) and HOMES have not launched, and the federal Section 25C and 25D tax credits expired December 31, 2025.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack utility rebates with HEAR or HOMES in Florida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "If HEAR and HOMES launch in Florida, DOE rules permit combining them with utility rebates on the same project, provided the same equipment cost is not double-counted and total rebates do not exceed total project cost. HEAR and HOMES cannot be combined with each other on the same single upgrade but can cover different measures in a multi-measure project. As of July 2026, only utility rebates are available to stack.",
+        text: "If HEAR and HOMES launch in Florida, DOE rules permit combining them with utility rebates on the same project, provided the same equipment cost is not double-counted and total rebates do not exceed total project cost. HEAR and HOMES cannot be combined with each other on the same single upgrade but can cover different measures in a multi-measure project. As of December 2026, only utility rebates are available to stack.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "Do I need a cold-climate heat pump in Florida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Florida falls entirely within IECC Climate Zones 1A and 2A, making it the most cooling-dominant large state in the country. Even Jacksonville and Pensacola, the coldest major Florida cities, have heating design temperatures of 27–32°F — well within the operating range of standard air-source heat pumps. Standard heat strip backup handles the rare sub-freezing hours. The primary value of heat pumps in Florida is cooling efficiency and dehumidification, not cold-weather heating performance.",
+        text: "No. Florida's energy code puts the whole state in hot-humid Climate Zones 1A and 2A. Even Jacksonville and Pensacola have winter design temperatures of about 29–32°F, well within the range of a standard heat pump. Cooling efficiency and humidity control matter more here than cold-weather performance.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Which Florida utility offers the best heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Duke Energy Florida offers the most comprehensive program, with up to $1,000 for converting from strip heat to a high-efficiency heat pump, plus $500–$800 for heat pump water heaters. OUC in Orlando offers the highest single rebate at up to $1,150 for high-efficiency heat pump AC systems. FPL, despite serving more than 6 million customer accounts, offers a comparatively modest $200 flat rebate with no heat pump water heater coverage and an exclusion for single-zone mini splits.",
+        text: "It depends on your home, and you can only use the utility that serves you. Duke Energy Florida pays up to $1,000 for replacing strip heat, plus $500 or $800 for a heat pump water heater. OUC in Orlando goes up to $1,150, but only for a 5-ton system rated 22 SEER2 or higher. A 3-ton system at 16 SEER2 gets $165. In the Panhandle, Escambia River Electric pays up to $1,750 for a large dual-fuel or mini-split system. FPL pays a flat $200 and has no heat pump water heater rebate.",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "What happened to the federal heat pump tax credit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Section 25C Energy Efficient Home Improvement Credit and the Section 25D Residential Clean Energy Credit both expired December 31, 2025. The One Big Beautiful Bill Act (signed July 4, 2025) accelerated their termination seven years ahead of the original 2032 deadline set by the Inflation Reduction Act. Homeowners who completed qualifying installations by December 31, 2025 can still claim the credit on their 2025 tax return.",
+        text: "The Section 25C Energy Efficient Home Improvement Credit and the Section 25D Residential Clean Energy Credit both expired December 31, 2025. The One Big Beautiful Bill Act (signed July 4, 2025) ended both early. They had been set to run through 2032 (25C) and 2034 (25D). Homeowners who completed qualifying installations by December 31, 2025 can still claim the credit on their 2025 tax return.",
       },
     },
   ],
@@ -105,10 +105,10 @@ export default function FloridaPage() {
             Florida heat pump rebates and incentives in 2026
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Florida&apos;s heat pump incentive landscape in 2026 is defined by absence. Federal tax credits expired seven years early, and the state&apos;s <strong>$346 million</strong> IRA allocation for HEAR and HOMES rebates remains pending U.S. Department of Energy approval and has not launched. Utility rebates of <strong>$40–$1,150</strong> depending on your provider are currently the only widely available incentives. This guide covers all major Florida heat pump incentives available in 2026, including FPL, Duke Energy, TECO, JEA, and OUC utility programs, HEAR/HOMES status, and financing options. Here&apos;s what&apos;s actually available.
+            Florida has no statewide heat pump rebate open in 2026. Federal tax credits expired December 31, 2025, and the state&apos;s <strong>$346 million</strong> share of HEAR and HOMES money hasn&apos;t launched. What&apos;s left is your electric utility, which may pay <strong>$40–$1,750</strong> toward a heat pump in most homes, depending on who serves you and what you install. This guide covers FPL, Duke Energy, Tampa Electric (TECO), JEA, OUC, and 15 smaller utilities and co-ops we could confirm, plus the status of HEAR and HOMES.
           </p>
           <p className="text-sm text-gray-600 mt-2 mb-6">
-            Florida has no statewide rebate program in 2026.
+            Your rebate depends on the company that sends your electric bill.
           </p>
           <p className="text-sm text-gray-500">
             {flIncentive.lastUpdated === flIncentive.lastVerified ? (
@@ -137,27 +137,27 @@ export default function FloridaPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility rebates available</p>
-              <p className="text-sm text-green-900"><strong>$40–$1,150</strong> for heat pumps depending on your utility. Duke Energy Florida offers the best program at up to <strong>$1,000</strong> for strip-heat conversions.</p>
+              <p className="text-sm text-green-900"><strong>$40–$1,750</strong> for a heat pump in most homes, depending on your utility and system. Duke Energy Florida pays up to <strong>$1,000</strong> to replace strip heat. The top amounts are for large dual-fuel or mini-split systems at Panhandle co-ops. Three of those co-ops pay <strong>$400 a ton</strong> for manufactured homes, which could come to more.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Heat pump water heater rebates</p>
-              <p className="text-sm text-green-900"><strong>$350–$800</strong> from Duke Energy, JEA, OUC, and Lakeland Electric for ENERGY STAR certified heat pump water heaters.</p>
+              <p className="text-sm text-green-900"><strong>$175–$800</strong> from Duke Energy, JEA, OUC, Lakeland Electric, several other city utilities, and Clay Electric, a co-op. FPL and Tampa Electric don&apos;t list one.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Current savings potential</p>
-              <p className="text-sm text-green-900"><strong>$200</strong> (FPL territory) to <strong>$1,150+</strong> (OUC territory) for most homeowners. Low-income households below 200% FPL may qualify for full HVAC replacement via Weatherization Assistance at no cost.</p>
+              <p className="text-sm text-green-900">Most utilities on this page pay <strong>$550 or less</strong> for a typical heat pump. Households at or below 200% of the federal poverty level can also apply for free weatherization, where an energy audit decides what gets installed.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
-              <p className="text-sm text-red-900">Section 25C and 25D credits ended December 31, 2025 — seven years early due to the One Big Beautiful Bill Act. No replacements have been passed.</p>
+              <p className="text-sm text-red-900">Section 25C and 25D credits ended December 31, 2025, under the One Big Beautiful Bill Act. No replacements have been passed.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR and HOMES programs not launched</p>
-              <p className="text-sm text-amber-900">Florida&apos;s <strong>$346 million</strong> IRA allocation for Home Electrification and Appliance Rebates (HEAR) and Home Efficiency Rebates (HOMES) had not launched as of July 2026. FDACS is administering them in phases (HEAR first) and accepting registrations, but they remain pending U.S. DOE approval — not yet accepting rebate applications, so don&apos;t count on them for a near-term purchase.</p>
+              <p className="text-sm text-amber-900">Florida&apos;s <strong>$346 million</strong> for Home Electrification and Appliance Rebates (HEAR, which the state calls HEEHR) and Home Efficiency Rebates (HOMES) had not launched as of December 2026. The state says a HEEHR pilot comes first, then the full program, with no dates. You can register to be emailed when applications open.</p>
             </div>
             <div className="md:col-span-2 bg-gray-100 border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-1">→ Bottom line</p>
-              <p className="text-sm text-gray-700">Most Florida homeowners will save under $1,000 in 2026 unless HEAR launches.</p>
+              <p className="text-sm text-gray-700">For most Florida homeowners the rebate covers a small part of the price, so compare quotes and running costs first.</p>
             </div>
           </div>
         </div>
@@ -166,10 +166,10 @@ export default function FloridaPage() {
       {/* 4. FEDERAL EXPIRED */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits ended seven years early</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits ended early</h2>
           <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
             <p className="text-red-900 leading-relaxed">
-              <strong>Both the Section 25C Energy Efficient Home Improvement Credit and Section 25D Residential Clean Energy Credit expired December 31, 2025.</strong> The One Big Beautiful Bill Act (P.L. 119-21), signed July 4, 2025, accelerated their termination from the original 2032 deadline. Section 25C previously covered 30% of heat pump costs up to <strong>$2,000</strong>. Section 25D covered geothermal heat pumps at 30%. Neither credit is available for equipment installed in 2026. For more details, see our{" "}
+              <strong>Both the Section 25C Energy Efficient Home Improvement Credit and Section 25D Residential Clean Energy Credit expired December 31, 2025.</strong> The One Big Beautiful Bill Act (P.L. 119-21), signed July 4, 2025, ended both early. They had been set to run through 2032 (25C) and 2034 (25D). Section 25C previously covered 30% of heat pump costs up to <strong>$2,000</strong>. Section 25D covered geothermal heat pumps at 30%. Neither credit is available for equipment installed in 2026. For more details, see our{" "}
               <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
                 guide to federal heat pump tax credit changes
               </Link>.
@@ -189,12 +189,12 @@ export default function FloridaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Florida&apos;s Department of Agriculture and Consumer Services (FDACS) Office of Energy was allocated approximately <strong>$346 million</strong> in combined IRA funding for HEAR and HOMES. As of July 2026, neither program has launched &mdash; both are pending U.S. Department of Energy approval. FDACS is administering them through its Florida Energy Saver Program, rolling out in phases beginning with HEAR, and is accepting registrations at the official portal. No firm launch date has been published.
+            Florida&apos;s Department of Agriculture and Consumer Services (FDACS) runs the state&apos;s home energy rebates through its Florida Energy Saver Program. The state&apos;s combined share for HEAR and HOMES is about <strong>$346 million</strong>. As of December 2026, neither has launched. The state says a pilot of HEAR, which it calls HEEHR, will come first, then the full program, with HOMES later. It has not published any dates. Registering on the state&apos;s site puts you on an email list. It is not an application.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ Status: not launched — timeline unknown</p>
-            <p className="text-sm text-amber-900">FDACS is accepting registrations and has published detailed HEAR eligibility (up to <strong>$14,000</strong> per household for those under 150% AMI), but the program is pending U.S. DOE approval with no firm launch date. A third-party tracker claiming Florida &quot;returned&quot; the funds is contradicted by the active FDACS program &mdash; still, treat the rebates as not-yet-available when planning a purchase.</p>
+            <p className="text-sm text-amber-900">The state has published its planned HEAR amounts (up to <strong>$14,000</strong> per household for those at or below 150% AMI), but nobody can apply yet. Don&apos;t count on these rebates when you plan a purchase.</p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -238,8 +238,11 @@ export default function FloridaPage() {
             </table>
           </div>
 
-          <p className="text-gray-700 leading-relaxed">
+          <p className="text-gray-700 leading-relaxed mb-4">
             HEAR eligibility is income-restricted: households below 80% of Area Median Income (AMI) receive up to 100% of project cost; households at 80–150% AMI receive up to 50%; households above 150% AMI are not eligible. Maximum per household: <strong>$14,000</strong>. Rebates would be delivered as point-of-sale discounts through qualified contractors.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            Under DOE Program Notice 26-2 (effective May 29, 2026), HEAR no longer pays to replace a gas, propane, or oil heating system. That affects few Florida homes, because about 9 in 10 heat with electricity. Replacing strip heat is the clearest fit. The notice also requires a home to use rebates for insulation and air sealing before a heating or cooling upgrade, unless it already meets a level the state sets. HEAR isn&apos;t retroactive, so work done before the program opens won&apos;t count.
           </p>
         </div>
       </section>
@@ -277,7 +280,7 @@ export default function FloridaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed">
-            The IRA prohibits combining HEAR and HOMES rebates on the same single upgrade, though a household could use HEAR for an appliance (e.g., heat pump) and HOMES for whole-home measures (e.g., insulation package). Both programs survived the One Big Beautiful Bill Act — the legislation did not repeal IRA appropriations.
+            These are the federal standard amounts, and Florida hasn&apos;t published its own. The IRA prohibits combining HEAR and HOMES rebates on the same single upgrade, though a household could use HEAR for an appliance (e.g., heat pump) and HOMES for whole-home measures (e.g., insulation package). Both programs survived the One Big Beautiful Bill Act — the legislation did not repeal IRA appropriations.
           </p>
         </div>
       </section>
@@ -287,7 +290,7 @@ export default function FloridaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebate programs</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With federal credits expired and state IRA programs unlaunched, utility rebate programs are the most accessible financial incentive for Florida heat pump buyers in 2026. Amounts and requirements vary significantly across providers.
+            With federal credits expired and the state programs not launched, utility rebates are the main incentive for Florida heat pump buyers in 2026. Amounts and rules differ by utility, so start with the one that sends your bill.
           </p>
 
           {/* FPL */}
@@ -296,16 +299,16 @@ export default function FloridaPage() {
             FPL delivers power to more than 6 million customer accounts across most of eastern and southern Florida, including the former Gulf Power territory in Northwest Florida. The Residential HVAC Program provides a <strong>$200</strong> instant rebate applied as a credit on the contractor&apos;s invoice. Requirements include a minimum SEER2 of 15.2 (approximately 16 SEER), complete system replacement (condenser, air handler, and coil), and installation by an FPL Participating Independent Contractor (PIC). FPL does not offer rebates for heat pump water heaters, and its program standards exclude window units and single-zone mini splits.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            FPL also pays <strong>$220</strong> for ceiling insulation upgrades and On Call bill credits up to <strong>$91.75</strong> per year. For equipment requirements, the two-year re-rebate rule, and how the pieces combine, see our{" "}
+            FPL also pays <strong>$220</strong> to add ceiling insulation where the home now has less than R-8, and On Call bill credits up to <strong>$91.75</strong> per year. For equipment requirements, the two-year re-rebate rule, and how the pieces combine, see our{" "}
             <Link href="/heat-pumps/utilities/fpl" className="text-brand-600 hover:underline">
               FPL heat pump rebates guide
             </Link>.
           </p>
 
           {/* Duke Energy */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Florida — up to $1,000, most comprehensive program</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Florida — up to $1,000</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Duke Energy Florida serves approximately 2 million customers in central and northern Florida and offers the most generous utility rebates in the state through its Home Energy Improvement (HEI) Program. A free Home Energy Check must be completed before work begins or within the prior 24 months. For emergency replacement of a failed system, Duke allows the check to be completed after installation — rebate paperwork is due within 12 months of the install date either way.
+            Duke Energy Florida&apos;s Home Energy Improvement (HEI) Program pays the amounts below. You need a free Home Energy Check before work starts, done within the last 24 months. If a failed system has to be replaced in an emergency, you can complete the check within 12 months after installation. In December 2026, Duke&apos;s site said rebates are still available but processing is delayed by system maintenance. For questions, call (800) 254-8535.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -346,7 +349,7 @@ export default function FloridaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
-            Efficiency minimums: <strong>15.2 SEER2 and 7.5 HSPF2</strong> for the standard tier; <strong>16 SEER2 and 7.5 HSPF2</strong> for the higher tier on strip-heat conversions. The condensing unit and air handler must be changed at the same time. Heat pump water heater rebates (amounts effective May 7, 2025) require ENERGY STAR certification with UEF of 3.3 or higher. Unlike FPL, Duke lets you select your own licensed and insured contractor — applications are submitted through the HEI Rebate Portal, and rebates are delivered via prepaid Mastercard. Duke also offers up to <strong>$800</strong> for attic insulation and <strong>$450</strong> for duct repair.
+            Every heat pump rebate here needs at least <strong>15.2 SEER2 and 7.5 HSPF2</strong>, and the $1,000 rebate needs <strong>16 SEER2</strong>. The outdoor unit and the indoor air handler must be replaced at the same time. Heat pump water heaters must be ENERGY STAR certified with a UEF of 3.3 or higher, and that rebate is for single-family homes only. Duke says multifamily and manufactured homes can also get heating and cooling rebates, under separate details. Unlike FPL, Duke lets you choose your own licensed, insured contractor. You submit and track the rebate online after installation.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             Note that Duke&apos;s Florida program is entirely separate from the Smart $aver program its Carolinas, Indiana, and Kentucky customers get — different rebates, different rules. For the full state-by-state breakdown, see our{" "}
@@ -356,44 +359,153 @@ export default function FloridaPage() {
           </p>
 
           {/* TECO */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Tampa Electric (TECO) — $40–$550, two-tier structure</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Tampa Electric (TECO) — $40 or $550, two tiers</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            TECO serves approximately 800,000 customers in the Tampa Bay area. Its updated DSM plan introduced a two-tier rebate structure: <strong>Tier 1 pays $40</strong> per qualifying unit (15.2 SEER2 or higher, one SEER above code) and <strong>Tier 2 pays $550</strong> per qualifying unit (16.2 SEER2 or higher, two SEER above code). Both heat pumps and mini-splits qualify. TECO does not offer heat pump water heater rebates. Applications must be submitted within 90 days of installation.
+            Tampa Electric pays <strong>$40</strong> for a heat pump rated 15.2 SEER2 or higher and <strong>$550</strong> for one rated 16.2 SEER2 or higher, so one step up in efficiency is worth pricing. The new system must be ducted. <strong>Ductless mini-splits don&apos;t qualify.</strong> Your contractor takes the rebate off your invoice, and the paperwork is due within 90 days after installation. Its heating and cooling page lists no heat pump water heater rebate.
           </p>
 
           {/* JEA */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">JEA (Jacksonville) — $200 per heat pump, $350 for HPWH</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">JEA (Jacksonville) — $200 per heat pump, $350 per heat pump water heater</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            JEA&apos;s rebate program runs October 2025 through September 2026. Rebates are <strong>$200 each</strong> for air-source heat pumps, central AC, and ductless mini-splits (all ENERGY STAR certified). Heat pump water heaters earn a <strong>$350</strong> rebate (ENERGY STAR certified, 50 gallons or less). Equipment minimums for split-system heat pumps: SEER2 of 16 or higher, EER2 of 11.0, and HSPF2 of 8.0. Maximum two rebates per product type per premise every seven years.
+            JEA pays <strong>$200</strong> each for ENERGY STAR certified heat pumps, central AC, and ductless mini-splits. A split-system heat pump needs at least 16 SEER2, 11.0 EER2, and 8.0 HSPF2. A single-package unit needs 15.2 SEER2, 11.5 EER2, and 7.2 HSPF2. The limit is two rebates per product type per address every seven years. An ENERGY STAR heat pump water heater of 50 gallons or less earns <strong>$350</strong>, one per customer at each address. JEA&apos;s last posted program year ended September 30, 2026. Its page still lists the $200 rebate, but confirm before you buy.
           </p>
 
           {/* OUC */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Orlando Utilities Commission (OUC) — $45–$1,150, highest potential</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Orlando Utilities Commission (OUC) — $45–$1,150 by size and efficiency</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            OUC offers the widest rebate range: <strong>$45–$1,150</strong> for heat pump AC systems, scaled by tonnage and SEER2 rating (minimum 15.2 SEER2). Heat pump water heaters earn up to <strong>$500</strong> (ENERGY STAR certified). OUC&apos;s Efficiency Delivered program provides up to <strong>$2,500</strong> in energy and water efficiency upgrades with interest-free on-bill financing over 24 months, with enhanced cost-sharing for income-qualified participants.
+            OUC pays <strong>$45–$1,150</strong> for a heat pump, based on size and SEER2 rating (minimum 15.2 SEER2). Typical systems land near the low end. A 3-ton system at 16 SEER2 gets <strong>$165</strong>, and the $1,150 maximum needs a 5-ton system at 22 SEER2 or higher. ENERGY STAR heat pump water heaters earn up to <strong>$500</strong>. Submit your invoice within six months of purchase. OUC&apos;s Efficiency Delivered program also makes up to <strong>$2,500</strong> in home efficiency upgrades and covers up to 85% of the cost, based on income.
           </p>
 
           {/* Others */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Other notable utilities</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Smaller utilities and co-ops</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            <strong>Lakeland Electric</strong> offers <strong>$300</strong> for central heat pumps, <strong>$450</strong> for heat pump water heaters, and <strong>$150 per condensing unit</strong> for mini-splits (maximum 2 per location), all requiring 15.2 SEER2 or higher, plus a zero-interest energy efficiency loan program. <strong>Gainesville Regional Utilities (GRU)</strong> historically offers up to approximately <strong>$550</strong> for central AC/heat pump systems and <strong>$200</strong> for heat pump water heaters. <strong>Florida Public Utilities (FPU)</strong> provides a dealer incentive for qualifying HVAC systems with a minimum 15.0 SEER. No Florida utility specifies refrigerant type requirements — rebate eligibility is refrigerant-agnostic.
+            These are the smaller programs we confirmed. A dash means we didn&apos;t find that rebate on the utility&apos;s page.
+          </p>
+
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Utility</th>
+                  <th className="text-left p-3 font-semibold">Heat pump rebate</th>
+                  <th className="text-left p-3 font-semibold">Water heater rebate</th>
+                  <th className="text-left p-3 font-semibold">Conditions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Lakeland Electric</td>
+                  <td className="p-3 font-semibold">$450</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3">15.2 SEER2 or higher, replacing an existing system. Mini-splits get $225 per outdoor unit, up to two. Apply within 90 days.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Florida Public Utilities</td>
+                  <td className="p-3 font-semibold">$250–$500</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">$250 at 15.0 to 17.6 SEER, $500 at 17.7 SEER or higher. Ducted systems only. Apply within 90 days.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">City of Tallahassee</td>
+                  <td className="p-3 font-semibold">$100–$350</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">$100 at 15.2 SEER2 and 7.8 HSPF2, $350 at 16.0 SEER2 and 8.0 HSPF2. Mini-splits qualify. Closed-loop geothermal gets $750. Apply within 90 days of the final inspection.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Fort Pierce Utilities Authority</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">14.3 SEER2 or higher, up to two systems. Runs through September 30, 2027, or until funds run out.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Kissimmee Utility Authority</td>
+                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3 font-semibold">25% of cost, up to $325</td>
+                  <td className="p-3">16 SEER, 12.5 EER, and 8.5 HSPF or higher. Home energy audit first. Apply within 60 days.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ocala Electric Utility</td>
+                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3 font-semibold">$450</td>
+                  <td className="p-3">ENERGY STAR, 15 SEER and 8.2 HSPF or higher. No new construction. Apply within 90 days of purchase.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Beaches Energy</td>
+                  <td className="p-3 font-semibold">$100–$350</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3">$100 at 15 SEER, $350 at 16 SEER or higher. Apply within 90 days.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Green Cove Springs</td>
+                  <td className="p-3 font-semibold">$350</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">ENERGY STAR certified. One per customer account.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">City of Homestead</td>
+                  <td className="p-3 font-semibold">$200–$500</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">ENERGY STAR, by system size. The city&apos;s web page and its form list different amounts, so ask first.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">City of Leesburg</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3">The $500 form is for a central air conditioner, so ask whether your heat pump counts. Ductless units get $100. Apply within 90 days.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Clay Electric (co-op)</td>
+                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3 font-semibold">$175</td>
+                  <td className="p-3">15.2 SEER2 or higher, 1 to 5 tons. Bill credit. Apply within 180 days of purchase.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Escambia River Electric (co-op)</td>
+                  <td className="p-3 font-semibold">$300–$1,750</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">Dual-fuel and mini-split systems, by size. A 3-ton system gets $900 at 15 SEER or $1,050 at 16 SEER or higher.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">CHELCO (co-op)</td>
+                  <td className="p-3 font-semibold">$350/ton</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">Dual-fuel and mini-split systems, 15 SEER or higher, single-family homes. Existing manufactured homes get $400/ton for a standard heat pump. CHELCO must approve the size.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">West Florida Electric (co-op)</td>
+                  <td className="p-3 font-semibold">$350/ton</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">Dual-fuel systems. Mini-splits start at $300. Manufactured homes replacing an electric furnace get $400/ton.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Gulf Coast Electric (co-op)</td>
+                  <td className="p-3 font-semibold">$400/ton</td>
+                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">Manufactured homes replacing an electric furnace only.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Each rating is shown the way the utility states it, so some use SEER and others SEER2. We also checked Gainesville Regional Utilities and found no heat pump or heat pump water heater rebate for electric homes on its current list. Co-ops that pay by the ton don&apos;t state a maximum on their pages, so ask what your system would get. If your utility isn&apos;t here, ask it directly. Lakeland Electric also offers an interest-free efficiency loan of $500 to $5,000, which puts a lien on your home until it is repaid.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">FPL serves more than 6 million customer accounts but offers the lowest rebate</p>
-            <p className="text-sm text-blue-900">FPL&apos;s <strong>$200</strong> flat rebate with no heat pump water heater coverage and a single-zone mini-split exclusion is notably modest compared to Duke Energy&apos;s <strong>$1,000</strong> maximum or OUC&apos;s <strong>$1,150</strong>. If you&apos;re in FPL territory, the utility rebate alone may not significantly offset installation costs. Focus on operational savings: replacing strip heat with a heat pump cuts heating energy use by 60–75%.</p>
+            <p className="font-semibold text-blue-800 mb-1">In FPL territory, the savings matter more than the rebate</p>
+            <p className="text-sm text-blue-900">FPL&apos;s <strong>$200</strong> rebate covers only a small part of a new system, and FPL has no heat pump water heater rebate. The bigger saving is on heating. Tallahassee&apos;s city utility says a heat pump uses about 50–70% less electricity than strip heat in a typical North Florida winter. Homes farther south heat less, so they save less.</p>
           </div>
         </div>
       </section>
 
-      {/* SKIP Section 8 — no local programs in Florida */}
+      {/* SKIP Section 8 — city utilities are in the utility table above */}
 
       {/* 9. STACKING */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With federal credits expired and HEAR/HOMES unlaunched, the stacking picture is straightforward: utility rebates are essentially the only game in town for most homeowners. PACE and SELF are financing mechanisms, not rebates. If HEAR and HOMES launch, DOE rules permit combining them with utility rebates on the same project, provided the same equipment cost is not double-counted and total rebates do not exceed total project cost.
+            With federal credits expired and HEAR and HOMES not launched, most homeowners can use one heat pump rebate: their electric utility&apos;s. If HEAR and HOMES launch, DOE rules permit combining them with utility rebates on the same project, provided the same equipment cost isn&apos;t counted twice and total rebates don&apos;t exceed the project cost.
           </p>
 
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -435,17 +547,17 @@ export default function FloridaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay today</p>
-            <p className="text-sm text-gray-700">With only utility rebates available, most Florida homeowners pay <strong>$10,850 to $11,800 out of pocket</strong> for a typical $12,000 ducted heat pump installation. In FPL territory, the rebate drops to $200. The gap between what&apos;s theoretically possible (if HEAR launches) and what&apos;s actually accessible today is enormous.</p>
+            <p className="text-sm text-gray-700">On a $12,000 ducted heat pump, an FPL or JEA customer pays about <strong>$11,800</strong> after the $200 rebate. A Duke Energy customer replacing strip heat pays about <strong>$11,000</strong> with the top rebate.</p>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ The biggest mistake Florida homeowners make</p>
-            <p className="text-sm text-amber-900">Waiting for HEAR rebates to launch. The program is pending U.S. DOE approval and not yet open, with no confirmed launch date. If your system is failing, waiting could cost you months (or years) of savings from reduced energy bills. The operational savings from replacing strip heat with a heat pump (60–75% heating energy reduction) often exceed the rebate value within a few years.</p>
+            <p className="text-sm text-amber-900">Counting on HEAR. The state has given no launch date, so if your system is failing, waiting could leave you with higher bills or no cooling. HEAR isn&apos;t retroactive either, so a heat pump you install now won&apos;t qualify later. If your system still works and your income is at or below 150% AMI, weigh that before you buy.</p>
           </div>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best candidates for a heat pump in Florida right now</p>
-            <p className="text-sm text-green-900">Homeowners currently using electric resistance (strip) heat — approximately 90% of Florida households use electric heating. Duke Energy customers converting from strip heat (up to $1,000 rebate). Households needing AC replacement anyway (a heat pump replaces both heating and cooling). Low-income households below 200% FPL who may qualify for free HVAC replacement through WAP.</p>
+            <p className="text-sm text-green-900">Homeowners with electric strip heat, especially Duke Energy customers (up to $1,000). Households that need a new air conditioner anyway, because a heat pump both heats and cools. Panhandle co-op members choosing a dual-fuel or mini-split system. Households at or below 200% of the federal poverty level can also apply for free weatherization.</p>
           </div>
         </div>
       </section>
@@ -455,15 +567,15 @@ export default function FloridaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization Assistance Program (WAP)</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Florida&apos;s WAP is administered by the Florida Department of Commerce through a network of approximately 16 Community Action Agencies statewide. Eligible households (income at or below 200% of the Federal Poverty Level) receive free energy audits and improvements including HVAC repair or replacement, duct sealing, insulation, and air sealing — all at no cost.
+            Florida&apos;s Weatherization Assistance Program is run by FloridaCommerce through local agencies. Households at or below 200% of the Federal Poverty Level can get free energy-saving work. An energy audit decides what your home gets, so ask your agency whether heating and cooling work is possible.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Maximum benefit is approximately <strong>$15,000 per household</strong>, though annual state funding of roughly $4.1 million limits the program to approximately 500 households per year. Priority goes to elderly (60+), disabled, and families with young children. This is a one-time benefit — households cannot re-apply once weatherized.
+            The program is small. The state&apos;s plan for July 2025 through June 2026 covered <strong>280 homes</strong>, at an average of about <strong>$8,500</strong> each. Priority goes to older adults, people with disabilities, families with children, and homes with high energy use or costs. A home that has already been weatherized generally can&apos;t get this help again for 15 years.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Contact your{" "}
-            <a href="https://youthrivefl.org/program/weatherization-assistance-program/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">local Community Action Agency</a>{" "}
-            to apply. Wait times vary by region but can exceed 12 months due to limited funding.
+            <a href="https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">local weatherization agency</a>{" "}
+            to apply, or call the state at (850) 717-8450 to find it. Expect a wait, because funding is limited.
           </p>
         </div>
       </section>
@@ -471,63 +583,62 @@ export default function FloridaPage() {
       {/* 11. CLIMATE */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Climate context: cooling-dominant statewide</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Climate: what Florida weather means for a heat pump</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Florida falls entirely within IECC Climate Zones 1A (Very Hot-Humid: Miami-Dade, Broward, Monroe counties) and 2A (Hot-Humid: all remaining counties). This is the most cooling-dominant large state in the country. Heat pumps in Florida are primarily valued for cooling efficiency and dehumidification, with supplemental heating a secondary benefit.
+            Florida&apos;s energy code puts seven southern counties in Climate Zone 1A: Broward, Collier, Hendry, Lee, Miami-Dade, Monroe, and Palm Beach. The rest of the state is in Zone 2A. Both are hot and humid, so cooling efficiency and humidity control matter most, and heating is a smaller benefit.
           </p>
 
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
+                  <th className="text-left p-3 font-semibold">City (county)</th>
                   <th className="text-left p-3 font-semibold">Heating design (99%)</th>
                   <th className="text-left p-3 font-semibold">Cooling design (1%)</th>
-                  <th className="text-left p-3 font-semibold">Annual CDD</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Miami</td>
-                  <td className="p-3">44–47°F</td>
-                  <td className="p-3">91–92°F</td>
-                  <td className="p-3 font-semibold">~4,361</td>
+                  <td className="p-3">Miami (Miami-Dade)</td>
+                  <td className="p-3">48°F</td>
+                  <td className="p-3">92°F</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Tampa</td>
-                  <td className="p-3">36–40°F</td>
-                  <td className="p-3">91–92°F</td>
-                  <td className="p-3 font-semibold">~3,500</td>
+                  <td className="p-3">Tampa (Hillsborough)</td>
+                  <td className="p-3">33°F</td>
+                  <td className="p-3">95°F</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Orlando</td>
-                  <td className="p-3">38–42°F</td>
+                  <td className="p-3">Orlando (Orange)</td>
+                  <td className="p-3">38°F</td>
                   <td className="p-3">93°F</td>
-                  <td className="p-3 font-semibold">~2,963</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Jacksonville</td>
-                  <td className="p-3">29–32°F</td>
-                  <td className="p-3">94–95°F</td>
-                  <td className="p-3 font-semibold">~2,665</td>
+                  <td className="p-3">Jacksonville (Duval)</td>
+                  <td className="p-3">32°F</td>
+                  <td className="p-3">94°F</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Pensacola</td>
-                  <td className="p-3">27–29°F</td>
-                  <td className="p-3">93°F</td>
-                  <td className="p-3 font-semibold">~2,621</td>
+                  <td className="p-3">Tallahassee (Leon)</td>
+                  <td className="p-3">29°F</td>
+                  <td className="p-3">95°F</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Pensacola (Escambia)</td>
+                  <td className="p-3">29°F</td>
+                  <td className="p-3">95°F</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            Approximately 90% of Florida households use electricity as their primary heating fuel. The dominant incumbent system is a central air conditioner with electric resistance heat strips, which operates at a COP of 1.0 for heating. A modern heat pump operating at COP 2.5–4.0 cuts heating energy consumption by 60–75% compared to strip heat. No Florida location requires a cold-climate heat pump — even Pensacola&apos;s design temperature of 27–29°F is well within standard heat pump operating range.
+            About 9 in 10 Florida households heat with electricity, which can mean a heat pump or strip heat. Strip heat turns one unit of electricity into one unit of heat. A heat pump moves heat instead of making it, so it delivers more heat than the electricity it uses. No city in this table gets cold enough to need a cold-climate heat pump.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">Florida banned electric resistance heat in new homes</p>
-            <p className="text-sm text-blue-900">The 2023 Florida Building Code prohibits electric resistance space heating as the primary system in Climate Zone 2 new construction under prescriptive compliance (FBC-EC R403.7.2). This effectively mandates heat pumps for all new homes outside of South Florida — a provision more stringent than the base IECC.</p>
+            <p className="font-semibold text-blue-800 mb-1">Florida&apos;s energy code limits strip heat in new homes</p>
+            <p className="text-sm text-blue-900">In Climate Zone 2, a new home built to the code&apos;s prescriptive path can&apos;t use electric strip heat as its main heating system. Homes that comply through energy modeling have more choices. The rules for replacing a system in an existing home are different, so ask your contractor or building department.</p>
           </div>
 
           <p className="text-gray-700 leading-relaxed">
@@ -557,7 +668,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Complete any required pre-install steps</p>
-                <p className="text-sm text-gray-700">Duke Energy requires a free Home Energy Check before work begins or within the prior 24 months (emergency replacements of a failed system may complete it after installation). FPL requires use of a Participating Independent Contractor. Check your utility&apos;s specific prerequisites.</p>
+                <p className="text-sm text-gray-700">Duke Energy requires a free Home Energy Check within the last 24 months, though emergency replacements can complete it within 12 months after installation. Kissimmee Utility Authority requires a home energy audit first, and CHELCO must approve the system size. FPL requires a Participating Independent Contractor. Check your own utility&apos;s rules before you sign a contract.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -566,7 +677,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Confirm equipment meets efficiency thresholds</p>
-                <p className="text-sm text-gray-700">Most utilities require a minimum SEER2 of 15.2. Duke Energy&apos;s higher tier requires 16 SEER2. JEA requires SEER2 of 16 and HSPF2 of 8.0. Verify your selected equipment qualifies before purchasing.</p>
+                <p className="text-sm text-gray-700">Most of the larger utilities start at 15.2 SEER2. Duke Energy&apos;s $1,000 rebate needs 16 SEER2, Tampa Electric&apos;s $550 rebate needs 16.2 SEER2, and JEA needs 16 SEER2 and 8.0 HSPF2 for a split system. Check your exact model before you buy.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -575,7 +686,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Have the system installed by a licensed contractor</p>
-                <p className="text-sm text-gray-700">All Florida HVAC installations require a DBPR Class A or Class B Air-Conditioning Contractor license, building permits, and code compliance inspection. FPL requires use of a Participating Independent Contractor; Duke Energy lets you select your own licensed and insured contractor and still qualify.</p>
+                <p className="text-sm text-gray-700">Use a Florida-licensed air-conditioning contractor (Class A, or Class B for systems up to 25 tons), and make sure the job is permitted and inspected. FPL requires a Participating Independent Contractor. Duke Energy lets you choose your own licensed, insured contractor.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -584,7 +695,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Submit your rebate application within the required window</p>
-                <p className="text-sm text-gray-700">TECO requires applications within 90 days of installation. FPL processes instant rebates at point of sale through approved contractors. Duke Energy applications go through the HEI Rebate Portal within 12 months of installation, with rebates delivered via prepaid Mastercard after verification. Keep all invoices and permit documentation.</p>
+                <p className="text-sm text-gray-700">Deadlines vary. Tampa Electric, Lakeland, Florida Public Utilities, Beaches Energy, and Ocala allow 90 days, Kissimmee allows 60, and Clay Electric allows 180. FPL and Tampa Electric rebates come off your contractor&apos;s invoice. Duke Energy customers submit online after installation. Keep your invoice, permit, and AHRI certificate.</p>
               </div>
             </div>
           </div>
@@ -598,19 +709,15 @@ export default function FloridaPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR/HOMES launch status</p>
-              <p className="text-sm text-gray-600 mt-1">FDACS is administering the program and accepting registrations, but it remains pending U.S. DOE approval with no confirmed launch date. HEAR is slated as the first phase, with HOMES to follow. Monitor floridaenergysaverprogram.fdacs.gov for official announcements.</p>
+              <p className="text-sm text-gray-600 mt-1">The state plans a HEAR pilot first, then the full program, with HOMES later. It has published no dates. Watch floridaenergysaverprogram.fdacs.gov for announcements.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway</p>
               <p className="text-sm text-gray-600 mt-1">The One Big Beautiful Bill Act repealed federal tax credits but did not rescind IRA appropriations for state-administered rebates. However, political and administrative uncertainty could affect how long remaining IRA funds are available.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Utility DSM plan updates</p>
-              <p className="text-sm text-gray-600 mt-1">The Florida Public Service Commission approves utility demand-side management plans on multi-year cycles. TECO&apos;s 2025–2034 plan introduced new tiers. FPL and Duke Energy plans are subject to periodic revision — rebate amounts can increase or decrease.</p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Refrigerant transition</p>
-              <p className="text-sm text-gray-600 mt-1">The DOE&apos;s AIM Act is phasing down R-410A in favor of lower-GWP alternatives like R-32 and R-454B. Equipment costs may shift as manufacturers transition. No Florida utility currently restricts rebates by refrigerant type.</p>
+              <p className="font-semibold text-gray-900">Utility rebate changes</p>
+              <p className="text-sm text-gray-600 mt-1">The Florida Public Service Commission approves conservation plans for the larger utilities, including FPL, Duke Energy, and Tampa Electric. Most smaller utilities set their own rebates and can change them at any time. Lakeland Electric raised its amounts on July 13, 2026.</p>
             </div>
           </div>
         </div>
