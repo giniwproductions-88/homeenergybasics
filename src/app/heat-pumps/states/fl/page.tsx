@@ -367,13 +367,13 @@ export default function FloridaPage() {
           {/* JEA */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">JEA (Jacksonville) — $200 per heat pump, $350 per heat pump water heater</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            JEA pays <strong>$200</strong> each for ENERGY STAR certified heat pumps, central AC, and ductless mini-splits. A split-system heat pump needs at least 16 SEER2, 11.0 EER2, and 8.0 HSPF2. A single-package unit needs 15.2 SEER2, 11.5 EER2, and 7.2 HSPF2. The limit is two rebates per product type per address every seven years. An ENERGY STAR heat pump water heater of 50 gallons or less earns <strong>$350</strong>, one per customer at each address. JEA&apos;s last posted program year ended September 30, 2026. Its page still lists the $200 rebate, but confirm before you buy.
+            JEA pays <strong>$200</strong> each for ENERGY STAR certified heat pumps, central AC, and ductless mini-splits. A split-system heat pump needs at least 16 SEER2, 11.0 EER2, and 8.0 HSPF2. A single-package unit needs 15.2 SEER2, 11.5 EER2, and 7.2 HSPF2. The limit is two rebates per product type per address every seven years. An ENERGY STAR heat pump water heater of 50 gallons or less earns <strong>$350</strong>, one per customer at each address. Apply for either rebate within 90 days of purchase or installation, and no later than October 10, 2027. For a heat pump, a contractor pre-qualified by JEA can take the rebate off your invoice, or you can choose your own contractor and apply yourself.
           </p>
 
           {/* OUC */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Orlando Utilities Commission (OUC) — $45–$1,150 by size and efficiency</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            OUC pays <strong>$45–$1,150</strong> for a heat pump, based on size and SEER2 rating (minimum 15.2 SEER2). Typical systems land near the low end. A 3-ton system at 16 SEER2 gets <strong>$165</strong>, and the $1,150 maximum needs a 5-ton system at 22 SEER2 or higher. ENERGY STAR heat pump water heaters earn up to <strong>$500</strong>. Submit your invoice within six months of purchase. OUC&apos;s Efficiency Delivered program also makes up to <strong>$2,500</strong> in home efficiency upgrades and covers up to 85% of the cost, based on income.
+            OUC pays <strong>$45–$1,150</strong> for a heat pump, based on size and SEER2 rating (minimum 15.2 SEER2, or 16 to 17 SEER2 for systems of 2 tons or less). Typical systems land near the low end. A 3-ton system at 16 SEER2 gets <strong>$165</strong>, and the $1,150 maximum needs a 5-ton system at 22 SEER2 or higher. ENERGY STAR heat pump water heaters earn up to <strong>$500</strong>. Submit your invoice within six months of purchase. OUC&apos;s Efficiency Delivered program also makes up to <strong>$2,500</strong> in home efficiency upgrades and covers up to 85% of the cost, based on income.
           </p>
 
           {/* Others */}
@@ -415,7 +415,7 @@ export default function FloridaPage() {
                   <td className="p-3">Fort Pierce Utilities Authority</td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 text-gray-500">—</td>
-                  <td className="p-3">14.3 SEER2 or higher, up to two systems. Runs through September 30, 2027, or until funds run out.</td>
+                  <td className="p-3">14.3 SEER2 or higher, up to two systems. No new construction. Apply within 180 days of installation. Runs through September 30, 2027, or until funds run out.</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Kissimmee Utility Authority</td>
@@ -659,7 +659,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Identify your electric utility</p>
-                <p className="text-sm text-gray-700">Florida has no statewide rebate — programs are run by FPL, Duke Energy, TECO, JEA, OUC, and other local utilities. Your utility determines your rebate amount and requirements.</p>
+                <p className="text-sm text-gray-700">Florida has no statewide rebate — programs are run by FPL, Duke Energy, TECO, JEA, OUC, and smaller city utilities and co-ops. Your utility determines your rebate amount and requirements.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -668,7 +668,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Complete any required pre-install steps</p>
-                <p className="text-sm text-gray-700">Duke Energy requires a free Home Energy Check within the last 24 months, though emergency replacements can complete it within 12 months after installation. Kissimmee Utility Authority requires a home energy audit first, and CHELCO must approve the system size. FPL requires a Participating Independent Contractor. Check your own utility&apos;s rules before you sign a contract.</p>
+                <p className="text-sm text-gray-700">Duke Energy requires a free Home Energy Check before work starts, done within the last 24 months, though emergency replacements can complete it within 12 months after installation. Kissimmee Utility Authority requires a home energy audit first, and CHELCO must approve the system size. FPL requires a Participating Independent Contractor. Check your own utility&apos;s rules before you sign a contract.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -695,7 +695,7 @@ export default function FloridaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Submit your rebate application within the required window</p>
-                <p className="text-sm text-gray-700">Deadlines vary. Tampa Electric, Lakeland, Florida Public Utilities, Beaches Energy, and Ocala allow 90 days, Kissimmee allows 60, and Clay Electric allows 180. FPL and Tampa Electric rebates come off your contractor&apos;s invoice. Duke Energy customers submit online after installation. Keep your invoice, permit, and AHRI certificate.</p>
+                <p className="text-sm text-gray-700">Deadlines vary. Tampa Electric, JEA, Lakeland, Florida Public Utilities, Beaches Energy, and Ocala allow 90 days. Kissimmee allows 60. Clay Electric and Fort Pierce allow 180. FPL and Tampa Electric rebates come off your contractor&apos;s invoice. JEA&apos;s heat pump rebate can too, if you use a contractor it has pre-qualified. Duke Energy customers submit online after installation. Keep your invoice, permit, and AHRI certificate.</p>
               </div>
             </div>
           </div>
