@@ -240,20 +240,24 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     shortName: "FPL",
     type: "iou",
     // Single-territory IOU: most of eastern/southern Florida plus the
-    // Northwest Florida region (former Gulf Power) — one statewide rebate
-    // program, verified identical on both regional subsites 2026-07-20.
+    // Northwest Florida region (former Gulf Power). The $200 and $220
+    // rebates match on both regional sites (read 2026-12-25). On Call
+    // isn't listed on the Northwest site.
     // Verified at rule-1 depth (all fetched live with quotes in session):
     // Residential HVAC Program Standards PDF eff. 9/1/2025 ("$200 per
     // qualifying unit"; SEER2 one point above federal = 15.2 per live
     // page; excludes window units and single-zone mini splits; 2-year
     // re-rebate limit w/ disaster waiver); Ceiling Insulation Standards
-    // PDF eff. 9/1/2025 ("$220 per installation"; R<8; once/20yr per
-    // FPL's insulation guide); On Call page (rate card $6 A/C Apr–Oct,
+    // PDF eff. 9/1/2025 ("$220 per installation"; R<8; an older FPL
+    // guide said once per 20 years, and it isn't in the current
+    // standards); On Call page (rate card $6 A/C Apr–Oct,
     // $2.75 heat Nov–Mar, $1.50 WH + $1.50 pool year-round; "maximum
     // annual savings is $91.75" — math re-derived exact); programs hub
-    // enumerates full residential menu — NO HPWH, duct, or income-
-    // qualified rebate (affirmative absence, Duke-OH class); company
-    // profile: ">6 million customer accounts... ~12 million people."
+    // enumerates full residential menu — no HPWH rebate
+    // (affirmative absence, Duke-OH class). The contractor portal lists
+    // two more programs: Low-Income Renter Pilot (up to $1,000 to the
+    // landlord) and Residential Low Income (Community Energy Saver).
+    // Company profile: ">6 million customer accounts... ~12 million people."
     // SCRAPER NOTE: fpl.com fetched clean (NOT Xcel-class) — ordinary
     // targets OK. NEVER target source.fpl.com / webdev.fpl.com /
     // www-lc.fpl.com — stale mirrors still serving the old $150 program.
@@ -261,17 +265,25 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
       { state: "FL", hasHeatPumpProgram: true, note: "$200 instant HVAC rebate + $220 ceiling insulation statewide, including Northwest Florida" },
     ],
     status: "open",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-07-20",
-    summary: "Florida Power & Light pays a $200 instant rebate on qualifying heat pump and A/C replacements (SEER2 15.2+) and $220 for ceiling insulation, both as invoice credits through Participating Independent Contractors, plus On Call bill credits up to $91.75 per year. No heat pump water heater rebate. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
+    summary: "Florida Power & Light pays a $200 instant rebate on qualifying heat pump and A/C replacements (SEER2 15.2+) and $220 for ceiling insulation, both as invoice credits through Participating Independent Contractors. On Call bill credits run up to $55.75 per year for a heat pump, or $91.75 with a conventional water heater and pool pump. A pilot for landlords of low-income renters pays up to $1,000, but we couldn't confirm it's open. No heat pump water heater rebate. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "FPL — Residential HVAC Program Standards (PDF, effective September 1, 2025)", url: "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/residential-air-conditioning-program-standards.pdf" },
       { label: "FPL — Air Conditioning Rebate", url: "https://www.fpl.com/save/programs/ac-rebate.html" },
       { label: "FPL — Residential Ceiling Insulation Program Standards (PDF, effective September 1, 2025)", url: "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/residential-ceiling-insulation-program-standards.pdf" },
       { label: "FPL — Ceiling Insulation Rebate", url: "https://www.fpl.com/save/resources/ceiling-insulation.html" },
       { label: "FPL — On Call Program", url: "https://www.fpl.com/save/programs/on-call-program.html" },
+      { label: "FPL — On Call Terms and Conditions (PDF)", url: "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/ROC%20Terms%20and%20Conditions.pdf" },
+      { label: "FPL — Northwest Florida Programs", url: "https://www.fpl.com/northwest/save/programs.html" },
+      { label: "FPL — Low-Income Renter Pilot Program Standards (PDF)", url: "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf" },
+      { label: "FPL — Residential Low-Income Weatherization Program Standards (PDF)", url: "https://www.fpl.com/content/dam/fplgp/us/en/partner/pdf/residential-low-income-program-standards.pdf" },
+      { label: "FPL — Community Energy Saver", url: "https://www.fpl.com/community/community-power-save.html" },
+      { label: "Florida PSC — Order approving FPL's 2025 programs (PDF)", url: "https://www.psc.state.fl.us/library/FILINGS/2025/06985-2025/06985-2025.pdf" },
+      { label: "Florida PSC — FPL program status, May 2026 (PDF)", url: "https://www.floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf" },
       { label: "FPL — Programs and Resources (residential menu)", url: "https://www.fpl.com/save/programs.html" },
       { label: "FPL — Company Profile", url: "https://www.fpl.com/about/company-profile.html" },
+      { label: "City of Tallahassee — AC and Heat Pump Rebates (heating savings)", url: "https://www.talgov.com/you/you-products-home-hvac-rebates" },
     ],
   },
   smud: {

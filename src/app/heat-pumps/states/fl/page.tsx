@@ -299,7 +299,7 @@ export default function FloridaPage() {
             FPL delivers power to more than 6 million customer accounts across most of eastern and southern Florida, including the former Gulf Power territory in Northwest Florida. The Residential HVAC Program provides a <strong>$200</strong> instant rebate applied as a credit on the contractor&apos;s invoice. Requirements include a minimum SEER2 of 15.2 (approximately 16 SEER), complete system replacement (condenser, air handler, and coil), and installation by an FPL Participating Independent Contractor (PIC). FPL does not offer rebates for heat pump water heaters, and its program standards exclude window units and single-zone mini splits.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            FPL also pays <strong>$220</strong> to add ceiling insulation where the home now has less than R-8, and On Call bill credits up to <strong>$91.75</strong> per year. For equipment requirements, the two-year re-rebate rule, and how the pieces combine, see our{" "}
+            FPL also pays <strong>$220</strong> to add ceiling insulation where the home now has less than R-8, and On Call bill credits of up to <strong>$55.75</strong> per year for a heat pump, or <strong>$91.75</strong> with a conventional electric water heater and a pool pump. FPL also has a pilot that pays landlords of low-income renters up to <strong>$1,000</strong> toward a new system, but we couldn&apos;t confirm it&apos;s taking applications. For equipment requirements, the two-year re-rebate rule, and how the pieces combine, see our{" "}
             <Link href="/heat-pumps/utilities/fpl" className="text-brand-600 hover:underline">
               FPL heat pump rebates guide
             </Link>.

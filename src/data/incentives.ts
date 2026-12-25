@@ -2070,6 +2070,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.fpl.com/save/resources/ceiling-insulation.html",
       },
       {
+        label: "FPL \u2014 On Call Terms and Conditions (PDF)",
+        url: "https://www.fpl.com/content/dam/fplgp/us/en/save/pdf/ROC%20Terms%20and%20Conditions.pdf",
+      },
+      {
+        label: "FPL \u2014 Low-Income Renter Pilot Program Standards (PDF)",
+        url: "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf",
+      },
+      {
         label: "Duke Energy Florida \u2014 HVAC Replacement Rebates",
         url: "https://www.duke-energy.com/Home/Products/Home-Energy-Improvement/HVAC-Replacement?jur=FL01",
       },
