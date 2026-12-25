@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   title:
     "Washington Heat Pump Rebates 2026: PSE $1,500–$4,000, Seattle Up to $6,000 + State HEAR | Home Energy Basics",
   description:
-    "PSE pays $1,500, or up to $4,000 by income. State HEAR is open at or below 150% AMI. Federal HARP is approved and expected in February 2027. Every Washington heat pump incentive.",
+    "PSE pays $1,500, or up to $4,000 by income. State HEAR is open at or below 150% AMI. Federal HARP is approved and expected in February 2027. Pacific Power and PUD rebates too.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/wa",
   },
   openGraph: {
     title: "Washington Heat Pump Rebates 2026",
     description:
-      "PSE up to $4,000, state-funded HEAR open now, federal HARP expected in February 2027 — the complete guide to Washington heat pump incentives after federal credits expired.",
+      "PSE up to $4,000, state-funded HEAR open now, federal HARP expected in February 2027 — a guide to Washington heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/wa",
     type: "article",
     publishedTime: "2026-03-21T23:25:20-05:00",
@@ -47,7 +47,7 @@ export default function WashingtonPage() {
         name: "What heat pump rebates are available in Washington in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Washington heat pump rebates come from three layers: utility rebates (PSE up to $4,000 income-qualified, Seattle City Light/Clean Heat $300\u2013$6,000, Snohomish PUD $1,800\u2013$2,500), the active state-funded HEAR program ($103.6M from Climate Commitment Act for households \u2264150% AMI), and the federal HARP program (up to $8,000, approved and expected to open in February 2027). Federal 25C and 25D tax credits expired December 31, 2025.",
+          text: "Washington heat pump rebates come from three layers: utility rebates (PSE up to $4,000 income-qualified, Seattle City Light/Clean Heat $300\u2013$6,000, Snohomish PUD $1,800\u2013$2,500), the active state-funded HEAR program ($103.6M from Climate Commitment Act for households \u2264150% AMI), and the federal HARP program (up to $8,000, approved and expected to open in February 2027). Pacific Power, several PUDs, and Inland Power & Light also pay rebates, including up to $3,300 at Chelan PUD, or $4,300 if income-qualified. Federal 25C and 25D tax credits expired December 31, 2025.",
         },
       },
       {
@@ -111,7 +111,7 @@ export default function WashingtonPage() {
             Washington Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal tax credits are gone, but Washington has more active incentive layers than most states. Utility rebates from PSE reach up to <strong>$4,000</strong> income-qualified, a state-funded HEAR program backed by <strong>$103.6 million</strong> in Climate Commitment Act revenue is open and paying rebates, and federal HARP rebates (up to <strong>$8,000</strong>) are approved, with applications expected in February 2027. Seattle&apos;s Clean Heat program offers <strong>$2,000</strong> for oil-to-heat-pump conversions at any income — up to <strong>$6,000</strong> with the moderate-income bonus (installations completed by May 30, 2027). This guide covers all major Washington heat pump incentives available in 2026, including PSE, Seattle City Light, Snohomish PUD, Avista, the state HEAR program, and the federal HARP/HOMES programs. Here&apos;s what&apos;s actually available.
+            Federal tax credits are gone, but Washington has more active incentive layers than most states. Utility rebates from PSE reach up to <strong>$4,000</strong> income-qualified, a state-funded HEAR program backed by <strong>$103.6 million</strong> in Climate Commitment Act revenue is open and paying rebates, and federal HARP rebates (up to <strong>$8,000</strong>) are approved, with applications expected in February 2027. Seattle&apos;s Clean Heat program offers <strong>$2,000</strong> for oil-to-heat-pump conversions at any income — up to <strong>$6,000</strong> with the moderate-income bonus (installations completed by May 30, 2027). Pacific Power, several PUDs, and Inland Power &amp; Light also pay rebates, including up to <strong>$3,300</strong> at Chelan PUD, or <strong>$4,300</strong> if income-qualified. This guide covers all major Washington heat pump incentives available in 2026, including PSE, Seattle City Light, Snohomish PUD and other PUDs, Avista, Pacific Power, the state HEAR program, and the federal HARP/HOMES programs. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {waIncentive.lastUpdated === waIncentive.lastVerified ? (
@@ -144,11 +144,11 @@ export default function WashingtonPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates — Active</p>
-              <p className="text-sm text-green-900">PSE: $1,500–$4,000. Seattle City Light/Clean Heat: $300–$6,000. Snohomish PUD: $1,800–$2,500. Tacoma Power: $1,000–$2,000. No income restrictions for standard tiers.</p>
+              <p className="text-sm text-green-900">PSE: $1,500–$4,000. Seattle City Light/Clean Heat: $300–$6,000. Snohomish PUD: $1,800–$2,500. Tacoma Power: $1,000–$2,000. Pacific Power, several PUDs, and Inland Power &amp; Light also pay rebates, including up to $3,300 at Chelan PUD, or $4,300 if income-qualified. No income restrictions for standard tiers.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$300–$2,500 at any income from utility rebates alone, depending on your utility — the largest amounts (PSE&apos;s $4,000 gas-to-heat-pump rebate, Seattle&apos;s $6,000 Clean Heat total) are income-qualified. Income-qualified households may be able to add state HEAR, but check first, because PSE limits combining its rebates with others. Costs could approach zero for some households once HARP opens.</p>
+              <p className="text-sm text-green-900">$200–$3,300 at any income from utility rebates alone, depending on your utility, and more for income-qualified homes. The largest amounts we found (Benton PUD&apos;s low-income rebate of up to $9,000, Seattle&apos;s $6,000 Clean Heat total, Chelan PUD&apos;s $4,300, and PSE&apos;s $4,000 for replacing gas) are all income-qualified. Income-qualified households may be able to add state HEAR, but check first, because PSE limits combining its rebates with others. Costs could approach zero for some households once HARP opens.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -494,8 +494,90 @@ export default function WashingtonPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-gray-700 leading-relaxed">
+          <p className="text-gray-700 leading-relaxed mb-6">
             All utility rebate amounts are subject to change and should be confirmed before purchasing. Avista pays through participating distributors, not a customer form. Questions: 1-800-227-9187 or rebates@myavista.com.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Pacific Power, PUDs, and Co-ops</h3>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Most of these utilities pay when a heat pump replaces electric heat. Pacific Power also pays when it replaces natural gas, wood, oil, or propane. Check the rules before you sign a contract, because several require an approved contractor or approval before work starts.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Utility</th>
+                  <th className="text-left p-3 font-semibold">Ducted heat pump</th>
+                  <th className="text-left p-3 font-semibold">Ductless</th>
+                  <th className="text-left p-3 font-semibold">Good to know</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Pacific Power (Yakima and Walla Walla areas)</td>
+                  <td className="p-3"><strong>$2,000</strong> replacing electric or natural gas heat; <strong>$2,250</strong> replacing wood, oil, or propane; <strong>$300</strong> to upgrade an existing heat pump to an ENERGY STAR cold-climate model</td>
+                  <td className="p-3"><strong>$1,600</strong> with electric or gas heat; <strong>$1,800</strong> with wood, oil, or propane</td>
+                  <td className="p-3">Conversions need preapproval before the old equipment is removed. Use a contractor in its Wattsmart network. Apply within 180 days. Existing homes only. Customers in its &quot;Named Communities&quot; can get up to <strong>$2,500</strong>.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Chelan PUD (Wenatchee area)</td>
+                  <td className="p-3"><strong>$3,300</strong> replacing an electric furnace, or <strong>$4,300</strong> if income-qualified; <strong>$600</strong> to upgrade to a variable-speed heat pump</td>
+                  <td className="p-3"><strong>$1,600</strong>, or <strong>$2,100</strong> if income-qualified; manufactured homes <strong>$2,000</strong> or <strong>$2,700</strong></td>
+                  <td className="p-3">For applications received April 1, 2026 to March 31, 2027. Ducted conversions need preauthorization. Apply within 12 months of installation.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Benton PUD (Kennewick and Prosser)</td>
+                  <td className="p-3"><strong>$200–$1,200</strong></td>
+                  <td className="p-3"><strong>$800</strong></td>
+                  <td className="p-3">Approved contractor required for ducted systems. Runs until funding is used up. Low-income program: see below the table.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Clallam County PUD (Port Angeles, Sequim, Forks)</td>
+                  <td className="p-3"><strong>$600–$1,650</strong>, variable-speed</td>
+                  <td className="p-3"><strong>$920</strong> replacing electric resistance heat</td>
+                  <td className="p-3">Taken off the installer&apos;s bill. Participating installers only.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Cowlitz PUD (Longview and Kelso)</td>
+                  <td className="p-3">Replacing an electric furnace: <strong>$1,200</strong>, or <strong>$1,500</strong> for variable-speed; other variable-speed upgrades <strong>$600</strong></td>
+                  <td className="p-3"><strong>$900</strong> replacing electric baseboard, wall heaters, or an electric furnace</td>
+                  <td className="p-3">PUD-qualified contractor required for ducted systems. No rebate for replacing an old ductless system.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Grant PUD (Moses Lake area)</td>
+                  <td className="p-3"><strong>$250–$650</strong> when converting from a different heating system</td>
+                  <td className="p-3">Ask the PUD</td>
+                  <td className="p-3">Contractor installation required. If you&apos;re replacing an old heat pump, call 509-766-2512 first, because the PUD&apos;s page gives two different answers.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Lewis County PUD (Chehalis and Morton)</td>
+                  <td className="p-3">Replacing an electric furnace: <strong>$1,250</strong>, or <strong>$1,560</strong> for variable-speed; other variable-speed upgrades <strong>$600</strong></td>
+                  <td className="p-3"><strong>$920</strong></td>
+                  <td className="p-3">Home must have electric heat. Its extra income-qualified program isn&apos;t taking applications, but there is a wait list.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Pend Oreille PUD (Newport area)</td>
+                  <td className="p-3"><strong>$600–$1,560</strong></td>
+                  <td className="p-3"><strong>$920</strong></td>
+                  <td className="p-3">Existing homes with electric heat. Check that funds are available first.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Inland Power &amp; Light (co-op around Spokane)</td>
+                  <td className="p-3">Variable-speed: <strong>$1,560</strong> added to an electric furnace (first time only), <strong>$600</strong> for replacements or new construction</td>
+                  <td className="p-3"><strong>$920</strong> replacing electric resistance heat</td>
+                  <td className="p-3">Geothermal conversions <strong>$3,000</strong>, upgrades <strong>$500</strong>. Homeowner installs don&apos;t qualify. Homes with gas or propane forced air don&apos;t qualify for the ductless rebate.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Benton PUD&apos;s low-income program pays far more: <strong>$7,500–$9,000</strong> for a ducted heat pump and <strong>$4,400–$6,000</strong> for a ductless one. You must own the home, heat it with electricity, and have income at or below 200% of the federal poverty level. There is a waitlist.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Heat pump water heaters: Pacific Power up to <strong>$2,000</strong> (up to <strong>$2,300</strong> for projects dated January 1, 2027 or later), Pend Oreille PUD <strong>$1,400–$2,200</strong>, Inland Power <strong>$1,600</strong>, Benton PUD <strong>$700</strong> (split systems <strong>$1,100</strong>), and Lewis County PUD <strong>$700–$900</strong>. Most require that you replace an electric water heater.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            This isn&apos;t every utility in Washington. If yours isn&apos;t listed, check its website or call before you buy.
           </p>
         </div>
       </section>
@@ -557,7 +639,7 @@ export default function WashingtonPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$5,500–$14,700 out of pocket</strong> after utility rebates ($300–$2,500 depending on utility). Income-qualified households in PSE territory with active state HEAR can cut that significantly if both programs allow it. Once federal HARP opens, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$8,000–$15,000</strong> heat pump installation, most Washington homeowners above 150% AMI will pay <strong>$4,700–$14,800 out of pocket</strong> after utility rebates ($200–$3,300 depending on utility, and more for income-qualified homes). Income-qualified households in PSE territory with active state HEAR can cut that significantly if both programs allow it. Once federal HARP opens, the best-case scenario for ≤80% AMI households could approach <strong>near-zero out of pocket</strong> — but confirm stacking eligibility with each program before relying on combined amounts.</p>
           </div>
         </div>
       </section>
@@ -649,7 +731,7 @@ export default function WashingtonPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">For utility rebates (PSE, SCL, Tacoma Power, etc.)</p>
-                <p className="text-sm text-gray-700">Apply through your utility&apos;s rebate portal after installation. PSE requires Trade Ally or REP contractors for rebate eligibility. Check your utility&apos;s website for current application forms.</p>
+                <p className="text-sm text-gray-700">Apply through your utility&apos;s rebate portal, usually after installation. PSE requires Trade Ally or REP contractors for rebate eligibility. Pacific Power, several PUDs, and Inland Power &amp; Light also pay rebates, including up to $3,300 at Chelan PUD, or $4,300 if income-qualified. Pacific Power and Chelan PUD must approve some jobs before work starts, so check the utility tables above first. Check your utility&apos;s website for current application forms.</p>
               </div>
             </div>
             <div className="flex gap-4">

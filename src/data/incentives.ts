@@ -433,7 +433,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
-      "Washington has a state program, a federal program on the way, and utility rebates. The state HEAR program (Climate Commitment Act, ~$103.6M) is open for households at or below 150% AMI, with amounts set by local administrators. The federal HARP/HOMES rebates (up to $8,000) were approved on December 2, 2026, and applications are expected in February 2027. PSE pays $1,500, or up to $4,000 income-qualified, through a PSE Trade Ally or REP contractor. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations completed by May 30, 2027). Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Washington has a state program, a federal program on the way, and utility rebates. The state HEAR program (Climate Commitment Act, ~$103.6M) is open for households at or below 150% AMI, with amounts set by local administrators. The federal HARP/HOMES rebates (up to $8,000) were approved on December 2, 2026, and applications are expected in February 2027. PSE pays $1,500, or up to $4,000 income-qualified, through a PSE Trade Ally or REP contractor. Pacific Power, several PUDs, and Inland Power & Light also pay rebates, including up to $3,300 at Chelan PUD, or $4,300 if income-qualified. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations completed by May 30, 2027). Federal tax credits (25C/25D) ended December 31, 2025.",
     sources: [
       {
         label: "Puget Sound Energy — Home Heating Rebates",
@@ -490,6 +490,70 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Clark Public Utilities — Heat pump program",
         url: "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/",
+      },
+      {
+        label: "Pacific Power — Washington Heat Pump Rebates",
+        url: "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/heat-pumps-wa/",
+      },
+      {
+        label: "Pacific Power — Washington Heating and Cooling Rebates",
+        url: "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/",
+      },
+      {
+        label: "Pacific Power — Washington Home Rebates",
+        url: "https://wattsmartsavings.net/washington-residential/",
+      },
+      {
+        label: "Pacific Power — Planned Changes for January 1, 2027 (PDF)",
+        url: "https://wattsmartsavings.net/wp-content/uploads/Staff-Comments_WA-WSH-planned-modifications-for-01012027-eblast.pdf",
+      },
+      {
+        label: "Chelan PUD — Heat Pump Rebates",
+        url: "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates",
+      },
+      {
+        label: "Benton PUD — Residential Rebates",
+        url: "https://www.bentonpud.org/rebates-savings/rebates/residential-rebates",
+      },
+      {
+        label: "Benton PUD — Low-Income Home Rebates",
+        url: "https://www.bentonpud.org/rebates-savings/rebates/low-income-home-rebates",
+      },
+      {
+        label: "Clallam County PUD — Residential Rebates",
+        url: "https://www.clallampud.net/ways-to-save/rebates-incentives/residential/",
+      },
+      {
+        label: "Cowlitz PUD — Residential Efficiency Programs",
+        url: "https://www.cowlitzpud.org/efficiency/residential-programs/residential-efficiency-programs/",
+      },
+      {
+        label: "Grant PUD — Rebates",
+        url: "https://www.grantpud.org/rebates",
+      },
+      {
+        label: "Lewis County PUD — Ducted Heat Pumps",
+        url: "https://www.lcpud.org/save-energy/ducted-heat-pumps/",
+      },
+      {
+        label: "Lewis County PUD — Ductless Heat Pumps",
+        url: "https://www.lcpud.org/save-energy/ductless-heat-pumps/",
+      },
+      {
+        label: "Lewis County PUD — Heat Pump Water Heaters",
+        url: "https://www.lcpud.org/energy-efficiency/rebates/residential/heat-pump-water-heaters/",
+      },
+      {
+        label: "Pend Oreille PUD — Rebates and Incentives",
+        url: "https://popud.org/your-account/save-energy-2/rebates-and-incentives",
+      },
+      {
+        label: "Inland Power & Light — Heat Pumps",
+        url: "https://www.inlandpower.com/heat-pumps",
+      },
+      {
+        label: "Inland Power & Light — Hybrid Water Heaters",
+        url: "https://www.inlandpower.com/hybrid-water-heaters",
       },
       {
         label: "IRS 25C (expired)",
@@ -1799,7 +1863,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-12-24",
     lastUpdated: "2026-12-24",
     summary:
-      "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
+      "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
     sources: [
       {
         label: "ND Commerce \u2014 Home Energy Rebates Program",
@@ -1848,6 +1912,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "McLean Electric \u2014 Rebates",
         url: "https://mcleanelectric.com/rebates",
+      },
+      {
+        label: "Bright Energy Solutions \u2014 Member utilities",
+        url: "https://www.brightenergysolutions.com/members",
+      },
+      {
+        label: "Bright Energy Solutions \u2014 Valley City Home Rebates",
+        url: "https://www.brightenergysolutions.com/members/valley-city-public-works?rebates=residential",
       },
     ],
   },

@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   title:
     "North Dakota Heat Pump Rebates 2026: Up to $800/Ton From Otter Tail + HEAR Status | Home Energy Basics",
   description:
-    "Otter Tail pays up to $800/ton with a certified installer, and Minnkota co-ops $150/ton. No Xcel heat pump rebate. Every North Dakota incentive in 2026.",
+    "Otter Tail pays up to $800/ton with a certified installer, and Minnkota co-ops $150/ton. Five city utilities offer rebates too. No Xcel heat pump rebate.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/nd",
   },
   openGraph: {
     title: "North Dakota Heat Pump Rebates 2026",
     description:
-      "Otter Tail up to $800/ton with a certified installer, Minnkota co-ops $150/ton, no Xcel rebate — the complete guide to North Dakota heat pump incentives after federal credits expired.",
+      "Otter Tail up to $800/ton with a certified installer, Minnkota co-ops $150/ton, no Xcel rebate — a guide to North Dakota heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/nd",
     type: "article",
     publishedTime: "2026-03-24T11:08:03-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in North Dakota in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "With federal tax credits expired and state HEAR/HOMES programs not yet launched, utility rebates are the only active incentives. Otter Tail Power offers $400\u2013$600 per ton for cold-climate heat pumps on a controlled rate, plus $200 per ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota Power co-ops offer $150 per ton. Montana-Dakota Utilities offers no rebates.",
+        text: "With federal tax credits expired and state HEAR/HOMES programs not yet launched, utility rebates are the only active incentives. Otter Tail Power offers $400\u2013$600 per ton for cold-climate heat pumps on a controlled rate, plus $200 per ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota Power co-ops offer $150 per ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. Montana-Dakota Utilities offers no rebates.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Who administers North Dakota\u2019s heat pump programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The North Dakota Department of Commerce, Division of Community Services administers the state\u2019s IRA-funded HEAR and HOMES programs (not yet launched) and the Weatherization Assistance Program. Utility rebates are administered directly by each utility: Otter Tail Power Company and individual rural electric cooperatives.",
+        text: "The North Dakota Department of Commerce, Division of Community Services administers the state\u2019s IRA-funded HEAR and HOMES programs (not yet launched) and the Weatherization Assistance Program. Utility rebates are administered directly by each utility: Otter Tail Power Company, individual rural electric cooperatives, and city utilities, five of which use Bright Energy Solutions.",
       },
     },
     {
@@ -106,12 +106,15 @@ export default function NorthDakotaPage() {
             North Dakota&apos;s heat pump incentives come entirely from utilities in 2026.
             Otter Tail Power offers up to <strong>$800 per ton</strong> for cold-climate systems
             on one of its controlled rates, including a $200 bonus for certified installation,
-            and Minnkota Power co-ops pay <strong>$150 per ton</strong>. Xcel Energy has no
+            and Minnkota Power co-ops pay <strong>$150 per ton</strong>.
+            City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer
+            rebates, with Valley City paying <strong>$150–$1,050</strong> for an air-source heat pump.
+            Xcel Energy has no
             heat pump rebate in North Dakota.
             Federal tax credits are gone, and the state&apos;s IRA-funded HEAR and HOMES programs
             have not launched. This guide covers all major North Dakota heat pump incentives
             available in 2026, including Otter Tail Power, Minnkota Power co-ops,
-            and the pending HEAR/HOMES programs. Here&apos;s what&apos;s actually available.
+            city utilities, and the pending HEAR/HOMES programs. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {ndIncentive.lastUpdated === ndIncentive.lastVerified ? (
@@ -146,9 +149,13 @@ export default function NorthDakotaPage() {
               <p className="font-semibold text-amber-800 mb-1">⚠ Xcel Energy: No Heat Pump Rebate in North Dakota</p>
               <p className="text-sm text-amber-900">The $1,600–$2,000 Xcel rebates you may see quoted are for Minnesota customers. In North Dakota, ask about its discounted rate for homes that heat mainly with electricity.</p>
             </div>
+            <div className="md:col-span-2 bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ City Utilities: Rebates in Five Cities</p>
+              <p className="text-sm text-green-900">City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood offer rebates, with Valley City paying $150–$1,050 for an air-source heat pump.</p>
+            </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$600 (4-ton system, Minnkota co-op territory) to $3,200 (Otter Tail Power territory with QI) from utility rebates alone. Xcel and MDU customers get nothing. If HEAR launches, income-qualified households could reach ~$16,950.</p>
+              <p className="text-sm text-green-900">$150 (Valley City, with electric backup) to $3,200 (4-ton system, Otter Tail Power territory with QI) from utility rebates alone. Minnkota co-ops pay $600 on a 4-ton system. Xcel and MDU customers get nothing. If HEAR launches, income-qualified households could reach ~$16,950.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -448,13 +455,33 @@ export default function NorthDakotaPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-500 mb-6">
             No cooperative in North Dakota offers income-qualified enhanced rebates or adders.
+          </p>
+
+          {/* City utilities */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">City Utilities: Valley City, Cavalier, Hillsboro, Lakota, and Northwood</h3>
+          <p className="text-gray-700 leading-relaxed mb-3">
+            These five city utilities offer rebates through Bright Energy Solutions. Valley City&apos;s list pays:
+          </p>
+          <ul className="text-gray-700 space-y-1 list-disc pl-5 mb-6">
+            <li>Air-source heat pump with gas or propane backup: <strong>$600–$1,050</strong></li>
+            <li>Air-source heat pump with electric backup: <strong>$150–$350</strong></li>
+            <li>Mini-split heat pump: <strong>$250–$400</strong> per outdoor unit</li>
+            <li>Geothermal heat pump: <strong>$200 per ton</strong></li>
+            <li>Heat pump water heater: <strong>$200</strong></li>
+            <li>Extra <strong>$100</strong> for using a certified Quality Install contractor</li>
+          </ul>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            The other four cities use the same program. Confirm the amounts on your city&apos;s page before you buy. Cavalier&apos;s city utility is separate from Cavalier Rural Electric Cooperative.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            This isn&apos;t every utility in North Dakota. If yours isn&apos;t listed, call before you buy.
           </p>
         </div>
       </section>
 
-      {/* Skip section 8 (Local Programs) — none exist in ND */}
+      {/* Skip section 8 (Local Programs) — city utility rebates are in section 7 */}
 
       {/* 9. Stacking */}
       <section className="bg-gray-50 py-12">
@@ -466,7 +493,7 @@ export default function NorthDakotaPage() {
             guidelines generally permit stacking with utility rebates since they come from different
             funding sources, but total combined incentives cannot exceed 100% of project cost.
             The scenarios below show what a 4-ton ducted cold-climate air-source heat pump looks
-            like in each utility territory, assuming a total installed cost
+            like in the main utility territories, assuming a total installed cost
             of <strong>$16,000–$20,000</strong>. The HEAR scenarios also include a heat pump water
             heater.
           </p>
@@ -523,7 +550,7 @@ export default function NorthDakotaPage() {
           </div>
           <p className="text-sm text-gray-500 mt-4">
             North Dakota has no state tax credits, no state heat pump loan program, and no
-            local municipal rebates. These figures reflect utility rebates as the sole incentive layer.
+            municipal rebates other than the ones city utilities pay. These figures reflect utility rebates as the sole incentive layer.
           </p>
         </div>
       </section>
@@ -641,7 +668,7 @@ export default function NorthDakotaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Identify Your Electric Utility</p>
-                <p className="text-sm text-gray-700">Check your electric bill to confirm whether you&apos;re served by Xcel Energy, Otter Tail Power, a Minnkota co-op (Cass County, Nodak, Cavalier), a Basin Electric co-op (Capital, Verendrye, McLean, Roughrider), or MDU. Your rebate options depend entirely on this.</p>
+                <p className="text-sm text-gray-700">Check your electric bill to confirm whether you&apos;re served by Xcel Energy, Otter Tail Power, a Minnkota co-op (Cass County, Nodak, Cavalier Rural Electric), a Basin Electric co-op (Capital, Verendrye, McLean, Roughrider), a city utility, or MDU. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood offer rebates, with Valley City paying $150–$1,050 for an air-source heat pump. Your rebate options depend entirely on this.</p>
               </div>
             </div>
             <div className="flex gap-4">
