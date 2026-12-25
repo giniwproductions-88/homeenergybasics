@@ -316,7 +316,7 @@ export default function GeorgiaPage() {
             The <strong>$1,500 conversion rebate applies only when the heat pump replaces an electric furnace</strong>, and your installer must attest to that in writing. The new system must also be listed in the AHRI directory, which your installer can check. The $500 mini split rebate also needs an AHRI listing, but Georgia Power doesn&apos;t say it has to replace an electric furnace. If you heat with gas or propane, look to HER for a whole-house heat pump. You can also use the insulation and air sealing bundles at the lower gas-heated amounts.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Two details to confirm before you buy. Georgia Power&apos;s website lists <strong>$1,200</strong> for a heat pump water heater, but its terms sheet still says $800, so get the discount in writing from your installer. The terms sheet also limits the Home Comfort Bundle to homes whose attic insulation is now below R-19 and whose ducts run mostly through unconditioned space, such as an attic or crawlspace.
+            Two details to confirm before you buy. Georgia Power&apos;s website lists <strong>$1,200</strong> for a heat pump water heater, but its terms sheet still says $800, so get the discount in writing from your installer. If you heat with electricity, the Home Comfort Bundle and the Basic Comfort Duo both require attic insulation that is now below R-19. The Home Comfort Bundle also requires ducts that run mostly through unconditioned space, such as an attic or crawlspace. Georgia Power lists neither limit for gas-heated homes.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Co-op (EMC) and city utility rebates</h3>
