@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:31:30.084Z",
+ "generatedAt": "2026-12-25T20:18:49.780Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -711,13 +711,10 @@
    "states": [
     "NY"
    ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:02.688Z",
-   "length": 361581,
-   "kind": "html",
-   "textHash": "7c5a391e70ffc190",
-   "dollars": [],
-   "keywords": {}
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T19:44:30.087Z",
+   "length": 6327,
+   "error": "HTTP 403"
   },
   "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program": {
    "url": "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program",
@@ -726,23 +723,10 @@
    "states": [
     "NY"
    ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:02.724Z",
-   "length": 388069,
-   "kind": "html",
-   "textHash": "e2f8d059686a3764",
-   "dollars": [
-    "$840",
-    "$1,600",
-    "$2,500",
-    "$5,000",
-    "$6,000",
-    "$7,000",
-    "$10,000",
-    "$12,000",
-    "$14,000"
-   ],
-   "keywords": {}
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T19:44:30.172Z",
+   "length": 6326,
+   "error": "HTTP 403"
   },
   "https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump": {
    "url": "https://www.coned.com/en/save-money/rebates-incentives-tax-credits/rebates-incentives-tax-credits-for-residential-customers/electric-heating-and-cooling-technology-for-renters-homeowners/save-on-a-central-air-source-heat-pump",
@@ -752,10 +736,10 @@
     "NY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:02.707Z",
-   "length": 124947,
+   "fetchedAt": "2026-12-25T19:44:30.875Z",
+   "length": 138017,
    "kind": "html",
-   "textHash": "b75754d59cd12eef",
+   "textHash": "903612e972c65292",
    "dollars": [
     "$1,000",
     "$1,500",
@@ -781,10 +765,10 @@
     "NY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:03.006Z",
-   "length": 212995,
+   "fetchedAt": "2026-12-25T19:44:30.070Z",
+   "length": 227311,
    "kind": "html",
-   "textHash": "3e6c4a1b5ec03d06",
+   "textHash": "6eb139a33216847d",
    "dollars": [
     "$1,250",
     "$12,000",
@@ -802,7 +786,7 @@
     "NY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:02.914Z",
+   "fetchedAt": "2026-12-25T19:44:30.146Z",
    "length": 212,
    "kind": "html",
    "textHash": "e3b0c44298fc1c14",
@@ -832,12 +816,11 @@
     "NY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:03.886Z",
-   "length": 245812,
+   "fetchedAt": "2026-12-25T19:44:31.041Z",
+   "length": 247693,
    "kind": "html",
-   "textHash": "386a0967b2b8a992",
+   "textHash": "0cfa0a78a5676b43",
    "dollars": [
-    "$1",
     "$50",
     "$150",
     "$200",
@@ -10265,10 +10248,11 @@
    "finalUrl": "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
    "label": "ENERGY STAR — Design temperatures by county (PDF)",
    "states": [
+    "NY",
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-25T16:30:19.137Z",
+   "fetchedAt": "2026-12-25T19:44:32.803Z",
    "length": 4229765,
    "kind": "pdf",
    "bytesHash": "813bf5e7458985ec"
@@ -10282,6 +10266,293 @@
    ],
    "httpStatus": 200,
    "fetchedAt": "2026-12-25T16:30:19.266Z",
+   "length": 45180,
+   "kind": "html",
+   "textHash": "afc1430b73d7b3a8",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf": {
+   "url": "https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf",
+   "finalUrl": "https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf",
+   "label": "NYS Clean Heat — Program Manual v3 (September 2026)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:29.598Z",
+   "length": 1048127,
+   "kind": "pdf",
+   "bytesHash": "82f646480e8f9b9d"
+  },
+  "https://nyscleanheat.com/": {
+   "url": "https://nyscleanheat.com/",
+   "finalUrl": "https://nyscleanheat.com/",
+   "label": "NYS Clean Heat — Contractor Toolkit (links the current manual)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:28.557Z",
+   "length": 22803,
+   "kind": "html",
+   "textHash": "19b7bf3d01eed242",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://hpwescontractorsupport.com/wp-content/uploads/2026/12/EmPower-Program-Manual-12212026.pdf": {
+   "url": "https://hpwescontractorsupport.com/wp-content/uploads/2026/12/EmPower-Program-Manual-12212026.pdf",
+   "finalUrl": "https://hpwescontractorsupport.com/wp-content/uploads/2026/12/EmPower-Program-Manual-12212026.pdf",
+   "label": "NYSERDA — EmPower+ Program Manual (rev 12.21.2026)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:29.413Z",
+   "length": 2353851,
+   "kind": "pdf",
+   "bytesHash": "6b11bfabdd1330ab"
+  },
+  "https://hpwescontractorsupport.com/01012027-2/": {
+   "url": "https://hpwescontractorsupport.com/01012027-2/",
+   "finalUrl": "https://hpwescontractorsupport.com/01012027-2/",
+   "label": "NYSERDA — EmPower+ offer for delivered-fuel homes (December 2026)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:29.228Z",
+   "length": 156574,
+   "kind": "html",
+   "textHash": "fc9b20108db88d6d",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.nyserda.ny.gov/All-Programs/Appliance-Upgrade-Program": {
+   "url": "https://www.nyserda.ny.gov/All-Programs/Appliance-Upgrade-Program",
+   "finalUrl": "https://www.nyserda.ny.gov/All-Programs/Appliance-Upgrade-Program",
+   "label": "NYSERDA — Appliance Upgrade Program",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T19:44:30.552Z",
+   "length": 6326,
+   "error": "HTTP 403"
+  },
+  "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/ny-savings-guide": {
+   "url": "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/ny-savings-guide",
+   "finalUrl": "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/ny-savings-guide",
+   "label": "Orange & Rockland — New York Savings Guide",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:30.762Z",
+   "length": 125032,
+   "kind": "html",
+   "textHash": "cea644e70e9b9654",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.psegliny.com/en/saveenergyandmoney/GreenEnergy/Geothermal": {
+   "url": "https://www.psegliny.com/en/saveenergyandmoney/GreenEnergy/Geothermal",
+   "finalUrl": "https://www.psegliny.com/en/saveenergyandmoney/GreenEnergy/Geothermal",
+   "label": "PSEG Long Island — Geothermal Rebates",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.019Z",
+   "length": 233218,
+   "kind": "html",
+   "textHash": "098932c9e78f18a4",
+   "dollars": [
+    "$250",
+    "$500",
+    "$1,000",
+    "$2,000",
+    "$6,000",
+    "$7,500",
+    "$12,000",
+    "$15,000",
+    "$24,000"
+   ],
+   "keywords": {
+    "closed": 3
+   }
+  },
+  "https://www.psegliny.com/en/saveenergyandmoney/homeefficiency/HomeComfort/hpwh": {
+   "url": "https://www.psegliny.com/en/saveenergyandmoney/homeefficiency/HomeComfort/hpwh",
+   "finalUrl": "https://www.psegliny.com/en/saveenergyandmoney/homeefficiency/HomeComfort/hpwh",
+   "label": "PSEG Long Island — Heat Pump Water Heaters",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.063Z",
+   "length": 233655,
+   "kind": "html",
+   "textHash": "abe59e9c17442725",
+   "dollars": [
+    "$1,200"
+   ],
+   "keywords": {}
+  },
+  "https://www.meua.org/ieep/ieep-program-options/": {
+   "url": "https://www.meua.org/ieep/ieep-program-options/",
+   "finalUrl": "https://www.meua.org/ieep/ieep-program-options/",
+   "label": "IEEP — Program options for village and city utilities",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:32.193Z",
+   "length": 78367,
+   "kind": "html",
+   "textHash": "31afe23bc4897e48",
+   "dollars": [
+    "$125",
+    "$2,000"
+   ],
+   "keywords": {
+    "exhausted": 1,
+    "discontinued": 1
+   }
+  },
+  "https://solvayny.gov/wp-content/uploads/2026/10/Heat-Pump-Rebate-Sept2026.pdf": {
+   "url": "https://solvayny.gov/wp-content/uploads/2026/10/Heat-Pump-Rebate-Sept2026.pdf",
+   "finalUrl": "https://solvayny.gov/wp-content/uploads/2026/10/Heat-Pump-Rebate-Sept2026.pdf",
+   "label": "Village of Solvay — Heat Pump Rebate Form, October 2026 (PDF)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.705Z",
+   "length": 166034,
+   "kind": "pdf",
+   "bytesHash": "1a4c390d84d05662"
+  },
+  "https://endicottny.gov/news-announcements/village-of-endicott-electric-customers-may-qualify-for-energy-efficiency-rebates": {
+   "url": "https://endicottny.gov/news-announcements/village-of-endicott-electric-customers-may-qualify-for-energy-efficiency-rebates",
+   "finalUrl": "https://endicottny.gov/news-announcements/village-of-endicott-electric-customers-may-qualify-for-energy-efficiency-rebates",
+   "label": "Village of Endicott — Energy Efficiency Rebates",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.587Z",
+   "length": 140297,
+   "kind": "html",
+   "textHash": "00058c7094faca0c",
+   "dollars": [
+    "$1",
+    "$5",
+    "$25",
+    "$30",
+    "$50",
+    "$60",
+    "$75",
+    "$100",
+    "$150",
+    "$200",
+    "$500",
+    "$1,250",
+    "$1,600",
+    "$2,500",
+    "$3,200",
+    "$3,275",
+    "$4,000",
+    "$5,000",
+    "$6,000"
+   ],
+   "keywords": {
+    "exhausted": 1
+   }
+  },
+  "https://www.villageofspringvilleny.gov/content/IEEP%20Heat%20Pump%20Rebate%20Form%202026.pdf": {
+   "url": "https://www.villageofspringvilleny.gov/content/IEEP%20Heat%20Pump%20Rebate%20Form%202026.pdf",
+   "finalUrl": "https://www.villageofspringvilleny.gov/content/IEEP%20Heat%20Pump%20Rebate%20Form%202026.pdf",
+   "label": "Village of Springville — Heat Pump Rebate Form, October 2026 (PDF)",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.385Z",
+   "length": 166034,
+   "kind": "pdf",
+   "bytesHash": "1a4c390d84d05662"
+  },
+  "https://www.otsegoec.coop/oec-clean-heat-program": {
+   "url": "https://www.otsegoec.coop/oec-clean-heat-program",
+   "finalUrl": "https://www.otsegoec.coop/oec-clean-heat-program",
+   "label": "Otsego Electric Cooperative — Clean Heat Program",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:32.788Z",
+   "length": 81032,
+   "kind": "html",
+   "textHash": "f1f94306a45c6b3e",
+   "dollars": [
+    "$2,500"
+   ],
+   "keywords": {}
+  },
+  "https://www.tax.ny.gov/pit/credits/geothermal-energy-system-credit.htm": {
+   "url": "https://www.tax.ny.gov/pit/credits/geothermal-energy-system-credit.htm",
+   "finalUrl": "https://www.tax.ny.gov/pit/credits/geothermal-energy-system-credit.htm",
+   "label": "NYS Tax Department — Geothermal energy system credit",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:31.710Z",
+   "length": 23251,
+   "kind": "html",
+   "textHash": "1d9e39321f841b05",
+   "dollars": [
+    "$5,000",
+    "$10,000",
+    "$90,000",
+    "$180,000"
+   ],
+   "keywords": {}
+  },
+  "https://hcr.ny.gov/weatherization": {
+   "url": "https://hcr.ny.gov/weatherization",
+   "finalUrl": "https://hcr.ny.gov/weatherization",
+   "label": "NYS Homes and Community Renewal — Weatherization",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T19:44:33.462Z",
+   "length": 5420,
+   "error": "HTTP 403"
+  },
+  "https://dos.ny.gov/notice-adoption": {
+   "url": "https://dos.ny.gov/notice-adoption",
+   "finalUrl": "https://dos.ny.gov/notice-adoption",
+   "label": "NYS Department of State — Building code notices",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T19:44:33.494Z",
+   "length": 5439,
+   "error": "HTTP 403"
+  },
+  "https://www.eia.gov/states/NY/analysis": {
+   "url": "https://www.eia.gov/states/NY/analysis",
+   "finalUrl": "https://www.eia.gov/states/NY/analysis",
+   "label": "EIA — New York energy analysis",
+   "states": [
+    "NY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T19:44:32.257Z",
    "length": 45180,
    "kind": "html",
    "textHash": "afc1430b73d7b3a8",
