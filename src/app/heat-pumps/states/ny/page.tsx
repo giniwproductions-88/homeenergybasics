@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "New York Heat Pump Rebates 2026: $12,000 Clean Heat + $40,000 Geothermal | Home Energy Basics",
+    "New York Heat Pump Rebates 2026: Up to $14,000, or $40,000 Geothermal | Home Energy Basics",
   description:
-    "NYS Clean Heat pays $1,000\u2013$12,000 for air-source, up to $40,000 for geothermal. Federal credits ended.",
+    "NYS Clean Heat now pays the most to weatherized homes: up to $14,000 for air-source heat pumps and $40,000 for geothermal. See amounts by utility.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ny",
   },
   openGraph: {
     title: "New York Heat Pump Rebates 2026",
     description:
-      "NYS Clean Heat up to $12,000 for air-source and $40,000 for geothermal \u2014 the complete guide to New York heat pump incentives after federal credits expired.",
+      "NYS Clean Heat pays up to $14,000 for air-source heat pumps and $40,000 for geothermal. Amounts by utility, plus help based on income.",
     url: "https://homeenergybasics.com/heat-pumps/states/ny",
     type: "article",
     publishedTime: "2026-03-21T23:25:20-05:00",
@@ -32,7 +32,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in New York in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "NYS Clean Heat offers $1,000\u2013$12,000 for air-source heat pumps (depending on utility, project category, dwelling type, and DAC status) and $14,000\u2013$40,000 for geothermal. EmPower+ provides base incentives of $12,000 (upstate) or $14,000 (downstate) for low-income households at or below 60% of State or Area Median Income, and 50% of cost up to $6,000\u2013$7,000 for moderate-income households under 80%, with NYSERDA\u2019s Sustainable Futures Program per-measure caps additive on top. The Weatherized Tier, which differentiates incentive rates rather than changing the project cost cap, took effect September 1, 2026 per Program Manual Version 2, following an extension granted by the Secretary on February 27. Federal 25C and 25D tax credits expired December 31, 2025.",
+        text: "NYS Clean Heat pays $2,500 to $14,000 for an air-source heat pump in a single-family home of 1,000 square feet or more. The amount depends on your utility, whether you remove the old fossil heating system, whether your home is weatherized, and whether you live in a disadvantaged community. Geothermal pays $15,000 to $40,000 in an existing home. PSEG Long Island pays $4,000 to $7,500 for an air-source system, and many village and city electric utilities have their own rebates. EmPower+ helps households under 80% of State or Area Median Income and can cover the whole cost for some. New York also has a 25% geothermal tax credit, up to $10,000. Federal 25C and 25D tax credits expired December 31, 2025.",
       },
     },
     {
@@ -40,7 +40,7 @@ const faqJsonLd = {
       name: "Can I stack NYS Clean Heat rebates with HEAR in New York?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "EmPower+ (which delivers NYSERDA and federal funding, including HEAR) and NYS Clean Heat utility incentives cannot be combined for the same installed measure. Income-eligible households must choose one pathway for the heat pump itself. However, different programs can cover different measures in the same project. For market-rate homeowners, Clean Heat is the primary pathway ($1,000\u2013$12,000). Total Clean Heat incentives are capped at 70% of project cost, or 85% in Central Hudson territory or on a DAC project receiving DAC-specific incentives. The Weatherized Tier changes which incentive rate applies, not the cap.",
+        text: "Not on the same project. New York\u2019s HEAR money runs through EmPower+, where it pays up to $1,600 for insulation, air sealing, and ventilation, and only on projects without a heat pump or heat pump water heater. EmPower+ also says one project can\u2019t get both EmPower+ and Clean Heat money. If your income is under 80% of State or Area Median Income, compare the two. Other customers of the six Clean Heat utilities can use Clean Heat, which pays up to 70% of the project cost, or 85% in a disadvantaged community or in Central Hudson territory.",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "What is the NYS Clean Heat Weatherized Tier?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Weatherized Tier took effect September 1, 2026 per Program Manual Version 2, following an extension granted by the Secretary on February 27. Con Edison\u2019s published rates are now split in two: a weatherized rate and a standard rate. NYSERDA has not published the qualification standard \u2014 the manual announces the tier without defining it, and Con Edison states that an approved contractor determines which tier a project qualifies for, so ask your contractor which rate applies. The tier differentiates incentive rates rather than adding a flat bonus: qualifying homes meeting insulation and air-sealing standards earn more, while non-qualifying projects earn less (Program Manual Version 2, section 2.1.5). At Con Edison a non-DAC single-family Category 2b project pays $10,000 on the weatherized tier and $7,000 on the standard tier. The tier does not change the project cost cap, which is 70%, or 85% in Central Hudson territory or on a DAC project receiving DAC-specific incentives. It is optional in 2026\u20132027, but the Public Service Commission order requires weatherization as a prerequisite for all Clean Heat incentives by March 1, 2028, at a standard still to be defined.",
+        text: "It\u2019s a higher Clean Heat rebate for homes that are already well insulated, in effect since September 1, 2026. A home qualifies in one of three ways: it was built in 2011 or later, it already had insulation work done through an approved utility or NYSERDA program, or its heating load per square foot is low enough. For a single-family home of 1,000 square feet or more that removes its old fossil heating system, the weatherized amount is $5,000 more at the upstate utilities and $3,000 more at Con Edison. By March 1, 2028, weatherization will be required for every Clean Heat rebate, and that standard hasn\u2019t been published.",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "What is EmPower+ and how does it connect to HEAR?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "EmPower+ is NYSERDA\u2019s program for income-eligible households at or below 80% of the State or Area Median Income (whichever is greater). Low-income households, at or below 60% of that figure, receive no-cost improvements capped at $12,000 (upstate) or $14,000 (downstate) per project; moderate-income households, under 80%, receive 50% of cost, up to $6,000 (upstate) or $7,000 (downstate). NYSERDA publishes additional per-measure caps under its Sustainable Futures Program, additive to those EmPower+ caps: $10,000 for an air-source heat pump, $10,000 for ground-source, $5,000 for a heat pump water heater, $5,000 for a panel box, and $2,500 for electrical wiring. Federal HEAR funding through EmPower+ covers air sealing, insulation, and ventilation up to $1,600, but only on projects that do not include a heat pump or heat pump water heater, and Sustainable Futures Program funding cannot be combined with IRA HEAR funding on the same project. A heat pump project is therefore the EmPower+ cap plus Sustainable Futures Program amounts, with no HEAR. Low-income projects can be covered in full with zero out-of-pocket expense. Approval also depends on the home\u2019s existing heating fuel and insulation level: homes heating with natural gas are generally not eligible for a heat pump through EmPower+, with availability limited to pilots in certain utility regions, and the program sets a minimum insulation level defined in Table 7 of the EmPower+ Program Manual.",
+        text: "EmPower+ is NYSERDA\u2019s program for owners and renters in one- to four-family homes with income under 80% of the State or Area Median Income, whichever is higher. At or below 60%, it covers up to $12,000 upstate or $14,000 downstate. From 60% to 80%, it pays half the cost, up to $6,000 upstate or $7,000 downstate. The Sustainable Futures Program can add up to $10,000 for a heat pump, $5,000 for a heat pump water heater, $5,000 for an electrical panel, and $2,500 for wiring. Federal HEAR money in EmPower+ pays up to $1,600 for insulation, air sealing, and ventilation, and only on projects without a heat pump or heat pump water heater. Homes that heat with natural gas generally can\u2019t get a heat pump through EmPower+, and every home has to meet a minimum insulation level first.",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqJsonLd = {
       name: "Do all heat pumps qualify for New York incentives?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. All eligible air-source heat pumps must appear on the NEEP Cold Climate ASHP Product List, ensuring performance at temperatures as low as -15\u00b0F. Systems must be sized to meet 90\u2013120% of the building\u2019s design heating load via Manual J calculation and installed by a NYS Clean Heat Participating Contractor.",
+        text: "No. An air-source heat pump must be a cold-climate model on the NEEP product list or meet the same criteria. Air-to-water units have their own state list. The system has to cover at least 100% of the home\u2019s design heating load, and anything over 120% needs a written justification. A NYS Clean Heat Participating Contractor has to do the work. Heat pump water heaters are the exception: any contractor licensed in New York can install one.",
       },
     },
     {
@@ -72,7 +72,7 @@ const faqJsonLd = {
       name: "Who administers New York\u2019s heat pump programs?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "NYS Clean Heat is administered jointly by NYSERDA and six major electric utilities: Con Edison, National Grid, NYSEG, RG&E, Central Hudson, and Orange & Rockland. PSEG Long Island runs its own separate heat pump program for Long Island homeowners. EmPower+ and HEAR are administered by NYSERDA. The NY State geothermal tax credit is claimed through the state tax return.",
+        text: "Six electric utilities run NYS Clean Heat with NYSERDA: Con Edison, National Grid, NYSEG, RG&E, Central Hudson, and Orange & Rockland. PSEG Long Island runs its own program. Homes served by a village or city electric utility can\u2019t use Clean Heat, but many of those utilities have their own rebates. NYSERDA runs EmPower+ and the federal HEAR money. You claim the state geothermal credit on your New York income tax return with Form IT-267.",
       },
     },
   ],
@@ -111,7 +111,7 @@ export default function NewYorkPage() {
             New York Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            New York offers some of the largest heat pump rebates in the U.S. through the NYS Clean Heat program &mdash; up to <strong>$12,000</strong> for air-source systems and up to <strong>$40,000</strong> for geothermal. Income-eligible households can layer NYSERDA&apos;s Sustainable Futures Program per-measure caps on top of EmPower+ base incentives of <strong>$12,000</strong> upstate or <strong>$14,000</strong> downstate. Federal tax credits ended December 31, 2025, but state and utility incentives make New York one of the best places to install a heat pump in 2026. This guide covers all major New York heat pump incentives available in 2026, including NYS Clean Heat, Con Edison, National Grid, PSEG Long Island, Central Hudson, EmPower+, the Weatherized Tier, and the state geothermal credit. Here&apos;s what&apos;s actually available.
+            NYS Clean Heat pays up to <strong>$14,000</strong> for an air-source heat pump and up to <strong>$40,000</strong> for geothermal. Since September 1, 2026, the highest amounts go to homes that are already weatherized, and most other homes get less than they did before. Households under 80% of State or Area Median Income can get more help through EmPower+. This guide covers the six Clean Heat utilities, PSEG Long Island, village and co-op utilities, EmPower+, and the state geothermal tax credit.
           </p>
           <p className="text-sm text-gray-500">
             {nyIncentive.lastUpdated === nyIncentive.lastVerified ? (
@@ -139,28 +139,28 @@ export default function NewYorkPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The Short Version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; NYS Clean Heat: $1,000&ndash;$12,000</p>
-              <p className="text-sm text-green-900">Reauthorized 2026&ndash;2030 with $5.36 billion. Six utilities participate. Full fossil fuel removal earns the highest rebates. DAC areas get enhanced amounts at most utilities.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; NYS Clean Heat: up to $14,000</p>
+              <p className="text-sm text-green-900">Six utilities pay $7,000&ndash;$9,000 for a single-family home of 1,000 square feet or more that replaces and removes its fossil heating system, or $10,000&ndash;$14,000 if the home is weatherized. Keeping the old system pays less. Geothermal pays $15,000&ndash;$40,000 in an existing home.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; EmPower+ &amp; Sustainable Futures Program</p>
-              <p className="text-sm text-green-900">For income-eligible households under 80% of State or Area Median Income (SMI/AMI), in two tiers. Low-income is 60% or less: base $12,000 upstate or $14,000 downstate (downstate = Dutchess and Ulster counties and everything south of them). Moderate-income is under 80%: 50% of cost up to $6,000&ndash;$7,000. Sustainable Futures Program per-measure caps are additive on top, and low-income installations can be fully covered.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; EmPower+ for lower incomes</p>
+              <p className="text-sm text-green-900">For households under 80% of State or Area Median Income, whichever is higher. At or below 60%, it covers up to $12,000 upstate or $14,000 downstate. From 60% to 80%, it pays half the cost, up to $6,000 or $7,000. The Sustainable Futures Program can add up to $10,000 for a heat pump.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Total Potential Savings</p>
-              <p className="text-sm text-green-900">Above 80% SMI/AMI: $1,000&ndash;$12,000 through Clean Heat, depending on utility, category, dwelling type and DAC status. At or below 60%: EmPower+ low-income base plus additive Sustainable Futures Program caps. Between 60% and 80%: EmPower+&apos;s moderate pathway. Geothermal: $14,000&ndash;$40,000 plus 25% state tax credit up to $10,000.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Weatherized homes get more</p>
+              <p className="text-sm text-green-900">A home qualifies if it was built in 2011 or later, already had approved insulation work, or has a low enough heating load. When you remove the old system, that usually adds $5,000 upstate or $3,000 at Con Edison. Ask about it before you sign a contract.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">&#10007; Federal Tax Credits Expired</p>
-              <p className="text-sm text-red-900">Section 25C ($2,000) and Section 25D (30% geothermal) both ended December 31, 2025. NY&apos;s state programs more than compensate for most homeowners.</p>
+              <p className="text-sm text-red-900">Section 25C (up to $2,000) and Section 25D (30% for geothermal) ended December 31, 2025. New York&apos;s own 25% geothermal tax credit, up to $10,000, is still open.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; Gas-heated homes: generally not eligible for an EmPower+ heat pump</p>
-              <p className="text-sm text-amber-900">NYSERDA approves heat pumps based on your existing heating fuel and your home&apos;s insulation level. Homes heating with natural gas are generally not eligible, with availability limited to pilots in certain utility regions. Roughly 61% of New York homes heat with gas, so check before planning around EmPower+.</p>
+              <p className="font-semibold text-amber-800 mb-1">&#9888; Gas-heated homes: EmPower+ generally won&apos;t pay for a heat pump</p>
+              <p className="text-sm text-amber-900">EmPower+ looks at your current heating fuel, and homes with natural gas heat generally don&apos;t qualify for a heat pump. About 6 in 10 New York homes heat with gas. Clean Heat has no such limit, so a gas-heated home can use it at any income.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; Weatherization becomes mandatory for all Clean Heat incentives by March 1, 2028</p>
-              <p className="text-sm text-amber-900">The Weatherized Tier took effect <strong>September 1, 2026</strong> per Program Manual Version 2. The tier differentiates incentive rates; it does not change the project cost cap. It&apos;s optional through 2027, but weatherization becomes <strong>mandatory by March 1, 2028</strong> (at a standard still to be defined) &mdash; meaning homes will eventually need to meet weatherization standards to receive any Clean Heat incentive.</p>
+              <p className="font-semibold text-amber-800 mb-1">&#9888; Weatherization will be required by March 1, 2028</p>
+              <p className="text-sm text-amber-900">By then, every Clean Heat rebate will require a weatherized home, at a standard the state hasn&apos;t published. Until then, a home that isn&apos;t weatherized can still get the lower, standard amount.</p>
             </div>
           </div>
         </div>
@@ -172,7 +172,7 @@ export default function NewYorkPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal Tax Credits Have Ended</h2>
           <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
             <p className="text-red-900 leading-relaxed">
-              <strong>Section 25C</strong> (up to $2,000/year for heat pumps) and <strong>Section 25D</strong> (30% for geothermal) both expired <strong>December 31, 2025</strong> under the One Big Beautiful Bill Act. No federal tax credit is available for 2026 installations. New York&apos;s state programs more than compensate &mdash; NYS Clean Heat offers up to $12,000 for air-source and $40,000 for geothermal, significantly more than the expired federal credits. For details, see our{" "}
+              <strong>Section 25C</strong> (up to $2,000/year for heat pumps) and <strong>Section 25D</strong> (30% for geothermal) both expired <strong>December 31, 2025</strong> under the One Big Beautiful Bill Act. No federal tax credit is available for 2026 installations. New York&apos;s Clean Heat rebates are still open: up to $14,000 for air-source and $40,000 for geothermal. For details, see our{" "}
               <Link href="/federal-heat-pump-tax-credit-expired" className="text-red-700 underline hover:text-red-900">
                 federal heat pump tax credit explainer
               </Link>.
@@ -187,254 +187,218 @@ export default function NewYorkPage() {
       {/* 5. NYS Clean Heat / Primary */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">NYS Clean Heat Program &mdash; The Flagship</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">NYS Clean Heat: the main program</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The NYS Clean Heat program is the primary heat pump incentive for New York homeowners. Reauthorized for 2026&ndash;2030 with approximately <strong>$5.36 billion</strong>, it&apos;s administered jointly by NYSERDA and six major utilities. The 2026 cycle introduced flat-rate incentives per project (replacing the old per-Btuh model), a new Weatherized Tier, and higher caps.
+            NYS Clean Heat is the main heat pump rebate for New York homeowners. Six electric utilities run it with NYSERDA: Con Edison, National Grid, NYSEG, RG&amp;E, Orange &amp; Rockland, and Central Hudson. It covers existing homes with one to four units. New homes can only get the geothermal and water heater rebates. These amounts come from the current program manual, which took effect September 1, 2026.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">&#9888; Common Mistake: Choosing a Non-Participating Contractor</p>
-            <p className="text-sm text-amber-900">All systems must be on the NEEP Cold Climate ASHP Product List (rated to -15&#176;F), sized to meet 90&ndash;120% of design heating load via Manual J calculation, and installed by a NYS Clean Heat Participating Contractor. The incentive is applied directly to your contractor&apos;s invoice. If your contractor isn&apos;t enrolled, you get nothing.</p>
+            <p className="font-semibold text-amber-800 mb-1">&#9888; You must use a participating contractor</p>
+            <p className="text-sm text-amber-900">If a NYS Clean Heat Participating Contractor doesn&apos;t install the system, you get nothing. Heat pump water heaters are the exception. At Con Edison, the rebate comes off your invoice. Upstate, it&apos;s either a discount or a check after installation, so ask which. An air-source heat pump must be a cold-climate model, and any system has to cover your home&apos;s full heating load.</p>
           </div>
 
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">If you remove your old fossil heating system</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Incentive caps: <strong>70% of project cost</strong>, or <strong>85%</strong> in Central Hudson territory or on a DAC project receiving DAC-specific incentives. The Weatherized Tier changes which rate applies, not the cap.
+            This pays the most. The heat pump has to become the only heating system. DAC means a disadvantaged community, which you can look up by address on <a href="https://www.nyserda.ny.gov/ny/Disadvantaged-Communities" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">NYSERDA&apos;s map</a>.
           </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Con Edison (NYC &amp; Westchester)</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Con Edison does not offer plain Category 2 (full-load heating with the fossil system
-            retained). Its fossil-removal option is Category 2b, which the Weatherized Tier split into
-            two rates on September 1, 2026.
-          </p>
-          <p className="font-semibold text-gray-900 mb-2">Category 2b &mdash; fossil system removed or disabled (Option 1)</p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Rate tier</th>
-                  <th className="text-left p-3 font-semibold">Apartment</th>
-                  <th className="text-left p-3 font-semibold">Single family</th>
+                  <th className="text-left p-3 font-semibold">Single-family home</th>
+                  <th className="text-left p-3 font-semibold">Standard</th>
+                  <th className="text-left p-3 font-semibold">Weatherized</th>
+                  <th className="text-left p-3 font-semibold">Standard, DAC</th>
+                  <th className="text-left p-3 font-semibold">Weatherized, DAC</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Weatherized, DAC</td>
-                  <td className="p-3 font-semibold">$5,500</td>
+                <tr className="border-b">
+                  <td className="p-3">Con Edison</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$10,000</td>
+                  <td className="p-3 font-semibold">$8,000</td>
                   <td className="p-3 font-semibold">$11,000</td>
                 </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Weatherized, non-DAC</td>
-                  <td className="p-3 font-semibold">$5,000</td>
-                  <td className="p-3 font-semibold">$10,000</td>
+                <tr className="border-b">
+                  <td className="p-3">National Grid</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$12,000</td>
+                  <td className="p-3 font-semibold">$9,000</td>
+                  <td className="p-3 font-semibold">$14,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Standard, DAC</td>
+                  <td className="p-3">NYSEG and RG&amp;E</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$12,000</td>
+                  <td className="p-3 font-semibold">$8,000</td>
+                  <td className="p-3 font-semibold">$13,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Orange &amp; Rockland</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$12,000</td>
+                  <td className="p-3 font-semibold">$9,000</td>
+                  <td className="p-3 font-semibold">$14,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Central Hudson</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                  <td className="p-3 font-semibold">$12,000</td>
+                  <td className="p-3 text-gray-500">Same</td>
+                  <td className="p-3 text-gray-500">Same</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">If you keep your old system as backup</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The heat pump still has to cover your whole heating load, and you can&apos;t install a new gas, oil, or propane system with it. Con Edison requires controls that run the two systems together, and it has no weatherized rate here.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Single-family home</th>
+                  <th className="text-left p-3 font-semibold">Standard</th>
+                  <th className="text-left p-3 font-semibold">Weatherized</th>
+                  <th className="text-left p-3 font-semibold">Standard, DAC</th>
+                  <th className="text-left p-3 font-semibold">Weatherized, DAC</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Con Edison</td>
+                  <td className="p-3 font-semibold">$2,500</td>
+                  <td className="p-3 text-gray-500">&mdash;</td>
+                  <td className="p-3 font-semibold">$4,500</td>
+                  <td className="p-3 text-gray-500">&mdash;</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">National Grid</td>
                   <td className="p-3 font-semibold">$4,000</td>
                   <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Standard, non-DAC</td>
-                  <td className="p-3 font-semibold">$3,500</td>
-                  <td className="p-3 font-semibold">$7,000</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p className="font-semibold text-gray-900 mb-2">Con Edison &mdash; other categories</p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Category</th>
-                  <th className="text-left p-3 font-semibold">Amount</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 2a &mdash; integrated controls (fossil system retained)</td>
-                  <td className="p-3 font-semibold">$1,000 apartment / $2,500 single family; $2,000 / $4,500 in a DAC</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 4 &mdash; partial to full load, requires decommissioning</td>
-                  <td className="p-3 font-semibold">$1,500 apartment / $4,000 single family</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 3 &mdash; GSHP, whole building</td>
-                  <td className="p-3 font-semibold">$30,000; $40,000 in a DAC</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 5a &mdash; heat pump water heater (midstream)</td>
-                  <td className="p-3 font-semibold">$1,000</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-sm text-gray-600 mb-6">
-            Category 2a and Category 4 carry no Weatherized Tier split. Category 4 applies when a
-            previous partial heat pump incentive is followed by removing or disabling the old fossil
-            heating, and requires decommissioning.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">National Grid (Upstate NY)</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            National Grid switched to flat-rate per-project incentives in 2026 (replacing the old per-Btuh model).
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Category</th>
-                  <th className="text-left p-3 font-semibold">Non-DAC (SF)</th>
-                  <th className="text-left p-3 font-semibold">DAC (SF)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Cat. 2b &mdash; Full load, fossil removed</td>
-                  <td className="p-3 font-semibold">$10,000</td>
-                  <td className="p-3 font-semibold">$12,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 2 &mdash; Full load, fossil retained</td>
                   <td className="p-3 font-semibold">$6,000</td>
-                  <td className="p-3 font-semibold">$8,000</td>
+                  <td className="p-3 font-semibold">$10,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Cat. 3 &mdash; GSHP retrofit</td>
+                  <td className="p-3">NYSEG and RG&amp;E</td>
+                  <td className="p-3 font-semibold">$4,000</td>
+                  <td className="p-3 font-semibold">$8,000</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                  <td className="p-3 font-semibold">$9,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Orange &amp; Rockland</td>
+                  <td className="p-3 font-semibold">$4,000</td>
+                  <td className="p-3 font-semibold">$8,000</td>
+                  <td className="p-3 font-semibold">$6,000</td>
+                  <td className="p-3 font-semibold">$10,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Central Hudson</td>
+                  <td className="p-3 font-semibold">$4,000</td>
+                  <td className="p-3 font-semibold">$8,000</td>
+                  <td className="p-3 text-gray-500">Same</td>
+                  <td className="p-3 text-gray-500">Same</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Geothermal in an existing home</h3>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Single-family home</th>
+                  <th className="text-left p-3 font-semibold">Standard</th>
+                  <th className="text-left p-3 font-semibold">Weatherized</th>
+                  <th className="text-left p-3 font-semibold">Standard, DAC</th>
+                  <th className="text-left p-3 font-semibold">Weatherized, DAC</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Con Edison (whole building)</td>
+                  <td className="p-3 font-semibold">$25,000</td>
+                  <td className="p-3 font-semibold">$30,000</td>
+                  <td className="p-3 font-semibold">$35,000</td>
+                  <td className="p-3 font-semibold">$40,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">National Grid</td>
+                  <td className="p-3 font-semibold">$18,000</td>
+                  <td className="p-3 font-semibold">$23,000</td>
+                  <td className="p-3 font-semibold">$23,000</td>
+                  <td className="p-3 font-semibold">$28,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">NYSEG and RG&amp;E</td>
+                  <td className="p-3 font-semibold">$15,000</td>
+                  <td className="p-3 font-semibold">$20,000</td>
+                  <td className="p-3 font-semibold">$16,000</td>
+                  <td className="p-3 font-semibold">$21,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Orange &amp; Rockland</td>
+                  <td className="p-3 font-semibold">$18,000</td>
+                  <td className="p-3 font-semibold">$23,000</td>
                   <td className="p-3 font-semibold">$20,000</td>
                   <td className="p-3 font-semibold">$25,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Cat. 3 &mdash; GSHP new construction</td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                  <td className="p-3 font-semibold">$19,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 4 &mdash; Partial to full load</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 5 &mdash; HPWH</td>
-                  <td className="p-3 font-semibold">$1,250</td>
-                  <td className="p-3 font-semibold">$1,250</td>
+                  <td className="p-3">Central Hudson</td>
+                  <td className="p-3 font-semibold">$15,000</td>
+                  <td className="p-3 font-semibold">$20,000</td>
+                  <td className="p-3 text-gray-500">Same</td>
+                  <td className="p-3 text-gray-500">Same</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            At Con Edison, the old heating system has to come out. A new single-family home gets $8,000 to $20,000 for geothermal, depending on the utility. The state&apos;s 25% geothermal tax credit is separate.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Apartments, small homes, add-ons, and water heaters</h3>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            For air-source systems, apartments get about half the amounts above. So do single-family homes under 1,000 square feet, except at Con Edison. If you already have a cold-climate heat pump that heats part of a single-family home, adding enough to heat all of it pays $3,000 to $4,000. A heat pump water heater gets <strong>$1,250</strong>, or <strong>$1,300</strong> at Con Edison.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            Clean Heat pays up to <strong>70% of the project cost</strong>. The limit is <strong>85%</strong> in a disadvantaged community or anywhere in Central Hudson territory.
+          </p>
         </div>
       </section>
 
       {/* 6. More Utilities */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Other Utility Programs</h2>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Central Hudson (Mid-Hudson Valley)</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Central Hudson uniquely applies the <strong>85% project cost cap to all customers</strong> regardless of DAC status &mdash; the most generous cap structure among upstate utilities.
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Category</th>
-                  <th className="text-left p-3 font-semibold">Single Family</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Cat. 2b &mdash; Full load, fossil removed</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 2 &mdash; Full load, fossil retained</td>
-                  <td className="p-3 font-semibold">$5,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 3 &mdash; GSHP retrofit</td>
-                  <td className="p-3 font-semibold">$18,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 4 &mdash; Partial to full load</td>
-                  <td className="p-3 font-semibold">$3,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 5 &mdash; HPWH</td>
-                  <td className="p-3 font-semibold">$1,250</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Orange &amp; Rockland (Lower Hudson Valley)</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            O&amp;R publishes no rebate amounts on its own site &mdash; incentives flow through NYS Clean Heat Participating Contractors. Single-family amounts per the 2026 Program Manual:
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Category</th>
-                  <th className="text-left p-3 font-semibold">Non-DAC (SF)</th>
-                  <th className="text-left p-3 font-semibold">DAC (SF)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Cat. 2b &mdash; Full load, fossil removed</td>
-                  <td className="p-3 font-semibold">$9,000</td>
-                  <td className="p-3 font-semibold">$10,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 2 &mdash; Full load, fossil retained</td>
-                  <td className="p-3 font-semibold">$5,000</td>
-                  <td className="p-3 font-semibold">$6,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 3 &mdash; GSHP retrofit</td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                  <td className="p-3 font-semibold">$15,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 4 &mdash; Partial to full load</td>
-                  <td className="p-3 font-semibold">$3,000</td>
-                  <td className="p-3 font-semibold">$3,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cat. 5 &mdash; HPWH</td>
-                  <td className="p-3 font-semibold">$1,250</td>
-                  <td className="p-3 font-semibold">$1,250</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Long Island, village, and co-op utilities</h2>
           <h3 className="text-lg font-semibold text-gray-900 mb-3">PSEG Long Island</h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            PSEG Long Island runs its own program outside NYS Clean Heat, with rebates tiered by income. Whole-house cold-climate air-source rebates for single-family homes run <strong>$4,000</strong> (market rate), <strong>$5,000</strong> (DAC or moderate income, below 80% AMI), and <strong>$7,500</strong> (low income, below 60% AMI). Geothermal is far larger &mdash; up to <strong>$24,000 per dwelling</strong> for new systems at the low-income rate. Systems must be NEEP-listed, sized to 100&ndash;120% of the dwelling&apos;s heating load via Manual J, and installed by a participating Home Comfort Partner. PSEG Long Island&apos;s tiers key on AMI alone, while EmPower+ uses the greater of State or Area Median Income at the same 60% and 80% thresholds. And for downstate EmPower+ projects, PSEG Home Comfort and Home Performance incentives are <strong>deducted from</strong> the EmPower+ cap rather than stacked on top of it.
+          <p className="text-gray-700 leading-relaxed mb-4">
+            PSEG Long Island runs its own program. For a whole-house cold-climate heat pump in a single-family home, it pays <strong>$4,000</strong> at market rate, <strong>$5,000</strong> in a disadvantaged community or below 80% of Area Median Income, and <strong>$7,500</strong> below 60%. The system has to cover 100&ndash;120% of the home&apos;s heating load, and a participating contractor has to sell and install it. An old fossil system can stay only as backup. A heat pump water heater gets up to <strong>$1,200</strong>. If you use EmPower+, PSEG Long Island&apos;s Home Comfort rebates are subtracted from your EmPower+ limit.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Geothermal (per dwelling)</th>
+                  <th className="text-left p-3 font-semibold">Geothermal, per dwelling</th>
                   <th className="text-left p-3 font-semibold">Market rate</th>
-                  <th className="text-left p-3 font-semibold">DAC / moderate income</th>
+                  <th className="text-left p-3 font-semibold">DAC or moderate income</th>
                   <th className="text-left p-3 font-semibold">Low income</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">New system</td>
+                  <td className="p-3">First geothermal system</td>
                   <td className="p-3 font-semibold">$12,000</td>
                   <td className="p-3 font-semibold">$15,000</td>
                   <td className="p-3 font-semibold">$24,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Retrofit</td>
+                  <td className="p-3">Replacing an existing geothermal system</td>
                   <td className="p-3 font-semibold">$6,000</td>
                   <td className="p-3 font-semibold">$7,500</td>
                   <td className="p-3 font-semibold">$12,000</td>
@@ -443,9 +407,53 @@ export default function NewYorkPage() {
             </table>
           </div>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">NYSEG &amp; RG&amp;E (Southern Tier, Rochester)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Village and city electric utilities</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Homes served by a village or city electric utility can&apos;t use Clean Heat. 38 of those utilities belong to the Independent Energy Efficiency Program (IEEP), which has its own rebates for existing homes. Each utility chooses which ones to offer, so confirm with yours before you buy. We confirmed these amounts at Solvay, Endicott, and Springville, for equipment bought on or after October 1, 2026.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">IEEP rebate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Cold-climate central heat pump</td>
+                  <td className="p-3 font-semibold">$3,200</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Cold-climate mini-split for the whole heating load</td>
+                  <td className="p-3 font-semibold">$3,200</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Cold-climate mini-split for part of the heating load</td>
+                  <td className="p-3 font-semibold">$1,600, up to two</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Hybrid system with gas or propane backup (95% AFUE or better)</td>
+                  <td className="p-3 font-semibold">$4,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ground-source heat pump</td>
+                  <td className="p-3 font-semibold">$6,000 per unit</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">$1,250</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Install the equipment and apply within six months of purchase. A certified contractor has to install the heat pump, and each customer can apply once a year. One application can cover more than one item, such as two mini-splits. Anything over $3,275 needs approval first, and you can&apos;t use other state program money for the same equipment. IEEP&apos;s number is (833) 239-0164.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Rural electric co-ops</h3>
           <p className="text-gray-700 leading-relaxed">
-            NYSEG and RG&amp;E ended their standalone residential rebate programs on June 30, 2025. All heat pump incentives now flow exclusively through NYS Clean Heat via Participating Contractors. Under the 2026 Program Manual, both pay <strong>$6,000</strong> for single-family full-load projects with fossil retained and <strong>$10,000</strong> with full fossil removal (NYSEG adds $1,000 in DACs; RG&amp;E&apos;s DAC adder applies only to apartments). GSHP retrofits earn <strong>$17,000</strong> ($18,000 in DACs).
+            Otsego Electric Cooperative pays up to <strong>$2,500</strong> for an air-source or ground-source heat pump, or half that if the old system stays as backup. Its yearly budget is limited, so call (607) 293-6622 before you buy. We couldn&apos;t confirm current amounts at New York&apos;s other electric co-ops, so call yours.
           </p>
         </div>
       </section>
@@ -453,38 +461,73 @@ export default function NewYorkPage() {
       {/* 7. EmPower+ / HEAR */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">EmPower+, Sustainable Futures Program &amp; Federal HEAR</h2>
-
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">EmPower+ for households under 80% of median income</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">&#9888; Check these two gates before the amounts</p>
-            <p className="text-sm text-amber-900 mb-2">
-              <strong>Heating fuel.</strong> NYSERDA decides whether a heat pump is approvable based on your
-              existing heating fuel and your home&apos;s current insulation level. Homes heating with
-              <strong> natural gas are generally not eligible</strong> for a heat pump through EmPower+:
-              NYSERDA is still determining when a heat pump is an affordable replacement for gas, and
-              availability is limited to pilots in certain utility regions &mdash; including the Energy
-              Affordability Guarantee program administered by the Department of Public Service. Roughly
-              61% of New York homes heat with natural gas, so confirm your region applies before planning
-              around EmPower+.
-            </p>
-            <p className="text-sm text-amber-900">
-              <strong>Insulation.</strong> EmPower+ also sets a minimum insulation level a home must meet
-              before a heat pump is installed. The EmPower+ Program Manual defines it in Table 7. We have
-              not been able to retrieve those figures and will not guess them &mdash; ask NYSERDA or your
-              contractor what your home needs before assuming a heat pump is approvable.
-            </p>
+            <p className="font-semibold text-amber-800 mb-1">&#9888; Check these two rules first</p>
+            <p className="text-sm text-amber-900 mb-2"><strong>Heating fuel.</strong> Homes that heat with natural gas generally can&apos;t get a heat pump through EmPower+. Homes that heat with oil, propane, kerosene, wood, or electric resistance can. The old system also has to be more than five years old.</p>
+            <p className="text-sm text-amber-900"><strong>Insulation.</strong> The program manual sets minimum levels before it approves a heat pump in a one- to four-family home: attic R-40 on average, outside walls R-11, rim joists and above-ground foundation walls R-14, and a tested air leakage rate of 10 air changes per hour or less (14 for homes under 1,000 square feet). If your home falls short, EmPower+ can pay for insulation first.</p>
           </div>
-
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Share of State or Area Median Income, whichever is higher</th>
+                  <th className="text-left p-3 font-semibold">60% or less</th>
+                  <th className="text-left p-3 font-semibold">Over 60%, under 80%</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Share of the cost covered</td>
+                  <td className="p-3 font-semibold">100%</td>
+                  <td className="p-3 font-semibold">50%</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Limit upstate</td>
+                  <td className="p-3 font-semibold">$12,000</td>
+                  <td className="p-3 font-semibold">$6,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Limit downstate</td>
+                  <td className="p-3 font-semibold">$14,000</td>
+                  <td className="p-3 font-semibold">$7,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Extra for an air-source or ground-source heat pump</td>
+                  <td className="p-3 font-semibold">$10,000</td>
+                  <td className="p-3 font-semibold">$10,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Extra for a heat pump water heater</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Extra for an electrical panel</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Extra for wiring</td>
+                  <td className="p-3 font-semibold">$2,500</td>
+                  <td className="p-3 font-semibold">$2,500</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            New York was the <strong>first state</strong> to launch IRA-funded home energy rebates (June 2024). EmPower+ covers low-income households&apos; improvements at no cost up to <strong>$12,000</strong> per project upstate or <strong>$14,000</strong> downstate (moderate-income households get 50% coverage up to $6,000&ndash;$7,000). NYSERDA now publishes its per-measure equipment caps under the <strong>Sustainable Futures Program</strong>, additive to those EmPower+ caps: <strong>$10,000</strong> for an air-source heat pump, <strong>$10,000</strong> for ground-source, <strong>$5,000</strong> for a heat pump water heater, <strong>$5,000</strong> for a panel box, and <strong>$2,500</strong> for electrical wiring. Federal HEAR funding through EmPower+ covers <strong>$1,600</strong> for air sealing, insulation, and ventilation &mdash; but only on projects that do <strong>not</strong> include a heat pump or heat pump water heater, and Sustainable Futures Program funding cannot be combined with IRA HEAR on the same project. A heat pump project is therefore the EmPower+ cap plus Sustainable Futures Program amounts, with <strong>no HEAR</strong>. IRA appliance rebates (up to $840, including heat pump clothes dryers) run through NYSERDA&apos;s Appliance Upgrade Program, which <strong>cannot run concurrently with EmPower+</strong> &mdash; a household uses one program at a time, to stay under the $14,000 federal HEAR limit.
+            Downstate means Dutchess and Ulster counties and every county south of them. The extra amounts come from the state&apos;s Sustainable Futures Program.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Households at or below <strong>60% of the State or Area Median Income (SMI/AMI, whichever is greater)</strong> &mdash; EmPower+&apos;s low-income tier &mdash; can receive <strong>100% of project costs covered</strong> with zero out-of-pocket expense. Households under 80% fall in the moderate-income tier instead, at 50% of cost up to $6,000 upstate or $7,000 downstate. New York&apos;s separate HOMES allocation ($159.3 million for Home Efficiency Rebates) does not yet appear as a standalone consumer offering in NYSERDA&apos;s current program listings &mdash; moderate-income households access EmPower+&apos;s 50% pathway instead.
+            <strong>New for oil and propane homes:</strong> on December 18, 2026, NYSERDA told contractors about an EmPower+ offer that aims to cover the full cost for most customers who switch from delivered fuel to heat pumps for heating and hot water. Weatherization comes first. Low-income households can apply now, and contractors can start submitting projects in early January 2027. NYSERDA plans to add moderate-income households in 2027.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Federal HEAR money in EmPower+ pays up to <strong>$1,600</strong> for insulation, air sealing, and ventilation, and only on projects without a heat pump or heat pump water heater. NYSERDA&apos;s separate Appliance Upgrade Program has rebates for heat pump clothes dryers, but you can&apos;t use it and EmPower+ at the same time. New York hasn&apos;t launched its federal HOMES rebates.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">EmPower+ and Clean Heat: Choose One Per Measure</p>
-            <p className="text-sm text-blue-900">EmPower+ and NYS Clean Heat utility incentives cannot be combined for the same installed measure. Income-eligible households should choose EmPower+ for the heat pump itself. Clean Heat can potentially cover other measures in the same project. Market-rate households above 80% SMI/AMI use Clean Heat as their primary pathway.</p>
+            <p className="font-semibold text-blue-800 mb-1">EmPower+ and Clean Heat: choose one</p>
+            <p className="text-sm text-blue-900">EmPower+ says one project can&apos;t get money from both programs. If your income qualifies, compare them first. EmPower+ can cover the whole cost, but it leaves out most gas-heated homes.</p>
           </div>
         </div>
       </section>
@@ -492,18 +535,36 @@ export default function NewYorkPage() {
       {/* 8. Weatherized Tier */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherized Tier &mdash; In Effect Since September 1, 2026</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            The Weatherized Tier rewards homes meeting insulation and air-sealing standards with <strong>differentiated incentive rates</strong>: qualifying projects earn more, and non-qualifying projects earn <strong>less</strong> (Program Manual Version 2, section 2.1.5). At Con Edison that is no longer a projection: the standard-tier rate is below the weatherized rate in every cell of the table above. It does not change the project cost cap. Originally scheduled for March 1, 2026, the tier took effect <strong>September 1, 2026</strong> per Program Manual Version 2 (March 5, 2026), following an extension granted by the Secretary on February 27. It is optional for 2026&ndash;2027, but the Commission&apos;s order requires weatherization as a prerequisite for all Clean Heat incentives <strong>by March 1, 2028</strong>, at a standard still to be defined &mdash; meaning homes will eventually need to meet weatherization standards to receive any Clean Heat incentive.
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">How a home qualifies for the weatherized amount</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Your home only has to meet one of these three tests. Your contractor sends in the proof.
           </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Test</th>
+                  <th className="text-left p-3 font-semibold">What counts</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Newer home</td>
+                  <td className="p-3">Built in 2011 or later</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Past insulation work</td>
+                  <td className="p-3">Air sealing plus one other insulation measure through Con Edison Weather Ready &amp; Sealed, NYSEG or RG&amp;E Home Insulation and Air Sealing, or O&amp;R Sealed Comfort Plan. Attic or roof insulation through National Grid Total Home Comfort. Package A, B, or C from NYSERDA Comfort Home.</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Low heating load</td>
+                  <td className="p-3">Upstate: below 30 BTU per hour per square foot for homes under 1,000 square feet, 25 for 1,000 to 1,999, and 20 for 2,000 or more. Con Edison: 27, 22, and 16.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p className="text-gray-700 leading-relaxed">
-            Con Edison&apos;s published rates are now split in two: a weatherized rate and a standard
-            rate. On a non-DAC single-family Category 2b project the difference is <strong>$10,000</strong>{" "}
-            weatherized against <strong>$7,000</strong> standard &mdash; $3,000 of real money riding on which
-            tier a project lands in (Con Edison rate pages, read 2026-09-08). NYSERDA has not published the qualification standard &mdash; Program Manual Version 2
-            announces the tier without defining it, and Con Edison states that an approved contractor
-            determines which tier a project qualifies for. Ask your contractor which rate applies before
-            signing.
+            If your home doesn&apos;t qualify yet, price the insulation first. Upstate, it can raise the rebate from $7,000 to $12,000 when you remove the old system. Ask which insulation package counts before you start. This tier is a bridge to March 1, 2028, when weatherization becomes a condition of every Clean Heat rebate.
           </p>
         </div>
       </section>
@@ -511,61 +572,56 @@ export default function NewYorkPage() {
       {/* 9. Stacking */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">What you could pay on a $20,000 project</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            <strong>Important:</strong> EmPower+ and NYS Clean Heat utility incentives <strong>cannot be combined</strong> for the same installed measure. Income-eligible households must choose one pathway. However, different programs can cover different measures in the same project (e.g., Clean Heat for the heat pump, EmPower+ for weatherization). For a typical <strong>$20,000</strong> whole-home heat pump installation:
+            These examples are for a single-family home of 1,000 square feet or more that replaces and removes its old fossil heating system.
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 80% SMI/AMI &mdash; Con Edison (Non-DAC)</p>
+              <p className="font-semibold text-gray-900 mb-2">Con Edison, outside a disadvantaged community</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Clean Heat Cat. 2b, single family, standard tier: $7,000</li>
-                <li>Same project on the weatherized tier: $10,000</li>
-                <li>Cap: 70% of $20,000 = $14,000</li>
-                <li>Federal tax credit: $0 (expired)</li>
+                <li>Standard: $7,000</li>
+                <li>Weatherized: $10,000</li>
+                <li>Limit: 70% of the cost, or $14,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$7,000 standard, ~$10,000 weatherized</p>
+              <p className="font-semibold text-green-700 mt-2">You pay about $13,000, or $10,000 weatherized</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 80% SMI/AMI &mdash; National Grid (DAC)</p>
+              <p className="font-semibold text-gray-900 mb-2">National Grid, in a disadvantaged community</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Clean Heat Cat. 2b (fossil removed): $12,000</li>
-                <li>Cap: 85% of $20,000 = $17,000</li>
+                <li>Standard: $9,000</li>
+                <li>Weatherized: $14,000</li>
+                <li>Limit: 85% of the cost, or $17,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$12,000</p>
+              <p className="font-semibold text-green-700 mt-2">You pay about $11,000, or $6,000 weatherized</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">At or Below 60% SMI/AMI &mdash; EmPower+ (Best Case)</p>
+              <p className="font-semibold text-green-800 mb-2">EmPower+, at or below 60% of median income</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>EmPower+ base (low-income): $12,000 upstate / $14,000 downstate</li>
-                <li>Sustainable Futures Program, additive: $10,000 air-source or ground-source heat pump, $5,000 heat pump water heater, $5,000 panel box, $2,500 wiring</li>
-                <li>No IRA HEAR on this project: the $1,600 insulation, ventilation and air-sealing money is only for projects without a heat pump or heat pump water heater, and Sustainable Futures Program funding cannot be combined with HEAR</li>
-                <li>Coverage: up to 100% of project costs</li>
-                <li>Note: cannot also receive Clean Heat for same HP</li>
+                <li>Up to $12,000 upstate or $14,000 downstate</li>
+                <li>Up to $10,000 more for the heat pump, plus extra for electrical work</li>
+                <li>Can&apos;t be combined with Clean Heat</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: project fully covered &mdash; free</p>
+              <p className="font-semibold text-green-700 mt-2">You may pay nothing</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Between 60% and 80% SMI/AMI &mdash; EmPower+ (Moderate Tier)</p>
+              <p className="font-semibold text-green-800 mb-2">EmPower+, over 60% and under 80% of median income</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>EmPower+ moderate: 50% of cost, up to $6,000 upstate / $7,000 downstate</li>
-                <li>Sustainable Futures Program, additive: $10,000 air-source or ground-source heat pump, $5,000 heat pump water heater, $5,000 panel box, $2,500 wiring</li>
-                <li>No IRA HEAR on this project, for the same two reasons as above</li>
-                <li>Note: cannot also receive Clean Heat for same HP</li>
+                <li>Half the cost, up to $6,000 upstate or $7,000 downstate</li>
+                <li>Up to $10,000 more for the heat pump, plus extra for electrical work</li>
+                <li>Can&apos;t be combined with Clean Heat</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: the moderate cap plus whichever Sustainable Futures Program measures apply</p>
+              <p className="font-semibold text-green-700 mt-2">Ask your contractor for the exact split in writing</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
-            <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">
-              For a $20,000 whole-home system with full fossil removal: market-rate homeowners in non-DAC areas pay <strong>$10,000&ndash;$13,000 out of pocket</strong> (rebates run $7,000&ndash;$10,000 across the six Clean Heat utilities; PSEG Long Island&apos;s separate program pays $4,000&ndash;$7,500 for air-source). DAC-area homeowners pay <strong>$8,000&ndash;$12,000</strong> (rebates $8,000&ndash;$12,000 &mdash; except Central Hudson, which pays the same $8,000 with or without DAC status). Keeping the fossil system on integrated controls (Category 2a) instead of removing it cuts the rebate sharply &mdash; $2,500 for a single-family home at Con Edison, $1,000 for an apartment. Income-eligible households through EmPower+ may pay <strong>$0</strong>. On-Bill Recovery Loans and NYSERDA Smart Energy Loans can finance remaining costs.
-            </p>
+            <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
+            <p className="text-sm text-gray-700">Outside a disadvantaged community, a $20,000 project costs about <strong>$13,000</strong> after the standard rebate, or <strong>$8,000 to $10,000</strong> if your home is weatherized. In a disadvantaged community, it&apos;s about <strong>$11,000 to $12,000</strong>, or <strong>$6,000 to $9,000</strong> weatherized. Central Hudson pays the same either way. If you keep the old system, standard rebates drop to $4,000&ndash;$6,000 upstate and $2,500&ndash;$4,500 at Con Edison. On Long Island, the rebate is $4,000&ndash;$7,500.</p>
           </div>
         </div>
       </section>
@@ -573,17 +629,17 @@ export default function NewYorkPage() {
       {/* 10. Weatherization / All-Electric Act */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization and All-Electric Building Act</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Free weatherization and the all-electric law</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>Weatherization:</strong> EmPower+ provides free weatherization services (insulation, air sealing, heating system replacement) for income-eligible households. WAP is also available through local Community Action Agencies for households at or below 60% of State Median Income.
+            <strong>Weatherization:</strong> EmPower+ includes a free home energy assessment. New York&apos;s Weatherization Assistance Program also does free energy work for income-eligible homeowners and some renters through local providers. For general questions, call (518) 474-5700.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>All-Electric Building Act:</strong> Effective January 1, 2026, New York became the first state to require all-electric equipment in new construction of seven stories or fewer &mdash; no gas furnaces, stoves, or water heaters. This applies only to new construction, not existing homes. The Climate Action Council has recommended eventually prohibiting new fossil fuel furnace installations in existing homes when systems reach end of life, but this is not yet law.
+            <strong>All-Electric Buildings Act:</strong> New York passed a law requiring all-electric equipment in most new buildings of seven stories or fewer. It was due to start at the end of 2025, but the state agreed in court to suspend it. A federal appeals court upheld the law in June 2026. The Department of State&apos;s latest notice, dated July 2, 2026, says the rule still isn&apos;t in effect. It covers new buildings only. If you&apos;re building a home, ask your building department for the current rule.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">&#10003; Best Candidates for a Heat Pump in New York</p>
-            <p className="text-sm text-green-900">Income-eligible households (EmPower+ base plus additive Sustainable Futures Program caps &mdash; potentially free). Homeowners in DAC areas ($10,000&ndash;$12,000 Clean Heat at most utilities + 85% cap). Oil-heated homes (highest fuel cost savings + strongest rebate tiers for fossil fuel removal). Anyone with a Weatherized Tier-qualifying home (higher rate tier; the cap is unchanged).</p>
+            <p className="text-sm text-green-900">Homes built in 2011 or later, or already insulated through an approved program, because they get the higher Clean Heat amounts. Households under 80% of median income that heat with oil, propane, or electric resistance, because EmPower+ can cover much or all of the cost. Homes in a disadvantaged community, where most Clean Heat utilities pay $1,000 to $2,000 more.</p>
           </div>
         </div>
       </section>
@@ -593,43 +649,58 @@ export default function NewYorkPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Climate Context</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            New York spans climate zones 4A (NYC, Long Island) through 6A (Adirondacks, far upstate). All NYS Clean Heat&ndash;qualifying equipment must be on the NEEP Cold Climate Product List, rated to -15&#176;F.
+            New York has three climate zones: 4A (New York City, Long Island, and Westchester), 5A, and 6A (the Adirondacks and other northern areas). Clean Heat only pays for cold-climate air-source heat pumps.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Location</th>
-                  <th className="text-left p-3 font-semibold">ASHRAE 99% Design Temp</th>
-                  <th className="text-left p-3 font-semibold">Climate Zone</th>
+                  <th className="text-left p-3 font-semibold">Location (county)</th>
+                  <th className="text-left p-3 font-semibold">Heating design temperature (99%)</th>
+                  <th className="text-left p-3 font-semibold">Climate zone</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">New York City</td>
-                  <td className="p-3 font-semibold">~11&#176;F</td>
+                  <td className="p-3">New York City (New York)</td>
+                  <td className="p-3 font-semibold">9&#176;F</td>
                   <td className="p-3">4A</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Albany</td>
-                  <td className="p-3 font-semibold">~-2&#176;F</td>
+                  <td className="p-3">Long Island (Suffolk)</td>
+                  <td className="p-3 font-semibold">7&#176;F</td>
+                  <td className="p-3">4A</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Rochester (Monroe)</td>
+                  <td className="p-3 font-semibold">6&#176;F</td>
                   <td className="p-3">5A</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Buffalo</td>
-                  <td className="p-3 font-semibold">~2&#176;F</td>
+                  <td className="p-3">Buffalo (Erie)</td>
+                  <td className="p-3 font-semibold">5&#176;F</td>
                   <td className="p-3">5A</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Syracuse</td>
-                  <td className="p-3 font-semibold">~-2&#176;F</td>
+                  <td className="p-3">Syracuse (Onondaga)</td>
+                  <td className="p-3 font-semibold">0&#176;F</td>
                   <td className="p-3">5A</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Albany (Albany)</td>
+                  <td className="p-3 font-semibold">-3&#176;F</td>
+                  <td className="p-3">5A</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Adirondacks (Essex)</td>
+                  <td className="p-3 font-semibold">-12&#176;F</td>
+                  <td className="p-3">6A</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            Approximately 61% of NY homes heat with natural gas, 17% with fuel oil, and 16% with electricity (EIA RECS 2020). New York&apos;s fuel-oil share is among the highest in the nation, which makes it one of the most compelling states for heat pump economics. For more on energy storage, see our{" "}
+            About 6 in 10 New York homes heat with natural gas, 1 in 5 with oil or another petroleum fuel, and 1 in 6 with electricity, according to the U.S. Energy Information Administration. For more on energy storage, see our{" "}
             <Link href="/battery" className="text-brand-600 hover:underline">home battery guide</Link>.
           </p>
         </div>
@@ -643,29 +714,29 @@ export default function NewYorkPage() {
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
-                <p className="font-semibold text-gray-900">Contact a NYS Clean Heat Participating Contractor</p>
-                <p className="text-sm text-gray-700">Find contractors at cleanheat.ny.gov. The incentive is applied directly to your invoice &mdash; you see the reduced price upfront.</p>
+                <p className="font-semibold text-gray-900">Find a participating contractor</p>
+                <p className="text-sm text-gray-700">cleanheat.ny.gov lists them. Ask whether the rebate comes off your bill or arrives later as a check. On Long Island, use PSEG Long Island&apos;s list. If you have a village, city, or co-op utility, call it first.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
-                <p className="font-semibold text-gray-900">Check Income Eligibility for EmPower+</p>
-                <p className="text-sm text-gray-700">If you may qualify (under 80% of State or Area Median Income), apply at nyserda.ny.gov or call 1-866-NYSERDA. Households at or below 60% reach the low-income tier, which is the no-cost base plus additive Sustainable Futures Program caps.</p>
+                <p className="font-semibold text-gray-900">Check your income before you sign</p>
+                <p className="text-sm text-gray-700">If your income may be under 80% of State or Area Median Income, look at EmPower+ first. Apply at nyserda.ny.gov or call 1-866-NYSERDA. One project can&apos;t use both EmPower+ and Clean Heat.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
-                <p className="font-semibold text-gray-900">Pursue the Weatherized Tier</p>
-                <p className="text-sm text-gray-700">Ask your contractor which rate tier applies to your project &mdash; Con Edison states that an approved contractor determines it. The tier took effect September 1, 2026 per Program Manual Version 2. Qualifying moves a project to the higher rate tier. It does not change the project cost cap.</p>
+                <p className="font-semibold text-gray-900">Ask which rate your home qualifies for</p>
+                <p className="text-sm text-gray-700">When you remove the old system, the weatherized rate usually pays $3,000 to $5,000 more. Have your contractor confirm in writing which rate applies and what proof it needs.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
-                <p className="font-semibold text-gray-900">Apply for Financing If Needed</p>
-                <p className="text-sm text-gray-700">On-Bill Recovery Loans (payments capped at estimated energy savings) or NYSERDA Smart Energy Loans (low-interest) can cover remaining costs after incentives.</p>
+                <p className="font-semibold text-gray-900">Look at a state loan for the rest</p>
+                <p className="text-sm text-gray-700">NYSERDA&apos;s Green Jobs&ndash;Green New York loans go up to $25,000 and are only available through participating contractors.</p>
               </div>
             </div>
           </div>
@@ -678,20 +749,20 @@ export default function NewYorkPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">What to Watch</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Weatherized Tier &mdash; Qualification Standard Still Unpublished</p>
-              <p className="text-sm text-gray-600 mt-1">The tier took effect September 1, 2026 per Program Manual Version 2. NYSERDA has not published the qualification standard, and Con Edison states that an approved contractor determines which tier a project qualifies for. Qualifying homes move to the higher rate tier; non-qualifying projects earn less &mdash; $7,000 rather than $10,000 on a non-DAC single-family Con Edison project. The tier does not change the project cost cap.</p>
+              <p className="font-semibold text-gray-900">New EmPower+ offer for oil and propane homes</p>
+              <p className="text-sm text-gray-600 mt-1">Contractors can start submitting projects in early January 2027, and NYSERDA plans to explain the process on January 8. Ask an EmPower+ contractor what it covers for your home.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA Funding Runway</p>
-              <p className="text-sm text-gray-600 mt-1">HEAR and HOMES funds remain available until expended or September 30, 2031. The OBBBA did not repeal IRA rebate allocations. New York has already been distributing funds through EmPower+ since June 2024. DOE&apos;s May 2026 rules (Program Notice 26-2) removed fuel switching from HEAR nationwide; that conformance deadline has passed. NYSERDA now publishes its per-measure equipment caps under the Sustainable Futures Program; IRA HEAR money covers air sealing, insulation, and ventilation only on projects without a heat pump or heat pump water heater, and cannot be combined with Sustainable Futures Program funding. EmPower+ blends state and federal funding, so confirm with NYSERDA which pathway applies to your measures before starting a project.</p>
+              <p className="font-semibold text-gray-900">Federal rebate money</p>
+              <p className="text-sm text-gray-600 mt-1">HEAR and HOMES money stays available until it&apos;s spent or until September 30, 2031. DOE&apos;s May 2026 rules (Program Notice 26-2) ended HEAR rebates for replacing gas, oil, or propane equipment. EmPower+ pays for heat pumps with other money, so its heat pump help continues.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">2028 Weatherization Mandate</p>
-              <p className="text-sm text-gray-600 mt-1">By March 1, 2028, weatherization becomes a prerequisite for all Clean Heat incentives (the required standard is still to be defined). Qualifying now moves a project to the higher rate tier and avoids future compliance costs.</p>
+              <p className="font-semibold text-gray-900">Weatherization requirement in 2028</p>
+              <p className="text-sm text-gray-600 mt-1">By March 1, 2028, weatherization becomes a condition of every Clean Heat rebate. The program says the current weatherized tier is a bridge to that rule, and the final standard will be announced later.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">NY State Geothermal Tax Credit</p>
-              <p className="text-sm text-gray-600 mt-1">The 25% state geothermal tax credit (up to $10,000) remains active for 2026. Combined with Clean Heat rebates of $14,000&ndash;$40,000, this makes NY one of the best states for ground-source systems.</p>
+              <p className="font-semibold text-gray-900">State geothermal tax credit</p>
+              <p className="text-sm text-gray-600 mt-1">New York&apos;s credit is 25% of the cost, up to $10,000 for systems placed in service on or after July 1, 2025. Claim it with Form IT-267 for your New York residence. Unused credit carries forward for up to five years. It&apos;s refundable if your federal adjusted gross income is $90,000 or less, or $180,000 or less if you&apos;re married and filing jointly.</p>
             </div>
           </div>
         </div>
@@ -788,7 +859,7 @@ export default function NewYorkPage() {
               eligibility, or represent any incentive program. NYS Clean Heat
               rebate amounts vary by utility territory, DAC status, project
               category, and Weatherized Tier qualification. EmPower+ eligibility
-              requires income verification at or below 80% of State or Area
+              requires a verified income under 80% of State or Area
               Median Income. We verify status
               regularly but programs can change without notice. Always confirm
               current amounts and eligibility with your utility, NYSERDA, and

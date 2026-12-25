@@ -574,14 +574,18 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "NY",
     stateName: "New York",
     status: "open",
-    lastVerified: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "NYS Clean Heat (2026–2030) pays $1,000–$12,000 for air-source heat pumps and $14,000–$40,000 for geothermal, varying by utility, project category, dwelling type, DAC status, and the Weatherized Tier introduced September 1, 2026. EmPower+ covers households at or below 60% of SMI/AMI at $12,000 upstate or $14,000 downstate, and moderate-income households under 80% at 50% of cost up to $6,000–$7,000; Sustainable Futures Program per-measure caps are additive, but cannot combine with IRA HEAR, which is unavailable on any project including a heat pump. Homes heating with natural gas are generally not eligible for an EmPower+ heat pump, with pilot exceptions in some utility regions. A 25% geothermal tax credit (max $10,000) remains. Federal 25C/25D expired Dec 31, 2025.",
+      "NYS Clean Heat pays up to $14,000 for an air-source heat pump and $40,000 for geothermal. Since September 1, 2026, the top amounts go to weatherized homes, and other single-family homes of 1,000 square feet or more get $7,000–$9,000 when they remove the old fossil system. EmPower+ helps households under 80% of median income, but generally not homes that heat with natural gas. PSEG Long Island pays $4,000–$7,500, and many village utilities have their own rebates. A 25% geothermal tax credit (max $10,000) is still open. Federal 25C/25D expired Dec 31, 2025.",
     sources: [
       {
-        label: "NYS Clean Heat — Program Manual v2 (March 2026)",
-        url: "https://cleanheat.ny.gov/assets/pdf/NYS%20Clean%20Heat%20Program%20Manual%202025_v2.pdf",
+        label: "NYS Clean Heat — Program Manual v3 (September 2026)",
+        url: "https://visionelements.customerapplication.com/Framework/Ny_statewide/NYS-Clean-Heat-Program-Manual.Pdf",
+      },
+      {
+        label: "NYS Clean Heat — Contractor Toolkit (links the current manual)",
+        url: "https://nyscleanheat.com/",
       },
       {
         label: "NYSERDA — NYS Clean Heat Program",
@@ -591,7 +595,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
         label: "NYSERDA — EmPower+",
         url: "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program",
       },
-      // VERSION-ENCODED URL. The /uploads/2026/09/ path carries the revision, so a
+      // VERSION-ENCODED URL. The /uploads/2026/12/ path carries the revision, so a
       // reissued manual lands at a new path while this one keeps returning 200 —
       // the watch freezes healthy instead of failing. versionEncodedUrl() flags it
       // as a year/month upload path and it reports under VERSION-ENCODED URLS in
@@ -599,8 +603,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
       // Basis for the income tiers, the caps, the SFP/HEAR exclusion and the
       // minimum-insulation gate on the NY page.
       {
-        label: "NYSERDA — EmPower+ Program Manual (rev 09.01.2026)",
-        url: "https://hpwescontractorsupport.com/wp-content/uploads/2026/09/EmPower-Program-Manual-0902026.pdf",
+        label: "NYSERDA — EmPower+ Program Manual (rev 12.21.2026)",
+        url: "https://hpwescontractorsupport.com/wp-content/uploads/2026/12/EmPower-Program-Manual-12212026.pdf",
+      },
+      {
+        label: "NYSERDA — EmPower+ offer for delivered-fuel homes (December 2026)",
+        url: "https://hpwescontractorsupport.com/01012027-2/",
+      },
+      {
+        label: "NYSERDA — Appliance Upgrade Program",
+        url: "https://www.nyserda.ny.gov/All-Programs/Appliance-Upgrade-Program",
       },
       {
         label: "Con Edison — Heat Pump Incentives",
@@ -615,12 +627,60 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.cenhud.com/en/my-energy/save-energy-money/residential-incentives/heatpumpincentives/",
       },
       {
-        label: "Orange & Rockland — Heat Pump Incentives",
-        url: "https://www.oru.com/en/save-money/rebates-incentives-credits/new-york-customers/incentives-for-residential-customers-ny/clean-heating-cooling-with-heat-pumps/heat-pump-incentives",
+        label: "Orange & Rockland — New York Savings Guide",
+        url: "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/ny-savings-guide",
       },
       {
         label: "PSEG Long Island — Heat Pump Rebates",
         url: "https://www.psegliny.com/en/saveenergyandmoney/homeefficiency/HomeComfort/HeatPumps/Rebates",
+      },
+      {
+        label: "PSEG Long Island — Geothermal Rebates",
+        url: "https://www.psegliny.com/en/saveenergyandmoney/GreenEnergy/Geothermal",
+      },
+      {
+        label: "PSEG Long Island — Heat Pump Water Heaters",
+        url: "https://www.psegliny.com/en/saveenergyandmoney/homeefficiency/HomeComfort/hpwh",
+      },
+      {
+        label: "IEEP — Program options for village and city utilities",
+        url: "https://www.meua.org/ieep/ieep-program-options/",
+      },
+      {
+        label: "Village of Solvay — Heat Pump Rebate Form, October 2026 (PDF)",
+        url: "https://solvayny.gov/wp-content/uploads/2026/10/Heat-Pump-Rebate-Sept2026.pdf",
+      },
+      {
+        label: "Village of Endicott — Energy Efficiency Rebates",
+        url: "https://endicottny.gov/news-announcements/village-of-endicott-electric-customers-may-qualify-for-energy-efficiency-rebates",
+      },
+      {
+        label: "Village of Springville — Heat Pump Rebate Form, October 2026 (PDF)",
+        url: "https://www.villageofspringvilleny.gov/content/IEEP%20Heat%20Pump%20Rebate%20Form%202026.pdf",
+      },
+      {
+        label: "Otsego Electric Cooperative — Clean Heat Program",
+        url: "https://www.otsegoec.coop/oec-clean-heat-program",
+      },
+      {
+        label: "NYS Tax Department — Geothermal energy system credit",
+        url: "https://www.tax.ny.gov/pit/credits/geothermal-energy-system-credit.htm",
+      },
+      {
+        label: "NYS Homes and Community Renewal — Weatherization",
+        url: "https://hcr.ny.gov/weatherization",
+      },
+      {
+        label: "NYS Department of State — Building code notices",
+        url: "https://dos.ny.gov/notice-adoption",
+      },
+      {
+        label: "ENERGY STAR — Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "EIA — New York energy analysis",
+        url: "https://www.eia.gov/states/NY/analysis",
       },
       {
         label: "IRS 25C (expired)",
