@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:04:23.881Z",
+ "generatedAt": "2026-12-25T05:23:53.035Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -2786,10 +2786,10 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.525Z",
-   "length": 99549,
+   "fetchedAt": "2026-12-25T04:15:07.633Z",
+   "length": 99966,
    "kind": "html",
-   "textHash": "2b5f3bda51da93aa",
+   "textHash": "7289e43012b5a1fa",
    "dollars": [
     "$16,000"
    ],
@@ -2826,13 +2826,13 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.505Z",
-   "length": 122137,
+   "fetchedAt": "2026-12-25T04:15:08.023Z",
+   "length": 117614,
    "kind": "html",
-   "textHash": "283d4db7b819879e",
+   "textHash": "76624d9b53f79762",
    "dollars": [
     "$2,000",
-    "$14,000",
+    "$6,500",
     "$16,000"
    ],
    "keywords": {}
@@ -2845,10 +2845,10 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.818Z",
-   "length": 282912,
+   "fetchedAt": "2026-12-25T04:15:08.297Z",
+   "length": 233224,
    "kind": "html",
-   "textHash": "496c1ef461ba1e8d",
+   "textHash": "b6f6a35818049c39",
    "dollars": [
     "$15",
     "$20",
@@ -2857,7 +2857,6 @@
     "$35",
     "$50",
     "$75",
-    "$100",
     "$150",
     "$200",
     "$250",
@@ -2865,11 +2864,8 @@
     "$400",
     "$500",
     "$600",
-    "$800",
-    "$950",
     "$1,150",
-    "$1250",
-    "$1,250",
+    "$1,200",
     "$1,500",
     "$1,850"
    ],
@@ -2883,8 +2879,8 @@
     "GA"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-09-06T17:51:38.633Z",
-   "length": 6056,
+   "fetchedAt": "2026-12-25T04:15:09.862Z",
+   "length": 5771,
    "error": "HTTP 403"
   },
   "https://www.greystonepower.com/rebate-requirements": {
@@ -2895,19 +2891,17 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:37.205Z",
-   "length": 150605,
+   "fetchedAt": "2026-12-25T04:15:08.606Z",
+   "length": 153791,
    "kind": "html",
-   "textHash": "3c1bc73a974ae1da",
+   "textHash": "c74332ec20d7037c",
    "dollars": [
     "$200",
     "$300",
     "$400",
     "$600"
    ],
-   "keywords": {
-    "closed": 2
-   }
+   "keywords": {}
   },
   "https://sawnee.coop/rebates-and-incentives": {
    "url": "https://sawnee.coop/rebates-and-incentives",
@@ -2917,10 +2911,10 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:37.459Z",
-   "length": 164712,
+   "fetchedAt": "2026-12-25T04:15:08.616Z",
+   "length": 170641,
    "kind": "html",
-   "textHash": "46693089aae15903",
+   "textHash": "ea5e0867b8d7a316",
    "dollars": [
     "$1.00",
     "$10.00",
@@ -2945,10 +2939,10 @@
     "GA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:37.011Z",
-   "length": 112827,
+   "fetchedAt": "2026-12-25T04:15:10.379Z",
+   "length": 119839,
    "kind": "html",
-   "textHash": "0725f7541bad478c",
+   "textHash": "632d8def5b43d70a",
    "dollars": [],
    "keywords": {}
   },
@@ -4744,10 +4738,11 @@
    "finalUrl": "https://epb.com/energy/save-energy-and-money/rebates-incentives/home-energy-improvement-rebates/",
    "label": "EPB — Home Energy Improvement Rebates",
    "states": [
+    "GA",
     "TN"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T18:00:19.915Z",
+   "fetchedAt": "2026-12-25T04:15:10.914Z",
    "length": 258184,
    "kind": "html",
    "textHash": "8d7fb2a0a0fe4243",
@@ -8305,7 +8300,7 @@
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T18:02:42.923Z",
+   "fetchedAt": "2026-12-25T04:15:07.729Z",
    "length": 70171,
    "kind": "html",
    "textHash": "3a24681af8ab6e51",
@@ -9446,6 +9441,331 @@
     "$600",
     "$1,100"
    ],
+   "keywords": {}
+  },
+  "https://energyrebates.georgia.gov/home-electric-appliance-rebates": {
+   "url": "https://energyrebates.georgia.gov/home-electric-appliance-rebates",
+   "finalUrl": "https://energyrebates.georgia.gov/home-electric-appliance-rebates",
+   "label": "GEFA — HEAR Program Details",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:07.731Z",
+   "length": 82479,
+   "kind": "html",
+   "textHash": "8f9c71bfead1bb5a",
+   "dollars": [
+    "$2,500",
+    "$4,000",
+    "$14,000"
+   ],
+   "keywords": {}
+  },
+  "https://energyrebates.georgia.gov/home-efficiency-rebates": {
+   "url": "https://energyrebates.georgia.gov/home-efficiency-rebates",
+   "finalUrl": "https://energyrebates.georgia.gov/home-efficiency-rebates",
+   "label": "GEFA — Home Efficiency Rebates (HER)",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:07.640Z",
+   "length": 85177,
+   "kind": "html",
+   "textHash": "48b6f01407c96858",
+   "dollars": [
+    "$2,000",
+    "$4,000",
+    "$10,000",
+    "$16,000"
+   ],
+   "keywords": {}
+  },
+  "https://energyrebates.georgia.gov/rebates-dashboard": {
+   "url": "https://energyrebates.georgia.gov/rebates-dashboard",
+   "finalUrl": "https://energyrebates.georgia.gov/rebates-dashboard",
+   "label": "GEFA — Rebates Dashboard",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:07.955Z",
+   "length": 70258,
+   "kind": "html",
+   "textHash": "2a15c11d118f2032",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.georgiapower.com/content/dam/georgia-power/pdfs/programs/heip/HEIP_Preconditions_Requirements_2026.pdf": {
+   "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/programs/heip/HEIP_Preconditions_Requirements_2026.pdf",
+   "finalUrl": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/programs/heip/HEIP_Preconditions_Requirements_2026.pdf",
+   "label": "Georgia Power — HEIP requirements and terms (PDF)",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:08.426Z",
+   "length": 199036,
+   "kind": "pdf",
+   "bytesHash": "f068327f9cf9b7c8"
+  },
+  "https://www.cgemc.com/residential-rebates": {
+   "url": "https://www.cgemc.com/residential-rebates",
+   "finalUrl": "https://www.cgemc.com/residential-rebates",
+   "label": "Central Georgia EMC — Residential Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:08.689Z",
+   "length": 108003,
+   "kind": "html",
+   "textHash": "6ce14ed2e3f75d3a",
+   "dollars": [
+    "$10",
+    "$20",
+    "$30",
+    "$100",
+    "$200",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.waltonemc.com/residential/rebates/": {
+   "url": "https://www.waltonemc.com/residential/rebates/",
+   "finalUrl": "https://www.waltonemc.com/residential/rebates/",
+   "label": "Walton EMC — Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:08.867Z",
+   "length": 163658,
+   "kind": "html",
+   "textHash": "55953bdf20f4f0a7",
+   "dollars": [
+    "$200"
+   ],
+   "keywords": {}
+  },
+  "https://www.cobbemc.com/energy-efficiency-incentive": {
+   "url": "https://www.cobbemc.com/energy-efficiency-incentive",
+   "finalUrl": "https://www.cobbemc.com/energy-efficiency-incentive",
+   "label": "Cobb EMC — Energy Efficiency Incentive",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:09.049Z",
+   "length": 158113,
+   "kind": "html",
+   "textHash": "2be04b0fc87337cc",
+   "dollars": [
+    "$500"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://utility.org/energy-savings/": {
+   "url": "https://utility.org/energy-savings/",
+   "finalUrl": "https://utility.org/energy-savings/",
+   "label": "Coweta-Fayette EMC — Home Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:09.193Z",
+   "length": 243998,
+   "kind": "html",
+   "textHash": "2d846045aa1760cf",
+   "dollars": [
+    "$50",
+    "$100",
+    "$250"
+   ],
+   "keywords": {}
+  },
+  "https://ssemc.com/energy-efficiency-rebates": {
+   "url": "https://ssemc.com/energy-efficiency-rebates",
+   "finalUrl": "https://ssemc.com/energy-efficiency-rebates",
+   "label": "Snapping Shoals EMC — Energy Efficiency Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:09.225Z",
+   "length": 114333,
+   "kind": "html",
+   "textHash": "fddf8e1858ef040b",
+   "dollars": [
+    "$30.00",
+    "$50",
+    "$50.00",
+    "$75.00",
+    "$75",
+    "$200",
+    "$200.00",
+    "$250.00",
+    "$250",
+    "$350",
+    "$350.00",
+    "$360",
+    "$360.00",
+    "$375",
+    "$375.00",
+    "$400",
+    "$400.00"
+   ],
+   "keywords": {}
+  },
+  "https://www.diversepower.com/energy-tools/rebates/": {
+   "url": "https://www.diversepower.com/energy-tools/rebates/",
+   "finalUrl": "https://www.diversepower.com/energy-tools/rebates/",
+   "label": "Diverse Power — Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:10.039Z",
+   "length": 77238,
+   "kind": "html",
+   "textHash": "97588ff40dbaa36c",
+   "dollars": [
+    "$25",
+    "$50",
+    "$50.00",
+    "$75",
+    "$100",
+    "$125",
+    "$150",
+    "$200",
+    "$250",
+    "$300",
+    "$350",
+    "$500",
+    "$600",
+    "$800",
+    "$1000"
+   ],
+   "keywords": {}
+  },
+  "https://www.southernriversenergy.com/rebates": {
+   "url": "https://www.southernriversenergy.com/rebates",
+   "finalUrl": "https://www.southernriversenergy.com/rebates",
+   "label": "Southern Rivers Energy — Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:09.554Z",
+   "length": 154601,
+   "kind": "html",
+   "textHash": "5f9f61a4584c2964",
+   "dollars": [
+    "$250",
+    "$250.00",
+    "$500",
+    "$500.00"
+   ],
+   "keywords": {}
+  },
+  "https://mitchellemc.com/customer-service/consumer-rebates": {
+   "url": "https://mitchellemc.com/customer-service/consumer-rebates",
+   "finalUrl": "https://mitchellemc.com/customer-service/consumer-rebates",
+   "label": "Mitchell EMC — Consumer Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:09.845Z",
+   "length": 28348,
+   "kind": "html",
+   "textHash": "fa07acd3d0e04b3f",
+   "dollars": [
+    "$135",
+    "$300"
+   ],
+   "keywords": {}
+  },
+  "https://www.habershamemc.com/energy-efficiency/energy-management/rebates/": {
+   "url": "https://www.habershamemc.com/energy-efficiency/energy-management/rebates/",
+   "finalUrl": "https://www.habershamemc.com/energy-efficiency/energy-management/rebates/",
+   "label": "Habersham EMC — Rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:10.271Z",
+   "length": 104249,
+   "kind": "html",
+   "textHash": "4b6d9ace1e0292fa",
+   "dollars": [
+    "$50",
+    "$200"
+   ],
+   "keywords": {}
+  },
+  "https://www.jec.coop/member-services/products/": {
+   "url": "https://www.jec.coop/member-services/products/",
+   "finalUrl": "https://www.jec.coop/member-services/products/",
+   "label": "Jefferson Energy Cooperative — Products and rebates",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T04:15:11.223Z",
+   "length": 5683,
+   "error": "HTTP 403"
+  },
+  "https://www.mariettaga.gov/765/Rebates-Incentives": {
+   "url": "https://www.mariettaga.gov/765/Rebates-Incentives",
+   "finalUrl": "https://www.mariettaga.gov/765/Rebates-Incentives",
+   "label": "Marietta Power — Rebates & Incentives",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:10.219Z",
+   "length": 92548,
+   "kind": "html",
+   "textHash": "418a4514beaade46",
+   "dollars": [
+    "$150",
+    "$250",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf": {
+   "url": "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
+   "finalUrl": "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
+   "label": "DOE Building America — Climate zones by county",
+   "states": [
+    "GA",
+    "LA",
+    "MS"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:11.063Z",
+   "length": 6356555,
+   "kind": "pdf",
+   "bytesHash": "7058971811d4aa26"
+  },
+  "https://dca.georgia.gov/community-assistance/construction-codes/current-state-minimum-codes-construction": {
+   "url": "https://dca.georgia.gov/community-assistance/construction-codes/current-state-minimum-codes-construction",
+   "finalUrl": "https://dca.georgia.gov/community-assistance/construction-codes/current-state-minimum-codes-construction",
+   "label": "Georgia DCA — Current state minimum codes for construction",
+   "states": [
+    "GA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T04:15:10.703Z",
+   "length": 187064,
+   "kind": "html",
+   "textHash": "deef9c11eeb130d8",
+   "dollars": [],
    "keywords": {}
   }
  }
