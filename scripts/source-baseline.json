@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:23:53.035Z",
+ "generatedAt": "2026-12-25T16:31:30.084Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -4197,10 +4197,10 @@
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:07.410Z",
-   "length": 43152,
+   "fetchedAt": "2026-12-25T16:30:14.181Z",
+   "length": 44473,
    "kind": "html",
-   "textHash": "e345ab3d7b1ab3f3",
+   "textHash": "098a6a514bb34243",
    "dollars": [
     "$346"
    ],
@@ -4215,7 +4215,7 @@
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:20.235Z",
+   "fetchedAt": "2026-12-25T16:30:13.789Z",
    "length": 135813,
    "kind": "pdf",
    "bytesHash": "7010aaedafe2dc1b"
@@ -4228,10 +4228,10 @@
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:07.340Z",
-   "length": 966898,
+   "fetchedAt": "2026-12-25T16:30:14.741Z",
+   "length": 971108,
    "kind": "html",
-   "textHash": "79da2e97285eccde",
+   "textHash": "60d3c2c465266b89",
    "dollars": [
     "$300",
     "$500",
@@ -4251,14 +4251,12 @@
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:07.582Z",
-   "length": 203966,
+   "fetchedAt": "2026-12-25T16:30:14.421Z",
+   "length": 201085,
    "kind": "html",
-   "textHash": "446780c02607a65a",
+   "textHash": "9c34dd97e4ddc890",
    "dollars": [
-    "$20",
     "$40",
-    "$60",
     "$550"
    ],
    "keywords": {}
@@ -4271,16 +4269,16 @@
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:08.170Z",
-   "length": 330984,
+   "fetchedAt": "2026-12-25T16:30:15.176Z",
+   "length": 329580,
    "kind": "html",
-   "textHash": "56958e8dde0c1962",
+   "textHash": "4132ecf4c8f27b4b",
    "dollars": [
     "$50",
     "$200"
    ],
    "keywords": {
-    "closed": 4
+    "closed": 5
    }
   },
   "https://www.ouc.com/residential/save-energy-water-money/rebates": {
@@ -4291,10 +4289,10 @@
     "FL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:08.264Z",
-   "length": 176166,
+   "fetchedAt": "2026-12-25T16:30:14.948Z",
+   "length": 180005,
    "kind": "html",
-   "textHash": "d3642243b67e3108",
+   "textHash": "57432af9e3c99b86",
    "dollars": [
     "$0.10",
     "$45",
@@ -7854,17 +7852,17 @@
    "finalUrl": "https://www.fpl.com/save/resources/ceiling-insulation.html",
    "label": "FPL — Ceiling Insulation Rebate",
    "states": [
+    "FL",
     "FPL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:49.395Z",
-   "length": 77653,
+   "fetchedAt": "2026-12-25T16:30:13.762Z",
+   "length": 74485,
    "kind": "html",
-   "textHash": "6b1adb175fa0eec5",
+   "textHash": "93b06dedd57a1d2e",
    "dollars": [
     "$90",
-    "$220",
-    "$5,000"
+    "$220"
    ],
    "keywords": {}
   },
@@ -9765,6 +9763,528 @@
    "length": 187064,
    "kind": "html",
    "textHash": "deef9c11eeb130d8",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://floridaenergysaverprogram.fdacs.gov/en-US/heehr-program/": {
+   "url": "https://floridaenergysaverprogram.fdacs.gov/en-US/heehr-program/",
+   "finalUrl": "https://floridaenergysaverprogram.fdacs.gov/en-US/heehr-program/",
+   "label": "FDACS — HEEHR Program",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:14.183Z",
+   "length": 47659,
+   "kind": "html",
+   "textHash": "d7ab84ad7f311580",
+   "dollars": [
+    "$840",
+    "$1,600",
+    "$1,750",
+    "$2,500",
+    "$4,000",
+    "$8,000",
+    "$14,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.duke-energy.com/home/products/home-energy-improvement/heat-pump-water-heater?jur=FL01": {
+   "url": "https://www.duke-energy.com/home/products/home-energy-improvement/heat-pump-water-heater?jur=FL01",
+   "finalUrl": "https://www.duke-energy.com/home/products/home-energy-improvement/heat-pump-water-heater?jur=FL01",
+   "label": "Duke Energy Florida — HPWH Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:14.499Z",
+   "length": 977463,
+   "kind": "html",
+   "textHash": "7e8bf9b1ff92ff70",
+   "dollars": [
+    "$42",
+    "$400",
+    "$500",
+    "$800"
+   ],
+   "keywords": {
+    "now available": 1
+   }
+  },
+  "https://www.jea.com/residential_customers/residential_rebates/heat_pump_water_heaters/": {
+   "url": "https://www.jea.com/residential_customers/residential_rebates/heat_pump_water_heaters/",
+   "finalUrl": "https://www.jea.com/residential_customers/residential_rebates/heat_pump_water_heaters/",
+   "label": "JEA — Heat Pump Water Heaters",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:15.252Z",
+   "length": 321988,
+   "kind": "html",
+   "textHash": "49c8e1b84129ed76",
+   "dollars": [
+    "$350",
+    "$550"
+   ],
+   "keywords": {
+    "closed": 4
+   }
+  },
+  "https://www.ouc.com/solutions-programs/savings/rebates/heat-pump-ac/": {
+   "url": "https://www.ouc.com/solutions-programs/savings/rebates/heat-pump-ac/",
+   "finalUrl": "https://www.ouc.com/solutions-programs/savings/rebates/heat-pump-ac/",
+   "label": "OUC — Heat Pump Rebate",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:14.849Z",
+   "length": 164099,
+   "kind": "html",
+   "textHash": "9da0f165f6f84c3c",
+   "dollars": [
+    "$45",
+    "$1,150"
+   ],
+   "keywords": {}
+  },
+  "https://www.ouc.com/solutions-programs/savings/efficiency-delivered/": {
+   "url": "https://www.ouc.com/solutions-programs/savings/efficiency-delivered/",
+   "finalUrl": "https://www.ouc.com/solutions-programs/savings/efficiency-delivered/",
+   "label": "OUC — Efficiency Delivered",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:14.923Z",
+   "length": 162642,
+   "kind": "html",
+   "textHash": "76bf5dcd432a82a3",
+   "dollars": [
+    "$2,500"
+   ],
+   "keywords": {
+    "now available": 1
+   }
+  },
+  "https://lakelandelectric.com/programs-and-services/energy": {
+   "url": "https://lakelandelectric.com/programs-and-services/energy",
+   "finalUrl": "https://lakelandelectric.com/programs-and-services/energy",
+   "label": "Lakeland Electric — Energy Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:16.518Z",
+   "length": 147783,
+   "kind": "html",
+   "textHash": "2f89d737acafde49",
+   "dollars": [
+    "$50",
+    "$63.00",
+    "$90.50",
+    "$100",
+    "$100.00",
+    "$150",
+    "$225",
+    "$300",
+    "$450.00",
+    "$450",
+    "$500",
+    "$500.00",
+    "$5,000.00",
+    "$5,000",
+    "$25,000",
+    "$30,000",
+    "$965,100"
+   ],
+   "keywords": {
+    "accepting applications": 1,
+    "first-come": 2
+   }
+  },
+  "https://fpuc.com/residential-electric/residential-electric-rebates/": {
+   "url": "https://fpuc.com/residential-electric/residential-electric-rebates/",
+   "finalUrl": "https://fpuc.com/residential-electric/residential-electric-rebates/",
+   "label": "Florida Public Utilities — Residential Electric Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:15.847Z",
+   "length": 286113,
+   "kind": "html",
+   "textHash": "dcd8ee644dc9da10",
+   "dollars": [
+    "$25",
+    "$75",
+    "$100",
+    "$250",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://www.talgov.com/you/you-products-home-hvac-rebates": {
+   "url": "https://www.talgov.com/you/you-products-home-hvac-rebates",
+   "finalUrl": "https://www.talgov.com/you/you-products-home-hvac-rebates",
+   "label": "City of Tallahassee — AC and Heat Pump Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:15.892Z",
+   "length": 117203,
+   "kind": "html",
+   "textHash": "bbe09eb31c38d86c",
+   "dollars": [
+    "$100",
+    "$350",
+    "$750"
+   ],
+   "keywords": {
+    "closed": 3
+   }
+  },
+  "https://fpua.com/ways-to-save/": {
+   "url": "https://fpua.com/ways-to-save/",
+   "finalUrl": "https://fpua.com/ways-to-save/",
+   "label": "Fort Pierce Utilities Authority — Ways to Save",
+   "states": [
+    "FL"
+   ],
+   "fetchedAt": "2026-12-25T16:30:17.234Z",
+   "error": "fetch failed"
+  },
+  "https://kua.com/energy-conservation/rebates": {
+   "url": "https://kua.com/energy-conservation/rebates",
+   "finalUrl": "https://kua.com/energy-conservation/rebates/",
+   "label": "Kissimmee Utility Authority — Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:16.466Z",
+   "length": 178143,
+   "kind": "html",
+   "textHash": "2f38c81a345c98a5",
+   "dollars": [
+    "$0.09",
+    "$100",
+    "$150",
+    "$200",
+    "$250",
+    "$300",
+    "$325",
+    "$5,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates": {
+   "url": "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates",
+   "finalUrl": "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates",
+   "label": "Ocala Electric Utility — Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:16.601Z",
+   "length": 81147,
+   "kind": "html",
+   "textHash": "969eb23ec890ab8f",
+   "dollars": [
+    "$75",
+    "$450"
+   ],
+   "keywords": {
+    "now available": 1,
+    "coming soon": 1
+   }
+  },
+  "https://www.beachesenergy.com/energy-savings/energy-rebates": {
+   "url": "https://www.beachesenergy.com/energy-savings/energy-rebates",
+   "finalUrl": "https://www.beachesenergy.com/energy-savings/energy-rebates",
+   "label": "Beaches Energy — Energy Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:16.372Z",
+   "length": 40566,
+   "kind": "html",
+   "textHash": "f1c390c7305aa527",
+   "dollars": [
+    "$100",
+    "$300",
+    "$350",
+    "$500",
+    "$1,600",
+    "$5,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.greencovesprings.com/215/Energy-Efficiency-Programs-Rebates": {
+   "url": "https://www.greencovesprings.com/215/Energy-Efficiency-Programs-Rebates",
+   "finalUrl": "https://www.greencovesprings.com/215/Energy-Efficiency-Programs-Rebates",
+   "label": "Green Cove Springs — Energy Efficiency Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:16.699Z",
+   "length": 107316,
+   "kind": "html",
+   "textHash": "7f7e0832fc25a3c6",
+   "dollars": [
+    "$25",
+    "$75",
+    "$100",
+    "$200",
+    "$300",
+    "$350"
+   ],
+   "keywords": {}
+  },
+  "https://www.homesteadfl.gov/452/Rebate-Programs": {
+   "url": "https://www.homesteadfl.gov/452/Rebate-Programs",
+   "finalUrl": "https://www.homesteadfl.gov/452/Rebate-Programs",
+   "label": "City of Homestead — Rebate Programs",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:17.213Z",
+   "length": 94860,
+   "kind": "html",
+   "textHash": "2cae803737c40da7",
+   "dollars": [
+    "$25",
+    "$50",
+    "$200",
+    "$250",
+    "$300",
+    "$350"
+   ],
+   "keywords": {}
+  },
+  "https://leesburgflorida.gov/services/forms.php": {
+   "url": "https://leesburgflorida.gov/services/forms.php",
+   "finalUrl": "https://leesburgflorida.gov/services/forms.php",
+   "label": "City of Leesburg — Electric Rebate Forms",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:17.094Z",
+   "length": 381897,
+   "kind": "html",
+   "textHash": "a3ee7429ef4818cc",
+   "dollars": [
+    "$2.00",
+    "$25",
+    "$50",
+    "$75",
+    "$100",
+    "$250",
+    "$500",
+    "$5,000.00"
+   ],
+   "keywords": {
+    "waitlist": 2,
+    "no longer": 1
+   }
+  },
+  "https://clayelectric.com/energy-rebates-loans": {
+   "url": "https://clayelectric.com/energy-rebates-loans",
+   "finalUrl": "https://clayelectric.com/energy-rebates-loans",
+   "label": "Clay Electric — Energy Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:17.226Z",
+   "length": 237908,
+   "kind": "html",
+   "textHash": "627e6ca70363d9c1",
+   "dollars": [
+    "$0.01",
+    "$0.11",
+    "$0.28",
+    "$0.44",
+    "$25",
+    "$175",
+    "$200",
+    "$250.00",
+    "$440",
+    "$600",
+    "$10,000"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/": {
+   "url": "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/",
+   "finalUrl": "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/",
+   "label": "Escambia River Electric — Heat Pump Program",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:17.418Z",
+   "length": 89628,
+   "kind": "html",
+   "textHash": "e94f8cd764d575d1",
+   "dollars": [
+    "$250.00",
+    "$300.00",
+    "$350.00",
+    "$375.00",
+    "$450.00",
+    "$500.00",
+    "$525.00",
+    "$625.00",
+    "$650.00",
+    "$700.00",
+    "$750.00",
+    "$875.00",
+    "$900.00",
+    "$1,000.00",
+    "$1,050.00",
+    "$1,200.00",
+    "$1,225.00",
+    "$1,250.00",
+    "$1,400.00",
+    "$1,500.00",
+    "$1,750.00",
+    "$10,050.00"
+   ],
+   "keywords": {
+    "closed": 2
+   }
+  },
+  "https://www.chelco.com/heat-pump-rebate-program": {
+   "url": "https://www.chelco.com/heat-pump-rebate-program",
+   "finalUrl": "https://www.chelco.com/heat-pump-rebate-program",
+   "label": "CHELCO — Heat Pump Rebate Program",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:17.332Z",
+   "length": 244351,
+   "kind": "html",
+   "textHash": "12c6606a5376d0de",
+   "dollars": [
+    "$100",
+    "$350",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.westflorida.coop/heat-pump-rebates": {
+   "url": "https://www.westflorida.coop/heat-pump-rebates",
+   "finalUrl": "https://www.westflorida.coop/heat-pump-rebates",
+   "label": "West Florida Electric — Heat Pump Rebates",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:19.173Z",
+   "length": 28969,
+   "kind": "html",
+   "textHash": "b891f357033bf13b",
+   "dollars": [
+    "$300",
+    "$350",
+    "$400"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.gcec.com/resources/residential-energy-savings/manufactured-home-rebate/": {
+   "url": "https://www.gcec.com/resources/residential-energy-savings/manufactured-home-rebate/",
+   "finalUrl": "https://www.gcec.com/resources/residential-energy-savings/manufactured-home-rebate/",
+   "label": "Gulf Coast Electric — Manufactured Home Rebate",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-25T16:30:19.193Z",
+   "length": 103,
+   "error": "HTTP 403"
+  },
+  "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes": {
+   "url": "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes",
+   "finalUrl": "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes",
+   "label": "Gainesville Regional Utilities — Rebates for Homes",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:18.846Z",
+   "length": 72284,
+   "kind": "html",
+   "textHash": "54f5ba3ef6a9ae76",
+   "dollars": [],
+   "keywords": {
+    "suspended": 1,
+    "no longer": 1,
+    "accepting applications": 6
+   }
+  },
+  "https://nascsp.org/wp-content/uploads/2025/12/PY25_WAP-State-Plan_Florida.pdf": {
+   "url": "https://nascsp.org/wp-content/uploads/2025/12/PY25_WAP-State-Plan_Florida.pdf",
+   "finalUrl": "https://nascsp.org/wp-content/uploads/2025/12/PY25_WAP-State-Plan_Florida.pdf",
+   "label": "Florida Weatherization State Plan, 2025 (PDF)",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:19.270Z",
+   "length": 690606,
+   "kind": "pdf",
+   "bytesHash": "19be2d270214d87e"
+  },
+  "https://shop.iccsafe.org/media/wysiwyg/material/5681L26-Sample.pdf": {
+   "url": "https://shop.iccsafe.org/media/wysiwyg/material/5681L26-Sample.pdf",
+   "finalUrl": "https://shop.iccsafe.org/media/wysiwyg/material/5681L26-Sample.pdf",
+   "label": "Florida Building Code, Energy Conservation 2026 — climate zones by county (PDF)",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:18.542Z",
+   "length": 180147,
+   "kind": "pdf",
+   "bytesHash": "147a32d80a37f16e"
+  },
+  "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf": {
+   "url": "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+   "finalUrl": "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+   "label": "ENERGY STAR — Design temperatures by county (PDF)",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:19.137Z",
+   "length": 4229765,
+   "kind": "pdf",
+   "bytesHash": "813bf5e7458985ec"
+  },
+  "https://www.eia.gov/state/?sid=FL": {
+   "url": "https://www.eia.gov/state/?sid=FL",
+   "finalUrl": "https://www.eia.gov/states/FL/overview",
+   "label": "EIA — Florida energy profile",
+   "states": [
+    "FL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-25T16:30:19.266Z",
+   "length": 45180,
+   "kind": "html",
+   "textHash": "afc1430b73d7b3a8",
    "dollars": [],
    "keywords": {}
   }
