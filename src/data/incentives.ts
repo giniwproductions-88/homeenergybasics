@@ -3960,30 +3960,130 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "MS",
     stateName: "Mississippi",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "No statewide rebate program. Entergy Mississippi offers up to $1,100 for heat pumps. TVA EnergyRight provides up to $800 air-source ($1,500 geothermal; $800 ductless mini split) in northeast MS. Mississippi Power offers $160\u2013$200/ton. Federal 25C/25D expired. IRA HEAR/HOMES ($104.8M) not yet launched.",
+      "Mississippi\u2019s statewide rebates haven\u2019t opened. Entergy Mississippi pays $500\u2013$1,100 for a ducted heat pump. TVA EnergyRight pays $500\u2013$800 ($1,500 for geothermal) in homes that already heat with electricity. Mississippi Power pays $160\u2013$200 a ton, and some electric co-ops pay $400. Federal tax credits have expired, and HEAR and HOMES have no opening date.",
     sources: [
       {
         label: "Entergy Mississippi \u2014 Heating & Cooling Rebates",
         url: "https://www.entergymississippi.com/energyefficiency/residential/heating-cooling",
       },
       {
-        label: "Entergy Mississippi \u2014 Appliance Rebates (HPWH)",
+        label: "Entergy Mississippi \u2014 Heating & Cooling Terms (2025, PDF)",
+        url: "https://www.entergymississippi.com/wp-content/uploads/heating-cooling-terms-conditions.pdf",
+      },
+      {
+        label: "Entergy Mississippi \u2014 Appliance Rebates (heat pump water heaters)",
         url: "https://www.entergymississippi.com/energyefficiency/residential/appliances",
+      },
+      {
+        label: "Entergy Mississippi \u2014 Appliance Rebate Form (2025, PDF)",
+        url: "https://www.entergymississippi.com/wp-content/uploads/Appliance_Combo_Brochure.pdf",
+      },
+      {
+        label: "Entergy Mississippi \u2014 Home Energy Audit",
+        url: "https://www.entergymississippi.com/energyefficiency/residential/energy-audit",
+      },
+      {
+        label: "Mississippi Power \u2014 Rebates & Incentives",
+        url: "https://www.mississippipower.com/residential/ways-to-save/rebates---incentives.html",
+      },
+      {
+        label: "Mississippi Power \u2014 2026 HVAC Rebate Form (PDF)",
+        url: "https://www.mississippipower.com/content/dam/mississippi-power/residential/ways-to-save/rebates/2026/12-16_MKT_REEP-HVAC_Rebate_Form.pdf",
+      },
+      {
+        label: "Mississippi Power \u2014 Heat Pump Water Heater Rebate Form (PDF)",
+        url: "https://www.mississippipower.com/content/dam/mississippi-power/residential/ways-to-save/rebates/9-24_MKT_REEP_Heat-Pump-Water-Heater.pdf",
+      },
+      {
+        label: "Mississippi Power \u2014 Insulation Rebate Form (PDF)",
+        url: "https://www.mississippipower.com/content/dam/mississippi-power/residential/ways-to-save/rebates/2026/05-12_MKT_REEP-Insulation_Rebate%20form.pdf",
+      },
+      {
+        label: "Mississippi Power \u2014 Geothermal",
+        url: "https://www.mississippipower.com/residential/ways-to-save/renewable-energy/geothermal.html",
       },
       {
         label: "TVA EnergyRight \u2014 Residential Rebates",
         url: "https://energyright.com/residential/rebates/",
       },
       {
+        label: "TVA EnergyRight \u2014 Heat Pump Rebate",
+        url: "https://energyright.com/residential/rebates/heat-pump/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Geothermal Heat Pump Rebate",
+        url: "https://energyright.com/residential/rebates/geothermal-heat-pump/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Mini Split Rebate",
+        url: "https://energyright.com/residential/rebates/mini-split/",
+      },
+      {
+        label: "TVA EnergyRight Marketplace \u2014 Heat Pump Water Heater Coupon",
+        url: "https://energyright.clearesult.com/heat-pump-water-heater",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Program Guidelines, October 2023 (posted by Decatur Utilities)",
+        url: "https://www.decaturutilities.com/_files/ugd/92d8d1_acffbc062aba4a1cb581ae6477e0a51c.pdf",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Rebate Schedule, for the geothermal rule (posted by Decatur Utilities)",
+        url: "https://www.decaturutilities.com/_files/ugd/92d8d1_635a3b82e39c4913b62eac6eddb591a6.pdf",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Financing",
+        url: "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
+      },
+      {
         label: "TVA EnergyRight \u2014 Home Uplift",
         url: "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/",
       },
       {
-        label: "Mississippi Power \u2014 Rebates & Incentives",
-        url: "https://www.mississippipower.com/residential/ways-to-save/rebates---incentives.html",
+        label: "Tallahatchie Valley EPA \u2014 Heat Pump Loan",
+        url: "https://tvepa.com/services/heat-pump-loan/",
+      },
+      {
+        label: "Starkville Utilities \u2014 TVA Rebates",
+        url: "https://www.starkvilleutilities.com/residential/save_money.phtml",
+      },
+      {
+        label: "Electric Cooperatives of Mississippi \u2014 Member Co-ops",
+        url: "https://www.ecm.coop/member-co-ops/",
+      },
+      {
+        label: "Southwest Electric \u2014 Comfort Advantage",
+        url: "https://southwestelectric.coop/comfort-advantage/",
+      },
+      {
+        label: "Singing River Electric \u2014 Heat Pump Rebate",
+        url: "https://singingriver.com/my-home/heat-pumps/",
+      },
+      {
+        label: "Singing River Electric \u2014 Comfort Advantage",
+        url: "https://singingriver.com/my-home/comfort-advantage/",
+      },
+      {
+        label: "Coast Electric \u2014 Comfort Advantage Incentives (2023, PDF)",
+        url: "https://coastelectric.coop/wp-content/uploads/2023/05/CA-incentive-flyer-Revised-with-Apartments-5-16-23.pdf.pdf",
+      },
+      {
+        label: "Pearl River Valley Electric \u2014 Comfort Advantage (2023)",
+        url: "https://help.prvepa.com/article/29-comfort-advantage",
+      },
+      {
+        label: "Dixie Electric \u2014 Comfort Advantage",
+        url: "https://www.dixieepa.com/energy-solutions/comfort-advantage/",
+      },
+      {
+        label: "Southern Pine Electric \u2014 Member Programs",
+        url: "https://southernpine.coop/member-programs/",
+      },
+      {
+        label: "Magnolia Electric Power \u2014 New Home Incentive (FAQ)",
+        url: "https://mepcoop.com/faq",
       },
       {
         label: "Mississippi Development Authority \u2014 Office of Energy",
@@ -3994,16 +4094,44 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
+        label: "ENERGY STAR \u2014 Federal HOMES rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "DOE \u2014 Home Energy Rebate Amounts by State",
+        url: "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+      },
+      {
+        label: "DOE \u2014 Rebates for Work Already Done",
+        url: "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program/articles/doe-provides-states-and-territories-retroactive",
+      },
+      {
+        label: "U.S. Code \u2014 HEAR rebate law (42 U.S.C. 18795a)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795a",
+      },
+      {
+        label: "U.S. Code \u2014 HOMES rebate law (42 U.S.C. 18795)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795",
+      },
+      {
         label: "MDHS \u2014 Weatherization Assistance Program",
         url: "https://www.mdhs.ms.gov/wap/",
       },
       {
-        label: "TVA EnergyRight Marketplace \u2014 Heat Pump Water Heater Coupon",
-        url: "https://energyright.clearesult.com/heat-pump-water-heater",
+        label: "MDHS \u2014 2026 Weatherization State Plan (draft, PDF)",
+        url: "https://www.mdhs.ms.gov/wp-content/uploads/2026/08/2026-DOE-WX-State-Plan-Draft-2-VR.pdf",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "EIA \u2014 Home Heating Fuel by State, 2020 (PDF)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
       },
       {
         label: "DOE Building America \u2014 Climate zones by county",
