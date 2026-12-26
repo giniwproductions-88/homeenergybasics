@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:21:24.156Z",
+ "generatedAt": "2026-12-26T00:28:06.656Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -327,7 +327,7 @@
     "CA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:22.257Z",
+   "fetchedAt": "2026-12-26T00:23:42.640Z",
    "length": 114,
    "kind": "html",
    "textHash": "e3b0c44298fc1c14",
@@ -342,8 +342,8 @@
     "CA"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-07-09T15:14:24.024Z",
-   "length": 5707,
+   "fetchedAt": "2026-12-26T00:23:44.166Z",
+   "length": 5480,
    "error": "HTTP 403"
   },
   "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates": {
@@ -401,10 +401,10 @@
     "CA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:22.966Z",
-   "length": 266343,
+   "fetchedAt": "2026-12-26T00:23:42.955Z",
+   "length": 261351,
    "kind": "html",
-   "textHash": "6aa0395f65ab0a98",
+   "textHash": "3887f48904b0fc92",
    "dollars": [
     "$0.20",
     "$0.60",
@@ -445,15 +445,15 @@
     "CA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:24.244Z",
-   "length": 105218,
+   "fetchedAt": "2026-12-26T00:23:44.192Z",
+   "length": 110129,
    "kind": "html",
-   "textHash": "b66c3e3b72d7e129",
+   "textHash": "52640e9e804bdd61",
    "dollars": [
     "$9",
     "$10",
     "$90",
-    "$130",
+    "$142",
     "$152",
     "$290",
     "$291",
@@ -463,10 +463,8 @@
     "$14,000"
    ],
    "keywords": {
-    "waitlist": 1,
     "paused": 1,
     "fully reserved": 2,
-    "no longer": 1,
     "applications open": 1
    }
   },
@@ -1416,10 +1414,10 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:55.965Z",
-   "length": 72778,
+   "fetchedAt": "2026-12-26T00:23:46.347Z",
+   "length": 72706,
    "kind": "html",
-   "textHash": "7fe9da266651fcd2",
+   "textHash": "d74deeeb5db3cc79",
    "dollars": [
     "$100",
     "$200",
@@ -1440,10 +1438,10 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:56.468Z",
-   "length": 45608,
+   "fetchedAt": "2026-12-26T00:23:46.451Z",
+   "length": 49904,
    "kind": "html",
-   "textHash": "6452f95253ba2b0e",
+   "textHash": "82af7a4eb83cc947",
    "dollars": [
     "$100",
     "$150",
@@ -1469,7 +1467,7 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:56.118Z",
+   "fetchedAt": "2026-12-26T00:23:46.577Z",
    "length": 23373,
    "kind": "html",
    "textHash": "fb35784e9754c272",
@@ -1494,10 +1492,10 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:56.230Z",
-   "length": 34527,
+   "fetchedAt": "2026-12-26T00:23:46.751Z",
+   "length": 34053,
    "kind": "html",
-   "textHash": "68af232adfe36dac",
+   "textHash": "63c4620e6db164b0",
    "dollars": [
     "$200",
     "$207.46",
@@ -3808,10 +3806,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:11.090Z",
-   "length": 230918,
+   "fetchedAt": "2026-12-26T00:23:48.263Z",
+   "length": 266798,
    "kind": "html",
-   "textHash": "1994e515f06d9da7",
+   "textHash": "2c9d2c76e9ed23c5",
    "dollars": [],
    "keywords": {}
   },
@@ -3823,10 +3821,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:11.737Z",
-   "length": 207337,
+   "fetchedAt": "2026-12-26T00:23:47.841Z",
+   "length": 210193,
    "kind": "html",
-   "textHash": "e64cc99925dc2431",
+   "textHash": "d635fd0bed1936ee",
    "dollars": [
     "$35",
     "$391",
@@ -3853,10 +3851,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:11.886Z",
-   "length": 229852,
+   "fetchedAt": "2026-12-26T00:23:48.410Z",
+   "length": 255859,
    "kind": "html",
-   "textHash": "7c7ceff826383d62",
+   "textHash": "4ba7fbef033fb439",
    "dollars": [],
    "keywords": {}
   },
@@ -3868,10 +3866,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:11.833Z",
-   "length": 72042,
+   "fetchedAt": "2026-12-26T00:23:47.994Z",
+   "length": 73509,
    "kind": "html",
-   "textHash": "a5acc2361195d416",
+   "textHash": "8cba1d8fc9925b78",
    "dollars": [
     "$80",
     "$200",
@@ -3946,12 +3944,11 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:12.576Z",
-   "length": 42659,
+   "fetchedAt": "2026-12-26T00:23:48.580Z",
+   "length": 42415,
    "kind": "html",
-   "textHash": "e4e4162898c35247",
+   "textHash": "1f1dbc61ad136368",
    "dollars": [
-    "$1",
     "$3.50",
     "$5",
     "$25",
@@ -3996,15 +3993,17 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:16.206Z",
-   "length": 179025,
+   "fetchedAt": "2026-12-26T00:23:48.833Z",
+   "length": 199139,
    "kind": "html",
-   "textHash": "3f1d981474ef21cb",
+   "textHash": "50576da9a49d1ebb",
    "dollars": [
     "$100",
     "$600"
    ],
-   "keywords": {}
+   "keywords": {
+    "closed": 3
+   }
   },
   "https://www.blueridgeenergy.com/residential/smart-rebates": {
    "url": "https://www.blueridgeenergy.com/residential/smart-rebates",
@@ -4014,10 +4013,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:13.260Z",
-   "length": 104910,
+   "fetchedAt": "2026-12-26T00:23:49.098Z",
+   "length": 102228,
    "kind": "html",
-   "textHash": "e077cce06e3ee2bc",
+   "textHash": "61c39899b287527c",
    "dollars": [
     "$25",
     "$100",
@@ -4035,10 +4034,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:12.737Z",
-   "length": 75677,
+   "fetchedAt": "2026-12-26T00:23:48.943Z",
+   "length": 77132,
    "kind": "html",
-   "textHash": "e6e2078895db25f8",
+   "textHash": "9bf61167141ac182",
    "dollars": [
     "$89"
    ],
@@ -4052,10 +4051,10 @@
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:16.107Z",
-   "length": 116298,
+   "fetchedAt": "2026-12-26T00:23:48.992Z",
+   "length": 129473,
    "kind": "html",
-   "textHash": "52691772e53d84ab",
+   "textHash": "b5149ef9006c7d2c",
    "dollars": [],
    "keywords": {}
   },
@@ -4781,10 +4780,10 @@
     "SC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:13.583Z",
-   "length": 147688,
+   "fetchedAt": "2026-12-26T00:23:50.422Z",
+   "length": 158597,
    "kind": "html",
-   "textHash": "909656b00a85ecff",
+   "textHash": "d2c48c0b230e262c",
    "dollars": [
     "$2,000",
     "$14,000",
@@ -4800,10 +4799,10 @@
     "SC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:14.039Z",
-   "length": 147688,
+   "fetchedAt": "2026-12-26T00:23:50.621Z",
+   "length": 158597,
    "kind": "html",
-   "textHash": "909656b00a85ecff",
+   "textHash": "d2c48c0b230e262c",
    "dollars": [
     "$2,000",
     "$14,000",
@@ -4819,8 +4818,8 @@
     "SC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:15.614Z",
-   "length": 190489,
+   "fetchedAt": "2026-12-26T00:23:51.174Z",
+   "length": 205044,
    "kind": "html",
    "textHash": "e3f8563950862c3c",
    "dollars": [],
@@ -4834,10 +4833,10 @@
     "SC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:15.027Z",
-   "length": 56771,
+   "fetchedAt": "2026-12-26T00:23:51.088Z",
+   "length": 58781,
    "kind": "html",
-   "textHash": "a613561386f6ac6c",
+   "textHash": "65c93694800ecfad",
    "dollars": [],
    "keywords": {
     "now open": 1
@@ -4864,10 +4863,10 @@
     "SC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:15.329Z",
-   "length": 61671,
+   "fetchedAt": "2026-12-26T00:23:51.190Z",
+   "length": 70700,
    "kind": "html",
-   "textHash": "edafc1844843823a",
+   "textHash": "c041b136d6859768",
    "dollars": [
     "$250",
     "$500",
@@ -7673,8 +7672,8 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:55.956Z",
-   "length": 323379,
+   "fetchedAt": "2026-12-26T00:23:46.826Z",
+   "length": 287253,
    "kind": "html",
    "textHash": "93946f1a708c6f1b",
    "dollars": [
@@ -7697,10 +7696,10 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:54.899Z",
-   "length": 39035,
+   "fetchedAt": "2026-12-26T00:23:45.917Z",
+   "length": 38560,
    "kind": "html",
-   "textHash": "cd20cf8adf1ac1b6",
+   "textHash": "3aed16f44f57ea28",
    "dollars": [
     "$200",
     "$2,000",
@@ -7965,8 +7964,8 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:55.868Z",
-   "length": 358880,
+   "fetchedAt": "2026-12-26T00:23:46.402Z",
+   "length": 323813,
    "kind": "html",
    "textHash": "2b421fa6ea83604d",
    "dollars": [
@@ -8011,10 +8010,10 @@
     "NJ"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:58.564Z",
-   "length": 60296,
+   "fetchedAt": "2026-12-26T00:23:47.475Z",
+   "length": 63015,
    "kind": "html",
-   "textHash": "08acd59ec9fd443b",
+   "textHash": "044d0b822fa1c40d",
    "dollars": [
     "$273",
     "$767",
@@ -8074,10 +8073,10 @@
     "DUKE-ENERGY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:12.677Z",
-   "length": 923363,
+   "fetchedAt": "2026-12-26T00:23:48.632Z",
+   "length": 932494,
    "kind": "html",
-   "textHash": "3334e4a58875d441",
+   "textHash": "f1105ed9f6ad74ab",
    "dollars": [],
    "keywords": {}
   },
@@ -8090,10 +8089,10 @@
     "DUKE-ENERGY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:12.433Z",
-   "length": 83131,
+   "fetchedAt": "2026-12-26T00:23:48.230Z",
+   "length": 84982,
    "kind": "html",
-   "textHash": "47a2f02f27487263",
+   "textHash": "3d21015cfd569331",
    "dollars": [
     "$35",
     "$208",
@@ -10657,6 +10656,942 @@
    "length": 1773524,
    "kind": "pdf",
    "bytesHash": "e8babcc32b646519"
+  },
+  "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac": {
+   "url": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac",
+   "finalUrl": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac",
+   "label": "SMUD — Heating & Cooling Rebates",
+   "states": [
+    "CA",
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:42.993Z",
+   "length": 200808,
+   "kind": "html",
+   "textHash": "cbdd536aeee23449",
+   "dollars": [
+    "$1,000",
+    "$2,000",
+    "$3,000",
+    "$5,000",
+    "$5,500",
+    "$6,441",
+    "$7,000",
+    "$9,100",
+    "$9,637",
+    "$10,364",
+    "$12,000",
+    "$13,229",
+    "$13,600",
+    "$17,052",
+    "$17,351",
+    "$18,448",
+    "$18,455",
+    "$18,687",
+    "$18,892",
+    "$19,000",
+    "$19,193",
+    "$19,278",
+    "$19,455",
+    "$22,309",
+    "$33,233",
+    "$36,863",
+    "$39,111",
+    "$44,320",
+    "$47,209",
+    "$50,590",
+    "$51,159"
+   ],
+   "keywords": {}
+  },
+  "https://rosevilletoday.com/news/sacramento/smud-increases-residential-heat-pump-rebates-federal-credits-expire/": {
+   "url": "https://rosevilletoday.com/news/sacramento/smud-increases-residential-heat-pump-rebates-federal-credits-expire/",
+   "finalUrl": "https://rosevilletoday.com/news/sacramento/smud-increases-residential-heat-pump-rebates-federal-credits-expire/",
+   "label": "Roseville Today — SMUD raises heat pump rebates (February 2026)",
+   "states": [
+    "CA",
+    "SMUD"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T00:23:44.034Z",
+   "length": 6340,
+   "error": "HTTP 403"
+  },
+  "https://www.siliconvalleypower.com/residents/rebates/hvac-rebates": {
+   "url": "https://www.siliconvalleypower.com/residents/rebates/hvac-rebates",
+   "finalUrl": "https://www.siliconvalleypower.com/residents/rebates/hvac-rebates",
+   "label": "Silicon Valley Power — HVAC rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:43.356Z",
+   "length": 110437,
+   "kind": "html",
+   "textHash": "3060b05bf5f6ff37",
+   "dollars": [
+    "$1.00",
+    "$75",
+    "$200",
+    "$1,000",
+    "$2,500",
+    "$3,000",
+    "$5,000",
+    "$10,000"
+   ],
+   "keywords": {
+    "temporarily": 1
+   }
+  },
+  "https://www.paloalto.gov/Departments/Utilities/Electrification/Electrify-My-Home/Choose-Your-Own-Contractor/Rebate-Hub": {
+   "url": "https://www.paloalto.gov/Departments/Utilities/Electrification/Electrify-My-Home/Choose-Your-Own-Contractor/Rebate-Hub",
+   "finalUrl": "https://www.paloalto.gov/Departments/Utilities/Electrification/Electrify-My-Home/Choose-Your-Own-Contractor/Rebate-Hub",
+   "label": "City of Palo Alto — Rebate Hub",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:43.558Z",
+   "length": 354078,
+   "kind": "html",
+   "textHash": "fdcd9b84f3e164b9",
+   "dollars": [
+    "$0.75",
+    "$50",
+    "$100",
+    "$500",
+    "$662",
+    "$1,000",
+    "$2,000",
+    "$2,500",
+    "$3,500",
+    "$5,000"
+   ],
+   "keywords": {}
+  },
+  "https://svcleanenergy.org/home-rebates/": {
+   "url": "https://svcleanenergy.org/home-rebates/",
+   "finalUrl": "https://www.svcleanenergy.org/home-rebates/",
+   "label": "Silicon Valley Clean Energy — Home rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:43.798Z",
+   "length": 1346135,
+   "kind": "html",
+   "textHash": "76c1ccb2d68b88ef",
+   "dollars": [
+    "$0",
+    "$3",
+    "$7",
+    "$50",
+    "$100",
+    "$200",
+    "$250",
+    "$350",
+    "$500",
+    "$700",
+    "$750",
+    "$850",
+    "$1,000",
+    "$1000",
+    "$1,500",
+    "$2,000",
+    "$2,500",
+    "$3,000",
+    "$3,500",
+    "$4,300",
+    "$6,250",
+    "$6,300",
+    "$6,950",
+    "$7,300",
+    "$11,250",
+    "$11,750",
+    "$13,000",
+    "$17,500",
+    "$18,500",
+    "$220,000"
+   ],
+   "keywords": {
+    "on hold": 1,
+    "exhausted": 4,
+    "no longer": 1,
+    "expired": 2,
+    "first-come": 4
+   }
+  },
+  "https://sanjosecleanenergy.org/ecohome-rebate/": {
+   "url": "https://sanjosecleanenergy.org/ecohome-rebate/",
+   "finalUrl": "https://sanjosecleanenergy.org/ecohome-rebate/",
+   "label": "San José Clean Energy — EcoHome rebate",
+   "states": [
+    "CA"
+   ],
+   "fetchedAt": "2026-12-26T00:23:45.481Z",
+   "error": "fetch failed"
+  },
+  "https://www.alamedamp.com/407/Rebates-and-Incentives": {
+   "url": "https://www.alamedamp.com/407/Rebates-and-Incentives",
+   "finalUrl": "https://www.alamedamp.com/407/Rebates-and-Incentives",
+   "label": "Alameda Municipal Power — Rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:44.282Z",
+   "length": 146685,
+   "kind": "html",
+   "textHash": "19877621e89a6a1b",
+   "dollars": [
+    "$50",
+    "$100",
+    "$150",
+    "$200",
+    "$300",
+    "$400",
+    "$500",
+    "$600",
+    "$1,500",
+    "$2,000",
+    "$6,000",
+    "$10,000",
+    "$40,000",
+    "$106,000"
+   ],
+   "keywords": {
+    "exhausted": 2,
+    "while funds last": 1,
+    "first-come": 3
+   }
+  },
+  "https://mcecleanenergy.org/heat-pump-rebates/": {
+   "url": "https://mcecleanenergy.org/heat-pump-rebates/",
+   "finalUrl": "https://mcecleanenergy.org/heat-pump-rebates/",
+   "label": "MCE — Heat pump rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T00:23:45.830Z",
+   "length": 103,
+   "error": "HTTP 403"
+  },
+  "https://www.cleanpowersf.org/electrify-your-home": {
+   "url": "https://www.cleanpowersf.org/electrify-your-home",
+   "finalUrl": "https://cleanpowersf.org/electrify-your-home",
+   "label": "CleanPowerSF — Electrify your home",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:44.989Z",
+   "length": 449988,
+   "kind": "html",
+   "textHash": "7e56828f8ef21dd1",
+   "dollars": [
+    "$50",
+    "$150",
+    "$300",
+    "$600",
+    "$1,200"
+   ],
+   "keywords": {
+    "no longer": 2
+   }
+  },
+  "https://sonomacleanpower.org/heating-cooling": {
+   "url": "https://sonomacleanpower.org/heating-cooling",
+   "finalUrl": "https://sonomacleanpower.org/heating-cooling",
+   "label": "Sonoma Clean Power — Heating and cooling",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.059Z",
+   "length": 41962,
+   "kind": "html",
+   "textHash": "d1fa451b4e3015ce",
+   "dollars": [
+    "$25",
+    "$1,000",
+    "$3,500",
+    "$10,000"
+   ],
+   "keywords": {
+    "closed": 3
+   }
+  },
+  "https://www.burbankwaterandpower.com/electrify-your-home": {
+   "url": "https://www.burbankwaterandpower.com/electrify-your-home",
+   "finalUrl": "https://www.burbankwaterandpower.com/electrify-your-home",
+   "label": "Burbank Water and Power — Electrify your home",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.093Z",
+   "length": 365163,
+   "kind": "html",
+   "textHash": "846f1899efea0ac5",
+   "dollars": [
+    "$200",
+    "$500",
+    "$600",
+    "$750",
+    "$1,000",
+    "$1000",
+    "$1,200",
+    "$1200",
+    "$1,500",
+    "$1500",
+    "$2000",
+    "$2,000",
+    "$2,500",
+    "$5,000"
+   ],
+   "keywords": {
+    "waitlist": 1,
+    "accepting applications": 1,
+    "first-come": 1
+   }
+  },
+  "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates": {
+   "url": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+   "finalUrl": "https://www.riversideca.gov/utilities/residents/rebates/energy-rebates/heat-pump-and-air-conditioning-rebates",
+   "label": "Riverside Public Utilities — Heat pump rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:44.866Z",
+   "length": 63387,
+   "kind": "html",
+   "textHash": "e0997d28607cb1a1",
+   "dollars": [
+    "$25.00",
+    "$25",
+    "$50",
+    "$150",
+    "$250",
+    "$750"
+   ],
+   "keywords": {}
+  },
+  "https://www.aqmd.gov/docs/default-source/news-archive/2026/south-coast-aqmd-expands-popular-go-zero-program-with-new-funding---october-2-2026.pdf": {
+   "url": "https://www.aqmd.gov/docs/default-source/news-archive/2026/south-coast-aqmd-expands-popular-go-zero-program-with-new-funding---october-2-2026.pdf",
+   "finalUrl": "https://www.aqmd.gov/docs/default-source/news-archive/2026/south-coast-aqmd-expands-popular-go-zero-program-with-new-funding---october-2-2026.pdf",
+   "label": "South Coast AQMD — GO ZERO funding, October 2026 (PDF)",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.721Z",
+   "length": 319924,
+   "kind": "pdf",
+   "bytesHash": "92ed1c1a7adcd5d3"
+  },
+  "https://homeperformanceplusca.com/sce/rebates": {
+   "url": "https://homeperformanceplusca.com/sce/rebates",
+   "finalUrl": "https://homeperformanceplusca.com/sce/rebates/",
+   "label": "SCE Home Performance Plus — Rebates",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.816Z",
+   "length": 66193,
+   "kind": "html",
+   "textHash": "c10cf72a0a35e42e",
+   "dollars": [
+    "$1.06",
+    "$1.07",
+    "$424",
+    "$500",
+    "$600",
+    "$667",
+    "$687",
+    "$800",
+    "$1,128",
+    "$1,144.80",
+    "$1,350",
+    "$5,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf": {
+   "url": "https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf",
+   "finalUrl": "https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf",
+   "label": "EPA — Refrigerant rule fact sheet, May 2026 (PDF)",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.409Z",
+   "length": 219055,
+   "kind": "pdf",
+   "bytesHash": "dac9823c95645ec4"
+  },
+  "https://www.energy.ca.gov/programs-and-topics/programs/equitable-building-decarbonization-program/ebd-statewide-direct": {
+   "url": "https://www.energy.ca.gov/programs-and-topics/programs/equitable-building-decarbonization-program/ebd-statewide-direct",
+   "finalUrl": "https://www.energy.ca.gov/programs-and-topics/programs/equitable-building-decarbonization-program/ebd-statewide-direct",
+   "label": "CA Energy Commission — Free home upgrades (Equitable Building Decarbonization)",
+   "states": [
+    "CA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:45.490Z",
+   "length": 74976,
+   "kind": "html",
+   "textHash": "8c176905c9b23d6f",
+   "dollars": [
+    "$154.25",
+    "$339.25",
+    "$432",
+    "$493",
+    "$29,308,070",
+    "$35,478,190",
+    "$64,457,500",
+    "$78,027,500",
+    "$89,466,740",
+    "$93,765,570",
+    "$113,505,690",
+    "$154,253,000",
+    "$196,765,000",
+    "$286,231,740",
+    "$339,250,000",
+    "$493,503,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/air-source": {
+   "url": "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/air-source",
+   "finalUrl": "https://www.oru.com/en/save-money/rebates-incentives-credits/heat-pumps/air-source",
+   "label": "Rockland Electric — Heat Pump Rebates (New Jersey tab)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:46.915Z",
+   "length": 175502,
+   "kind": "html",
+   "textHash": "8f8884d2e87af28a",
+   "dollars": [
+    "$70",
+    "$80",
+    "$1,000",
+    "$1,500",
+    "$2,000",
+    "$3,000",
+    "$3,500",
+    "$5,000",
+    "$5,500",
+    "$9,000",
+    "$10,000"
+   ],
+   "keywords": {}
+  },
+  "https://residential.energysavenj.com/jersey-central/sites/jersey-central/files/2026-10/rebate-hvac-application.pdf": {
+   "url": "https://residential.energysavenj.com/jersey-central/sites/jersey-central/files/2026-10/rebate-hvac-application.pdf",
+   "finalUrl": "https://residential.energysavenj.com/jersey-central/sites/jersey-central/files/2026-10/rebate-hvac-application.pdf",
+   "label": "JCP&L — HVAC rebate application, September 2026 (PDF)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:47.048Z",
+   "length": 716855,
+   "kind": "pdf",
+   "bytesHash": "4d15594040b48e51"
+  },
+  "https://jcpl.clearesult.com/media/wysiwyg/JCPL/0925_JCP_L_Res_Bldg_Decarb-Rebate_Application_2026.pdf": {
+   "url": "https://jcpl.clearesult.com/media/wysiwyg/JCPL/0925_JCP_L_Res_Bldg_Decarb-Rebate_Application_2026.pdf",
+   "finalUrl": "https://jcpl.clearesult.com/media/wysiwyg/JCPL/0925_JCP_L_Res_Bldg_Decarb-Rebate_Application_2026.pdf",
+   "label": "JCP&L — Clean Comfort application, June 2026 (PDF)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:47.388Z",
+   "length": 842604,
+   "kind": "pdf",
+   "bytesHash": "1378fbc887c70bd0"
+  },
+  "https://homeenergysavings.atlanticcityelectric.com/residential/electrification": {
+   "url": "https://homeenergysavings.atlanticcityelectric.com/residential/electrification",
+   "finalUrl": "https://homeenergysavings.atlanticcityelectric.com/residential/electrification",
+   "label": "Atlantic City Electric — Residential Electrification",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:46.939Z",
+   "length": 36350,
+   "kind": "html",
+   "textHash": "386be4563503bace",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://homeenergysavings.atlanticcityelectric.com/sites/default/files/60395_ACE_Bldg_Decarb_Elec_App_Ph1_v4_RELEASE_508.pdf": {
+   "url": "https://homeenergysavings.atlanticcityelectric.com/sites/default/files/60395_ACE_Bldg_Decarb_Elec_App_Ph1_v4_RELEASE_508.pdf",
+   "finalUrl": "https://homeenergysavings.atlanticcityelectric.com/sites/default/files/60395_ACE_Bldg_Decarb_Elec_App_Ph1_v4_RELEASE_508.pdf",
+   "label": "Atlantic City Electric — Electrification rebate application (PDF)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:47.673Z",
+   "length": 1716927,
+   "kind": "pdf",
+   "bytesHash": "49482ef9059baaf5"
+  },
+  "https://support.snuggpro.com/en/articles/12771909-nj-building-decarbonization-phase-1": {
+   "url": "https://support.snuggpro.com/en/articles/12771909-nj-building-decarbonization-phase-1",
+   "finalUrl": "https://support.snuggpro.com/en/articles/12771909-nj-building-decarbonization-phase-1",
+   "label": "Snugg Pro — How NJ decarbonization and Whole Home rebates combine",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:47.658Z",
+   "length": 102861,
+   "kind": "html",
+   "textHash": "1f12e9be80210e46",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.savegreen.com/pdf/01.31-t2-hybrid-decarb-flyer.pdf": {
+   "url": "https://www.savegreen.com/pdf/01.31-t2-hybrid-decarb-flyer.pdf",
+   "finalUrl": "https://www.savegreen.com/pdf/01.31-t2-hybrid-decarb-flyer.pdf",
+   "label": "NJNG — Hybrid heating rebates (PDF)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:47.468Z",
+   "length": 150696,
+   "kind": "pdf",
+   "bytesHash": "7a7da561b12cd923"
+  },
+  "https://nj.gov/bpu/pdf/boardorders/2026/20260630/8B%20ORDER%20NJCEP%20Compliance%20Filings%20and%20Budgets%20FY27.pdf": {
+   "url": "https://nj.gov/bpu/pdf/boardorders/2026/20260630/8B%20ORDER%20NJCEP%20Compliance%20Filings%20and%20Budgets%20FY27.pdf",
+   "finalUrl": "https://nj.gov/bpu/pdf/boardorders/2026/20260630/8B%20ORDER%20NJCEP%20Compliance%20Filings%20and%20Budgets%20FY27.pdf",
+   "label": "NJ BPU — FY2027 clean energy budget order (PDF)",
+   "states": [
+    "NJ"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:48.126Z",
+   "length": 2914564,
+   "kind": "pdf",
+   "bytesHash": "71a9450338fc0391"
+  },
+  "https://domsavings.com/home-program/home-energy-evaluation": {
+   "url": "https://domsavings.com/home-program/home-energy-evaluation",
+   "finalUrl": "https://www.domsavings.com/home-program/home-energy-evaluation",
+   "label": "Dominion Energy NC — Home Energy Evaluation",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:48.874Z",
+   "length": 471021,
+   "kind": "html",
+   "textHash": "065b20080c80be64",
+   "dollars": [
+    "$300",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.deq.nc.gov/energy-climate/state-energy-office/energy-saver-north-carolina/program-changes": {
+   "url": "https://www.deq.nc.gov/energy-climate/state-energy-office/energy-saver-north-carolina/program-changes",
+   "finalUrl": "https://www.deq.nc.gov/energy-climate/state-energy-office/energy-saver-north-carolina/program-changes",
+   "label": "NC DEQ — Energy Saver NC program changes (September 2026)",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.041Z",
+   "length": 74368,
+   "kind": "html",
+   "textHash": "ff00a57be75f333f",
+   "dollars": [],
+   "keywords": {
+    "no longer": 1
+   }
+  },
+  "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf": {
+   "url": "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
+   "finalUrl": "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
+   "label": "Dominion Energy NC — Rebate chart, July 2026 (PDF)",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.249Z",
+   "length": 185731,
+   "kind": "pdf",
+   "bytesHash": "c5920204f1a53c99"
+  },
+  "https://www.bemc.org/rebates/": {
+   "url": "https://www.bemc.org/rebates/",
+   "finalUrl": "https://www.bemc.org/rebates/",
+   "label": "Brunswick Electric — Rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.232Z",
+   "length": 174824,
+   "kind": "html",
+   "textHash": "de18dc97a43a1698",
+   "dollars": [
+    "$150",
+    "$300",
+    "$500",
+    "$600"
+   ],
+   "keywords": {}
+  },
+  "https://www.fourcty.org/energy-efficiency/rebates/": {
+   "url": "https://www.fourcty.org/energy-efficiency/rebates/",
+   "finalUrl": "https://www.fourcty.org/energy-efficiency/rebates/",
+   "label": "Four County EMC — Rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.560Z",
+   "length": 138878,
+   "kind": "html",
+   "textHash": "714ffcdaf5b593e4",
+   "dollars": [
+    "$25",
+    "$50",
+    "$100",
+    "$150.00",
+    "$300",
+    "$500.00",
+    "$500"
+   ],
+   "keywords": {
+    "temporarily": 1
+   }
+  },
+  "https://www.sremc.com/index.php/energy-star-heating-cooling": {
+   "url": "https://www.sremc.com/index.php/energy-star-heating-cooling",
+   "finalUrl": "https://www.sremc.com/index.php/energy-star-heating-cooling",
+   "label": "South River EMC — Heating and cooling rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.634Z",
+   "length": 195960,
+   "kind": "html",
+   "textHash": "fbaf13643cdc43cc",
+   "dollars": [
+    "$100",
+    "$150",
+    "$200",
+    "$300",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.cemcpower.com/member-services/loans-and-rebates": {
+   "url": "https://www.cemcpower.com/member-services/loans-and-rebates",
+   "finalUrl": "https://www.cemcpower.com/member-services/loans-and-rebates",
+   "label": "Central Electric — Loans and rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.415Z",
+   "length": 57620,
+   "kind": "html",
+   "textHash": "a580933a72cb72a4",
+   "dollars": [
+    "$115",
+    "$200",
+    "$400",
+    "$600",
+    "$7,500",
+    "$20,000",
+    "$30,000"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.faypwc.com/hvac-incentive-program/": {
+   "url": "https://www.faypwc.com/hvac-incentive-program/",
+   "finalUrl": "https://www.faypwc.com/hvac-incentive-program/",
+   "label": "Fayetteville PWC — HVAC incentive",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.465Z",
+   "length": 149198,
+   "kind": "html",
+   "textHash": "57e322cf403f1dc9",
+   "dollars": [
+    "$200.00",
+    "$250",
+    "$350",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.highpointnc.gov/531/Appliance-Rebates": {
+   "url": "https://www.highpointnc.gov/531/Appliance-Rebates",
+   "finalUrl": "https://www.highpointnc.gov/531/Appliance-Rebates",
+   "label": "City of High Point — Appliance rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:49.550Z",
+   "length": 104380,
+   "kind": "html",
+   "textHash": "748098d1f5b9465f",
+   "dollars": [
+    "$150.00",
+    "$300",
+    "$400",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://www.statesvillenc.net/electric-heat-pump-rebates/": {
+   "url": "https://www.statesvillenc.net/electric-heat-pump-rebates/",
+   "finalUrl": "https://www.statesvillenc.net/electric-heat-pump-rebates/",
+   "label": "City of Statesville — Heat pump rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T00:23:51.123Z",
+   "length": 5956,
+   "error": "HTTP 403"
+  },
+  "https://concordnc.gov/Departments/Electric-Systems/Electric-Heat-Pump-Rebate": {
+   "url": "https://concordnc.gov/Departments/Electric-Systems/Electric-Heat-Pump-Rebate",
+   "finalUrl": "https://concordnc.gov/Departments/Electric-Systems/Electric-Heat-Pump-Rebate",
+   "label": "City of Concord — Heat pump rebate",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:50.064Z",
+   "length": 124219,
+   "kind": "html",
+   "textHash": "cc2f9e06853a9854",
+   "dollars": [
+    "$400"
+   ],
+   "keywords": {
+    "exhausted": 2
+   }
+  },
+  "https://www.tidelandemc.com/member-service/products-services/rebates": {
+   "url": "https://www.tidelandemc.com/member-service/products-services/rebates",
+   "finalUrl": "https://www.tidelandemc.com/member-service/products-services/rebates",
+   "label": "Tideland EMC — Rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:50.468Z",
+   "length": 76373,
+   "kind": "html",
+   "textHash": "2a03cfa5179c5ad0",
+   "dollars": [
+    "$0.00",
+    "$100",
+    "$150",
+    "$243.82",
+    "$300",
+    "$350",
+    "$400",
+    "$408.80",
+    "$512.82",
+    "$540.50",
+    "$1,250",
+    "$2,438.20",
+    "$3,500",
+    "$4,088.00",
+    "$5,128.20",
+    "$5,404.96"
+   ],
+   "keywords": {}
+  },
+  "https://gastonianc.gov/rebate-programs": {
+   "url": "https://gastonianc.gov/rebate-programs",
+   "finalUrl": "https://gastonianc.gov/rebate-programs",
+   "label": "City of Gastonia — Rebate programs",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:50.625Z",
+   "length": 113182,
+   "kind": "html",
+   "textHash": "6637678afda762fa",
+   "dollars": [
+    "$150",
+    "$300.00",
+    "$400.00",
+    "$500.00",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://www.newbernnc.gov/departments/utilities/electric/energy_rebate_program.php": {
+   "url": "https://www.newbernnc.gov/departments/utilities/electric/energy_rebate_program.php",
+   "finalUrl": "https://www.newbernnc.gov/departments/utilities/electric/energy_rebate_program.php",
+   "label": "City of New Bern — Energy rebate program",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:50.031Z",
+   "length": 69076,
+   "kind": "html",
+   "textHash": "998cc8080418c7d9",
+   "dollars": [
+    "$100",
+    "$150",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://apexnc.org/253": {
+   "url": "https://apexnc.org/253",
+   "finalUrl": "https://apexnc.org/253/Electric-Heat-Pump-Water-Heater-Rebate-P",
+   "label": "Town of Apex — Heat pump and water heater rebates",
+   "states": [
+    "NC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:50.413Z",
+   "length": 130357,
+   "kind": "html",
+   "textHash": "ed790d27d12e78f7",
+   "dollars": [
+    "$100",
+    "$300",
+    "$10,000"
+   ],
+   "keywords": {}
+  },
+  "https://dor.sc.gov/sites/dor/files/forms/TC38.pdf": {
+   "url": "https://dor.sc.gov/sites/dor/files/forms/TC38.pdf",
+   "finalUrl": "https://dor.sc.gov/sites/dor/files/forms/TC38.pdf",
+   "label": "SC DOR Form TC-38 (Geothermal Credit)",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.045Z",
+   "length": 106553,
+   "kind": "pdf",
+   "bytesHash": "81601d41a9624c46"
+  },
+  "https://www.dominionenergy.com/south-carolina/save-energy/heating-and-cooling-rebates/electric-furnace": {
+   "url": "https://www.dominionenergy.com/south-carolina/save-energy/heating-and-cooling-rebates/electric-furnace",
+   "finalUrl": "https://www.dominionenergy.com/south-carolina/save-energy/heating-and-cooling-rebates/electric-furnace",
+   "label": "Dominion Energy SC — Electric furnace replacement",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.381Z",
+   "length": 223635,
+   "kind": "html",
+   "textHash": "a9ee8f4886fbbbcd",
+   "dollars": [
+    "$1,500"
+   ],
+   "keywords": {}
+  },
+  "https://energy.sc.gov/sites/energy/files/Documents/Reports/2025_Demand_Side_Management_Report.pdf": {
+   "url": "https://energy.sc.gov/sites/energy/files/Documents/Reports/2025_Demand_Side_Management_Report.pdf",
+   "finalUrl": "https://energy.sc.gov/sites/energy/files/Documents/Reports/2025_Demand_Side_Management_Report.pdf",
+   "label": "SC Energy Office — 2025 utility program report (PDF)",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.556Z",
+   "length": 1855977,
+   "kind": "pdf",
+   "bytesHash": "2ceb1b37616872e1"
+  },
+  "https://www.cityofrockhill.com/departments/utilities/residential-services/smartchoice-rebates-loans": {
+   "url": "https://www.cityofrockhill.com/departments/utilities/residential-services/smartchoice-rebates-loans",
+   "finalUrl": "https://www.cityofrockhill.com/departments/utilities/residential-services/smartchoice-rebates-loans",
+   "label": "City of Rock Hill — SmartChoice rebates and loans",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.801Z",
+   "length": 172185,
+   "kind": "html",
+   "textHash": "cef11fae1630054e",
+   "dollars": [
+    "$225",
+    "$400"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.berkeleyelectric.coop/dual-fuel-heating-system": {
+   "url": "https://www.berkeleyelectric.coop/dual-fuel-heating-system",
+   "finalUrl": "https://www.berkeleyelectric.coop/dual-fuel-heating-system",
+   "label": "Berkeley Electric — Dual fuel rebate",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.768Z",
+   "length": 139331,
+   "kind": "html",
+   "textHash": "a034c3e806e5528d",
+   "dollars": [
+    "$1.55",
+    "$328",
+    "$500",
+    "$536",
+    "$541",
+    "$767",
+    "$1000",
+    "$1,000",
+    "$20,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.palmetto.coop/dual-fuel-heat-pumps": {
+   "url": "https://www.palmetto.coop/dual-fuel-heat-pumps",
+   "finalUrl": "https://www.palmetto.coop/dual-fuel-heat-pumps",
+   "label": "Palmetto Electric — Dual fuel rebate",
+   "states": [
+    "SC"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T00:23:51.766Z",
+   "length": 158340,
+   "kind": "html",
+   "textHash": "5bb41e7c35d1aed5",
+   "dollars": [
+    "$700"
+   ],
+   "keywords": {}
   }
  }
 }
