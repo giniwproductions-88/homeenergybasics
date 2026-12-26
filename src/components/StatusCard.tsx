@@ -91,23 +91,10 @@ export default function StatusCard({ incentive }: StatusCardProps) {
         {incentive.summary}
       </p>
 
-      {/* Sources */}
-      <div className="border-t border-gray-200 pt-4">
-        <p className="text-sm text-gray-500 mb-2">Sources:</p>
-        <div className="flex flex-wrap gap-3">
-          {incentive.sources.map((source) => (
-            <a
-              key={source.url}
-              href={source.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-brand-600 hover:underline"
-            >
-              {source.label} ↗
-            </a>
-          ))}
-        </div>
-      </div>
+      {/* The source list itself is at the bottom of each state and utility page */}
+      <p className="border-t border-gray-200 pt-4 text-sm text-gray-500">
+        Sources: see the list at the bottom of the {incentive.stateName} page.
+      </p>
     </div>
   )
 }
