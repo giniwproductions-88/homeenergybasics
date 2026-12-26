@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Alabama Heat Pump Rebates 2026: $1,000 Alabama Power + $800 TVA | Home Energy Basics",
+    "Alabama Heat Pump Rebates 2026: $500–$800 From TVA + Co-op Rebates | Home Energy Basics",
   description:
-    "Alabama Power offers $1,000 gas-to-electric. TVA EnergyRight pays $500–$800, $1,500 geothermal. Federal credits ended. Every Alabama heat pump incentive, 2026.",
+    "TVA pays $500–$800 toward a heat pump in north Alabama, and some co-ops pay $300–$400 a ton. Alabama Power’s $1,000 rebate ended December 1, 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/al",
   },
   openGraph: {
-    title: "Alabama Heat Pump Rebates 2026",
+    title: "Alabama Heat Pump Rebates 2026: $500–$800 From TVA + Co-op Rebates",
     description:
-      "Alabama Power $1,000 gas-to-electric, TVA EnergyRight $500–$800 ($1,500 geothermal), co-op rebates $300–$400/ton — the complete guide to Alabama heat pump incentives after federal credits expired.",
+      "TVA pays $500–$800 toward a heat pump in north Alabama, and some co-ops pay $300–$400 a ton. Alabama Power’s $1,000 rebate ended December 1, 2026.",
     url: "https://homeenergybasics.com/heat-pumps/states/al",
     type: "article",
     publishedTime: "2026-03-23T20:51:10-05:00",
@@ -32,31 +32,31 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Alabama in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Alabama has no statewide heat pump rebate program. The main incentives come from utilities: TVA EnergyRight offers $500–$800 for qualifying air-source heat pumps ($1,500 for geothermal) in northern Alabama, Alabama Power offers $1,000 for gas-to-electric conversions in its service territory, and rural electric cooperatives offer approximately $300–$400 per ton. Federal tax credits (Sections 25C and 25D) expired December 31, 2025. Alabama\u2019s IRA-funded HEAR rebates have not launched yet.",
+        text: "Alabama has no statewide heat pump rebate, so it depends on your electric company. TVA EnergyRight pays $500–$800 for a heat pump ($1,500 for geothermal) in north Alabama homes that already heat with electricity. Some electric co-ops pay about $300–$350 a ton for dual-fuel or mini-split systems in regular homes, and up to $400 a ton for replacing an electric furnace in a manufactured home. Alabama Power\u2019s $1,000 rebate ended December 1, 2026. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Alabama\u2019s HEAR and HOMES rebates haven\u2019t opened.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I stack TVA EnergyRight and Alabama Power rebates?",
+      name: "Does Alabama Power still have a heat pump rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. TVA EnergyRight and Alabama Power serve different territories — you cannot be a customer of both for the same home. You can stack your utility rebate with future HEAR rebates once Alabama launches that program. TVA customers can combine heat pump, duct sealing, and attic insulation rebates on the same project for roughly $1,400 total.",
+        text: "No. Its $1,000 rebate for replacing a gas furnace with a heat pump ended December 1, 2026. If you bought before that date, contact Alabama Power right away, because its rule was to apply within 90 days of purchase. Alabama Power still offers up to $200 for a smart thermostat, $50 for joining Smart Peak Rewards, and $600 for an electric water heater that replaces a gas one.",
       },
     },
     {
       "@type": "Question",
-      name: "Does Alabama\u2019s climate work well for heat pumps?",
+      name: "Can I get a TVA rebate for replacing my gas furnace with a heat pump?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Alabama is one of the best states in the country for heat pumps. Most of the state falls in IECC Climate Zone 3A (warm-humid) with mild winters. Heating design temperatures range from about 14\u00b0F in Huntsville to 29\u00b0F in Mobile. Standard air-source heat pumps perform efficiently year-round. Cold-climate models are not required but can eliminate backup heat needs during rare cold snaps in northern Alabama.",
+        text: "No, going by TVA\u2019s program guidelines from October 2023, which Decatur Utilities still posts for its customers. New all-electric equipment has to replace existing all-electric equipment. The exception is a dual-fuel heat pump that replaces a dual-fuel or all-electric heat pump. If you heat with gas, ask your power company before you sign. HEAR won\u2019t pay to replace a gas furnace when it opens either. Federal rules do let it help with a heat pump if you keep the furnace, but Alabama hasn\u2019t published its own rules yet.",
       },
     },
     {
       "@type": "Question",
-      name: "Who administers heat pump rebate programs in Alabama?",
+      name: "Can I combine heat pump rebates in Alabama?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Alabama Power administers its own rebate program for customers in central and southern Alabama. TVA EnergyRight manages rebates through local distributors like Huntsville Utilities and Joe Wheeler EMC in northern Alabama. Rural electric cooperatives run independent programs. The Alabama Department of Economic and Community Affairs (ADECA) is the designated administrator for future IRA-funded HEAR and HOMES rebates.",
+        text: "In TVA territory, yes. A home that already heats with electricity can get up to $1,400 for a 17+ SEER2 heat pump ($800), duct sealing ($300) and attic insulation ($300). You can\u2019t mix rebates from different electric companies, because each one is for that company\u2019s own customers. Alabama hasn\u2019t published rules for combining HEAR with TVA\u2019s rebates.",
       },
     },
     {
@@ -64,7 +64,15 @@ const faqJsonLd = {
       name: "When will Alabama launch HEAR rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: `As of ${formatDate(incentives.AL.lastVerified)}, ADECA has not announced a launch date for Alabama\u2019s Home Electrification and Appliance Rebates (HEAR) program. ADECA\u2019s own IRA rebates page describes the program as still in development. When launched, HEAR could provide up to $8,000 per heat pump for households below 80% of Area Median Income. Sign up for notifications at rebates@adeca.alabama.gov.`,
+        text: `There is no date. As of ${formatDate(incentives.AL.lastVerified)}, the Alabama Department of Economic and Community Affairs (ADECA) says the program is under development. HEAR could pay up to $8,000 toward a heat pump: up to the full cost for households below 80% of area median income, and up to half the cost at 80–150%. To hear about updates, email rebates@adeca.alabama.gov.`,
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Does Alabama\u2019s climate work well for heat pumps?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Nearly all Alabama counties are in climate zone 3A, and Mobile and Baldwin counties are in zone 2A. TVA, which covers north Alabama, says heat pumps are very efficient in mild and moderate climates. A heat pump also cools your home, so one system covers both seasons.",
       },
     },
   ],
@@ -103,15 +111,14 @@ export default function AlabamaPage() {
             Alabama Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Alabama has no statewide heat pump rebate, but utility programs still
-            offer <strong>$500–$800</strong> through TVA EnergyRight in
-            northern Alabama (plus <strong>$1,500</strong> for geothermal) and{" "}
-            <strong>$1,000</strong> through Alabama Power
-            for gas-to-electric conversions. Federal tax credits ended December 31,
-            2025, and the state&apos;s IRA-funded rebate programs have not launched.
-            This guide covers all major Alabama heat pump incentives available in
-            2026, including TVA EnergyRight, Alabama Power, and rural electric
-            cooperative rebates. Here&apos;s what&apos;s actually available.
+            Alabama has no statewide heat pump rebate, so what you get depends on
+            your electric company. In north Alabama, TVA EnergyRight pays{" "}
+            <strong>$500–$800</strong> for a heat pump, or <strong>$1,500</strong>{" "}
+            for geothermal, if your home already heats with electricity. Some
+            electric co-ops pay <strong>$300–$400 a ton</strong> for certain
+            systems. Alabama Power&apos;s $1,000 rebate for switching from gas
+            ended December 1, 2026. Federal tax credits ended December 31, 2025,
+            and the state&apos;s HEAR and HOMES rebates haven&apos;t opened.
           </p>
           <p className="text-sm text-gray-500">
             {alIncentive.lastUpdated === alIncentive.lastVerified ? (
@@ -141,48 +148,64 @@ export default function AlabamaPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ TVA EnergyRight: $500–$800</p>
               <p className="text-sm text-green-900">
-                Northern Alabama residents served by TVA distributors can claim
-                $500–$800 for qualifying air-source or dual-fuel heat pumps
-                ($800 at 17+ SEER2), $1,500 for geothermal, and $800 for a
-                ductless mini split. All work must be done by a Quality
-                Contractor Network member.
+                For north Alabama homes that already heat with electricity. TVA
+                pays $800 for a heat pump rated 17 SEER2 or higher, $500 for one
+                rated 15–16.99, $800 for a ductless mini split rated 17 or higher,
+                and $1,500 for geothermal. Replacing a gas furnace doesn&apos;t qualify. If you
+                heat with gas, ask your power company before you sign. A dual-fuel
+                system counts only if it replaces a dual-fuel or all-electric heat
+                pump. A Quality Contractor Network member must do the work. TVA
+                also takes $900 off a heat pump water heater with a coupon.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Alabama Power: $1,000 gas-to-electric</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Electric co-ops: $300–$400 a ton</p>
               <p className="text-sm text-green-900">
-                Alabama Power customers replacing a gas furnace with a heat pump
-                can claim a $1,000 rebate. Requires 18+ SEER2. Does not apply to
-                replacing an existing electric system. Also offers $600 for heat
-                pump water heaters converting from gas.
+                Baldwin, Central Alabama, Covington, Pioneer and Wiregrass pay
+                about $300–$350 a ton in a regular home, but only for dual-fuel
+                or mini-split systems. In a manufactured home, replacing an
+                electric furnace with a heat pump pays up to $400 a ton. Other
+                co-ops differ, so ask yours before you buy.
+              </p>
+            </div>
+            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
+              <p className="font-semibold text-red-800 mb-1">✗ Alabama Power&apos;s $1,000 rebate has ended</p>
+              <p className="text-sm text-red-900">
+                The rebate for replacing a gas furnace with a heat pump ended
+                December 1, 2026. If you bought before that date, contact Alabama
+                Power right away, because its rule was to apply within 90 days of
+                purchase. It still offers up to $200 for a smart thermostat, $50
+                for joining Smart Peak Rewards, and $600 for an electric water
+                heater that replaces a gas one.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Total potential savings: $1,200–$15,000</p>
+              <p className="font-semibold text-green-800 mb-1">✓ What that adds up to today</p>
               <p className="text-sm text-green-900">
-                $1,200 (above 150% AMI, Alabama Power territory) to $1,400
-                (above 150% AMI, TVA territory). When HEAR launches,
-                income-qualified households below 80% AMI could reach ~$15,000
-                in total incentives. Rural co-ops add $900–$1,200 for a
-                typical 3-ton system.
+                <strong>TVA:</strong> up to $1,400 for a 17+ SEER2 heat pump, duct
+                sealing and attic insulation. <strong>Co-op, 3-ton system:</strong>{" "}
+                $900–$1,050 in a regular home, or up to $1,200 in a manufactured
+                home. <strong>Alabama Power:</strong> nothing toward the heat pump
+                itself.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
               <p className="text-sm text-red-900">
-                Both the Section 25C credit (up to $2,000/year for heat pumps) and
-                Section 25D credit (30% for geothermal) ended December 31, 2025.
-                No replacement legislation has been introduced.
+                The Section 25C credit (up to $2,000 a year for heat pumps) and
+                the Section 25D credit (30% for geothermal) ended December 31,
+                2025.
               </p>
             </div>
-            <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">⚠ Alabama&apos;s HEAR rebates have not launched</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates haven&apos;t opened</p>
               <p className="text-sm text-amber-900">
-                The IRA&apos;s Home Electrification and Appliance Rebates (HEAR)
-                program could provide up to $8,000 per heat pump for
-                income-qualified households, but ADECA has not set a launch date.
-                Alabama is one of the last states to bring this program online.
-                Sign up for updates at rebates@adeca.alabama.gov.
+                HEAR could pay up to $8,000 toward a heat pump for households
+                earning up to 150% of area median income, but Alabama hasn&apos;t
+                set a date. It won&apos;t pay to replace gas, propane or oil
+                equipment, and a home with poor insulation may have to fix that
+                first. Alabama hasn&apos;t published rules for combining HEAR with
+                TVA&apos;s rebates. For updates, email rebates@adeca.alabama.gov.
               </p>
             </div>
           </div>
@@ -199,18 +222,18 @@ export default function AlabamaPage() {
             <p className="text-red-900 leading-relaxed">
               The <strong>Section 25C Energy Efficient Home Improvement Credit</strong> and
               the <strong>Section 25D Residential Clean Energy Credit</strong> both
-              expired December 31, 2025, under the One Big Beautiful Bill Act (P.L. 119-21).
+              ended December 31, 2025, under the One Big Beautiful Bill Act (P.L. 119-21).
               Heat pumps installed in 2026 receive <strong>no federal tax credit</strong>.
-              Equipment purchased in 2025 but installed in 2026 does not qualify. The only
-              exception: unused 25D credits from prior years can still be carried forward
-              on your tax return. The 25C credit cannot be carried forward.
+              Buying in 2025 isn&apos;t enough if the installation finished in 2026. If you
+              earned a 25D credit in an earlier year and couldn&apos;t use all of it, you can
+              still carry the rest forward on your tax return.
             </p>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Before expiration, Section 25C provided <strong>30% of costs up to $2,000 per
-            year</strong> for qualifying air-source heat pumps, and Section 25D covered{" "}
-            <strong>30% of total installed cost with no annual cap</strong> for geothermal
-            heat pump systems. No legislation to restore either credit has been introduced.
+            Before they ended, Section 25C paid <strong>30% of costs, up to $2,000 a
+            year</strong> for qualifying heat pumps, and Section 25D paid{" "}
+            <strong>30% of the cost with no yearly limit</strong> for geothermal heat
+            pumps.
           </p>
           <p className="text-gray-700 leading-relaxed">
             <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
@@ -224,43 +247,43 @@ export default function AlabamaPage() {
       <section className="py-12">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            IRA rebates: HEAR and HOMES not yet available
+            HEAR and HOMES: not open in Alabama yet
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The Inflation Reduction Act created two rebate programs that survived
-            the OBBBA — the Home Electrification and Appliance Rebates (HEAR) and
-            the Home Efficiency Rebates (HOMES). Both are funded through 2031, but{" "}
-            <strong>Alabama has not launched either program</strong>. The Alabama
-            Department of Economic and Community Affairs (ADECA) is the designated
-            administrator.
+            The Inflation Reduction Act created two rebate programs that states run:
+            the Home Electrification and Appliance Rebates (HEAR) and the Home
+            Efficiency Rebates (HOMES). <strong>Alabama has not opened either one</strong>.
+            The Alabama Department of Economic and Community Affairs (ADECA) is
+            developing them. The federal money stays available through September 30,
+            2031.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            HEAR (when launched)
+            HEAR (when it opens)
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            HEAR provides point-of-sale rebates (not tax credits) and the amounts
-            are not taxable income. For heat pumps specifically:
+            HEAR comes off the price when you buy, instead of on your taxes. For heat
+            pumps, the federal limits are:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Income tier</th>
+                  <th className="text-left p-3 font-semibold">Household income</th>
                   <th className="text-left p-3 font-semibold">Heat pump rebate</th>
-                  <th className="text-left p-3 font-semibold">Cost coverage</th>
+                  <th className="text-left p-3 font-semibold">Share of cost covered</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Below 80% AMI</td>
+                  <td className="p-3">Below 80% of area median income (AMI)</td>
                   <td className="p-3 font-semibold">Up to $8,000</td>
-                  <td className="p-3">100% of project costs</td>
+                  <td className="p-3">Up to 100%</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">80–150% AMI</td>
                   <td className="p-3 font-semibold">Up to $8,000</td>
-                  <td className="p-3">50% of project costs</td>
+                  <td className="p-3">Up to 50%</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3 text-gray-500">Above 150% AMI</td>
@@ -270,31 +293,59 @@ export default function AlabamaPage() {
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            HEAR also has separate limits of <strong>$1,750</strong> for a heat pump
+            water heater, <strong>$4,000</strong> for an electrical panel,{" "}
+            <strong>$2,500</strong> for wiring, and <strong>$1,600</strong> for
+            insulation, air sealing and ventilation. The most one household can get is{" "}
+            <strong>$14,000</strong>.
+          </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Additional HEAR rebates include up to <strong>$1,750</strong> for heat
-            pump water heaters, up to <strong>$4,000</strong> for electrical panel
-            and wiring upgrades, and up to <strong>$1,600</strong> for insulation
-            and air sealing. The total household cap is <strong>$14,000</strong>.
+            The federal rules changed on May 29, 2026, and Alabama has to follow the
+            new ones before it opens. HEAR can pay to replace electric equipment with
+            more efficient electric equipment, but it won&apos;t pay to replace a gas,
+            propane or oil system. The federal rules do let you keep that system and
+            add a heat pump. Insulation and air sealing come first, unless your home
+            already meets the level the state sets.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            HOMES (when launched)
+            HOMES (when it opens)
           </h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            The HOMES program provides whole-home rebates based on verified energy
-            savings: up to <strong>$8,000</strong> for low-income households
-            achieving 35%+ energy reduction, and up to <strong>$4,000</strong> for
-            moderate-income households at the same threshold.
+          <p className="text-gray-700 leading-relaxed mb-4">
+            HOMES pays for whole-home projects based on how much energy they save. The
+            federal limits, when savings are estimated up front, are:
           </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Energy savings</th>
+                  <th className="text-left p-3 font-semibold">Income below 80% AMI</th>
+                  <th className="text-left p-3 font-semibold">Everyone else</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">35% or more</td>
+                  <td className="p-3">Up to $8,000 or 80% of the cost, whichever is less</td>
+                  <td className="p-3">Up to $4,000 or 50% of the cost, whichever is less</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">20% to under 35%</td>
+                  <td className="p-3">Up to $4,000 or 80% of the cost, whichever is less</td>
+                  <td className="p-3">Up to $2,000 or 50% of the cost, whichever is less</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-            <p className="font-semibold text-amber-800 mb-1">⚠ No launch date set</p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ No opening date</p>
             <p className="text-sm text-amber-900">
-              ADECA issued an RFP for a program implementation consultant in late
-              2024, and its IRA rebates page still describes the program as in
-              development. As of {formattedDate}, no launch date has been
-              announced. Sign up for notifications at rebates@adeca.alabama.gov
-              or call 334-353-3004.
+              As of {formattedDate}, ADECA says the program is under development and
+              the date hasn&apos;t been determined. To hear about updates, send your
+              name and email to rebates@adeca.alabama.gov or call 334-353-3004.
             </p>
           </div>
         </div>
@@ -304,71 +355,71 @@ export default function AlabamaPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Alabama Power rebates
+            Alabama Power: no heat pump rebate now
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Alabama Power serves approximately <strong>1.5 million customers</strong> across
-            Birmingham, Montgomery, Mobile, Tuscaloosa, and most of southern and central
-            Alabama. Its rebate program is exclusively a gas-to-electric fuel-switching
-            incentive — customers replacing an existing electric system with a new heat pump
-            do not qualify.
+            Alabama Power serves much of the state. Until December 1, 2026, it paid
+            $1,000 when a customer replaced a gas furnace with a heat pump. That offer
+            has ended, and its rebate pages no longer list a heat pump rebate.
           </p>
 
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">⚠ Bought before December 1, 2026?</p>
+            <p className="text-sm text-amber-900">
+              Contact Alabama Power right away. Its rule was to finish the application
+              within 90 days of buying the heat pump. If you&apos;re still inside those 90
+              days, you may have time.
+            </p>
+          </div>
+
+          <p className="text-gray-700 leading-relaxed mb-4">Here&apos;s what it still offers:</p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Equipment</th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
-                  <th className="text-left p-3 font-semibold">Key requirements</th>
+                  <th className="text-left p-3 font-semibold">Offer</th>
+                  <th className="text-left p-3 font-semibold">Amount</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump (gas-to-electric)</td>
-                  <td className="p-3 font-semibold">$1,000</td>
-                  <td className="p-3">18+ SEER2, must replace gas furnace, licensed contractor</td>
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">$600</td>
+                  <td className="p-3">Must replace a gas water heater</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater (gas-to-electric)</td>
+                  <td className="p-3">Standard electric tank water heater</td>
                   <td className="p-3 font-semibold">$600</td>
-                  <td className="p-3">ENERGY STAR, 50–80 gal, must replace gas water heater</td>
+                  <td className="p-3">Must replace a gas water heater, 30 gallons or larger, not tankless</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat</td>
                   <td className="p-3 font-semibold">Up to $200</td>
-                  <td className="p-3">Must be on Alabama Power qualifying list</td>
+                  <td className="p-3">Model on Alabama Power&apos;s list, apply within one year of purchase</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Smart Peak Rewards enrollment</td>
+                  <td className="p-3">Smart Peak Rewards</td>
                   <td className="p-3 font-semibold">$50</td>
-                  <td className="p-3">Demand response program for smart thermostats</td>
+                  <td className="p-3">For enrolling a smart thermostat</td>
                 </tr>
               </tbody>
             </table>
           </div>
-
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: assuming all heat pump upgrades qualify</p>
-            <p className="text-sm text-amber-900">
-              Alabama Power rebates are only for gas-to-electric conversions. If your home
-              already has electric heat (including an older heat pump or electric furnace),
-              you do not qualify for the $1,000 rebate even if you install a much more
-              efficient system. Applications must be filed within 90 days of purchase.
-            </p>
-          </div>
-
           <p className="text-gray-700 leading-relaxed mb-4">
-            Alabama Power also offers <strong>Smart Financing</strong> with loans of
-            $2,000–$25,000 at 9.9%–19.9% APR repayable on the monthly power bill.
-            This covers heat pumps, water heaters, insulation, ductwork, and
-            electrical wiring. Note: these are market-rate loans, not subsidized.
+            The water heater rebates are for existing single-family homes. Apartments,
+            mobile and manufactured homes, and homes less than a year old don&apos;t
+            qualify. You must own the property, and the home can&apos;t have had an Alabama
+            Power water heater rebate in the past eight years. The water heater must have
+            been bought and installed within the last 90 days. The thermostat rebate is
+            limited to one per account, and apartments don&apos;t qualify.
           </p>
 
           <p className="text-gray-700 leading-relaxed">
-            Alabama Power does not offer ductless mini-split rebates, geothermal rebates,
-            insulation rebates, home energy audit subsidies, or enhanced rebates for
-            low-income customers.
+            Alabama Power&apos;s <strong>Smart Financing</strong> loans cover heat pumps,
+            dual-fuel systems and mini splits, up to <strong>$25,000</strong>. You
+            don&apos;t have to be an Alabama Power customer. The pages we read
+            don&apos;t list the interest rate, so get it in writing before you sign.
           </p>
         </div>
       </section>
@@ -377,19 +428,19 @@ export default function AlabamaPage() {
       <section className="py-12">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            TVA EnergyRight and rural cooperative rebates
+            TVA EnergyRight and electric co-op rebates
           </h2>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            TVA EnergyRight (northern Alabama)
+            TVA EnergyRight (north Alabama)
           </h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The Tennessee Valley Authority serves approximately{" "}
-            <strong>461,000 Alabama households</strong> in 16 northern counties
-            through distributors including Huntsville Utilities, Decatur Utilities,
-            Florence Utilities, Athens Utilities, and Joe Wheeler EMC. TVA&apos;s
-            EnergyRight program offers the broadest rebate menu in the state,
-            spanning heat pumps, mini splits, geothermal, ductwork, and insulation.
+            TVA&apos;s rebates come through your local power company. In north Alabama
+            that includes Huntsville Utilities, Decatur Utilities, Florence Utilities
+            and Joe Wheeler EMC. If one of TVA&apos;s local power companies sends your
+            electric bill, these are your rebates. They&apos;re for existing homes, not
+            new construction. In a building with three or more units, ask first, because
+            some of these rebates aren&apos;t offered there.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -398,133 +449,225 @@ export default function AlabamaPage() {
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
                   <th className="text-left p-3 font-semibold">Rebate</th>
-                  <th className="text-left p-3 font-semibold">Key requirements</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Heat pump (air source or dual fuel), 17+ SEER2</td>
+                  <td className="p-3">Heat pump, 17+ SEER2</td>
                   <td className="p-3 font-semibold">$800</td>
-                  <td className="p-3">Installed by a Quality Contractor Network member</td>
+                  <td className="p-3">Replaces electric equipment</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump (air source or dual fuel), 15–16.99 SEER2</td>
+                  <td className="p-3">Heat pump, 15–16.99 SEER2</td>
                   <td className="p-3 font-semibold">$500</td>
-                  <td className="p-3">Installed by a Quality Contractor Network member</td>
+                  <td className="p-3">Replaces electric equipment</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Mini-split, 17+ SEER2</td>
+                  <td className="p-3">Ductless mini split, 17+ SEER2</td>
                   <td className="p-3 font-semibold">$800</td>
-                  <td className="p-3">Replaces your existing unit</td>
+                  <td className="p-3">Replaces electric equipment</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Geothermal heat pump</td>
                   <td className="p-3 font-semibold">$1,500</td>
-                  <td className="p-3">Qualifying geothermal heat pump</td>
+                  <td className="p-3">Keeps the same heating fuel, or serves a newly finished area</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold">$900</td>
-                  <td className="p-3">ENERGY STAR model, coupon used at a participating retailer, limit two per address</td>
+                  <td className="p-3">Get the coupon before you buy. ENERGY STAR model on TVA&apos;s list, participating retailer, limit two per address, installed within 60 days of purchase</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Duct sealing, repair, insulation, or replacement</td>
+                  <td className="p-3">Duct sealing and insulation</td>
                   <td className="p-3 font-semibold">$300</td>
-                  <td className="p-3">Complete duct system must be brought to TVA standards</td>
+                  <td className="p-3">Duct system must be brought to TVA standards</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Attic insulation</td>
                   <td className="p-3 font-semibold">$300</td>
-                  <td className="p-3">Installed by a Quality Contractor Network member</td>
+                  <td className="p-3">Must meet TVA standards</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Tune-up (existing heat pump or central AC)</td>
+                  <td className="p-3">Wall insulation</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Must meet TVA standards</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Air sealing</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Must meet TVA standards</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">HVAC tune-up</td>
                   <td className="p-3 font-semibold">$50</td>
-                  <td className="p-3">Per system</td>
+                  <td className="p-3">Done by a Quality Contractor Network member</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Smart Thermostat Rewards</td>
+                  <td className="p-3 font-semibold">$65 to join, or up to $100 off a new thermostat</td>
+                  <td className="p-3">Then $20–$65 a year. Not every power company takes part</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">⚠ Heat with gas? Ask before you sign</p>
+            <p className="text-sm text-amber-900">
+              TVA&apos;s program guidelines from October 2023, which Decatur Utilities
+              still posts for its customers, say &quot;the new all-electric equipment must
+              replace existing all-electric equipment.&quot; So replacing a gas furnace
+              with a heat pump doesn&apos;t qualify. The exception is a dual-fuel heat pump
+              that replaces a dual-fuel or all-electric heat pump. The TVA rebate pages we
+              read don&apos;t mention this rule, so check with your power company first. The
+              rule covers heating and cooling equipment and water heaters. We found no fuel
+              rule for TVA&apos;s duct, insulation and air sealing rebates, so ask about
+              those too.
+            </p>
+          </div>
+
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">TVA territory is Alabama&apos;s best incentive zone</p>
+            <p className="font-semibold text-blue-800 mb-1">TVA lets you combine upgrades</p>
             <p className="text-sm text-blue-900">
-              A Huntsville homeowner installing a 17+ SEER2 heat pump, duct
-              sealing, and attic insulation can stack roughly{" "}
-              <strong>$1,400</strong> in rebates from a single program, compared
-              with about $1,200 in Alabama Power territory. TVA also runs the Home Uplift program,
-              providing an average of <strong>~$10,000</strong> in free home energy
-              upgrades for income-eligible customers.
+              A home that already heats with electricity can get up to{" "}
+              <strong>$1,400</strong> for a 17+ SEER2 heat pump, duct sealing and attic
+              insulation. If your income is limited, look at TVA&apos;s Home Uplift
+              first. It gives eligible customers an average of{" "}
+              <strong>$10,000</strong> in free home energy upgrades, but only some power
+              companies offer it.
             </p>
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            Apart from the water heater coupon, TVA rebates require work by a TVA Quality
-            Contractor Network member, and your contractor submits the rebate for you — TVA EnergyRight then
-            emails you a redemption code to claim it. The $900 water
-            heater coupon comes from the EnergyRight Marketplace and is used at checkout.
-            Dual-fuel
-            systems (a heat pump with gas backup) qualify for the same rebate
-            tiers as all-electric systems. Affordable, $0 down financing may be
-            available from your local power company.
+            For everything except the water heater coupon and thermostat rewards, a TVA
+            Quality Contractor Network member must do the work. The contractor sends in
+            the rebate, and TVA emails you a code to claim it. The water heater coupon
+            comes from the EnergyRight Marketplace, and you use it in the store or online.
+            Coupons are first come, first served.
+            If your water heater runs on gas, ask your power company whether the coupon
+            covers it. Some power companies also offer $0 down financing from $2,500 to
+            $20,000, and you may qualify with a credit score of 625 or higher. If you only
+            need cooling, TVA pays $200–$400 for central air conditioning.
           </p>
 
+          <div className="bg-gray-100 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-gray-900 mb-1">Huntsville Utilities: $1,000 for switching to natural gas</p>
+            <p className="text-sm text-gray-700">
+              Huntsville Utilities pays <strong>$1,000</strong> when a natural gas
+              customer converts an electric or propane heating system to natural gas, and
+              a dual-fuel heat pump counts. New homes can get $1,000 too. Be careful if you have an electric furnace.
+              TVA pays for dual fuel only when it replaces a dual-fuel or all-electric
+              heat pump. We couldn&apos;t confirm whether you can get both rebates, so
+              ask Huntsville Utilities first.
+            </p>
+          </div>
+
           <p className="text-gray-700 leading-relaxed mb-6">
-            For the full region-wide rebate menu, financing terms, and Home Uplift details, see our{" "}
-            <Link href="/heat-pumps/utilities/tva-energyright" className="text-brand-600 hover:underline">complete TVA EnergyRight guide</Link>.
+            For TVA&apos;s rebates across the whole region, financing and Home Uplift, see our{" "}
+            <Link href="/heat-pumps/utilities/tva-energyright" className="text-brand-600 hover:underline">TVA EnergyRight guide</Link>.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Rural electric cooperatives
+            Electric co-ops
           </h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Alabama has 22 electric co-ops. Eight buy their power from TVA and are on its
+            rebate list: Arab, Cherokee, Cullman, Franklin, Joe Wheeler,
+            Marshall-DeKalb, North Alabama and Sand Mountain. If one of those is yours,
+            use the TVA table above.
+          </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Alabama&apos;s 22 electric cooperatives run independent rebate programs.
-            Most offer <strong>$300–$400 per ton</strong> for qualifying heat pumps.
-            For a typical 3-ton system, that translates to <strong>$900–$1,200</strong>.
+            The other co-ops set their own rules, and the type of home matters. At the
+            co-ops whose rules we could read, a regular (site-built) home gets a rebate
+            only for a dual-fuel or mini-split system. An ordinary heat pump gets one only
+            when it replaces an electric furnace in a manufactured home.
           </p>
 
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Cooperative</th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Co-op</th>
+                  <th className="text-left p-3 font-semibold">Regular home</th>
+                  <th className="text-left p-3 font-semibold">Manufactured home, replacing an electric furnace</th>
                   <th className="text-left p-3 font-semibold">Notes</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Baldwin EMC</td>
-                  <td className="p-3 font-semibold">$400/ton (manufactured home conversion)</td>
-                  <td className="p-3">Plus tiered rebates for dual-fuel and mini-splits</td>
+                  <td className="p-3">About $350/ton for dual fuel. Mini split: $300/ton at 15 SEER, $350/ton at 16</td>
+                  <td className="p-3">Up to $400/ton</td>
+                  <td className="p-3">Whole system must be replaced. Needs a Manual J load calculation and an inspection</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Central Alabama EC (CAEC)</td>
-                  <td className="p-3 font-semibold">$350/ton</td>
-                  <td className="p-3">15+ SEER, efficiency loan up to $20,000 available</td>
+                  <td className="p-3">Central Alabama EC</td>
+                  <td className="p-3">$350/ton for dual fuel or a 15+ SEER mini split</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">Needs a load calculation, plus a skirting inspection for manufactured homes. Loans of $2,000–$20,000 if a heat pump is included</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Covington EC</td>
+                  <td className="p-3">$350/ton for 15+ SEER dual fuel. Mini split: $300/ton at 15 SEER, $350/ton at 16+</td>
+                  <td className="p-3">Up to $400/ton</td>
+                  <td className="p-3">Needs a Manual J load calculation, the AHRI certificate and the invoice. In a manufactured home: 14+ SEER, and all the equipment must be replaced</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Pioneer EC (Greenville)</td>
+                  <td className="p-3">Up to $350/ton for dual fuel. Mini split: up to $300/ton at 15 SEER, $350/ton at 16+</td>
+                  <td className="p-3">Up to $400/ton</td>
+                  <td className="p-3">Contact the co-op before you buy</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Wiregrass EC</td>
-                  <td className="p-3 font-semibold">$300–$350/ton</td>
-                  <td className="p-3">SEER-dependent, $400/ton for manufactured homes</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Pioneer EC</td>
-                  <td className="p-3 font-semibold">Up to $350/ton</td>
-                  <td className="p-3">Dual-fuel and 16+ SEER mini-splits</td>
+                  <td className="p-3">$300/ton at 15 SEER, $350/ton at 16 SEER, dual fuel or mini split</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">—</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Coosa Valley EC</td>
-                  <td className="p-3 font-semibold">$300–$350/ton</td>
-                  <td className="p-3">Requires 1+ SEER improvement, minimum 15 SEER</td>
+                  <td className="p-3">Has a dual-fuel and mini-split rebate. Ask for the amount</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">In a regular home: 15+ SEER, and at least 1 SEER better than your old unit</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Dixie EC</td>
+                  <td className="p-3">Has a dual-fuel and mini-split rebate. Ask for the amount</td>
+                  <td className="p-3">Up to $400/ton</td>
+                  <td className="p-3">Starts with a free energy audit</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Pea River EC</td>
+                  <td className="p-3">Ask</td>
+                  <td className="p-3">$400/ton</td>
+                  <td className="p-3">—</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">South Alabama EC</td>
+                  <td className="p-3">Ask</td>
+                  <td className="p-3">Up to $400/ton</td>
+                  <td className="p-3">Ask which heating systems you can replace</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
+          <p className="text-gray-700 leading-relaxed mb-4">
+            For a 3-ton system, that&apos;s <strong>$900–$1,050</strong> in a regular home
+            or up to <strong>$1,200</strong> in a manufactured home. If you&apos;re buying
+            a new manufactured home, Coosa Valley, Covington, Dixie, Pea River and Pioneer say
+            they&apos;ll cover the extra cost of a heat pump over an electric furnace, paid
+            to the dealer. Baldwin and Central Alabama pay up to $400–$700, depending on
+            size. Those two also pay for dual-fuel and mini-split systems in manufactured
+            homes.
+          </p>
           <p className="text-sm text-gray-500">
-            Contact your cooperative directly for current rebate amounts and
-            requirements. Programs vary and may change without notice.
+            Not on this list? Call your co-op. We couldn&apos;t check every one, and
+            amounts can change. PowerSouth, which supplies the 14 co-ops outside TVA,
+            described a $400-a-ton rebate for manufactured homes across its member co-ops
+            in 2019, so ask if it&apos;s still offered. Several also have water heater rebates or low-interest
+            loans, so ask about those too.
           </p>
         </div>
       </section>
@@ -533,72 +676,67 @@ export default function AlabamaPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            How incentives stack in Alabama
+            What you can combine in Alabama
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Alabama&apos;s stacking picture is straightforward but limited. TVA
-            EnergyRight and Alabama Power serve different territories, so you
-            cannot combine them. Within each territory, you can stack your utility
-            rebate with future HEAR rebates once Alabama launches that program.
-            There is no state tax credit or state rebate to add. Below are
-            realistic scenarios for a whole-home heat pump installation costing{" "}
-            <strong>$15,000–$20,000</strong>.
+            Your rebates come from the one electric company that serves your home, so you
+            can&apos;t mix offers from different companies. Alabama has no statewide heat pump
+            rebate to add. If your co-op is one of the eight that buy from TVA, use the TVA
+            example.
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Alabama Power territory — above 150% of Area Median Income (AMI)</p>
+              <p className="font-semibold text-gray-900 mb-2">TVA customer, home already heats with electricity</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Alabama Power gas-to-electric rebate: $1,000</li>
-                <li>Smart thermostat rebate: $200</li>
-                <li>Federal tax credit: $0 (expired)</li>
-                <li>State rebate: $0 (none exists)</li>
-                <li>HEAR: $0 (not launched)</li>
+                <li>Heat pump, 17+ SEER2: $800</li>
+                <li>Duct sealing: $300</li>
+                <li>Attic insulation: $300</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,200</p>
+              <p className="font-semibold text-green-700 mt-2">Total: up to $1,400</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">TVA territory — above 150% AMI</p>
+              <p className="font-semibold text-gray-900 mb-2">Customer of a co-op outside TVA, 3-ton system</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>TVA heat pump rebate (17+ SEER2): $800</li>
-                <li>TVA duct sealing: $300</li>
-                <li>TVA attic insulation: $300</li>
-                <li>Federal tax credit: $0 (expired)</li>
-                <li>HEAR: $0 (not launched)</li>
+                <li>Regular home, dual fuel or mini split at $300–$350 a ton: $900–$1,050</li>
+                <li>Manufactured home, replacing an electric furnace at up to $400 a ton: up to $1,200</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,400</p>
+              <p className="font-semibold text-green-700 mt-2">Total: $900–$1,050, or up to $1,200 in a manufactured home</p>
             </div>
 
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">TVA territory — below 80% AMI (best case, when HEAR launches)</p>
-              <ul className="text-sm text-green-900 space-y-1">
-                <li>TVA heat pump rebate (17+ SEER2): $800</li>
-                <li>TVA duct sealing + attic insulation: $600</li>
-                <li>HEAR heat pump rebate: up to $8,000</li>
-                <li>HEAR panel/wiring upgrade: up to $4,000</li>
-                <li>HEAR insulation/air sealing: up to $1,600</li>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900 mb-2">Alabama Power customer</p>
+              <ul className="text-sm text-gray-700 space-y-1">
+                <li>Heat pump: $0 (the $1,000 rebate ended December 1, 2026)</li>
+                <li>Smart thermostat: up to $200</li>
+                <li>Smart Peak Rewards: $50</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$15,000 (HEAR not yet available)</p>
+              <p className="font-semibold text-gray-900 mt-2">Toward the heat pump itself: $0</p>
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-lg p-5 mb-6">
+          <p className="text-gray-700 leading-relaxed mb-6">
+            When HEAR opens, it could add up to <strong>$8,000</strong> toward a heat pump
+            for households earning up to 150% of area median income. Alabama hasn&apos;t
+            published rules for combining HEAR with TVA&apos;s rebates, so don&apos;t plan
+            on getting both yet. Federal law doesn&apos;t let HEAR and HOMES both pay for
+            the same upgrade.
+          </p>
+
+          <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
             <p className="text-sm text-gray-700">
-              Without HEAR, Alabama Power customers will pay roughly{" "}
-              <strong>$13,800–$18,800 out of pocket</strong> for a whole-home heat
-              pump system after utility rebates. In TVA territory, that drops to
-              roughly <strong>$13,600–$18,600</strong>. When HEAR eventually
-              launches, income-qualified households could see costs drop dramatically
-              — potentially to under $5,000 with full stacking.
+              We estimate <strong>$12,000–$18,000</strong> installed for a typical ducted
+              whole-home heat pump. That&apos;s our own estimate, and{" "}
+              <Link href="/heat-pumps/cost" className="text-brand-600 hover:underline">our cost guide</Link>{" "}
+              explains it. After TVA&apos;s $800, that&apos;s about{" "}
+              <strong>$11,200–$17,200</strong>. Co-op members can take off $900–$1,050 for
+              a 3-ton dual-fuel or mini-split system in a regular home. Alabama Power
+              customers pay full price. TVA&apos;s duct and insulation rebates aren&apos;t
+              subtracted here, because that work costs extra.
             </p>
           </div>
-
-          <p className="text-sm text-gray-500">
-            Alabama has no state tax credit, no state loan program, and no
-            municipal incentives to add to these stacks.
-          </p>
         </div>
       </section>
 
@@ -609,31 +747,28 @@ export default function AlabamaPage() {
             Weatherization Assistance Program
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The Alabama Weatherization Assistance Program (WAP), administered by
-            ADECA through local community action agencies in all 67 counties, provides
-            free home energy upgrades — including potential heat pump installation —
-            for qualifying low-income households. Eligibility requires household
-            income at or below <strong>200% of the federal poverty level</strong>{" "}
-            (approximately $66,000 for a family of four in 2026).
+            Alabama&apos;s Weatherization Assistance Program helps low-income households
+            cut their energy costs. ADECA runs it through local agencies in all 67
+            counties. Your household income can&apos;t be more than{" "}
+            <strong>200% of the federal poverty level</strong>, which is $66,000 for a
+            family of four in 2026.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            WAP covers a home energy audit, air sealing, insulation, and HVAC
-            replacement when an audit determines it is cost-effective. Priority goes
-            to elderly residents, people with disabilities, and families with
-            children. Wait times can be significant depending on regional demand.
+          <p className="text-gray-700 leading-relaxed mb-6">
+            An energy audit decides what work your home gets. The program can repair or
+            replace a main heating system that&apos;s unsafe or doesn&apos;t work, but
+            don&apos;t count on a heat pump. Elderly people, people with disabilities and
+            families with young children get priority. Apply through the agency that
+            serves your county, not through ADECA.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">✓ Best candidates for Alabama heat pump incentives</p>
-            <p className="text-sm text-green-900">
-              TVA-territory homeowners upgrading to a 17+ SEER2 system (the
-              state&apos;s deepest rebate menu, and the largest bill savings when
-              replacing electric resistance heat). Alabama Power customers converting from gas furnaces
-              (only way to qualify for the $1,000 rebate). Low-income households in any
-              territory (TVA Home Uplift averages ~$10,000 in free upgrades; WAP covers full
-              costs). Co-op members replacing older systems (per-ton rebates add up on larger
-              homes).
-            </p>
+            <p className="font-semibold text-green-800 mb-1">✓ Who gets the most from Alabama&apos;s rebates</p>
+            <ul className="text-sm text-green-900 space-y-1">
+              <li>TVA customers whose homes already heat with electricity</li>
+              <li>Co-op members buying a dual-fuel or mini-split system</li>
+              <li>Co-op members replacing an electric furnace in a manufactured home</li>
+              <li>Lower-income households that qualify for Home Uplift (TVA customers) or weatherization (any utility)</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -644,63 +779,11 @@ export default function AlabamaPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
             Alabama&apos;s climate and heat pumps
           </h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Alabama spans IECC Climate Zone 3A (warm-humid) across most of the state,
-            with Zone 2A (hot-humid) along the Gulf Coast in Mobile and Baldwin counties.
-            Northern counties near the Tennessee border approach Zone 4A. Heating loads are
-            modest, and standard air-source heat pumps perform efficiently year-round.
-            Cold-climate models are not required but eliminate the need for backup heat
-            during rare cold snaps below 25°F in the northern part of the state.
-          </p>
-
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
-                  <th className="text-left p-3 font-semibold">Heating design temp (99.6%)</th>
-                  <th className="text-left p-3 font-semibold">Cooling design temp</th>
-                  <th className="text-left p-3 font-semibold">Annual HDD</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Huntsville</td>
-                  <td className="p-3 font-semibold">~14–16°F</td>
-                  <td className="p-3">93°F</td>
-                  <td className="p-3">~3,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Birmingham</td>
-                  <td className="p-3 font-semibold">18.6°F</td>
-                  <td className="p-3">94°F</td>
-                  <td className="p-3">~2,600</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Montgomery</td>
-                  <td className="p-3 font-semibold">23.7°F</td>
-                  <td className="p-3">95°F</td>
-                  <td className="p-3">~2,100</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Mobile</td>
-                  <td className="p-3 font-semibold">~29°F</td>
-                  <td className="p-3">93°F</td>
-                  <td className="p-3">~1,655</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
           <p className="text-gray-700 leading-relaxed mb-4">
-            Approximately <strong>70% of Alabama households</strong> already heat
-            with electricity (heat pumps plus electric resistance combined), giving
-            the state one of the highest existing heat pump penetration rates
-            nationally. The primary conversion opportunity is the roughly 475,000
-            gas-heated homes and homes still using inefficient electric resistance
-            heating. Alabama&apos;s long cooling season means a heat pump does
-            double duty — delivering both heating and air conditioning from a
-            single system.
+            Nearly all Alabama counties are in climate zone 3A. Mobile and Baldwin counties,
+            on the Gulf Coast, are in zone 2A. TVA, which covers north Alabama, says heat
+            pumps are very efficient in mild and moderate climates. A heat pump also cools
+            your home, so one system covers both seasons.
           </p>
           <p className="text-gray-700 leading-relaxed">
             Considering pairing a heat pump with battery storage?{" "}
@@ -718,8 +801,7 @@ export default function AlabamaPage() {
             How to apply for Alabama heat pump rebates
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The application process depends on which utility serves your home. Here
-            are the general steps:
+            The steps depend on which electric company serves your home.
           </p>
           <div className="space-y-4">
             <div className="flex gap-4">
@@ -727,11 +809,13 @@ export default function AlabamaPage() {
                 1
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Confirm your electric utility</p>
+                <p className="font-semibold text-gray-900">Check your electric bill</p>
                 <p className="text-sm text-gray-700">
-                  Check your electric bill to determine if you&apos;re served by Alabama Power,
-                  a TVA distributor (Huntsville Utilities, Decatur Utilities, etc.), or a
-                  rural electric cooperative. This determines which rebates you can access.
+                  See whether your bill comes from a TVA power company (such as Huntsville
+                  Utilities or Decatur Utilities), an electric co-op, Alabama Power or a
+                  city utility outside TVA. That decides which rebates you can get. We
+                  didn&apos;t find a heat pump rebate on the Riviera Utilities or Dothan
+                  pages we read, so city customers should ask before buying.
                 </p>
               </div>
             </div>
@@ -740,11 +824,11 @@ export default function AlabamaPage() {
                 2
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Choose a qualifying system and contractor</p>
+                <p className="font-semibold text-gray-900">Call before you sign</p>
                 <p className="text-sm text-gray-700">
-                  TVA requires a Quality Contractor Network member. Alabama Power requires
-                  a licensed HVAC contractor. Cooperatives may require pre-approval. Confirm
-                  efficiency ratings meet your program&apos;s minimums before purchasing.
+                  Ask whether your current heating system, your type of home and the new
+                  system all qualify. For TVA, choose a Quality Contractor Network member.
+                  For a co-op, ask whether you need a load calculation or an inspection.
                 </p>
               </div>
             </div>
@@ -753,13 +837,13 @@ export default function AlabamaPage() {
                 3
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Install the system and file your rebate</p>
+                <p className="font-semibold text-gray-900">Install it and send in the rebate</p>
                 <p className="text-sm text-gray-700">
-                  Keep all receipts, the AHRI certificate, and contractor documentation.
-                  Alabama Power requires applications within 90 days of purchase. In TVA
-                  territory, your Quality Contractor Network contractor submits the rebate
-                  for you — watch for an email from TVA EnergyRight with your redemption
-                  code. Cooperative timelines vary — contact yours before installation.
+                  Keep your receipts, the AHRI certificate and the model numbers. For TVA,
+                  your contractor sends in the rebate, then you watch for an email with your
+                  code. For a co-op, ask for its form and deadline. If you bought a heat pump
+                  for Alabama Power&apos;s old rebate before December 1, 2026, contact Alabama
+                  Power right away.
                 </p>
               </div>
             </div>
@@ -768,11 +852,11 @@ export default function AlabamaPage() {
                 4
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Register for ADECA updates</p>
+                <p className="font-semibold text-gray-900">Sign up for ADECA updates</p>
                 <p className="text-sm text-gray-700">
-                  If you are below 150% AMI, sign up at rebates@adeca.alabama.gov for
-                  HEAR launch notifications. Don&apos;t count on a HEAR rebate for work you
-                  finish before the program opens.
+                  If your household earns up to 150% of area median income, email
+                  rebates@adeca.alabama.gov to hear when HEAR opens. Don&apos;t count on a
+                  HEAR rebate for work you finish before the program opens.
                 </p>
               </div>
             </div>
@@ -788,38 +872,33 @@ export default function AlabamaPage() {
           </h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">ADECA HEAR launch</p>
+              <p className="font-semibold text-gray-900">HEAR and HOMES opening</p>
               <p className="text-sm text-gray-600 mt-1">
-                The biggest potential shift for Alabama homeowners. When ADECA
-                launches the HEAR program, income-qualified households could access
-                up to $8,000 per heat pump. No timeline has been set, but the
-                federal funding is allocated and waiting.
+                This would be the biggest change for Alabama homeowners. There&apos;s no
+                date yet. The federal money is available through September 30, 2031, so
+                Alabama has to open its programs before then.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA funding runway</p>
+              <p className="font-semibold text-gray-900">Alabama&apos;s own HEAR rules</p>
               <p className="text-sm text-gray-600 mt-1">
-                HEAR and HOMES are funded until September 30, 2031, or until
-                money runs out. Some states are already drawing down allocations
-                quickly. Alabama&apos;s delay means its full allocation remains
-                available, but the program must launch before the deadline.
+                Watch for whether you can combine HEAR with TVA or co-op rebates, and how
+                much insulation your home needs first.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Alabama Power program changes</p>
+              <p className="font-semibold text-gray-900">Alabama Power&apos;s remaining offers</p>
               <p className="text-sm text-gray-600 mt-1">
-                All Alabama Power rebates are labeled &quot;limited time&quot; and
-                can be discontinued without notice. The gas-to-electric structure
-                may shift as the utility&apos;s customer mix evolves.
+                Its water heater and thermostat rebates are limited-time offers that it can
+                end at any time. We haven&apos;t seen a new heat pump rebate to replace the
+                one that ended.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">TVA EnergyRight menu changes</p>
+              <p className="font-semibold text-gray-900">TVA and co-op amounts</p>
               <p className="text-sm text-gray-600 mt-1">
-                TVA&apos;s rebate menu changed during 2026: the top air-source tier
-                is $800, and attic insulation fell from $500 to $300. Menu updates typically align with TVA&apos;s fiscal
-                year, which begins October 1. Confirm current amounts with a
-                Quality Contractor Network contractor before signing a contract.
+                Rebate amounts can change. Confirm the current amount with your power
+                company or contractor before you sign.
               </p>
             </div>
           </div>

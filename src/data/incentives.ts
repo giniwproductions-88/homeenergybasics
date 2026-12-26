@@ -38,14 +38,26 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "AL",
     stateName: "Alabama",
     status: "limited",
-    lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "Alabama has no statewide heat pump rebate. TVA EnergyRight offers $500\u2013800 for air-source heat pumps ($1,500 geothermal) in northern Alabama. Alabama Power offers $1,000 for gas-to-electric conversions. Rural co-ops offer $300\u2013400/ton. Federal tax credits expired. IRA HEAR rebates not yet launched.",
+      "TVA EnergyRight pays $500\u2013$800 for a heat pump ($1,500 for geothermal) in north Alabama homes that already heat with electricity. Some electric co-ops pay $300\u2013$400 a ton for certain systems. Alabama Power\u2019s $1,000 rebate ended December 1, 2026. Federal tax credits expired, and HEAR and HOMES haven\u2019t opened.",
     sources: [
       {
         label: "Alabama Power \u2014 Rebates & Incentives",
         url: "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
+      },
+      {
+        label: "Alabama Power \u2014 Current Program List",
+        url: "https://www.alabamapower.com/residential/save-money-and-energy/demand-side-management-programs.html",
+      },
+      {
+        label: "Alabama Power \u2014 Smart Financing for HVAC",
+        url: "https://getsmartfinancing.rhif.regions.com/get-financing/hvac/",
+      },
+      {
+        label: "Alabama Power \u2014 Old heat pump rebate page (offer ended, now goes to its program list)",
+        url: "https://alabamapowermail.com/highefficiencyheatpumprebate",
       },
       {
         label: "TVA EnergyRight \u2014 Residential Rebates",
@@ -56,6 +68,34 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyright.com/residential/rebates/home-insulation-air-sealing/",
       },
       {
+        label: "TVA EnergyRight \u2014 Mini Split Rebate",
+        url: "https://energyright.com/residential/rebates/mini-split/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Smart Thermostat Rewards",
+        url: "https://energyright.com/residential/rebates/smartthermostat/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Financing",
+        url: "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Home Uplift",
+        url: "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/",
+      },
+      {
+        label: "Decatur Utilities \u2014 TVA Existing Homes Rebates",
+        url: "https://www.decaturutilities.com/du-tva-existing-homes-rebates",
+      },
+      {
+        label: "TVA EnergyRight \u2014 Program Guidelines (posted by Decatur Utilities)",
+        url: "https://www.decaturutilities.com/_files/ugd/92d8d1_acffbc062aba4a1cb581ae6477e0a51c.pdf",
+      },
+      {
+        label: "Huntsville Utilities \u2014 Natural Gas Incentives",
+        url: "https://www.hsvutil.org/residential_services/natural_gas_incentives2024.php",
+      },
+      {
         label: "ADECA \u2014 IRA Home Energy Rebates Program",
         url: "https://adeca.alabama.gov/ira-rebates/",
       },
@@ -64,8 +104,40 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
       },
       {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "U.S. Code \u2014 HEAR rebate law (42 U.S.C. 18795a)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795a",
+      },
+      {
+        label: "DOE \u2014 Home Energy Rebates FAQ, June 2026 (posted by NASEO)",
+        url: "https://naseo.org/Data/Sites/1/media/kmnaseo/rebates/home-energy-rebates_faq-june-2026_final_6.29.2026.pdf",
+      },
+      {
+        label: "U.S. Code \u2014 HOMES rebate law (42 U.S.C. 18795)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795",
+      },
+      {
         label: "ADECA \u2014 Weatherization Assistance Program",
         url: "https://adeca.alabama.gov/weatherization/",
+      },
+      {
+        label: "ADECA \u2014 2026 Weatherization State Plan",
+        url: "https://adeca.alabama.gov/wp-content/uploads/2026-WAP-State-Plan.pdf",
+      },
+      {
+        label: "HHS \u2014 2026 Poverty Guidelines",
+        url: "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      },
+      {
+        label: "Alabama Rural Electric Association of Cooperatives",
+        url: "https://www.areapower.coop/",
+      },
+      {
+        label: "PowerSouth \u2014 Manufactured Home Heat Pump Rebates",
+        url: "https://www.powersouth.com/?p=890",
       },
       {
         label: "Baldwin EMC \u2014 Heat Pump Rebate",
@@ -76,8 +148,44 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://caec.coop/member-benefits-services/heat-pumps/",
       },
       {
+        label: "Central Alabama EC \u2014 Efficiency Loan Program",
+        url: "https://caec.coop/member-benefits-services/efficiency-loan-program/",
+      },
+      {
+        label: "Covington EC \u2014 Heat Pump Rebates",
+        url: "https://covington.coop/member-benefits/heat-pump-rebates/",
+      },
+      {
+        label: "Pioneer EC (Alabama) \u2014 Energy Efficiency Rebates",
+        url: "https://www.pioneerelectric.com/energy-efficiency-rebates",
+      },
+      {
         label: "Wiregrass EC \u2014 Rebate Program",
         url: "https://www.wiregrass.coop/energy-conservation/rebate-program/",
+      },
+      {
+        label: "Coosa Valley EC \u2014 Site-Built Home Rebate",
+        url: "https://www.coosavalleyec.com/energy-services/other-services/site-built-home-rebate/",
+      },
+      {
+        label: "Coosa Valley EC \u2014 Manufactured Home Rebates",
+        url: "https://www.coosavalleyec.com/energy-services/other-services/manufactured-home-rebates/",
+      },
+      {
+        label: "Dixie EC \u2014 Energy Efficiency Program",
+        url: "https://www.dixie.coop/energy-efficiency-program",
+      },
+      {
+        label: "Dixie EC \u2014 Manufactured Home Program",
+        url: "https://www.dixie.coop/manufacturedhomeprogram",
+      },
+      {
+        label: "Pea River EC \u2014 Manufactured Home Program",
+        url: "https://www.peariver.com/manufactured-home-program",
+      },
+      {
+        label: "South Alabama EC \u2014 Manufactured Home Heat Pump Rebate",
+        url: "https://southaec.com/news-releases/upgrade-your-manufactured-home-to-a-heat-pump-with-rebate/",
       },
       {
         label: "TVA EnergyRight Marketplace \u2014 Heat Pump Water Heater Coupon",
@@ -86,6 +194,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "IRS \u2014 Section 25C credit",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "IRS \u2014 Section 25D credit",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
       {
         label: "Southface \u2014 Alabama Residential Energy Code field guide",
