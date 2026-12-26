@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T00:28:06.656Z",
+ "generatedAt": "2026-12-26T16:58:54.324Z",
  "entries": {
   "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html": {
    "url": "https://www.alabamapower.com/residential/save-money-and-energy/rebates-and-incentives.html",
@@ -9,17 +9,15 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.584Z",
-   "length": 172984,
+   "fetchedAt": "2026-12-26T16:44:02.072Z",
+   "length": 157736,
    "kind": "html",
-   "textHash": "682ab6f3a397faed",
+   "textHash": "ae270b9e7968eded",
    "dollars": [
     "$150",
     "$200",
     "$500",
-    "$600",
-    "$700",
-    "$1,000"
+    "$600"
    ],
    "keywords": {}
   },
@@ -29,15 +27,17 @@
    "label": "TVA EnergyRight — Residential Rebates",
    "states": [
     "AL",
+    "VA",
+    "TN",
     "KY",
     "MS",
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.715Z",
-   "length": 233219,
+   "fetchedAt": "2026-12-26T16:44:01.818Z",
+   "length": 316860,
    "kind": "html",
-   "textHash": "3b463a2c47769688",
+   "textHash": "d51e925b685ce360",
    "dollars": [
     "$0",
     "$0.05",
@@ -45,11 +45,12 @@
     "$50",
     "$65",
     "$100",
-    "$250",
+    "$200",
     "$300",
     "$400",
     "$500",
     "$800",
+    "$900",
     "$1,500"
    ],
    "keywords": {}
@@ -62,8 +63,8 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.614Z",
-   "length": 68044,
+   "fetchedAt": "2026-12-26T16:44:02.536Z",
+   "length": 73164,
    "kind": "html",
    "textHash": "45be0453d5028cd5",
    "dollars": [],
@@ -77,10 +78,10 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.604Z",
-   "length": 85826,
+   "fetchedAt": "2026-12-26T16:44:03.206Z",
+   "length": 90888,
    "kind": "html",
-   "textHash": "75af553e7eace184",
+   "textHash": "a42bf332a7ff9260",
    "dollars": [],
    "keywords": {}
   },
@@ -92,8 +93,8 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.944Z",
-   "length": 73174,
+   "fetchedAt": "2026-12-26T16:44:05.447Z",
+   "length": 73517,
    "kind": "html",
    "textHash": "13d858826b2ec983",
    "dollars": [
@@ -111,8 +112,8 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:27.107Z",
-   "length": 51069,
+   "fetchedAt": "2026-12-26T16:44:04.827Z",
+   "length": 51078,
    "kind": "html",
    "textHash": "8d8f4a4d0fad7143",
    "dollars": [
@@ -131,18 +132,10 @@
    "states": [
     "AL"
    ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:26.657Z",
-   "length": 494611,
-   "kind": "html",
-   "textHash": "78036abb629d0e5b",
-   "dollars": [
-    "$300",
-    "$350",
-    "$400",
-    "$550"
-   ],
-   "keywords": {}
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:06.356Z",
+   "length": 103,
+   "error": "HTTP 403"
   },
   "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb": {
    "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
@@ -152,6 +145,7 @@
     "AL",
     "AK",
     "IL",
+    "TX",
     "NJ",
     "MD",
     "VA",
@@ -159,21 +153,30 @@
     "VT",
     "WI",
     "IA",
+    "AZ",
+    "NV",
+    "NC",
+    "ND",
+    "FL",
+    "OH",
     "TN",
     "DE",
     "LA",
     "UT",
     "WY",
+    "MS",
+    "MT",
     "NE",
     "OK",
     "KS",
+    "WV",
     "AR"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:35.620Z",
-   "length": 107349,
+   "fetchedAt": "2026-12-26T16:44:06.336Z",
+   "length": 108592,
    "kind": "html",
-   "textHash": "59248c046ad84a99",
+   "textHash": "6c2ff3f322638fca",
    "dollars": [],
    "keywords": {
     "no longer": 1
@@ -280,27 +283,6 @@
    ],
    "keywords": {}
   },
-  "https://www.aptalaska.com/heat-pumps/": {
-   "url": "https://www.aptalaska.com/heat-pumps/",
-   "finalUrl": "https://aptalaska.com/power/incentives/",
-   "label": "Alaska Power & Telephone — Heat Pumps",
-   "states": [
-    "AK"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:26.241Z",
-   "length": 160502,
-   "kind": "html",
-   "textHash": "6c4582313fb6c4e4",
-   "dollars": [
-    "$4",
-    "$8",
-    "$200",
-    "$500",
-    "$1,000"
-   ],
-   "keywords": {}
-  },
   "https://www.epa.gov/inflation-reduction-act/southeast-conference-alaska": {
    "url": "https://www.epa.gov/inflation-reduction-act/southeast-conference-alaska",
    "finalUrl": "https://www.epa.gov/inflation-reduction-act/southeast-conference-alaska",
@@ -345,53 +327,6 @@
    "fetchedAt": "2026-12-26T00:23:44.166Z",
    "length": 5480,
    "error": "HTTP 403"
-  },
-  "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates": {
-   "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
-   "finalUrl": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Heating-and-Cooling-Rebates",
-   "label": "SMUD — Heating & Cooling Rebates",
-   "states": [
-    "CA",
-    "SMUD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:28.206Z",
-   "length": 75980,
-   "kind": "html",
-   "textHash": "a8180c99f5d8e5d9",
-   "dollars": [
-    "$1,000",
-    "$2,000",
-    "$3,000",
-    "$3,500",
-    "$7,250",
-    "$9,000",
-    "$9,550",
-    "$10,000",
-    "$11,600",
-    "$14,842",
-    "$15,870",
-    "$15,980",
-    "$17,006",
-    "$17,147",
-    "$17,336",
-    "$18,646",
-    "$18,804",
-    "$18,975",
-    "$19,218",
-    "$19,584",
-    "$19,703",
-    "$21,296",
-    "$23,540",
-    "$26,500",
-    "$39,045",
-    "$40,050",
-    "$44,763",
-    "$49,051",
-    "$51,814",
-    "$65,620"
-   ],
-   "keywords": {}
   },
   "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program": {
    "url": "https://www.ladwp.com/residential-services/assistance-programs/consumer-rebate-program",
@@ -471,8 +406,9 @@
   "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit": {
    "url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
    "finalUrl": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
-   "label": "IRS 25C (expired)",
+   "label": "IRS — Section 25C credit",
    "states": [
+    "AL",
     "CA",
     "MN",
     "ME",
@@ -483,15 +419,16 @@
     "CT",
     "TX",
     "MI",
+    "VA",
     "NH",
     "GA",
     "MO"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:00.182Z",
-   "length": 118811,
+   "fetchedAt": "2026-12-26T16:44:06.333Z",
+   "length": 120093,
    "kind": "html",
-   "textHash": "ac9b445c0b11171b",
+   "textHash": "59ccd07eca6752f4",
    "dollars": [
     "$150",
     "$250",
@@ -503,39 +440,6 @@
    ],
    "keywords": {}
   },
-  "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf": {
-   "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf",
-   "finalUrl": "https://www.xcelenergy.com/staticfiles/xe-responsive/Working%20With%20Us/24-1-201%20MN%20Res%20Rebate%20Summary%20Information%20Sheet.pdf",
-   "label": "Xcel Energy — MN 2024-2026 Rebate Summary (PDF)",
-   "states": [
-    "MN",
-    "ND",
-    "XCEL-ENERGY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:31.657Z",
-   "length": 2442505,
-   "kind": "pdf",
-   "bytesHash": "3817f7be21562cbd"
-  },
-  "https://www.centerpointenergy.com/en-us/SaveEnergyandMoney/Pages/Residential-Ducted-Air-Source-Heat-Pump-Rebate.aspx?sa=mn&au=res": {
-   "url": "https://www.centerpointenergy.com/en-us/SaveEnergyandMoney/Pages/Residential-Ducted-Air-Source-Heat-Pump-Rebate.aspx?sa=mn&au=res",
-   "finalUrl": "https://www.centerpointenergy.com/en-us/SaveEnergyandMoney/Pages/Residential-Ducted-Air-Source-Heat-Pump-Rebate.aspx?sa=mn&au=res",
-   "label": "CenterPoint Energy — MN Ducted ASHP Rebate",
-   "states": [
-    "MN"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:28.468Z",
-   "length": 101641,
-   "kind": "html",
-   "textHash": "5fba7fa06b975fa2",
-   "dollars": [
-    "$400",
-    "$1,100"
-   ],
-   "keywords": {}
-  },
   "https://www.mnpower.com/ProgramsRebates/ASHPRebates": {
    "url": "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
    "finalUrl": "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
@@ -544,10 +448,10 @@
     "MN"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:28.314Z",
-   "length": 47821,
+   "fetchedAt": "2026-12-26T16:44:07.496Z",
+   "length": 47397,
    "kind": "html",
-   "textHash": "d66958a082762411",
+   "textHash": "8ae47d5ebc4a93b7",
    "dollars": [
     "$25",
     "$400",
@@ -563,44 +467,11 @@
     "MN"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:28.780Z",
-   "length": 200149,
+   "fetchedAt": "2026-12-26T16:44:10.636Z",
+   "length": 199409,
    "kind": "html",
-   "textHash": "3904f5da1aa37baf",
+   "textHash": "9d8ad2634ed0b3d5",
    "dollars": [
-    "$5,000",
-    "$14,000"
-   ],
-   "keywords": {}
-  },
-  "https://www.mncee.org/minneapolis-bonus-rebate-program": {
-   "url": "https://www.mncee.org/minneapolis-bonus-rebate-program",
-   "finalUrl": "https://www.mncee.org/minneapolis-bonus-rebate-program",
-   "label": "CEE — Minneapolis Bonus Rebate Program",
-   "states": [
-    "MN"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:28.934Z",
-   "length": 65144,
-   "kind": "html",
-   "textHash": "fe42ea89f0c88fcf",
-   "dollars": [
-    "$0",
-    "$400",
-    "$500",
-    "$800",
-    "$900",
-    "$1,000",
-    "$1,100",
-    "$1,300",
-    "$1,500",
-    "$1,600",
-    "$2,000",
-    "$2,500",
-    "$3,000",
-    "$4,000",
-    "$5,000",
     "$6,000",
     "$20,000"
    ],
@@ -629,18 +500,6 @@
     "$12,900"
    ],
    "keywords": {}
-  },
-  "https://www.energytrust.org/residential/heating-cooling/": {
-   "url": "https://www.energytrust.org/residential/heating-cooling/",
-   "finalUrl": "https://www.energytrust.org/residential/heating-cooling/",
-   "label": "Energy Trust of Oregon — Heating & Cooling (rebate amounts)",
-   "states": [
-    "OR"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-07-24T22:37:08.670Z",
-   "length": 269335,
-   "error": "HTTP 404"
   },
   "https://www.oregon.gov/energy/incentives/pages/home-energy-rebates.aspx": {
    "url": "https://www.oregon.gov/energy/incentives/pages/home-energy-rebates.aspx",
@@ -688,19 +547,6 @@
     "no longer": 1,
     "accepting applications": 1
    }
-  },
-  "https://cleanheat.ny.gov/assets/pdf/NYS%20Clean%20Heat%20Program%20Manual%202025_v2.pdf": {
-   "url": "https://cleanheat.ny.gov/assets/pdf/NYS%20Clean%20Heat%20Program%20Manual%202025_v2.pdf",
-   "finalUrl": "https://cleanheat.ny.gov/assets/pdf/NYS%20Clean%20Heat%20Program%20Manual%202025_v2.pdf",
-   "label": "NYS Clean Heat — Program Manual v2 (March 2026)",
-   "states": [
-    "NY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:02.303Z",
-   "length": 1030377,
-   "kind": "pdf",
-   "bytesHash": "e5376cfd66c7a975"
   },
   "https://www.nyserda.ny.gov/All-Programs/Heat-Pump-Program": {
    "url": "https://www.nyserda.ny.gov/All-Programs/Heat-Pump-Program",
@@ -788,21 +634,6 @@
    "length": 212,
    "kind": "html",
    "textHash": "e3b0c44298fc1c14",
-   "dollars": [],
-   "keywords": {}
-  },
-  "https://www.oru.com/en/save-money/rebates-incentives-credits/new-york-customers/incentives-for-residential-customers-ny/clean-heating-cooling-with-heat-pumps/heat-pump-incentives": {
-   "url": "https://www.oru.com/en/save-money/rebates-incentives-credits/new-york-customers/incentives-for-residential-customers-ny/clean-heating-cooling-with-heat-pumps/heat-pump-incentives",
-   "finalUrl": "https://www.oru.com/en/save-money/rebates-incentives-credits/new-york-customers/incentives-for-residential-customers-ny/clean-heating-cooling-with-heat-pumps/heat-pump-incentives",
-   "label": "Orange & Rockland — Heat Pump Incentives",
-   "states": [
-    "NY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-09-08T02:21:03.611Z",
-   "length": 99115,
-   "kind": "html",
-   "textHash": "1e0e64d2dcb925d3",
    "dollars": [],
    "keywords": {}
   },
@@ -1304,50 +1135,27 @@
     "TX"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:49.459Z",
-   "length": 102544,
+   "fetchedAt": "2026-12-26T16:44:22.904Z",
+   "length": 103366,
    "kind": "html",
-   "textHash": "60e9bd05ba903287",
+   "textHash": "9a96581ba2d5ebba",
    "dollars": [],
-   "keywords": {}
-  },
-  "https://resi-savenow.cpsenergy.com/": {
-   "url": "https://resi-savenow.cpsenergy.com/",
-   "finalUrl": "https://resi-savenow.cpsenergy.com/",
-   "label": "CPS Energy — SaveNow Rebates",
-   "states": [
-    "TX"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:50.143Z",
-   "length": 75345,
-   "kind": "html",
-   "textHash": "01f5dddc8fb882b1",
-   "dollars": [
-    "$0.20",
-    "$0.35",
-    "$25",
-    "$30",
-    "$150",
-    "$250",
-    "$310",
-    "$450",
-    "$1,000"
-   ],
-   "keywords": {}
+   "keywords": {
+    "exhausted": 1
+   }
   },
   "https://comptroller.texas.gov/programs/seco/funding/ira/": {
    "url": "https://comptroller.texas.gov/programs/seco/funding/ira/",
    "finalUrl": "https://comptroller.texas.gov/programs/seco/funding/ira/",
-   "label": "SECO — IRA Rebates (HOMES/HEAR Status)",
+   "label": "SECO — HOMES and HEAR rebates",
    "states": [
     "TX"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:49.804Z",
-   "length": 123301,
+   "fetchedAt": "2026-12-26T16:44:23.939Z",
+   "length": 80970,
    "kind": "html",
-   "textHash": "9a47483acc253cfa",
+   "textHash": "90ebb8c4f27b2a37",
    "dollars": [
     "$690",
     "$8,000",
@@ -1357,39 +1165,22 @@
     "no longer": 1
    }
   },
-  "https://aeptxsaves.com/residential-programs/": {
-   "url": "https://aeptxsaves.com/residential-programs/",
-   "finalUrl": "https://aeptxsaves.com/residential-programs/",
-   "label": "AEP Texas — Residential Programs",
-   "states": [
-    "TX"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:50.432Z",
-   "length": 167337,
-   "kind": "html",
-   "textHash": "7fa57d05f8c66914",
-   "dollars": [],
-   "keywords": {}
-  },
   "https://www.coserv.com/energy-solutions/energy-savings/energy-saving-programs/": {
    "url": "https://www.coserv.com/energy-solutions/energy-savings/energy-saving-programs/",
    "finalUrl": "https://www.coserv.com/energy-solutions/energy-savings/energy-saving-programs/",
-   "label": "CoServ — Energy Saving Programs",
+   "label": "CoServ — energy saving programs",
    "states": [
     "TX"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:50.328Z",
-   "length": 334430,
+   "fetchedAt": "2026-12-26T16:44:23.791Z",
+   "length": 264441,
    "kind": "html",
-   "textHash": "2ccc2f2cb218b612",
+   "textHash": "9e81f0f80b97180a",
    "dollars": [
     "$10"
    ],
-   "keywords": {
-    "closed": 1
-   }
+   "keywords": {}
   },
   "https://www.tdhca.texas.gov/ca/wap": {
    "url": "https://www.tdhca.texas.gov/ca/wap",
@@ -1399,12 +1190,14 @@
     "TX"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:50.585Z",
-   "length": 87982,
+   "fetchedAt": "2026-12-26T16:44:24.389Z",
+   "length": 91808,
    "kind": "html",
-   "textHash": "afc21c031f905528",
+   "textHash": "0c247b7c609e6c56",
    "dollars": [],
-   "keywords": {}
+   "keywords": {
+    "closed": 1
+   }
   },
   "https://residential.energysavenj.com/jersey-central/hvac/": {
    "url": "https://residential.energysavenj.com/jersey-central/hvac/",
@@ -2018,21 +1811,19 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:40.573Z",
-   "length": 26938,
+   "fetchedAt": "2026-12-26T16:44:24.399Z",
+   "length": 29769,
    "kind": "html",
-   "textHash": "24e7b9c0248bc892",
+   "textHash": "8ac64b1ee020c3c2",
    "dollars": [
+    "$75",
     "$840",
     "$1,600",
     "$1,750",
     "$2,500",
     "$4,000",
     "$8,000",
-    "$14,000",
-    "$93,987,430",
-    "$94,347,205",
-    "$188,334,635"
+    "$14,000"
    ],
    "keywords": {}
   },
@@ -2044,10 +1835,10 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:40.750Z",
-   "length": 345123,
+   "fetchedAt": "2026-12-26T16:44:24.377Z",
+   "length": 345337,
    "kind": "html",
-   "textHash": "93d337df2a3a533a",
+   "textHash": "325cd29b0238ecd3",
    "dollars": [
     "$250",
     "$300",
@@ -2063,10 +1854,10 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:40.959Z",
-   "length": 37306,
+   "fetchedAt": "2026-12-26T16:44:25.532Z",
+   "length": 35783,
    "kind": "html",
-   "textHash": "e3bb276f795694eb",
+   "textHash": "5fc8d307e6fdd2c7",
    "dollars": [
     "$100",
     "$500",
@@ -2087,8 +1878,8 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:41.475Z",
-   "length": 23462,
+   "fetchedAt": "2026-12-26T16:44:25.506Z",
+   "length": 23478,
    "kind": "html",
    "textHash": "b4f4a23873890b81",
    "dollars": [
@@ -2107,10 +1898,10 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:41.668Z",
-   "length": 32583,
+   "fetchedAt": "2026-12-26T16:44:25.040Z",
+   "length": 23720,
    "kind": "html",
-   "textHash": "f05c70f0128f538c",
+   "textHash": "53751bed95def277",
    "dollars": [],
    "keywords": {}
   },
@@ -2122,14 +1913,16 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:41.634Z",
-   "length": 113134,
+   "fetchedAt": "2026-12-26T16:44:25.007Z",
+   "length": 114926,
    "kind": "html",
-   "textHash": "7086ee23b201b2eb",
+   "textHash": "a8c0ea9fa09eb6cf",
    "dollars": [
     "$2,000"
    ],
-   "keywords": {}
+   "keywords": {
+    "now open": 1
+   }
   },
   "https://www.virginiaenergysense.org/incentives-and-rebates/": {
    "url": "https://www.virginiaenergysense.org/incentives-and-rebates/",
@@ -2139,33 +1932,30 @@
     "VA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:41.709Z",
-   "length": 140288,
+   "fetchedAt": "2026-12-26T16:44:25.062Z",
+   "length": 141850,
    "kind": "html",
-   "textHash": "4e1f7a1214759d2e",
+   "textHash": "04270d3d0cd53199",
    "dollars": [
-    "$5",
-    "$20",
     "$25",
     "$50",
     "$75",
     "$100",
     "$150",
     "$200",
+    "$250",
     "$300",
     "$400",
     "$500",
-    "$600",
     "$800",
     "$2,000",
     "$2,600",
-    "$10,000",
-    "$100,000",
-    "$200,000"
+    "$10,000"
    ],
    "keywords": {
-    "waitlist": 3,
-    "now available": 3
+    "waitlist": 2,
+    "now available": 2,
+    "first-come": 1
    }
   },
   "https://energy.ri.gov/heating-cooling/clean-heat-ri": {
@@ -2776,29 +2566,6 @@
    ],
    "keywords": {}
   },
-  "https://energyrebates.georgia.gov/home-electrification-and-appliance-rebates": {
-   "url": "https://energyrebates.georgia.gov/home-electrification-and-appliance-rebates",
-   "finalUrl": "https://energyrebates.georgia.gov/home-electrification-and-appliance-rebates",
-   "label": "GEFA — HEAR Program Details",
-   "states": [
-    "GA"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.481Z",
-   "length": 93287,
-   "kind": "html",
-   "textHash": "aca41223b2d21968",
-   "dollars": [
-    "$840",
-    "$1,600",
-    "$1,750",
-    "$2,500",
-    "$4,000",
-    "$8,000",
-    "$14,000"
-   ],
-   "keywords": {}
-  },
   "https://energyrebates.georgia.gov/faqs": {
    "url": "https://energyrebates.georgia.gov/faqs",
    "finalUrl": "https://energyrebates.georgia.gov/faqs",
@@ -3005,21 +2772,6 @@
     "first-come": 2
    }
   },
-  "https://gems.hawaii.gov/gems-on-bill/": {
-   "url": "https://gems.hawaii.gov/gems-on-bill/",
-   "finalUrl": "https://gems.hawaii.gov/gems-on-bill/",
-   "label": "Hawaii Green Infrastructure Authority — GEM$ On-Bill Program",
-   "states": [
-    "HI"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:45:45.597Z",
-   "length": 116452,
-   "kind": "html",
-   "textHash": "e05af327ac062ca0",
-   "dollars": [],
-   "keywords": {}
-  },
   "https://governor.hawaii.gov/main/lowering-costs-for-working-class-families-the-home-electrification-and-appliance-rebates-hear-program/": {
    "url": "https://governor.hawaii.gov/main/lowering-costs-for-working-class-families-the-home-electrification-and-appliance-rebates-hear-program/",
    "finalUrl": "https://governor.hawaii.gov/main/lowering-costs-for-working-class-families-the-home-electrification-and-appliance-rebates-hear-program/",
@@ -3064,40 +2816,6 @@
     "$302,402.00",
     "$317,619.00",
     "$3,641,796.00"
-   ],
-   "keywords": {}
-  },
-  "https://iafederalfunding.org/individuals/": {
-   "url": "https://iafederalfunding.org/individuals/",
-   "finalUrl": "https://iafederalfunding.org/individuals/",
-   "label": "Iowa Energy & Infrastructure Funding Hub — HEAR/HOMES Status",
-   "states": [
-    "IA"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:50.732Z",
-   "length": 290473,
-   "kind": "html",
-   "textHash": "49d92e806343cd90",
-   "dollars": [
-    "$150",
-    "$600",
-    "$840",
-    "$1,600",
-    "$1,750",
-    "$2,500",
-    "$4,000",
-    "$7,500",
-    "$8,000",
-    "$14,000",
-    "$25,000",
-    "$75,000",
-    "$112,500",
-    "$150,000",
-    "$225,000",
-    "$300,000",
-    "$60,473,810",
-    "$60,827,450"
    ],
    "keywords": {}
   },
@@ -3169,23 +2887,6 @@
     "$3,000"
    ],
    "keywords": {}
-  },
-  "https://www.alliantenergy.com/ways-to-save/rebates/terms": {
-   "url": "https://www.alliantenergy.com/ways-to-save/rebates/terms",
-   "finalUrl": "https://www.alliantenergy.com/ways-to-save/rebates/terms",
-   "label": "Alliant Energy — Rebate Terms and Conditions",
-   "states": [
-    "IA"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:14:51.132Z",
-   "length": 57663,
-   "kind": "html",
-   "textHash": "f6acd15a7f971fd8",
-   "dollars": [],
-   "keywords": {
-    "no longer": 1
-   }
   },
   "https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs": {
    "url": "https://opportunityiowa.gov/community/energy/grants-funding/residential-energy-efficiency-programs",
@@ -3967,24 +3668,6 @@
    ],
    "keywords": {}
   },
-  "https://www.dominionenergy.com/north-carolina-electric/save-energy/my-home": {
-   "url": "https://www.dominionenergy.com/north-carolina-electric/save-energy/my-home",
-   "finalUrl": "https://www.dominionenergy.com/north-carolina/save-energy",
-   "label": "Dominion Energy NC — Save Energy",
-   "states": [
-    "NC"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:13.431Z",
-   "length": 320763,
-   "kind": "html",
-   "textHash": "f95b35af030ff9bf",
-   "dollars": [
-    "$300",
-    "$400"
-   ],
-   "keywords": {}
-  },
   "https://pemc.coop/rebates-and-programs/heat-pump-rebate/": {
    "url": "https://pemc.coop/rebates-and-programs/heat-pump-rebate/",
    "finalUrl": "https://pemc.coop/rebates-and-programs/heat-pump-rebate/",
@@ -4066,10 +3749,10 @@
     "ND"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:19.708Z",
-   "length": 162384,
+   "fetchedAt": "2026-12-26T16:44:27.274Z",
+   "length": 174409,
    "kind": "html",
-   "textHash": "856a6a1971dfdf61",
+   "textHash": "debf63f86ca93049",
    "dollars": [
     "$1.00",
     "$10,000",
@@ -4083,40 +3766,7 @@
     "$100,080",
     "$111,440"
    ],
-   "keywords": {
-    "now open": 1
-   }
-  },
-  "https://www.otpco.com/ways-to-save/programs/heat-pump/": {
-   "url": "https://www.otpco.com/ways-to-save/programs/heat-pump/",
-   "finalUrl": "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
-   "label": "Otter Tail Power — Heat Pump Rebates",
-   "states": [
-    "ND"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:19.614Z",
-   "length": 41464,
-   "kind": "html",
-   "textHash": "59c28732d8e8d527",
-   "dollars": [
-    "$40",
-    "$200",
-    "$300",
-    "$500",
-    "$600",
-    "$800",
-    "$840",
-    "$900",
-    "$1,040",
-    "$1,200",
-    "$1,240",
-    "$1,340",
-    "$1,640"
-   ],
-   "keywords": {
-    "closed": 2
-   }
+   "keywords": {}
   },
   "https://www.minnkota.com/our-programs/rebates-energy-incentives": {
    "url": "https://www.minnkota.com/our-programs/rebates-energy-incentives",
@@ -4126,8 +3776,8 @@
     "ND"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:19.741Z",
-   "length": 26428,
+   "fetchedAt": "2026-12-26T16:44:26.973Z",
+   "length": 26485,
    "kind": "html",
    "textHash": "9a645896c80a6560",
    "dollars": [
@@ -4155,10 +3805,10 @@
     "MT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-26T01:21:21.154Z",
-   "length": 262630,
+   "fetchedAt": "2026-12-26T16:44:27.217Z",
+   "length": 265897,
    "kind": "html",
-   "textHash": "9da8e586b4747ddc",
+   "textHash": "b76e51d8377729ab",
    "dollars": [
     "$5.00",
     "$7.00",
@@ -4286,43 +3936,6 @@
    ],
    "keywords": {}
   },
-  "https://development.ohio.gov": {
-   "url": "https://development.ohio.gov",
-   "finalUrl": "https://development.ohio.gov/",
-   "label": "Ohio Department of Development",
-   "states": [
-    "OH"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:17.348Z",
-   "length": 295194,
-   "kind": "html",
-   "textHash": "adf61acb9e82efdc",
-   "dollars": [
-    "$1",
-    "$7"
-   ],
-   "keywords": {}
-  },
-  "https://www.tos.ohio.gov/": {
-   "url": "https://www.tos.ohio.gov/",
-   "finalUrl": "https://www.tos.ohio.gov/",
-   "label": "Ohio Treasurer — ECO-Link Program",
-   "states": [
-    "OH"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:17.264Z",
-   "length": 40769,
-   "kind": "html",
-   "textHash": "b9aa5f4378883989",
-   "dollars": [
-    "$25"
-   ],
-   "keywords": {
-    "now open": 1
-   }
-  },
   "https://www.aepohio.com/homeupgrades": {
    "url": "https://www.aepohio.com/homeupgrades",
    "finalUrl": "https://www.aepohio.com/savings/home/energy/high-efficiency-low-income/",
@@ -4339,21 +3952,6 @@
    "keywords": {
     "paused": 2
    }
-  },
-  "https://energyhelp.ohio.gov": {
-   "url": "https://energyhelp.ohio.gov",
-   "finalUrl": "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
-   "label": "Ohio Energy Help (HWAP)",
-   "states": [
-    "OH"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:19.302Z",
-   "length": 1102861,
-   "kind": "html",
-   "textHash": "d3c046ed8ad1e02c",
-   "dollars": [],
-   "keywords": {}
   },
   "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs": {
    "url": "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
@@ -4396,29 +3994,6 @@
    ],
    "fetchedAt": "2026-12-24T15:53:15.993Z",
    "error": "fetch failed"
-  },
-  "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program": {
-   "url": "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program",
-   "finalUrl": "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap",
-   "label": "Ohio Consumers’ Counsel — HWAP Factsheet",
-   "states": [
-    "OH"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:31:18.888Z",
-   "length": 38796,
-   "kind": "html",
-   "textHash": "7a89ba1343e1efaf",
-   "dollars": [
-    "$31,920",
-    "$43,280",
-    "$54,640",
-    "$66,000",
-    "$77,360",
-    "$88,720",
-    "$100,080"
-   ],
-   "keywords": {}
   },
   "https://www.in.gov/oed/grants-and-funding-opportunities/homeowner-incentives/": {
    "url": "https://www.in.gov/oed/grants-and-funding-opportunities/homeowner-incentives/",
@@ -4703,16 +4278,6 @@
    ],
    "keywords": {}
   },
-  "https://www.tn.gov/environment/program-areas/energy/state-energy-office--seo-/programs-projects/programs-and-projects/inflation-reduction-act/home-energy-rebate-programs.html": {
-   "url": "https://www.tn.gov/environment/program-areas/energy/state-energy-office--seo-/programs-projects/programs-and-projects/inflation-reduction-act/home-energy-rebate-programs.html",
-   "finalUrl": "https://www.tn.gov/environment/program-areas/energy/state-energy-office--seo-/programs-projects/programs-and-projects/inflation-reduction-act/home-energy-rebate-programs.html",
-   "label": "TDEC — Home Energy Rebate Programs",
-   "states": [
-    "TN"
-   ],
-   "fetchedAt": "2026-07-21T20:22:21.742Z",
-   "error": "fetch failed"
-  },
   "https://epb.com/energy/save-energy-and-money/rebates-incentives/home-energy-improvement-rebates/": {
    "url": "https://epb.com/energy/save-energy-and-money/rebates-incentives/home-energy-improvement-rebates/",
    "finalUrl": "https://epb.com/energy/save-energy-and-money/rebates-incentives/home-energy-improvement-rebates/",
@@ -4755,21 +4320,6 @@
    "dollars": [
     "$5"
    ],
-   "keywords": {}
-  },
-  "https://thda.org/help-for-homeowners/weatherization-assistance-program/": {
-   "url": "https://thda.org/help-for-homeowners/weatherization-assistance-program/",
-   "finalUrl": "https://thda.org/help-for-homeowners/weatherization-assistance-program/",
-   "label": "THDA — Weatherization Assistance Program",
-   "states": [
-    "TN"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:21.625Z",
-   "length": 99780,
-   "kind": "html",
-   "textHash": "f6a8a0cdcb7ac26e",
-   "dollars": [],
    "keywords": {}
   },
   "https://energy.sc.gov/rebates": {
@@ -4841,19 +4391,6 @@
    "keywords": {
     "now open": 1
    }
-  },
-  "https://dor.sc.gov/forms-site/Forms/TC38.pdf": {
-   "url": "https://dor.sc.gov/forms-site/Forms/TC38.pdf",
-   "finalUrl": "https://dor.sc.gov/sites/dor/files/forms/TC38.pdf",
-   "label": "SC DOR Form TC-38 (Geothermal Credit)",
-   "states": [
-    "SC"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:15.401Z",
-   "length": 106553,
-   "kind": "pdf",
-   "bytesHash": "81601d41a9624c46"
   },
   "https://www.ecsc.org/help-my-house": {
    "url": "https://www.ecsc.org/help-my-house",
@@ -5626,74 +5163,15 @@
    ],
    "keywords": {}
   },
-  "https://www.uamps.com/cool-cash": {
-   "url": "https://www.uamps.com/cool-cash",
-   "finalUrl": "https://www.uamps.com/cool-cash",
-   "label": "UAMPS — Cool Cash Program",
-   "states": [
-    "UT"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:05:40.248Z",
-   "length": 42803,
-   "kind": "html",
-   "textHash": "57157fbf2be0048f",
-   "dollars": [
-    "$25",
-    "$50",
-    "$100",
-    "$200",
-    "$300",
-    "$400",
-    "$1000",
-    "$1,300",
-    "$1300"
-   ],
-   "keywords": {
-    "no longer": 1
-   }
-  },
-  "https://jobs.utah.gov/housing/scso/wap/index.html": {
-   "url": "https://jobs.utah.gov/housing/scso/wap/index.html",
-   "finalUrl": "https://jobs.utah.gov/housing/scso/wap/index.html",
-   "label": "Utah Department of Workforce Services — Weatherization Assistance",
-   "states": [
-    "UT"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T16:05:40.487Z",
-   "length": 63509,
-   "kind": "html",
-   "textHash": "87b384cd784fab01",
-   "dollars": [
-    "$583"
-   ],
-   "keywords": {}
-  },
-  "https://boa.sd.gov/state-engineer/energy-management.aspx": {
-   "url": "https://boa.sd.gov/state-engineer/energy-management.aspx",
-   "finalUrl": "https://www.sd.gov/bhra",
-   "label": "SD Bureau of Administration — Energy Management",
-   "states": [
-    "SD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:14.555Z",
-   "length": 962372,
-   "kind": "html",
-   "textHash": "5f2def7920fb121f",
-   "dollars": [],
-   "keywords": {}
-  },
   "https://puc.sd.gov/energyefficiency/default.aspx": {
    "url": "https://puc.sd.gov/energyefficiency/default.aspx",
    "finalUrl": "https://puc.sd.gov/energyefficiency/default.aspx",
-   "label": "SD Public Utilities Commission — Energy Efficiency",
+   "label": "SD Public Utilities Commission — Geothermal property tax exemption (its tax credit section is out of date)",
    "states": [
     "SD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:13.873Z",
+   "fetchedAt": "2026-12-26T16:44:27.645Z",
    "length": 13345,
    "kind": "html",
    "textHash": "9f68cf3eac4bb638",
@@ -5701,37 +5179,6 @@
     "$50,000"
    ],
    "keywords": {}
-  },
-  "https://otpco.com/ways-to-save/programs/heat-pump/": {
-   "url": "https://otpco.com/ways-to-save/programs/heat-pump/",
-   "finalUrl": "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
-   "label": "Otter Tail Power — Heat Pump Rebates",
-   "states": [
-    "SD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:14.189Z",
-   "length": 41436,
-   "kind": "html",
-   "textHash": "77dc6c589e7b3ba0",
-   "dollars": [
-    "$40",
-    "$200",
-    "$300",
-    "$500",
-    "$600",
-    "$800",
-    "$840",
-    "$900",
-    "$1,040",
-    "$1,200",
-    "$1,240",
-    "$1,340",
-    "$1,640"
-   ],
-   "keywords": {
-    "closed": 2
-   }
   },
   "https://heartlandenergy.com/for-your-home/heating-cooling-rebates/": {
    "url": "https://heartlandenergy.com/for-your-home/heating-cooling-rebates/",
@@ -5741,8 +5188,8 @@
     "SD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:15.042Z",
-   "length": 60997,
+   "fetchedAt": "2026-12-26T16:44:28.773Z",
+   "length": 61937,
    "kind": "html",
    "textHash": "d29414b533e16a9a",
    "dollars": [
@@ -5760,10 +5207,10 @@
     "SD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:14.584Z",
-   "length": 84726,
+   "fetchedAt": "2026-12-26T16:44:28.105Z",
+   "length": 92352,
    "kind": "html",
-   "textHash": "86315d9e69e5c1fa",
+   "textHash": "aed86741483a7f54",
    "dollars": [
     "$50"
    ],
@@ -5777,10 +5224,10 @@
     "SD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:14.356Z",
-   "length": 185055,
+   "fetchedAt": "2026-12-26T16:44:28.277Z",
+   "length": 190998,
    "kind": "html",
-   "textHash": "a52780590d11d1e9",
+   "textHash": "a98b7fb466a53f03",
    "dollars": [
     "$60",
     "$100",
@@ -5801,10 +5248,10 @@
     "SD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:15.705Z",
-   "length": 354446,
+   "fetchedAt": "2026-12-26T16:44:31.981Z",
+   "length": 383758,
    "kind": "html",
-   "textHash": "a0e318efd7b4de1b",
+   "textHash": "c5abe0add3782bcf",
    "dollars": [
     "$0.07",
     "$300",
@@ -5812,38 +5259,6 @@
     "$800",
     "$3,000",
     "$12,000"
-   ],
-   "keywords": {}
-  },
-  "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/south-dakota-electric-residential-rebates": {
-   "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/south-dakota-electric-residential-rebates",
-   "finalUrl": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/electric-residential-rebates-south-dakota-and-weston",
-   "label": "Black Hills Energy — SD Electric Residential Rebates",
-   "states": [
-    "SD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:15.217Z",
-   "length": 37320,
-   "kind": "html",
-   "textHash": "69dba7c2e0702255",
-   "dollars": [],
-   "keywords": {}
-  },
-  "https://www.brightenergysolutions.com": {
-   "url": "https://www.brightenergysolutions.com",
-   "finalUrl": "https://www.brightenergysolutions.com/",
-   "label": "MRES Bright Energy Solutions",
-   "states": [
-    "SD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:15.050Z",
-   "length": 92419,
-   "kind": "html",
-   "textHash": "70b0e7eb433467df",
-   "dollars": [
-    "$31"
    ],
    "keywords": {}
   },
@@ -5855,7 +5270,7 @@
     "WY"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-07-09T15:15:28.667Z",
+   "fetchedAt": "2026-12-26T16:44:31.033Z",
    "length": 548,
    "error": "HTTP 403"
   },
@@ -5867,10 +5282,10 @@
     "WY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:31.162Z",
-   "length": 92545,
+   "fetchedAt": "2026-12-26T16:44:34.910Z",
+   "length": 91471,
    "kind": "html",
-   "textHash": "90b9db5686e3d63b",
+   "textHash": "b1a8bf205b1c2832",
    "dollars": [],
    "keywords": {}
   },
@@ -5882,71 +5297,12 @@
     "WY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:28.224Z",
-   "length": 123877,
+   "fetchedAt": "2026-12-26T16:44:32.862Z",
+   "length": 146985,
    "kind": "html",
-   "textHash": "6daaeedf20611a40",
+   "textHash": "20e6c59642ea90d8",
    "dollars": [],
    "keywords": {}
-  },
-  "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/wyoming-gas-llc-residential-rebates-0": {
-   "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/wyoming-gas-llc-residential-rebates-0",
-   "finalUrl": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/residential-rebates-wyoming-gas-llc",
-   "label": "Black Hills Energy — Wyoming Residential Rebates",
-   "states": [
-    "WY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:27.783Z",
-   "length": 32633,
-   "kind": "html",
-   "textHash": "82edb4ce874b7bb9",
-   "dollars": [],
-   "keywords": {}
-  },
-  "https://www.carbonpower.com/rebates-2020": {
-   "url": "https://www.carbonpower.com/rebates-2020",
-   "finalUrl": "https://www.carbonpower.com/rebates-2025",
-   "label": "Carbon Power & Light — Rebates",
-   "states": [
-    "WY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:29.090Z",
-   "length": 58890,
-   "kind": "html",
-   "textHash": "68026dc0feef688a",
-   "dollars": [
-    "$1.50",
-    "$3.00",
-    "$4",
-    "$12",
-    "$16",
-    "$25.00",
-    "$25",
-    "$30",
-    "$50.00",
-    "$50",
-    "$60",
-    "$90",
-    "$100",
-    "$100.00",
-    "$150",
-    "$200.00",
-    "$250",
-    "$250.00",
-    "$300",
-    "$350",
-    "$500",
-    "$1000",
-    "$1,500",
-    "$3000",
-    "$5000",
-    "$7500"
-   ],
-   "keywords": {
-    "closed": 1
-   }
   },
   "https://www.wyomingpublicmedia.org/natural-resources-energy/2025-04-11/a-wyoming-program-to-help-people-save-on-electric-bills-is-held-up-in-federal-funds-freeze": {
    "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2025-04-11/a-wyoming-program-to-help-people-save-on-electric-bills-is-held-up-in-federal-funds-freeze",
@@ -5956,10 +5312,10 @@
     "WY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-09T15:15:29.759Z",
-   "length": 257288,
+   "fetchedAt": "2026-12-26T16:44:34.152Z",
+   "length": 259549,
    "kind": "html",
-   "textHash": "57e1dac4bd9bdb31",
+   "textHash": "76a1e90ae64dad2b",
    "dollars": [
     "$69"
    ],
@@ -7200,21 +6556,6 @@
    ],
    "keywords": {}
   },
-  "https://www.wahear.com/": {
-   "url": "https://www.wahear.com/",
-   "finalUrl": "https://www.wahear.com/",
-   "label": "United Hub — WA HEAR administrator (Clark, King, Pierce, Thurston, Yakima)",
-   "states": [
-    "WA"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:07.552Z",
-   "length": 1140330,
-   "kind": "html",
-   "textHash": "c375f088610274dd",
-   "dollars": [],
-   "keywords": {}
-  },
   "https://energyoffice.colorado.gov/hear-dashboard": {
    "url": "https://energyoffice.colorado.gov/hear-dashboard",
    "finalUrl": "https://energyoffice.colorado.gov/hear-dashboard",
@@ -7268,18 +6609,6 @@
    "kind": "pdf",
    "bytesHash": "6dfc027bc52a045e"
   },
-  "https://www.tclp.org/wp-content/uploads/2026/04/Energy-Rewards-Residential-Measures-Updated.pdf": {
-   "url": "https://www.tclp.org/wp-content/uploads/2026/04/Energy-Rewards-Residential-Measures-Updated.pdf",
-   "finalUrl": "https://www.tclp.org/wp-content/uploads/2026/04/Energy-Rewards-Residential-Measures-Updated.pdf",
-   "label": "TCLP Residential Incentives (2025–2026 PDF, program year ended June 30, 2026)",
-   "states": [
-    "MI"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-08-22T15:12:05.312Z",
-   "length": 107503,
-   "error": "HTTP 404"
-  },
   "https://www.pse.com/en/rebates/heating": {
    "url": "https://www.pse.com/en/rebates/heating",
    "finalUrl": "https://www.pse.com/en/rebates/heating",
@@ -7288,25 +6617,10 @@
     "WA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:06.779Z",
-   "length": 143395,
+   "fetchedAt": "2026-12-26T16:44:11.713Z",
+   "length": 143113,
    "kind": "html",
-   "textHash": "c81c6746cd07d33c",
-   "dollars": [],
-   "keywords": {}
-  },
-  "https://www.pse.com/en/rebates/hear": {
-   "url": "https://www.pse.com/en/rebates/hear",
-   "finalUrl": "https://www.pse.com/en/404-error-page",
-   "label": "PSE — Pierce County HEAR ($5,000 cold-climate, income-qualified)",
-   "states": [
-    "WA"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:07.016Z",
-   "length": 130933,
-   "kind": "html",
-   "textHash": "8051b796dbe322ab",
+   "textHash": "2ecaf675770f2936",
    "dollars": [],
    "keywords": {}
   },
@@ -7318,10 +6632,10 @@
     "WA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:24.807Z",
-   "length": 89663,
+   "fetchedAt": "2026-12-26T16:44:11.402Z",
+   "length": 89912,
    "kind": "html",
-   "textHash": "f90eef9fe5f024e4",
+   "textHash": "6afc8870f6da8d6d",
    "dollars": [
     "$2,000",
     "$4,000",
@@ -7354,10 +6668,10 @@
     "WA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:06.883Z",
-   "length": 133775,
+   "fetchedAt": "2026-12-26T16:44:11.777Z",
+   "length": 133490,
    "kind": "html",
-   "textHash": "a6c55975f44c5662",
+   "textHash": "8aaae53ca0cea65f",
    "dollars": [],
    "keywords": {
     "no longer": 2
@@ -7428,19 +6742,6 @@
    ],
    "keywords": {}
   },
-  "https://www.xcelenergy.com/staticfiles/xe-responsive/Programs%20and%20Rebates/Residential/24-01-506_MN-Res_HVAC_OpenPrgms_app.pdf": {
-   "url": "https://www.xcelenergy.com/staticfiles/xe-responsive/Programs%20and%20Rebates/Residential/24-01-506_MN-Res_HVAC_OpenPrgms_app.pdf",
-   "finalUrl": "https://www.xcelenergy.com/staticfiles/xe-responsive/Programs%20and%20Rebates/Residential/24-01-506_MN-Res_HVAC_OpenPrgms_app.pdf",
-   "label": "Xcel Energy — MN Residential HVAC Rebate Application 24-01-506 (PDF)",
-   "states": [
-    "XCEL-ENERGY"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-16T02:54:21.610Z",
-   "length": 256427,
-   "kind": "pdf",
-   "bytesHash": "b26f570888599bdb"
-  },
   "https://eu.clearesult.com/": {
    "url": "https://eu.clearesult.com/",
    "finalUrl": "https://eu.clearesult.com/",
@@ -7471,104 +6772,6 @@
    "dollars": [],
    "keywords": {}
   },
-  "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates": {
-   "url": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
-   "finalUrl": "https://www.smud.org/Rebates-and-Savings-Tips/Rebates-for-My-Home/Home-Appliances-and-Electronics-Rebates",
-   "label": "SMUD — Appliance Rebates (heat pump water heater, induction)",
-   "states": [
-    "SMUD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:47.484Z",
-   "length": 126387,
-   "kind": "html",
-   "textHash": "604a677cbb95405f",
-   "dollars": [
-    "$50",
-    "$100",
-    "$750",
-    "$1,000",
-    "$1,760",
-    "$2,000",
-    "$2,500",
-    "$2,710",
-    "$3,000",
-    "$3,100",
-    "$3,500",
-    "$4,000",
-    "$4,168",
-    "$5,279",
-    "$5,416",
-    "$5,427",
-    "$5,588",
-    "$5,968",
-    "$5,988",
-    "$6,220",
-    "$6,800",
-    "$9,549",
-    "$10,595",
-    "$11,874",
-    "$13,172",
-    "$13,255",
-    "$13,395"
-   ],
-   "keywords": {}
-  },
-  "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-Bonus-Package": {
-   "url": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-Bonus-Package",
-   "finalUrl": "https://www.smud.org/Rebates-and-Savings-Tips/Improve-Home-Efficiency/Go-Electric-Bonus-Package",
-   "label": "SMUD — Go Electric Bonus Rebates",
-   "states": [
-    "SMUD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:47.372Z",
-   "length": 46784,
-   "kind": "html",
-   "textHash": "7f065731cf3d4425",
-   "dollars": [
-    "$500",
-    "$2,000"
-   ],
-   "keywords": {}
-  },
-  "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps": {
-   "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
-   "finalUrl": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-boosts-rebates-for-heat-pumps",
-   "label": "SMUD — News: SMUD Boosts Rebates for Heat Pumps (February 2026)",
-   "states": [
-    "SMUD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:47.470Z",
-   "length": 46458,
-   "kind": "html",
-   "textHash": "aafce8dff3328a69",
-   "dollars": [
-    "$500",
-    "$1,000",
-    "$3,000",
-    "$4,000"
-   ],
-   "keywords": {
-    "expired": 1
-   }
-  },
-  "https://www.smud.org/Corporate/About-us/SMUDs-Territory-Map": {
-   "url": "https://www.smud.org/Corporate/About-us/SMUDs-Territory-Map",
-   "finalUrl": "https://www.smud.org/Corporate/About-us/SMUDs-Territory-Map",
-   "label": "SMUD — Service Territory Map",
-   "states": [
-    "SMUD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:47.600Z",
-   "length": 86590,
-   "kind": "html",
-   "textHash": "2cbec4026131307b",
-   "dollars": [],
-   "keywords": {}
-  },
   "https://smudcontractornetwork.org/": {
    "url": "https://smudcontractornetwork.org/",
    "finalUrl": "https://www.smudcontractornetwork.org/",
@@ -7577,8 +6780,8 @@
     "SMUD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:22:59.719Z",
-   "length": 24444,
+   "fetchedAt": "2026-12-26T16:44:34.690Z",
+   "length": 24655,
    "kind": "html",
    "textHash": "d795876f3dbb5ff9",
    "dollars": [],
@@ -7648,21 +6851,6 @@
    "length": 72467,
    "kind": "pdf",
    "bytesHash": "3572cbb0238b52be"
-  },
-  "https://dss.sd.gov/economicassistance/energyassistance/weatherization.aspx": {
-   "url": "https://dss.sd.gov/economicassistance/energyassistance/weatherization.aspx",
-   "finalUrl": "https://dss.sd.gov/economicassistance/energyassistance/weatherization.aspx",
-   "label": "SD Dept. of Social Services — Weatherization",
-   "states": [
-    "SD"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-17T16:46:14.971Z",
-   "length": 152,
-   "kind": "html",
-   "textHash": "e3b0c44298fc1c14",
-   "dollars": [],
-   "keywords": {}
   },
   "https://homeenergy.pseg.com/WHES": {
    "url": "https://homeenergy.pseg.com/WHES",
@@ -7738,14 +6926,15 @@
    "finalUrl": "https://energyright.com/residential/energy-upgrades-bill-assistance/financing/",
    "label": "TVA EnergyRight — Financing",
    "states": [
+    "AL",
     "TN",
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T18:02:42.822Z",
-   "length": 320698,
+   "fetchedAt": "2026-12-26T16:44:02.171Z",
+   "length": 320695,
    "kind": "html",
-   "textHash": "729558058594515a",
+   "textHash": "d832233560f42524",
    "dollars": [
     "$0",
     "$0.05",
@@ -7765,12 +6954,13 @@
    "finalUrl": "https://energyright.com/residential/energy-upgrades-bill-assistance/home-uplift/",
    "label": "TVA EnergyRight — Home Uplift",
    "states": [
+    "AL",
     "TN",
     "MS",
     "TVA-ENERGYRIGHT"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T18:02:42.778Z",
+   "fetchedAt": "2026-12-26T16:44:02.230Z",
    "length": 242468,
    "kind": "html",
    "textHash": "9c613a9e47f6c961",
@@ -7915,17 +7105,17 @@
     "AL"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-21T20:21:25.705Z",
-   "length": 247780,
+   "fetchedAt": "2026-12-26T16:44:01.807Z",
+   "length": 269353,
    "kind": "html",
-   "textHash": "b201e564741d50c1",
+   "textHash": "adc560f4030c2a46",
    "dollars": [
     "$0",
     "$0.05",
     "$300",
     "$400",
-    "$500",
-    "$800"
+    "$800",
+    "$900"
    ],
    "keywords": {}
   },
@@ -7979,27 +7169,6 @@
    ],
    "keywords": {
     "closed": 1
-   }
-  },
-  "https://www.oru.com/en/save-money/rebates-incentives-credits/new-jersey-customers/incentives-for-residential-customers-nj/clean-heating-cooling-with-heat-pumps/heat-pump-guide": {
-   "url": "https://www.oru.com/en/save-money/rebates-incentives-credits/new-jersey-customers/incentives-for-residential-customers-nj/clean-heating-cooling-with-heat-pumps/heat-pump-guide",
-   "finalUrl": "https://www.oru.com/en/save-money/rebates-incentives-credits/new-jersey-customers/incentives-for-residential-customers-nj/clean-heating-cooling-with-heat-pumps/heat-pump-guide",
-   "label": "RECO Heat Pump Guide (NJ)",
-   "states": [
-    "NJ"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-08-22T15:11:55.938Z",
-   "length": 114044,
-   "kind": "html",
-   "textHash": "4605b3498669b926",
-   "dollars": [
-    "$350",
-    "$900",
-    "$1,500"
-   ],
-   "keywords": {
-    "no longer": 1
    }
   },
   "https://www.firstenergycorp.com/save_energy/save_energy_new_jersey/comfort-partners.html": {
@@ -8110,31 +7279,6 @@
     "waitlist": 1
    }
   },
-  "https://austinenergy.com/energy-efficiency/rebates-incentives/residential": {
-   "url": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential",
-   "finalUrl": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential",
-   "label": "Austin Energy — Rebates & Incentives",
-   "states": [
-    "TX"
-   ],
-   "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:34:49.303Z",
-   "length": 162240,
-   "kind": "html",
-   "textHash": "1444ad96d62099e2",
-   "dollars": [
-    "$50",
-    "$75",
-    "$300",
-    "$750",
-    "$800",
-    "$1,000",
-    "$1,500",
-    "$3,000",
-    "$4,000"
-   ],
-   "keywords": {}
-  },
   "https://www.commerce.nd.gov/community-services/energy-efficiency-program/home-energy-rebates-program": {
    "url": "https://www.commerce.nd.gov/community-services/energy-efficiency-program/home-energy-rebates-program",
    "finalUrl": "https://www.commerce.nd.gov/community-services/energy-efficiency-program/home-energy-rebates-program",
@@ -8143,16 +7287,14 @@
     "ND"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-07-26T20:35:19.699Z",
-   "length": 144878,
+   "fetchedAt": "2026-12-26T16:44:27.178Z",
+   "length": 156502,
    "kind": "html",
-   "textHash": "c7a5e58e9e4f54be",
+   "textHash": "2140cd8ee1269a91",
    "dollars": [
     "$37"
    ],
-   "keywords": {
-    "now open": 1
-   }
+   "keywords": {}
   },
   "https://cleanheatri.com/resources/remaining-funds/": {
    "url": "https://cleanheatri.com/resources/remaining-funds/",
@@ -8197,10 +7339,10 @@
     "WA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:06.855Z",
-   "length": 100213,
+   "fetchedAt": "2026-12-26T16:44:11.679Z",
+   "length": 102532,
    "kind": "html",
-   "textHash": "7827c6b322057127",
+   "textHash": "62154d14c767798a",
    "dollars": [
     "$30",
     "$73",
@@ -8243,28 +7385,37 @@
     "WA"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-08-24T02:34:07.026Z",
-   "length": 112737,
+   "fetchedAt": "2026-12-26T16:44:11.674Z",
+   "length": 116533,
    "kind": "html",
-   "textHash": "d19e72bb8e694d01",
+   "textHash": "662ee9dd5df562f3",
    "dollars": [
     "$500"
    ],
    "keywords": {
-    "now available": 1
+    "now available": 1,
+    "applications open": 1
    }
   },
   "https://www.energy.gov/documents/program-notice-26-2": {
    "url": "https://www.energy.gov/documents/program-notice-26-2",
    "finalUrl": "https://www.energy.gov/documents/program-notice-26-2",
-   "label": "DOE — Home Energy Rebates Program Notice 26-2",
+   "label": "DOE — Program Notice 26-2 (updated HEAR guidance)",
    "states": [
+    "AL",
+    "WA",
+    "TX",
     "WI",
     "GA",
-    "NC"
+    "NC",
+    "ND",
+    "FL",
+    "OH",
+    "TN",
+    "WY"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-09-06T17:51:36.198Z",
+   "fetchedAt": "2026-12-26T16:44:02.878Z",
    "length": 303875,
    "kind": "pdf",
    "bytesHash": "7a31f4ef9d72353c"
@@ -8555,42 +7706,6 @@
    ],
    "keywords": {}
   },
-  "https://www.bozemanmt.gov/departments/strategic-services/sustainability/waterheaterrebate": {
-   "url": "https://www.bozemanmt.gov/departments/strategic-services/sustainability/waterheaterrebate",
-   "finalUrl": "https://www.bozemanmt.gov/departments/strategic-services/sustainability/waterheaterrebate",
-   "label": "City of Bozeman — HPWH Rebate",
-   "states": [
-    "MT"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-09-26T01:21:25.243Z",
-   "length": 77039,
-   "error": "HTTP 404"
-  },
-  "https://www.missoulacounty.gov/departments/planning-development-and-sustainability/climate-action/resources-for-residents/energy-efficiency-rebates/": {
-   "url": "https://www.missoulacounty.gov/departments/planning-development-and-sustainability/climate-action/resources-for-residents/energy-efficiency-rebates/",
-   "finalUrl": "https://www.missoulacounty.gov/departments/planning-development-and-sustainability/climate-action/resources-for-residents/energy-efficiency-rebates/",
-   "label": "Missoula County — Energy Efficiency Rebates (closed Oct 2025)",
-   "states": [
-    "MT"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-09-26T01:21:25.286Z",
-   "length": 158876,
-   "error": "HTTP 404"
-  },
-  "https://revenue.mt.gov/publications/geothermal-system-credit-form-enrg-a": {
-   "url": "https://revenue.mt.gov/publications/geothermal-system-credit-form-enrg-a",
-   "finalUrl": "https://revenue.mt.gov/publications/geothermal-system-credit-form-enrg-a",
-   "label": "Montana DOR — Geothermal System Credit (Repealed)",
-   "states": [
-    "MT"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-09-26T01:21:25.373Z",
-   "length": 44225,
-   "error": "HTTP 404"
-  },
   "https://dphhs.mt.gov/HCSD/energyassistance/index": {
    "url": "https://dphhs.mt.gov/HCSD/energyassistance/index",
    "finalUrl": "https://dphhs.mt.gov/HCSD/energyassistance/",
@@ -8779,12 +7894,13 @@
   "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts": {
    "url": "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
    "finalUrl": "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
-   "label": "Avista Utilities — HVAC and Water Heating Incentives (Washington and Idaho)",
+   "label": "Avista — Heat pump discounts through contractors",
    "states": [
+    "WA",
     "ID"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T00:05:07.597Z",
+   "fetchedAt": "2026-12-26T16:44:12.757Z",
    "length": 106289,
    "kind": "html",
    "textHash": "c155b22284f478df",
@@ -9238,12 +8354,13 @@
   "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf": {
    "url": "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
    "finalUrl": "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
-   "label": "U.S. EIA — Main Heating Fuel by State (2020)",
+   "label": "EIA — Home Heating Fuels by State (2020 survey)",
    "states": [
+    "VA",
     "OH"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-24T15:53:14.651Z",
+   "fetchedAt": "2026-12-26T16:44:27.009Z",
    "length": 215900,
    "kind": "pdf",
    "bytesHash": "7c4d1ef426c5f0fd"
@@ -9332,18 +8449,6 @@
    "textHash": "b05127359ebe9f9c",
    "dollars": [],
    "keywords": {}
-  },
-  "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf": {
-   "url": "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
-   "finalUrl": "https://thda.org/pdf/WAP-24-Master-File_FINAL.pdf",
-   "label": "THDA — Weatherization Master File (income limit)",
-   "states": [
-    "TN"
-   ],
-   "httpStatus": 404,
-   "fetchedAt": "2026-12-24T18:00:22.754Z",
-   "length": 90628,
-   "error": "HTTP 404"
   },
   "https://www.energycodes.gov/status/states/tennessee": {
    "url": "https://www.energycodes.gov/status/states/tennessee",
@@ -10666,8 +9771,8 @@
     "SMUD"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-26T00:23:42.993Z",
-   "length": 200808,
+   "fetchedAt": "2026-12-26T16:44:07.088Z",
+   "length": 200851,
    "kind": "html",
    "textHash": "cbdd536aeee23449",
    "dollars": [
@@ -10714,7 +9819,7 @@
     "SMUD"
    ],
    "httpStatus": 403,
-   "fetchedAt": "2026-12-26T00:23:44.034Z",
+   "fetchedAt": "2026-12-26T16:44:08.314Z",
    "length": 6340,
    "error": "HTTP 403"
   },
@@ -11190,12 +10295,13 @@
   "https://domsavings.com/home-program/home-energy-evaluation": {
    "url": "https://domsavings.com/home-program/home-energy-evaluation",
    "finalUrl": "https://www.domsavings.com/home-program/home-energy-evaluation",
-   "label": "Dominion Energy NC — Home Energy Evaluation",
+   "label": "Dominion Energy — Home Energy Evaluation Program",
    "states": [
+    "VA",
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-26T00:23:48.874Z",
+   "fetchedAt": "2026-12-26T16:44:25.514Z",
    "length": 471021,
    "kind": "html",
    "textHash": "065b20080c80be64",
@@ -11225,12 +10331,13 @@
   "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf": {
    "url": "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
    "finalUrl": "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
-   "label": "Dominion Energy NC — Rebate chart, July 2026 (PDF)",
+   "label": "Dominion Energy — Home Energy Evaluation Measures Chart (v0826)",
    "states": [
+    "VA",
     "NC"
    ],
    "httpStatus": 200,
-   "fetchedAt": "2026-12-26T00:23:49.249Z",
+   "fetchedAt": "2026-12-26T16:44:25.445Z",
    "length": 185731,
    "kind": "pdf",
    "bytesHash": "c5920204f1a53c99"
@@ -11591,6 +10698,3641 @@
    "dollars": [
     "$700"
    ],
+   "keywords": {}
+  },
+  "https://www.alabamapower.com/residential/save-money-and-energy/demand-side-management-programs.html": {
+   "url": "https://www.alabamapower.com/residential/save-money-and-energy/demand-side-management-programs.html",
+   "finalUrl": "https://www.alabamapower.com/residential/save-money-and-energy/demand-side-management-programs.html",
+   "label": "Alabama Power — Current Program List",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:01.986Z",
+   "length": 106943,
+   "kind": "html",
+   "textHash": "6676a9aa0b075dfc",
+   "dollars": [
+    "$50",
+    "$100",
+    "$200",
+    "$600"
+   ],
+   "keywords": {}
+  },
+  "https://getsmartfinancing.rhif.regions.com/get-financing/hvac/": {
+   "url": "https://getsmartfinancing.rhif.regions.com/get-financing/hvac/",
+   "finalUrl": "https://getsmartfinancing.rhif.regions.com/get-financing/hvac/",
+   "label": "Alabama Power — Smart Financing for HVAC",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:01.796Z",
+   "length": 98887,
+   "kind": "html",
+   "textHash": "f5da3d01aaa7f80d",
+   "dollars": [
+    "$25,000"
+   ],
+   "keywords": {}
+  },
+  "https://alabamapowermail.com/highefficiencyheatpumprebate": {
+   "url": "https://alabamapowermail.com/highefficiencyheatpumprebate",
+   "finalUrl": "https://www.alabamapower.com/residential/save-money-and-energy/demand-side-management-programs.html",
+   "label": "Alabama Power — Old heat pump rebate page (offer ended, now goes to its program list)",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.716Z",
+   "length": 106943,
+   "error": "off-domain redirect -> www.alabamapower.com (bot wall?)"
+  },
+  "https://energyright.com/residential/rebates/mini-split/": {
+   "url": "https://energyright.com/residential/rebates/mini-split/",
+   "finalUrl": "https://energyright.com/residential/rebates/mini-split/",
+   "label": "TVA EnergyRight — Mini Split Rebate",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:02.020Z",
+   "length": 255590,
+   "kind": "html",
+   "textHash": "cbc7fa88ae5e4642",
+   "dollars": [
+    "$0",
+    "$0.05",
+    "$200",
+    "$300",
+    "$400",
+    "$500",
+    "$800",
+    "$900",
+    "$1,500"
+   ],
+   "keywords": {}
+  },
+  "https://energyright.com/residential/rebates/smartthermostat/": {
+   "url": "https://energyright.com/residential/rebates/smartthermostat/",
+   "finalUrl": "https://energyright.com/residential/rebates/smartthermostat/",
+   "label": "TVA EnergyRight — Smart Thermostat Rewards",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:02.144Z",
+   "length": 317558,
+   "kind": "html",
+   "textHash": "449aa12c37d2cede",
+   "dollars": [
+    "$0",
+    "$0.05",
+    "$20",
+    "$65",
+    "$100",
+    "$400",
+    "$800",
+    "$900"
+   ],
+   "keywords": {}
+  },
+  "https://www.decaturutilities.com/du-tva-existing-homes-rebates": {
+   "url": "https://www.decaturutilities.com/du-tva-existing-homes-rebates",
+   "finalUrl": "https://www.decaturutilities.com/du-tva-existing-homes-rebates",
+   "label": "Decatur Utilities — TVA Existing Homes Rebates",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:02.567Z",
+   "length": 648714,
+   "kind": "html",
+   "textHash": "d44502d64eea1c0b",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.decaturutilities.com/_files/ugd/92d8d1_acffbc062aba4a1cb581ae6477e0a51c.pdf": {
+   "url": "https://www.decaturutilities.com/_files/ugd/92d8d1_acffbc062aba4a1cb581ae6477e0a51c.pdf",
+   "finalUrl": "https://www.decaturutilities.com/_files/ugd/92d8d1_acffbc062aba4a1cb581ae6477e0a51c.pdf",
+   "label": "TVA EnergyRight — Program Guidelines (posted by Decatur Utilities)",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:02.553Z",
+   "length": 136623,
+   "kind": "pdf",
+   "bytesHash": "6da1fb3be7ce86b5"
+  },
+  "https://www.hsvutil.org/residential_services/natural_gas_incentives2024.php": {
+   "url": "https://www.hsvutil.org/residential_services/natural_gas_incentives2024.php",
+   "finalUrl": "https://www.hsvutil.org/residential_services/natural_gas_incentives2024.php",
+   "label": "Huntsville Utilities — Natural Gas Incentives",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:02.780Z",
+   "length": 59275,
+   "kind": "html",
+   "textHash": "e5a2857a7e699c15",
+   "dollars": [
+    "$1,000"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program": {
+   "url": "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+   "finalUrl": "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/heehr-program",
+   "label": "ENERGY STAR — Federal HEAR rebate limits",
+   "states": [
+    "AL",
+    "CT",
+    "VA",
+    "ND",
+    "SC",
+    "MO",
+    "KY",
+    "UT",
+    "MS",
+    "KS",
+    "AR"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.038Z",
+   "length": 37987,
+   "kind": "html",
+   "textHash": "c7694b21da007faa",
+   "dollars": [
+    "$840",
+    "$1,600",
+    "$1,750",
+    "$2,500",
+    "$4,000",
+    "$8,000",
+    "$14,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.law.cornell.edu/uscode/text/42/18795a": {
+   "url": "https://www.law.cornell.edu/uscode/text/42/18795a",
+   "finalUrl": "https://www.law.cornell.edu/uscode/text/42/18795a",
+   "label": "U.S. Code — HEAR rebate law (42 U.S.C. 18795a)",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.092Z",
+   "length": 79339,
+   "kind": "html",
+   "textHash": "6b64314b799d0983",
+   "dollars": [
+    "$500",
+    "$840",
+    "$1,600",
+    "$1,750",
+    "$2,500",
+    "$4,000",
+    "$8,000",
+    "$14,000",
+    "$225,000,000",
+    "$4,275,000,000"
+   ],
+   "keywords": {}
+  },
+  "https://naseo.org/Data/Sites/1/media/kmnaseo/rebates/home-energy-rebates_faq-june-2026_final_6.29.2026.pdf": {
+   "url": "https://naseo.org/Data/Sites/1/media/kmnaseo/rebates/home-energy-rebates_faq-june-2026_final_6.29.2026.pdf",
+   "finalUrl": "https://naseo.org/Data/Sites/1/media/kmnaseo/rebates/home-energy-rebates_faq-june-2026_final_6.29.2026.pdf",
+   "label": "DOE — Home Energy Rebates FAQ, June 2026 (posted by NASEO)",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.268Z",
+   "length": 261010,
+   "kind": "pdf",
+   "bytesHash": "1aebe0361e398087"
+  },
+  "https://www.law.cornell.edu/uscode/text/42/18795": {
+   "url": "https://www.law.cornell.edu/uscode/text/42/18795",
+   "finalUrl": "https://www.law.cornell.edu/uscode/text/42/18795",
+   "label": "U.S. Code — HOMES rebate law (42 U.S.C. 18795)",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.142Z",
+   "length": 53338,
+   "kind": "html",
+   "textHash": "6d550b6b54dae29f",
+   "dollars": [
+    "$200",
+    "$2,000",
+    "$4,000",
+    "$8,000",
+    "$200,000",
+    "$400,000",
+    "$4,300,000,000"
+   ],
+   "keywords": {}
+  },
+  "https://adeca.alabama.gov/wp-content/uploads/2026-WAP-State-Plan.pdf": {
+   "url": "https://adeca.alabama.gov/wp-content/uploads/2026-WAP-State-Plan.pdf",
+   "finalUrl": "https://adeca.alabama.gov/wp-content/uploads/2026-WAP-State-Plan.pdf",
+   "label": "ADECA — 2026 Weatherization State Plan",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:04.101Z",
+   "length": 3697210,
+   "kind": "pdf",
+   "bytesHash": "675fdd7e15c1855c"
+  },
+  "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines": {
+   "url": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+   "finalUrl": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+   "label": "HHS — 2026 Poverty Guidelines",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.852Z",
+   "length": 56667,
+   "kind": "html",
+   "textHash": "eb3421378bdd390d",
+   "dollars": [
+    "$5,680",
+    "$6,530",
+    "$7,100",
+    "$15,960",
+    "$18,360",
+    "$19,950",
+    "$21,640",
+    "$24,890",
+    "$27,050",
+    "$27,320",
+    "$31,420",
+    "$33,000",
+    "$34,150",
+    "$37,950",
+    "$38,680",
+    "$41,250",
+    "$44,360",
+    "$44,480",
+    "$48,350",
+    "$50,040",
+    "$51,010",
+    "$55,450",
+    "$55,720",
+    "$57,540",
+    "$62,550",
+    "$64,070",
+    "$69,650"
+   ],
+   "keywords": {
+    "now available": 1
+   }
+  },
+  "https://www.areapower.coop/": {
+   "url": "https://www.areapower.coop/",
+   "finalUrl": "https://www.areapower.coop/",
+   "label": "Alabama Rural Electric Association of Cooperatives",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:03.720Z",
+   "length": 74172,
+   "kind": "html",
+   "textHash": "eb8a8f70f75d8d65",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.powersouth.com/?p=890": {
+   "url": "https://www.powersouth.com/?p=890",
+   "finalUrl": "https://www.powersouth.com/a-win-win-for-saving-energy-and-money/",
+   "label": "PowerSouth — Manufactured Home Heat Pump Rebates",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:04.766Z",
+   "length": 366614,
+   "kind": "html",
+   "textHash": "47c47ea15f6d7523",
+   "dollars": [
+    "$400",
+    "$550"
+   ],
+   "keywords": {}
+  },
+  "https://caec.coop/member-benefits-services/efficiency-loan-program/": {
+   "url": "https://caec.coop/member-benefits-services/efficiency-loan-program/",
+   "finalUrl": "https://caec.coop/member-benefits-services/efficiency-loan-program/",
+   "label": "Central Alabama EC — Efficiency Loan Program",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:04.914Z",
+   "length": 50680,
+   "kind": "html",
+   "textHash": "34d1bde813351761",
+   "dollars": [
+    "$2,000",
+    "$20,000"
+   ],
+   "keywords": {}
+  },
+  "https://covington.coop/member-benefits/heat-pump-rebates/": {
+   "url": "https://covington.coop/member-benefits/heat-pump-rebates/",
+   "finalUrl": "https://covington.coop/member-benefits/heat-pump-rebates/",
+   "label": "Covington EC — Heat Pump Rebates",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:04.437Z",
+   "length": 44728,
+   "kind": "html",
+   "textHash": "f59cbc7fcd4061a9",
+   "dollars": [
+    "$100",
+    "$300",
+    "$350",
+    "$400",
+    "$550"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.pioneerelectric.com/energy-efficiency-rebates": {
+   "url": "https://www.pioneerelectric.com/energy-efficiency-rebates",
+   "finalUrl": "https://www.pioneerelectric.com/energy-efficiency-rebates",
+   "label": "Pioneer EC (Alabama) — Energy Efficiency Rebates",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:04.771Z",
+   "length": 65296,
+   "kind": "html",
+   "textHash": "e67f76e8974d9eb8",
+   "dollars": [
+    "$300",
+    "$350",
+    "$400",
+    "$620"
+   ],
+   "keywords": {
+    "closed": 2
+   }
+  },
+  "https://www.coosavalleyec.com/energy-services/other-services/site-built-home-rebate/": {
+   "url": "https://www.coosavalleyec.com/energy-services/other-services/site-built-home-rebate/",
+   "finalUrl": "https://www.coosavalleyec.com/energy-services/other-services/site-built-home-rebate/",
+   "label": "Coosa Valley EC — Site-Built Home Rebate",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:05.269Z",
+   "length": 87614,
+   "kind": "html",
+   "textHash": "5b4d56f0030ded47",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.coosavalleyec.com/energy-services/other-services/manufactured-home-rebates/": {
+   "url": "https://www.coosavalleyec.com/energy-services/other-services/manufactured-home-rebates/",
+   "finalUrl": "https://www.coosavalleyec.com/energy-services/other-services/manufactured-home-rebates/",
+   "label": "Coosa Valley EC — Manufactured Home Rebates",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:05.266Z",
+   "length": 116024,
+   "kind": "html",
+   "textHash": "56373175fd483b6a",
+   "dollars": [
+    "$400",
+    "$620"
+   ],
+   "keywords": {}
+  },
+  "https://www.dixie.coop/energy-efficiency-program": {
+   "url": "https://www.dixie.coop/energy-efficiency-program",
+   "finalUrl": "https://www.dixie.coop/energy-efficiency-program",
+   "label": "Dixie EC — Energy Efficiency Program",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:05.724Z",
+   "length": 422704,
+   "kind": "html",
+   "textHash": "667619351bbc912f",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.dixie.coop/manufacturedhomeprogram": {
+   "url": "https://www.dixie.coop/manufacturedhomeprogram",
+   "finalUrl": "https://www.dixie.coop/manufacturedhomeprogram",
+   "label": "Dixie EC — Manufactured Home Program",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:05.741Z",
+   "length": 422942,
+   "kind": "html",
+   "textHash": "7e64558b95b8ed00",
+   "dollars": [
+    "$400",
+    "$550"
+   ],
+   "keywords": {}
+  },
+  "https://www.peariver.com/manufactured-home-program": {
+   "url": "https://www.peariver.com/manufactured-home-program",
+   "finalUrl": "https://www.peariver.com/manufactured-home-program",
+   "label": "Pea River EC — Manufactured Home Program",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:05.910Z",
+   "length": 129653,
+   "kind": "html",
+   "textHash": "7689edc53e4d7311",
+   "dollars": [
+    "$400",
+    "$620"
+   ],
+   "keywords": {}
+  },
+  "https://southaec.com/news-releases/upgrade-your-manufactured-home-to-a-heat-pump-with-rebate/": {
+   "url": "https://southaec.com/news-releases/upgrade-your-manufactured-home-to-a-heat-pump-with-rebate/",
+   "finalUrl": "https://southaec.com/news-releases/upgrade-your-manufactured-home-to-a-heat-pump-with-rebate/",
+   "label": "South Alabama EC — Manufactured Home Heat Pump Rebate",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:07.216Z",
+   "length": 103,
+   "error": "HTTP 403"
+  },
+  "https://energyright.clearesult.com/heat-pump-water-heater": {
+   "url": "https://energyright.clearesult.com/heat-pump-water-heater",
+   "finalUrl": "https://energyright.clearesult.com/heat-pump-water-heater-2",
+   "label": "TVA EnergyRight Marketplace — Heat Pump Water Heater Coupon",
+   "states": [
+    "AL",
+    "MS"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.646Z",
+   "length": 217937,
+   "kind": "html",
+   "textHash": "530a3065f2af41a1",
+   "dollars": [
+    "$20",
+    "$35.00",
+    "$65.00",
+    "$65",
+    "$100",
+    "$900.00",
+    "$900"
+   ],
+   "keywords": {}
+  },
+  "https://www.irs.gov/credits-deductions/residential-clean-energy-credit": {
+   "url": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "finalUrl": "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+   "label": "IRS — Section 25D credit",
+   "states": [
+    "AL",
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:06.389Z",
+   "length": 113066,
+   "kind": "html",
+   "textHash": "80dad620c398afab",
+   "dollars": [
+    "$500",
+    "$1,667"
+   ],
+   "keywords": {}
+  },
+  "https://www.southface.org/wp-content/uploads/2020/07/FINAL_Alabama_2020-Residential-Field-Guide.pdf": {
+   "url": "https://www.southface.org/wp-content/uploads/2020/07/FINAL_Alabama_2020-Residential-Field-Guide.pdf",
+   "finalUrl": "https://www.southface.org/wp-content/uploads/2020/07/FINAL_Alabama_2020-Residential-Field-Guide.pdf",
+   "label": "Southface — Alabama Residential Energy Code field guide",
+   "states": [
+    "AL"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.079Z",
+   "length": 10542233,
+   "kind": "pdf",
+   "bytesHash": "da13f947d61b21ae"
+  },
+  "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump": {
+   "url": "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump",
+   "finalUrl": "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump",
+   "label": "CenterPoint Energy — MN Ducted ASHP Rebate",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:07.189Z",
+   "length": 300931,
+   "kind": "html",
+   "textHash": "7734f6a8aafcaed8",
+   "dollars": [
+    "$400",
+    "$1,100"
+   ],
+   "keywords": {}
+  },
+  "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/": {
+   "url": "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
+   "finalUrl": "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
+   "label": "Otter Tail Power — Heat Pump Rebates (choose your state)",
+   "states": [
+    "MN",
+    "ND",
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:07.648Z",
+   "length": 45498,
+   "kind": "html",
+   "textHash": "28900a1f9030afcf",
+   "dollars": [
+    "$40",
+    "$200",
+    "$300",
+    "$500",
+    "$600",
+    "$800",
+    "$840",
+    "$900",
+    "$1,040",
+    "$1,200",
+    "$1,240",
+    "$1,340",
+    "$1,640"
+   ],
+   "keywords": {
+    "closed": 2
+   }
+  },
+  "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/": {
+   "url": "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
+   "finalUrl": "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
+   "label": "Otter Tail Power — Appliance Rebates (heat pump water heater)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:07.721Z",
+   "length": 31220,
+   "kind": "html",
+   "textHash": "d03ff493e2cc9be9",
+   "dollars": [
+    "$25",
+    "$50",
+    "$200"
+   ],
+   "keywords": {}
+  },
+  "https://www.rpu.org/media/ak4jv05a/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf": {
+   "url": "https://www.rpu.org/media/ak4jv05a/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf",
+   "finalUrl": "https://www.rpu.org/media/ak4jv05a/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf",
+   "label": "Rochester Public Utilities — 2026 Heat Pump Rebates (PDF)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.503Z",
+   "length": 479118,
+   "kind": "pdf",
+   "bytesHash": "188ffc697d5c7d30"
+  },
+  "https://www.austinutilities.com/assetmanager/downloads/Rebate%20Forms/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf": {
+   "url": "https://www.austinutilities.com/assetmanager/downloads/Rebate%20Forms/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf",
+   "finalUrl": "https://www.austinutilities.com/assetmanager/downloads/Rebate%20Forms/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf",
+   "label": "Austin and Owatonna Utilities — 2026 Heat Pump Rebates (PDF)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.693Z",
+   "length": 1090099,
+   "kind": "pdf",
+   "bytesHash": "c1a8a32852f79cfe"
+  },
+  "https://www.brightenergysolutions.com/members": {
+   "url": "https://www.brightenergysolutions.com/members",
+   "finalUrl": "https://www.brightenergysolutions.com/members",
+   "label": "Bright Energy Solutions — Find Your City Utility",
+   "states": [
+    "MN",
+    "ND",
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.220Z",
+   "length": 111956,
+   "kind": "html",
+   "textHash": "99884ee3c040d539",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential": {
+   "url": "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential",
+   "finalUrl": "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential",
+   "label": "Bright Energy Solutions — Moorhead Home Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.279Z",
+   "length": 142481,
+   "kind": "html",
+   "textHash": "814ef524d048769b",
+   "dollars": [
+    "$4",
+    "$25",
+    "$40",
+    "$55",
+    "$75",
+    "$100",
+    "$144",
+    "$150",
+    "$200",
+    "$250",
+    "$350",
+    "$400",
+    "$600",
+    "$900",
+    "$1,050"
+   ],
+   "keywords": {}
+  },
+  "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling": {
+   "url": "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling",
+   "finalUrl": "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling",
+   "label": "Connexus Energy — Heating and Cooling Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.440Z",
+   "length": 187807,
+   "kind": "html",
+   "textHash": "4fdee47a1992f6d8",
+   "dollars": [
+    "$1.40",
+    "$10",
+    "$25",
+    "$30",
+    "$50",
+    "$175",
+    "$200",
+    "$400",
+    "$600",
+    "$615",
+    "$700",
+    "$1,000",
+    "$2,000",
+    "$247,000"
+   ],
+   "keywords": {
+    "closed": 2
+   }
+  },
+  "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/": {
+   "url": "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/",
+   "finalUrl": "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/",
+   "label": "Dakota Electric — Energy Wise Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.908Z",
+   "length": 1768799,
+   "kind": "html",
+   "textHash": "1c0e6621040733e3",
+   "dollars": [
+    "$2",
+    "$25",
+    "$50",
+    "$75",
+    "$100",
+    "$200",
+    "$300",
+    "$350",
+    "$400",
+    "$500",
+    "$600",
+    "$800"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://www.dakotaelectric.com/wp-content/uploads/2023/12/Air-Source-Heat-Pump_0226.pdf": {
+   "url": "https://www.dakotaelectric.com/wp-content/uploads/2023/12/Air-Source-Heat-Pump_0226.pdf",
+   "finalUrl": "https://www.dakotaelectric.com/wp-content/uploads/2023/12/Air-Source-Heat-Pump_0226.pdf",
+   "label": "Dakota Electric — Air-Source Heat Pump Flyer, February 2026 (PDF)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:08.753Z",
+   "length": 146381,
+   "kind": "pdf",
+   "bytesHash": "3ae55f57886cc77a"
+  },
+  "https://www.mvec.net/savings/rebates/": {
+   "url": "https://www.mvec.net/savings/rebates/",
+   "finalUrl": "https://www.mvec.net/savings/rebates/",
+   "label": "Minnesota Valley Electric — Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.129Z",
+   "length": 145913,
+   "kind": "html",
+   "textHash": "5eafe1def7bf9b42",
+   "dollars": [
+    "$10.00",
+    "$25",
+    "$30",
+    "$50",
+    "$75",
+    "$100",
+    "$120",
+    "$150",
+    "$200",
+    "$300",
+    "$500",
+    "$600",
+    "$800"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://www.whe.org/rebates": {
+   "url": "https://www.whe.org/rebates",
+   "finalUrl": "https://www.whe.org/rebates",
+   "label": "Wright-Hennepin — 2026 Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:09.309Z",
+   "length": 102976,
+   "kind": "html",
+   "textHash": "14715b392680f0d6",
+   "dollars": [
+    "$25",
+    "$50",
+    "$80",
+    "$200",
+    "$300",
+    "$400",
+    "$500",
+    "$580",
+    "$630",
+    "$675",
+    "$800",
+    "$1,250",
+    "$1,950"
+   ],
+   "keywords": {}
+  },
+  "https://www.eastcentralenergy.com/heating-cooling-options": {
+   "url": "https://www.eastcentralenergy.com/heating-cooling-options",
+   "finalUrl": "https://www.eastcentralenergy.com/heating-cooling-options",
+   "label": "East Central Energy — Heating and Cooling Options",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.196Z",
+   "length": 137647,
+   "kind": "html",
+   "textHash": "9c479be8ccfe1d2f",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://lakecountrypower.coop/rates-and-rebates": {
+   "url": "https://lakecountrypower.coop/rates-and-rebates",
+   "finalUrl": "https://lakecountrypower.coop/rates-and-rebates",
+   "label": "Lake Country Power — Rates and Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.001Z",
+   "length": 119959,
+   "kind": "html",
+   "textHash": "b2305053b0bd006d",
+   "dollars": [
+    "$50.00"
+   ],
+   "keywords": {}
+  },
+  "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_HVAC.pdf": {
+   "url": "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_HVAC.pdf",
+   "finalUrl": "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_HVAC.pdf",
+   "label": "MiEnergy — 2026 HVAC Incentives (PDF)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.853Z",
+   "length": 274603,
+   "kind": "pdf",
+   "bytesHash": "14737bdd90df1408"
+  },
+  "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/": {
+   "url": "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/",
+   "finalUrl": "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/",
+   "label": "Lake Region Electric — Rebates",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:10.810Z",
+   "length": 242042,
+   "kind": "html",
+   "textHash": "744986b8bbd1306b",
+   "dollars": [
+    "$0.06",
+    "$25",
+    "$40",
+    "$50",
+    "$100",
+    "$150",
+    "$200",
+    "$250",
+    "$400",
+    "$500",
+    "$750",
+    "$1,000",
+    "$4,000"
+   ],
+   "keywords": {
+    "closed": 1,
+    "while funds last": 1
+   }
+  },
+  "https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf": {
+   "url": "https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf",
+   "finalUrl": "https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf",
+   "label": "CEE — Minneapolis 2026 Bonus Rebate Amounts (PDF)",
+   "states": [
+    "MN"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:11.106Z",
+   "length": 377430,
+   "kind": "pdf",
+   "bytesHash": "dadedb6af419b117"
+  },
+  "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate": {
+   "url": "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate",
+   "finalUrl": "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate",
+   "label": "PSE — Heat pump upgrade rebate ($1,500 / $2,400)",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:11.767Z",
+   "length": 147371,
+   "kind": "html",
+   "textHash": "fd4d05dc640f94a8",
+   "dollars": [
+    "$1,500",
+    "$2,400"
+   ],
+   "keywords": {}
+  },
+  "https://www.pse.com/en/rebates/heating/mi-heatpump": {
+   "url": "https://www.pse.com/en/rebates/heating/mi-heatpump",
+   "finalUrl": "https://www.pse.com/en/rebates/heating/mi-heatpump",
+   "label": "PSE — Gas to heat pump rebate ($4,000, income-qualified)",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:11.683Z",
+   "length": 158178,
+   "kind": "html",
+   "textHash": "92121033bb7c2522",
+   "dollars": [
+    "$4,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H": {
+   "url": "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H",
+   "finalUrl": "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H",
+   "label": "Spokane County — HEAR rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:14.256Z",
+   "length": 5580,
+   "error": "HTTP 403"
+  },
+  "https://www.energysmarteastside.org/boost": {
+   "url": "https://www.energysmarteastside.org/boost",
+   "finalUrl": "https://www.energysmarteastside.org/boost",
+   "label": "Energy Smart Eastside — Boost Program (closed)",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:12.778Z",
+   "length": 339564,
+   "kind": "html",
+   "textHash": "653dbcf062a97468",
+   "dollars": [],
+   "keywords": {
+    "closed": 1,
+    "accepting applications": 1
+   }
+  },
+  "https://nwnc.org/hear/": {
+   "url": "https://nwnc.org/hear/",
+   "finalUrl": "https://nwnc.org/hear/",
+   "label": "Northwest Native Chamber — Vancouver HEAR",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:12.438Z",
+   "length": 153899,
+   "kind": "html",
+   "textHash": "63f461623bb04fd0",
+   "dollars": [],
+   "keywords": {
+    "coming soon": 2
+   }
+  },
+  "https://www.seattle.gov/housing/homeowners/weatherization": {
+   "url": "https://www.seattle.gov/housing/homeowners/weatherization",
+   "finalUrl": "https://www.seattle.gov/housing/homeowners/weatherization",
+   "label": "Seattle HomeWise — Weatherization Program",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:12.024Z",
+   "length": 43541,
+   "kind": "html",
+   "textHash": "ef65dd3cdff6f73c",
+   "dollars": [
+    "$70",
+    "$200",
+    "$300",
+    "$4,000",
+    "$18,000",
+    "$24,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.commerce.wa.gov/weatherization/": {
+   "url": "https://www.commerce.wa.gov/weatherization/",
+   "finalUrl": "https://www.commerce.wa.gov/weatherization/",
+   "label": "WA Commerce — Weatherization",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:12.058Z",
+   "length": 118575,
+   "kind": "html",
+   "textHash": "562b53aafbb029c4",
+   "dollars": [],
+   "keywords": {
+    "waitlist": 1
+   }
+  },
+  "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/": {
+   "url": "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/",
+   "finalUrl": "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/",
+   "label": "Clark Public Utilities — Heat pump program",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:12.533Z",
+   "length": 128851,
+   "kind": "html",
+   "textHash": "7258d794ce6036aa",
+   "dollars": [
+    "$500",
+    "$1,000",
+    "$1,250"
+   ],
+   "keywords": {}
+  },
+  "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/heat-pumps-wa/": {
+   "url": "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/heat-pumps-wa/",
+   "finalUrl": "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/heat-pumps-wa/",
+   "label": "Pacific Power — Washington Heat Pump Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.457Z",
+   "length": 206051,
+   "kind": "html",
+   "textHash": "af820b268f3e247f",
+   "dollars": [
+    "$125",
+    "$300",
+    "$400",
+    "$500",
+    "$1,600",
+    "$1,800",
+    "$2,000",
+    "$2,250"
+   ],
+   "keywords": {}
+  },
+  "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/": {
+   "url": "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/",
+   "finalUrl": "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/",
+   "label": "Pacific Power — Washington Heating and Cooling Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.761Z",
+   "length": 189527,
+   "kind": "html",
+   "textHash": "665b3a121fae7c16",
+   "dollars": [
+    "$56",
+    "$93",
+    "$100",
+    "$375",
+    "$1,000",
+    "$2,250",
+    "$2,500"
+   ],
+   "keywords": {}
+  },
+  "https://wattsmartsavings.net/washington-residential/": {
+   "url": "https://wattsmartsavings.net/washington-residential/",
+   "finalUrl": "https://wattsmartsavings.net/washington-residential/",
+   "label": "Pacific Power — Washington Home Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.902Z",
+   "length": 267042,
+   "kind": "html",
+   "textHash": "6acf5e48579a1d88",
+   "dollars": [
+    "$2,000"
+   ],
+   "keywords": {}
+  },
+  "https://wattsmartsavings.net/wp-content/uploads/Staff-Comments_WA-WSH-planned-modifications-for-01012027-eblast.pdf": {
+   "url": "https://wattsmartsavings.net/wp-content/uploads/Staff-Comments_WA-WSH-planned-modifications-for-01012027-eblast.pdf",
+   "finalUrl": "https://wattsmartsavings.net/wp-content/uploads/Staff-Comments_WA-WSH-planned-modifications-for-01012027-eblast.pdf",
+   "label": "Pacific Power — Planned Changes for January 1, 2027 (PDF)",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:13.187Z",
+   "length": 285568,
+   "kind": "pdf",
+   "bytesHash": "4872e420a4ac98f6"
+  },
+  "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates": {
+   "url": "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates",
+   "finalUrl": "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates",
+   "label": "Chelan PUD — Heat Pump Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:14.839Z",
+   "length": 5903,
+   "error": "HTTP 403"
+  },
+  "https://www.bentonpud.org/rebates-savings/rebates/residential-rebates": {
+   "url": "https://www.bentonpud.org/rebates-savings/rebates/residential-rebates",
+   "finalUrl": "https://www.bentonpud.org/rebates-savings/rebates/residential-rebates",
+   "label": "Benton PUD — Residential Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:14.602Z",
+   "length": 81443,
+   "kind": "html",
+   "textHash": "e35f1d3d261f36e0",
+   "dollars": [
+    "$0.06",
+    "$2.00",
+    "$6",
+    "$12",
+    "$20",
+    "$30",
+    "$35",
+    "$40",
+    "$50",
+    "$100",
+    "$125",
+    "$200",
+    "$250",
+    "$700",
+    "$800",
+    "$1,100",
+    "$1,200"
+   ],
+   "keywords": {
+    "no longer": 1
+   }
+  },
+  "https://www.bentonpud.org/rebates-savings/rebates/low-income-home-rebates": {
+   "url": "https://www.bentonpud.org/rebates-savings/rebates/low-income-home-rebates",
+   "finalUrl": "https://www.bentonpud.org/rebates-savings/rebates/low-income-home-rebates",
+   "label": "Benton PUD — Low-Income Home Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:14.856Z",
+   "length": 59579,
+   "kind": "html",
+   "textHash": "445ae094d0bf87e2",
+   "dollars": [
+    "$0.08",
+    "$3.00",
+    "$45",
+    "$700",
+    "$4,400",
+    "$6,000",
+    "$7,500",
+    "$9,000"
+   ],
+   "keywords": {
+    "waitlist": 1,
+    "wait list": 1,
+    "no longer": 1
+   }
+  },
+  "https://www.clallampud.net/ways-to-save/rebates-incentives/residential/": {
+   "url": "https://www.clallampud.net/ways-to-save/rebates-incentives/residential/",
+   "finalUrl": "https://www.clallampud.net/ways-to-save/rebates-incentives/residential/",
+   "label": "Clallam County PUD — Residential Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.800Z",
+   "length": 219943,
+   "kind": "html",
+   "textHash": "e16a542363dba559",
+   "dollars": [
+    "$8",
+    "$30",
+    "$40",
+    "$50",
+    "$80",
+    "$120",
+    "$140",
+    "$200",
+    "$250",
+    "$550",
+    "$600",
+    "$920",
+    "$1,650"
+   ],
+   "keywords": {
+    "closed": 1,
+    "discontinued": 2
+   }
+  },
+  "https://www.cowlitzpud.org/efficiency/residential-programs/residential-efficiency-programs/": {
+   "url": "https://www.cowlitzpud.org/efficiency/residential-programs/residential-efficiency-programs/",
+   "finalUrl": "https://www.cowlitzpud.org/efficiency/residential-programs/residential-efficiency-programs/",
+   "label": "Cowlitz PUD — Residential Efficiency Programs",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.566Z",
+   "length": 78954,
+   "kind": "html",
+   "textHash": "31f8347af1987b5e",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.grantpud.org/rebates": {
+   "url": "https://www.grantpud.org/rebates",
+   "finalUrl": "https://www.grantpud.org/rebates",
+   "label": "Grant PUD — Rebates",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:15.321Z",
+   "length": 109893,
+   "kind": "html",
+   "textHash": "b2991b3ea65d1bd9",
+   "dollars": [
+    "$5",
+    "$150",
+    "$225",
+    "$250",
+    "$650"
+   ],
+   "keywords": {}
+  },
+  "https://www.lcpud.org/save-energy/ducted-heat-pumps/": {
+   "url": "https://www.lcpud.org/save-energy/ducted-heat-pumps/",
+   "finalUrl": "https://www.lcpud.org/ducted-heat-pumps/",
+   "label": "Lewis County PUD — Ducted Heat Pumps",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.571Z",
+   "length": 235918,
+   "kind": "html",
+   "textHash": "9f96c3d737c9823b",
+   "dollars": [
+    "$60",
+    "$79",
+    "$200",
+    "$600",
+    "$1,250",
+    "$1,560"
+   ],
+   "keywords": {
+    "now open": 1
+   }
+  },
+  "https://www.lcpud.org/save-energy/ductless-heat-pumps/": {
+   "url": "https://www.lcpud.org/save-energy/ductless-heat-pumps/",
+   "finalUrl": "https://www.lcpud.org/ductless-heat-pumps/",
+   "label": "Lewis County PUD — Ductless Heat Pumps",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.030Z",
+   "length": 234917,
+   "kind": "html",
+   "textHash": "15ac62eb7241cf90",
+   "dollars": [
+    "$60",
+    "$79",
+    "$920"
+   ],
+   "keywords": {
+    "now open": 1
+   }
+  },
+  "https://www.lcpud.org/energy-efficiency/rebates/residential/heat-pump-water-heaters/": {
+   "url": "https://www.lcpud.org/energy-efficiency/rebates/residential/heat-pump-water-heaters/",
+   "finalUrl": "https://www.lcpud.org/energy-efficiency/rebates/residential/heat-pump-water-heaters/",
+   "label": "Lewis County PUD — Heat Pump Water Heaters",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.048Z",
+   "length": 221137,
+   "kind": "html",
+   "textHash": "7aed45895a0f595d",
+   "dollars": [
+    "$60",
+    "$79",
+    "$700",
+    "$800",
+    "$900"
+   ],
+   "keywords": {}
+  },
+  "https://popud.org/your-account/save-energy-2/rebates-and-incentives": {
+   "url": "https://popud.org/your-account/save-energy-2/rebates-and-incentives",
+   "finalUrl": "https://popud.org/your-account/save-energy-2/rebates-and-incentives",
+   "label": "Pend Oreille PUD — Rebates and Incentives",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.069Z",
+   "length": 3120319,
+   "kind": "html",
+   "textHash": "e1ab2a9a9bdec5a8",
+   "dollars": [
+    "$0.45",
+    "$0.60",
+    "$0.75",
+    "$0.90",
+    "$1.05",
+    "$2.00",
+    "$2.30",
+    "$8.00",
+    "$8",
+    "$20",
+    "$38",
+    "$40",
+    "$50",
+    "$125",
+    "$140",
+    "$600",
+    "$920",
+    "$1,250",
+    "$1,400",
+    "$1,560",
+    "$1,600",
+    "$2,200"
+   ],
+   "keywords": {
+    "discontinued": 8
+   }
+  },
+  "https://www.inlandpower.com/heat-pumps": {
+   "url": "https://www.inlandpower.com/heat-pumps",
+   "finalUrl": "https://www.inlandpower.com/heat-pumps",
+   "label": "Inland Power & Light — Heat Pumps",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:16.443Z",
+   "length": 867191,
+   "kind": "html",
+   "textHash": "f45b94a8a6e39a84",
+   "dollars": [
+    "$500",
+    "$600",
+    "$920",
+    "$1,560",
+    "$3,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.inlandpower.com/hybrid-water-heaters": {
+   "url": "https://www.inlandpower.com/hybrid-water-heaters",
+   "finalUrl": "https://www.inlandpower.com/hybrid-water-heaters",
+   "label": "Inland Power & Light — Hybrid Water Heaters",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:16.448Z",
+   "length": 858106,
+   "kind": "html",
+   "textHash": "3cbd728a720afd53",
+   "dollars": [
+    "$1,600"
+   ],
+   "keywords": {}
+  },
+  "https://news.ballotpedia.org/2026/09/18/washington-supreme-court-overturns-natural-gas-initiative-approved-by-voters-in-2024/": {
+   "url": "https://news.ballotpedia.org/2026/09/18/washington-supreme-court-overturns-natural-gas-initiative-approved-by-voters-in-2024/",
+   "finalUrl": "https://news.ballotpedia.org/2026/09/18/washington-supreme-court-overturns-natural-gas-initiative-approved-by-voters-in-2024/",
+   "label": "Ballotpedia News — Initiative 2066 ruling (September 2026)",
+   "states": [
+    "WA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.011Z",
+   "length": 120378,
+   "kind": "html",
+   "textHash": "da38aefb925f4e6a",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/cooling-heating/ac": {
+   "url": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/cooling-heating/ac",
+   "finalUrl": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/cooling-heating/ac",
+   "label": "Austin Energy — heat pump rebate on its own",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.234Z",
+   "length": 151042,
+   "kind": "html",
+   "textHash": "eb5489925ecffb62",
+   "dollars": [
+    "$200",
+    "$600",
+    "$650",
+    "$700",
+    "$750",
+    "$800",
+    "$950"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/home-energy-savings": {
+   "url": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/home-energy-savings",
+   "finalUrl": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/home-energy-savings",
+   "label": "Austin Energy — Home Energy Savings (whole-home project and loan)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.585Z",
+   "length": 156929,
+   "kind": "html",
+   "textHash": "ea9c62c75db845d4",
+   "dollars": [
+    "$0.20",
+    "$1.00",
+    "$3.25",
+    "$10.00",
+    "$20.00",
+    "$25.00",
+    "$45.00",
+    "$50.00",
+    "$75.00",
+    "$100.00",
+    "$100",
+    "$175.00",
+    "$200.00",
+    "$950",
+    "$1,000",
+    "$1,200",
+    "$1,300",
+    "$1,450",
+    "$1,500",
+    "$1,600",
+    "$3,000",
+    "$25,000"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://www.velocitycu.com/loans/austin-energy/": {
+   "url": "https://www.velocitycu.com/loans/austin-energy/",
+   "finalUrl": "https://www.velocitycu.com/loans/austin-energy/",
+   "label": "Velocity Credit Union — Austin Energy loans",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.839Z",
+   "length": 101497,
+   "kind": "html",
+   "textHash": "f22545883bf4f67b",
+   "dollars": [
+    "$250,000"
+   ],
+   "keywords": {}
+  },
+  "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/weatherization": {
+   "url": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/weatherization",
+   "finalUrl": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/weatherization",
+   "label": "Austin Energy — Weatherization Assistance",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:17.858Z",
+   "length": 141504,
+   "kind": "html",
+   "textHash": "8944c4461de353e5",
+   "dollars": [
+    "$68,500",
+    "$78,250",
+    "$88,050",
+    "$97,800",
+    "$105,650",
+    "$113,450",
+    "$121,300",
+    "$129,100",
+    "$548,990"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/appliances-equipment/hp-water-heater": {
+   "url": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/appliances-equipment/hp-water-heater",
+   "finalUrl": "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/appliances-equipment/hp-water-heater",
+   "label": "Austin Energy — heat pump water heater rebate",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.023Z",
+   "length": 141841,
+   "kind": "html",
+   "textHash": "4214f416a3f3cf71",
+   "dollars": [
+    "$350",
+    "$1,000"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://resi-savenow.cpsenergy.com/cps-energy/savings/hvac-rebates-specifications/": {
+   "url": "https://resi-savenow.cpsenergy.com/cps-energy/savings/hvac-rebates-specifications/",
+   "finalUrl": "https://resi-savenow.cpsenergy.com/cps-energy/savings/hvac-rebates-specifications/",
+   "label": "CPS Energy — heating and cooling rebate amounts",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.421Z",
+   "length": 67207,
+   "kind": "html",
+   "textHash": "612e053fd73fbf64",
+   "dollars": [
+    "$50.00",
+    "$75.00",
+    "$90",
+    "$115",
+    "$120",
+    "$130",
+    "$150",
+    "$175",
+    "$225",
+    "$250",
+    "$275",
+    "$310"
+   ],
+   "keywords": {}
+  },
+  "https://resi-savenow.cpsenergy.com/cps-energy/sites/cps-energy/files/2026-09/PY5_HeatingCoolingApp_Fillable.pdf": {
+   "url": "https://resi-savenow.cpsenergy.com/cps-energy/sites/cps-energy/files/2026-09/PY5_HeatingCoolingApp_Fillable.pdf",
+   "finalUrl": "https://resi-savenow.cpsenergy.com/cps-energy/sites/cps-energy/files/2026-09/PY5_HeatingCoolingApp_Fillable.pdf",
+   "label": "CPS Energy — rebate application and dates (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.371Z",
+   "length": 418652,
+   "kind": "pdf",
+   "bytesHash": "a7255bcc2f2a3215"
+  },
+  "https://resi-savenow.cpsenergy.com/cps-energy/faq/": {
+   "url": "https://resi-savenow.cpsenergy.com/cps-energy/faq/",
+   "finalUrl": "https://resi-savenow.cpsenergy.com/cps-energy/faq/",
+   "label": "CPS Energy — rebate questions and answers",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.636Z",
+   "length": 67458,
+   "kind": "html",
+   "textHash": "52a846a7a7207862",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Weatherization_Rebate_Incentive_Summary_102125_ADA.pdf": {
+   "url": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Weatherization_Rebate_Incentive_Summary_102125_ADA.pdf",
+   "finalUrl": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Weatherization_Rebate_Incentive_Summary_102125_ADA.pdf",
+   "label": "CPS Energy — Casa Verde rebate amounts (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.489Z",
+   "length": 204689,
+   "kind": "pdf",
+   "bytesHash": "56d41585cedc7baa"
+  },
+  "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Casa_Verde_Weatherization_Program_Manual_ADA_81926.pdf": {
+   "url": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Casa_Verde_Weatherization_Program_Manual_ADA_81926.pdf",
+   "finalUrl": "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Casa_Verde_Weatherization_Program_Manual_ADA_81926.pdf",
+   "label": "CPS Energy — Casa Verde program manual (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.542Z",
+   "length": 473863,
+   "kind": "pdf",
+   "bytesHash": "cce3f10a07b98a94"
+  },
+  "https://www.swepcosolutions.com/programs/residential-programs/texas-hvac-incentive-program/": {
+   "url": "https://www.swepcosolutions.com/programs/residential-programs/texas-hvac-incentive-program/",
+   "finalUrl": "https://www.swepcosolutions.com/programs/residential-programs/texas-hvac-incentive-program/",
+   "label": "SWEPCO — Texas HVAC Incentive Program",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.718Z",
+   "length": 138079,
+   "kind": "html",
+   "textHash": "e11cc1f2fe867e24",
+   "dollars": [
+    "$3,500"
+   ],
+   "keywords": {}
+  },
+  "https://swepcosolutions.com/rebates/texas/": {
+   "url": "https://swepcosolutions.com/rebates/texas/",
+   "finalUrl": "https://swepcosolutions.com/rebates/texas/",
+   "label": "SWEPCO — Texas water heater and appliance rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.890Z",
+   "length": 139212,
+   "kind": "html",
+   "textHash": "28d64999596d4f8b",
+   "dollars": [
+    "$2.50",
+    "$75",
+    "$100",
+    "$125",
+    "$250",
+    "$275",
+    "$1,650"
+   ],
+   "keywords": {}
+  },
+  "https://www.swepcosolutions.com/programs/residential-programs/texas-weatherization-program/": {
+   "url": "https://www.swepcosolutions.com/programs/residential-programs/texas-weatherization-program/",
+   "finalUrl": "https://www.swepcosolutions.com/programs/residential-programs/texas-weatherization-program/",
+   "label": "SWEPCO — Texas Weatherization Program",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:18.936Z",
+   "length": 138740,
+   "kind": "html",
+   "textHash": "04c3ed18857a9933",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/heating-cooling": {
+   "url": "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/heating-cooling",
+   "finalUrl": "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/heating-cooling",
+   "label": "CenterPoint Energy — heating and cooling incentives (Houston)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.245Z",
+   "length": 298257,
+   "kind": "html",
+   "textHash": "8fbea876a5352b84",
+   "dollars": [
+    "$200"
+   ],
+   "keywords": {}
+  },
+  "https://www.epelectric.com/energy-efficiency/texas-residential-energy-efficiency-programs/texas-residential-energy-rebates-and-incentives/refrigerated-cooling": {
+   "url": "https://www.epelectric.com/energy-efficiency/texas-residential-energy-efficiency-programs/texas-residential-energy-rebates-and-incentives/refrigerated-cooling",
+   "finalUrl": "https://www.epelectric.com/energy-efficiency/texas-residential-energy-efficiency-programs/texas-residential-energy-rebates-and-incentives/refrigerated-cooling",
+   "label": "El Paso Electric — Texas cooling and heat pump rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.218Z",
+   "length": 172680,
+   "kind": "html",
+   "textHash": "fa1e1097f7592a76",
+   "dollars": [
+    "$20.00",
+    "$23.00",
+    "$25.00",
+    "$30.00",
+    "$37.00",
+    "$38.00",
+    "$40.00",
+    "$44.00",
+    "$45.00",
+    "$47.00",
+    "$48.00",
+    "$53.00",
+    "$56.00",
+    "$58.00",
+    "$68.00",
+    "$73.00",
+    "$75.00",
+    "$80.00",
+    "$81.00",
+    "$87.00",
+    "$88.00",
+    "$93.00",
+    "$94.00",
+    "$95.00",
+    "$102.00",
+    "$104.00",
+    "$105.00",
+    "$106.00",
+    "$109.00",
+    "$112.00",
+    "$113.00",
+    "$120.00",
+    "$128.00",
+    "$131.00",
+    "$135.00",
+    "$136.00",
+    "$139.00",
+    "$140.00",
+    "$144.00",
+    "$149.00",
+    "$154.00",
+    "$160.00",
+    "$163.00",
+    "$170.00",
+    "$173.00",
+    "$174.00",
+    "$181.00",
+    "$183.00",
+    "$186.00",
+    "$190.00",
+    "$192.00",
+    "$208.00",
+    "$209.00",
+    "$213.00",
+    "$220.00",
+    "$224.00",
+    "$226.00",
+    "$235.00",
+    "$240.00",
+    "$242.00",
+    "$244.00",
+    "$256.00",
+    "$261.00",
+    "$264.00",
+    "$269.00",
+    "$272.00",
+    "$283.00",
+    "$286.00",
+    "$288.00",
+    "$298.00",
+    "$308.00",
+    "$316.00",
+    "$317.00",
+    "$335.00",
+    "$343.00",
+    "$346.00",
+    "$352.00",
+    "$370.00",
+    "$374.00",
+    "$394.00",
+    "$395.00",
+    "$423.00",
+    "$449.00",
+    "$476.00"
+   ],
+   "keywords": {
+    "exhausted": 1
+   }
+  },
+  "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_tx_evap_refrigerated-air_rebate_app-july.pdf": {
+   "url": "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_tx_evap_refrigerated-air_rebate_app-july.pdf",
+   "finalUrl": "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_tx_evap_refrigerated-air_rebate_app-july.pdf",
+   "label": "El Paso Electric — 2026 rebate application (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.308Z",
+   "length": 713846,
+   "kind": "pdf",
+   "bytesHash": "46635ac8b1fee6cc"
+  },
+  "https://www.epelectric.com/el-paso-electric/uploads/energy-efficiency/2026_epe_tx_hpwh_rebate_app.pdf": {
+   "url": "https://www.epelectric.com/el-paso-electric/uploads/energy-efficiency/2026_epe_tx_hpwh_rebate_app.pdf",
+   "finalUrl": "https://www.epelectric.com/el-paso-electric/uploads/energy-efficiency/2026_epe_tx_hpwh_rebate_app.pdf",
+   "label": "El Paso Electric — 2026 heat pump water heater application (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.343Z",
+   "length": 351490,
+   "kind": "pdf",
+   "bytesHash": "b3032cd3769e73f4"
+  },
+  "https://www.cityofdenton.com/DocumentCenter/View/10308": {
+   "url": "https://www.cityofdenton.com/DocumentCenter/View/10308",
+   "finalUrl": "https://www.cityofdenton.com/DocumentCenter/View/10308",
+   "label": "Denton Municipal Electric — GreenSense program manual (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:21.082Z",
+   "length": 5493,
+   "error": "HTTP 403"
+  },
+  "https://www.nbutexas.com/ways-to-save/rebates/": {
+   "url": "https://www.nbutexas.com/ways-to-save/rebates/",
+   "finalUrl": "https://www.nbutexas.com/ways-to-save/rebates/",
+   "label": "New Braunfels Utilities — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.433Z",
+   "length": 388944,
+   "kind": "html",
+   "textHash": "7682e01a364b5aa6",
+   "dollars": [
+    "$25",
+    "$40",
+    "$80",
+    "$85",
+    "$130",
+    "$200",
+    "$250",
+    "$500",
+    "$1,150",
+    "$2,000",
+    "$2,500",
+    "$3,000",
+    "$26,000"
+   ],
+   "keywords": {}
+  },
+  "https://forms.nbutexas.com/Forms/rebate-air-conditioner-and-heat-pump-application": {
+   "url": "https://forms.nbutexas.com/Forms/rebate-air-conditioner-and-heat-pump-application",
+   "finalUrl": "https://forms.nbutexas.com/Forms/rebate-air-conditioner-and-heat-pump-application",
+   "label": "New Braunfels Utilities — heat pump rebate application",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.767Z",
+   "length": 20341,
+   "kind": "html",
+   "textHash": "001356a7856c7e9e",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.gpltexas.org/save-energy-money/energysaver-program": {
+   "url": "https://www.gpltexas.org/save-energy-money/energysaver-program",
+   "finalUrl": "https://www.gpltexas.org/save-energy-money/energysaver-program",
+   "label": "Garland Power & Light — EnergySaver program",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.836Z",
+   "length": 86617,
+   "kind": "html",
+   "textHash": "c7c1db181b874b12",
+   "dollars": [],
+   "keywords": {
+    "depleted": 2
+   }
+  },
+  "https://www.gpltexas.org/home/showpublisheddocument/744/639264396674000000": {
+   "url": "https://www.gpltexas.org/home/showpublisheddocument/744/639264396674000000",
+   "finalUrl": "https://www.gpltexas.org/home/showpublisheddocument/744/639264396674000000",
+   "label": "Garland Power & Light — rebate amounts and dates (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.960Z",
+   "length": 176777,
+   "kind": "pdf",
+   "bytesHash": "e0dbaa599bde4494"
+  },
+  "https://www.cstx.gov/living-here/utilities/energy-conservation-and-rebates/energy-back-rebates/": {
+   "url": "https://www.cstx.gov/living-here/utilities/energy-conservation-and-rebates/energy-back-rebates/",
+   "finalUrl": "https://www.cstx.gov/living-here/utilities/energy-conservation-and-rebates/energy-back-rebates/",
+   "label": "College Station Utilities — Energy Back rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:20.031Z",
+   "length": 56692,
+   "kind": "html",
+   "textHash": "783b3589a3081203",
+   "dollars": [
+    "$600",
+    "$700",
+    "$800"
+   ],
+   "keywords": {}
+  },
+  "https://www.kpub.com/save-energy-money/": {
+   "url": "https://www.kpub.com/save-energy-money/",
+   "finalUrl": "https://www.kpub.com/save-energy-money/",
+   "label": "Kerrville (KPUB) — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:19.897Z",
+   "length": 88295,
+   "kind": "html",
+   "textHash": "fcd958c7a3ab6946",
+   "dollars": [
+    "$0.20",
+    "$2.00",
+    "$25",
+    "$50",
+    "$100",
+    "$300",
+    "$500",
+    "$600",
+    "$900"
+   ],
+   "keywords": {}
+  },
+  "https://www.kpub.com/wp-content/uploads/2026/10/KPUB_HVAC_Energy-Rebate-Application_2027.pdf": {
+   "url": "https://www.kpub.com/wp-content/uploads/2026/10/KPUB_HVAC_Energy-Rebate-Application_2027.pdf",
+   "finalUrl": "https://www.kpub.com/wp-content/uploads/2026/10/KPUB_HVAC_Energy-Rebate-Application_2027.pdf",
+   "label": "Kerrville (KPUB) — 2027 heating and cooling application (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:20.045Z",
+   "length": 227049,
+   "kind": "pdf",
+   "bytesHash": "27c65f390e43c356"
+  },
+  "https://www.bpub.com/programs/go-green-rebates": {
+   "url": "https://www.bpub.com/programs/go-green-rebates",
+   "finalUrl": "https://www.bpub.com/programs/go-green-rebates",
+   "label": "Brownsville (BPUB) — Go Green rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.683Z",
+   "length": 688553,
+   "kind": "html",
+   "textHash": "5e6b1b32c0e05717",
+   "dollars": [
+    "$0.01",
+    "$1.00",
+    "$50",
+    "$65",
+    "$75",
+    "$100",
+    "$125",
+    "$150",
+    "$350",
+    "$400",
+    "$500",
+    "$600",
+    "$1,200",
+    "$5,000",
+    "$10,000",
+    "$25,000",
+    "$50,000"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.gvec.org/electric/hvac_rebate/": {
+   "url": "https://www.gvec.org/electric/hvac_rebate/",
+   "finalUrl": "https://www.gvec.org/electric/hvac_rebate/",
+   "label": "GVEC — heat pump rebate",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:20.474Z",
+   "length": 164249,
+   "kind": "html",
+   "textHash": "24a372b643200c55",
+   "dollars": [
+    "$650"
+   ],
+   "keywords": {}
+  },
+  "https://www.magicvalley.coop/rebate/": {
+   "url": "https://www.magicvalley.coop/rebate/",
+   "finalUrl": "https://www.magicvalley.coop/rebate/",
+   "label": "Magic Valley Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:20.668Z",
+   "length": 151090,
+   "kind": "html",
+   "textHash": "7bc3855bb55f3dd0",
+   "dollars": [
+    "$25",
+    "$35",
+    "$40",
+    "$50",
+    "$200",
+    "$250",
+    "$300",
+    "$400",
+    "$500",
+    "$600"
+   ],
+   "keywords": {
+    "depleted": 3,
+    "first-come": 3
+   }
+  },
+  "https://www.wiseec.com/energy-services/rebates-savings/": {
+   "url": "https://www.wiseec.com/energy-services/rebates-savings/",
+   "finalUrl": "https://www.wiseec.com/energy-services/rebates-savings/",
+   "label": "Wise Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:20.757Z",
+   "length": 123772,
+   "kind": "html",
+   "textHash": "a56817e7a4391701",
+   "dollars": [
+    "$50",
+    "$200",
+    "$400",
+    "$600"
+   ],
+   "keywords": {}
+  },
+  "https://farmerselectric.coop/energy-solutions/rebates-incentives/": {
+   "url": "https://farmerselectric.coop/energy-solutions/rebates-incentives/",
+   "finalUrl": "https://farmerselectric.coop/energy-solutions/rebates-incentives/",
+   "label": "Farmers Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.084Z",
+   "length": 144419,
+   "kind": "html",
+   "textHash": "987f86dba2b61907",
+   "dollars": [
+    "$25",
+    "$50",
+    "$100",
+    "$250",
+    "$500",
+    "$1,495"
+   ],
+   "keywords": {
+    "exhausted": 2
+   }
+  },
+  "https://www.medinaec.org/rebates": {
+   "url": "https://www.medinaec.org/rebates",
+   "finalUrl": "https://www.medinaec.org/rebates",
+   "label": "Medina Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.189Z",
+   "length": 53714,
+   "kind": "html",
+   "textHash": "032f7294d6e79857",
+   "dollars": [
+    "$10",
+    "$20",
+    "$25",
+    "$35",
+    "$40",
+    "$50",
+    "$60",
+    "$200",
+    "$400"
+   ],
+   "keywords": {}
+  },
+  "https://www.midsouthelectric.com/services/residential-services/energy-efficiency/midsouthrewards/": {
+   "url": "https://www.midsouthelectric.com/services/residential-services/energy-efficiency/midsouthrewards/",
+   "finalUrl": "https://www.midsouthelectric.com/services/residential-services/energy-efficiency/midsouthrewards/",
+   "label": "MidSouth Electric Co-op — rewards",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.788Z",
+   "length": 117510,
+   "kind": "html",
+   "textHash": "b25ffc516505d235",
+   "dollars": [
+    "$5",
+    "$10",
+    "$25",
+    "$40",
+    "$50",
+    "$100",
+    "$150",
+    "$200",
+    "$400",
+    "$500",
+    "$550",
+    "$600",
+    "$1,500",
+    "$1500",
+    "$2,000"
+   ],
+   "keywords": {
+    "depleted": 1,
+    "no longer": 1
+   }
+  },
+  "https://ucs.net/rebate-programs": {
+   "url": "https://ucs.net/rebate-programs",
+   "finalUrl": "https://ucs.net/rebate-programs",
+   "label": "United Cooperative Services — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.300Z",
+   "length": 264077,
+   "kind": "html",
+   "textHash": "0bda5d5bc0c3c98c",
+   "dollars": [
+    "$50",
+    "$75",
+    "$150",
+    "$200",
+    "$250",
+    "$1,200"
+   ],
+   "keywords": {
+    "first-come": 1
+   }
+  },
+  "https://www.tcectexas.com/energy-efficiency-rebates": {
+   "url": "https://www.tcectexas.com/energy-efficiency-rebates",
+   "finalUrl": "https://www.tcectexas.com/energy-efficiency-rebates",
+   "label": "Tri-County Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.694Z",
+   "length": 116995,
+   "kind": "html",
+   "textHash": "4e6e4fa4b03b5ee7",
+   "dollars": [
+    "$50",
+    "$100",
+    "$125",
+    "$200",
+    "$250"
+   ],
+   "keywords": {
+    "while funds last": 1
+   }
+  },
+  "https://www.hotec.coop/rebates": {
+   "url": "https://www.hotec.coop/rebates",
+   "finalUrl": "https://www.hotec.coop/rebates",
+   "label": "Heart of Texas Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.750Z",
+   "length": 87911,
+   "kind": "html",
+   "textHash": "fa00a80b4ed37dff",
+   "dollars": [
+    "$0.10",
+    "$75",
+    "$100",
+    "$200",
+    "$275",
+    "$500"
+   ],
+   "keywords": {}
+  },
+  "https://www.bartlettec.coop/b-green-rebates": {
+   "url": "https://www.bartlettec.coop/b-green-rebates",
+   "finalUrl": "https://www.bartlettec.coop/b-green-rebates",
+   "label": "Bartlett Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:21.890Z",
+   "length": 136004,
+   "kind": "html",
+   "textHash": "f3ade15c291a5ce1",
+   "dollars": [
+    "$1.00",
+    "$1.50",
+    "$5.00",
+    "$10.00",
+    "$15.00",
+    "$15",
+    "$25",
+    "$30",
+    "$100.00",
+    "$100",
+    "$200.00",
+    "$250",
+    "$275.00",
+    "$500.00"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://fayette.coop/rebates": {
+   "url": "https://fayette.coop/rebates",
+   "finalUrl": "https://fayette.coop/rebates",
+   "label": "Fayette Electric Cooperative — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:22.396Z",
+   "length": 100535,
+   "kind": "html",
+   "textHash": "9233cc2327574e3f",
+   "dollars": [
+    "$20",
+    "$100",
+    "$150"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://swre.com/products-rebates": {
+   "url": "https://swre.com/products-rebates",
+   "finalUrl": "https://swre.com/products-rebates",
+   "label": "Southwest Rural Electric — rebates",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:22.250Z",
+   "length": 43523,
+   "kind": "html",
+   "textHash": "9095171fde61414e",
+   "dollars": [
+    "$100.00",
+    "$200.00",
+    "$273.97"
+   ],
+   "keywords": {}
+  },
+  "https://www.oncor.com/content/dam/oncorwww/eepm/documents/residential-resources/2026/2026%20HEE%20SOP%20Program%20Manual%20final.pdf.coredownload.pdf": {
+   "url": "https://www.oncor.com/content/dam/oncorwww/eepm/documents/residential-resources/2026/2026%20HEE%20SOP%20Program%20Manual%20final.pdf.coredownload.pdf",
+   "finalUrl": "https://www.oncor.com/content/dam/oncorwww/eepm/documents/residential-resources/2026/2026%20HEE%20SOP%20Program%20Manual%20final.pdf.coredownload.pdf",
+   "label": "Oncor — 2026 program manual (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.297Z",
+   "length": 521878,
+   "kind": "pdf",
+   "bytesHash": "995de0454ac76d1d"
+  },
+  "https://www.oncor.com/content/oncorwww/talot/en/home/faq.html": {
+   "url": "https://www.oncor.com/content/oncorwww/talot/en/home/faq.html",
+   "finalUrl": "https://www.oncor.com/content/oncorwww/talot/en/home/faq.html",
+   "label": "Oncor — who gets paid",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.172Z",
+   "length": 107048,
+   "kind": "html",
+   "textHash": "c2e157da34082465",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.oncor.com/content/oncorwww/talot/en/home/get-started/residential/weatherization.html": {
+   "url": "https://www.oncor.com/content/oncorwww/talot/en/home/get-started/residential/weatherization.html",
+   "finalUrl": "https://www.oncor.com/content/oncorwww/talot/en/home/get-started/residential/weatherization.html",
+   "label": "Oncor — Low-Income Weatherization",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.188Z",
+   "length": 105325,
+   "kind": "html",
+   "textHash": "46d10baa0bbcd744",
+   "dollars": [
+    "$237",
+    "$665",
+    "$902",
+    "$947",
+    "$1,138",
+    "$1,375",
+    "$1,612",
+    "$1,848",
+    "$2,085",
+    "$2,322",
+    "$2,660",
+    "$3,607",
+    "$4,553",
+    "$5,500",
+    "$6,447",
+    "$7,393",
+    "$8,340",
+    "$9,287",
+    "$11,360",
+    "$31,920",
+    "$43,280",
+    "$54,640",
+    "$66,000",
+    "$77,360",
+    "$88,720",
+    "$100,080",
+    "$111,440"
+   ],
+   "keywords": {
+    "exhausted": 1
+   }
+  },
+  "https://aeptxsaves.com/wp-content/uploads/2026-AEP-Texas-Combo-RSOP_HTR-Manual-v1.2.pdf": {
+   "url": "https://aeptxsaves.com/wp-content/uploads/2026-AEP-Texas-Combo-RSOP_HTR-Manual-v1.2.pdf",
+   "finalUrl": "https://aeptxsaves.com/wp-content/uploads/2026-AEP-Texas-Combo-RSOP_HTR-Manual-v1.2.pdf",
+   "label": "AEP Texas — 2026 program manual (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.416Z",
+   "length": 1386539,
+   "kind": "pdf",
+   "bytesHash": "f5c14b2d20206de6"
+  },
+  "https://aeptxsaves.com/residential-programs/residential-standard-offer/": {
+   "url": "https://aeptxsaves.com/residential-programs/residential-standard-offer/",
+   "finalUrl": "https://aeptxsaves.com/residential-programs/residential-standard-offer/",
+   "label": "AEP Texas — residential program",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.522Z",
+   "length": 137328,
+   "kind": "html",
+   "textHash": "ef476668973e6834",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://tnmp.com/sites/default/files/inline-images/2026%20RESHTR%20Program%20Manual%20Updated_0.pdf": {
+   "url": "https://tnmp.com/sites/default/files/inline-images/2026%20RESHTR%20Program%20Manual%20Updated_0.pdf",
+   "finalUrl": "https://tnmp.com/sites/default/files/inline-images/2026%20RESHTR%20Program%20Manual%20Updated_0.pdf",
+   "label": "TNMP — 2026 program manual (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.538Z",
+   "length": 537792,
+   "kind": "pdf",
+   "bytesHash": "1c9108649696ed00"
+  },
+  "https://www.entergytexas.com/energyefficiency/residential/hvac": {
+   "url": "https://www.entergytexas.com/energyefficiency/residential/hvac",
+   "finalUrl": "https://www.entergytexas.com/energyefficiency/residential/hvac",
+   "label": "Entergy Texas — heat pump amounts",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.571Z",
+   "length": 98386,
+   "kind": "html",
+   "textHash": "921eb08bfe21534d",
+   "dollars": [
+    "$25",
+    "$75",
+    "$80",
+    "$100",
+    "$105",
+    "$113",
+    "$118",
+    "$125",
+    "$130",
+    "$138",
+    "$143",
+    "$150",
+    "$155",
+    "$175",
+    "$180",
+    "$188",
+    "$193",
+    "$200",
+    "$205",
+    "$225",
+    "$230",
+    "$250",
+    "$255",
+    "$263",
+    "$268",
+    "$288",
+    "$293",
+    "$300",
+    "$305",
+    "$325",
+    "$330",
+    "$350",
+    "$355",
+    "$375",
+    "$380",
+    "$388",
+    "$393",
+    "$400",
+    "$405",
+    "$450",
+    "$455",
+    "$513",
+    "$518",
+    "$550",
+    "$555",
+    "$575",
+    "$580",
+    "$625",
+    "$630",
+    "$650",
+    "$655",
+    "$738",
+    "$743",
+    "$750",
+    "$755",
+    "$850",
+    "$855",
+    "$950",
+    "$955",
+    "$1,075",
+    "$1,080",
+    "$2,700"
+   ],
+   "keywords": {}
+  },
+  "https://www.entergytexas.com/wp-content/uploads/EntergyTexas_2026-Distributed-Products-Program-HVAC-Program-Guide.pdf": {
+   "url": "https://www.entergytexas.com/wp-content/uploads/EntergyTexas_2026-Distributed-Products-Program-HVAC-Program-Guide.pdf",
+   "finalUrl": "https://www.entergytexas.com/wp-content/uploads/EntergyTexas_2026-Distributed-Products-Program-HVAC-Program-Guide.pdf",
+   "label": "Entergy Texas — 2026 program guide (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.731Z",
+   "length": 991573,
+   "kind": "pdf",
+   "bytesHash": "2114b731b6172c5f"
+  },
+  "https://comptroller.texas.gov/programs/seco/": {
+   "url": "https://comptroller.texas.gov/programs/seco/",
+   "finalUrl": "https://comptroller.texas.gov/programs/seco/",
+   "label": "SECO — warning about signing early",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.924Z",
+   "length": 91425,
+   "kind": "html",
+   "textHash": "c79a8b22d00639b1",
+   "dollars": [],
+   "keywords": {
+    "no longer": 1,
+    "first-come": 1
+   }
+  },
+  "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate": {
+   "url": "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+   "finalUrl": "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+   "label": "U.S. Department of Energy — state rebate allocations",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:23.898Z",
+   "length": 143078,
+   "kind": "html",
+   "textHash": "34521e862e08522c",
+   "dollars": [
+    "$1",
+    "$9",
+    "$150",
+    "$225",
+    "$1,750",
+    "$2,000",
+    "$4,000",
+    "$8,000",
+    "$14,000",
+    "$400,000",
+    "$24,839,290",
+    "$24,923,740",
+    "$24,984,780",
+    "$25,069,710",
+    "$25,511,580",
+    "$25,660,980",
+    "$25,665,110",
+    "$25,815,420",
+    "$29,192,160",
+    "$29,362,920",
+    "$29,635,400",
+    "$29,808,850",
+    "$31,820,030",
+    "$32,006,100",
+    "$32,837,400",
+    "$33,029,650",
+    "$34,093,900",
+    "$34,178,990",
+    "$34,293,520",
+    "$34,379,110",
+    "$34,484,390",
+    "$34,686,390",
+    "$34,749,580",
+    "$34,952,780",
+    "$35,484,830",
+    "$35,692,560",
+    "$35,728,050",
+    "$35,936,920",
+    "$37,121,060",
+    "$37,150,940",
+    "$37,338,470",
+    "$37,368,480",
+    "$40,367,910",
+    "$40,604,320",
+    "$42,451,090",
+    "$42,698,980",
+    "$43,742,970",
+    "$43,999,070",
+    "$44,017,970",
+    "$44,275,290",
+    "$45,547,120",
+    "$45,813,680",
+    "$47,920,160",
+    "$48,200,980",
+    "$49,541,390",
+    "$49,824,070",
+    "$49,830,560",
+    "$49,993,450",
+    "$50,403,030",
+    "$50,698,180",
+    "$51,172,560",
+    "$51,480,530",
+    "$52,237,320",
+    "$52,433,010",
+    "$52,543,050",
+    "$52,663,910",
+    "$52,739,720",
+    "$52,971,870",
+    "$56,714,440",
+    "$57,046,250",
+    "$58,555,080",
+    "$59,444,250",
+    "$60,473,810",
+    "$60,827,450",
+    "$63,826,130",
+    "$64,388,040",
+    "$64,764,840",
+    "$65,867,050",
+    "$66,927,750",
+    "$67,319,140",
+    "$68,212,540",
+    "$68,387,420",
+    "$68,451,650",
+    "$68,558,100",
+    "$68,611,060",
+    "$68,852,430",
+    "$69,170,780",
+    "$69,702,360",
+    "$69,985,890",
+    "$70,395,350",
+    "$71,177,390",
+    "$71,664,970",
+    "$72,607,220",
+    "$72,809,130",
+    "$73,032,210",
+    "$73,233,910",
+    "$74,027,440",
+    "$74,459,530",
+    "$74,459,590",
+    "$74,470,200",
+    "$74,519,420",
+    "$74,904,830",
+    "$75,366,640",
+    "$75,807,060",
+    "$76,421,080",
+    "$76,868,720",
+    "$80,972,230",
+    "$82,782,050",
+    "$83,266,580",
+    "$83,390,060",
+    "$83,877,940",
+    "$85,150,070",
+    "$87,742,040",
+    "$88,293,260",
+    "$90,772,430",
+    "$91,302,840",
+    "$91,307,380",
+    "$91,360,800",
+    "$91,840,040",
+    "$93,987,430",
+    "$94,537,110",
+    "$96,121,140",
+    "$99,371,950",
+    "$101,101,210",
+    "$104,307,840",
+    "$104,780,370",
+    "$104,918,280",
+    "$105,172,730",
+    "$105,291,160",
+    "$105,635,780",
+    "$105,904,990",
+    "$105,972,960",
+    "$106,593,900",
+    "$109,178,020",
+    "$109,817,290",
+    "$113,760,690",
+    "$121,301,260",
+    "$124,150,970",
+    "$124,875,180",
+    "$129,152,880",
+    "$129,226,380",
+    "$129,980,360",
+    "$131,452,470",
+    "$132,219,190",
+    "$134,246,890",
+    "$136,823,600",
+    "$137,304,080",
+    "$140,381,240",
+    "$145,639,430",
+    "$146,043,040",
+    "$148,487,030",
+    "$149,375,030",
+    "$151,173,700",
+    "$153,289,800",
+    "$158,415,850",
+    "$159,338,380",
+    "$166,048,630",
+    "$167,268,000",
+    "$172,657,670",
+    "$173,668,720",
+    "$182,075,270",
+    "$183,147,420",
+    "$188,524,540",
+    "$209,226,120",
+    "$211,196,150",
+    "$212,566,860",
+    "$218,995,310",
+    "$249,026,150",
+    "$259,206,740",
+    "$263,671,660",
+    "$290,252,580",
+    "$291,951,040",
+    "$317,754,230",
+    "$344,006,590",
+    "$346,022,980",
+    "$346,326,390",
+    "$582,203,620",
+    "$690,029,570"
+   ],
+   "keywords": {}
+  },
+  "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program/articles/doe-provides-states-and-territories-retroactive": {
+   "url": "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program/articles/doe-provides-states-and-territories-retroactive",
+   "finalUrl": "https://www.energy.gov/cmei/scep/home-energy-rebates-program/articles/doe-provides-states-and-territories-retroactive",
+   "label": "U.S. Department of Energy — rebates for earlier work",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:24.195Z",
+   "length": 131281,
+   "kind": "html",
+   "textHash": "ac8c906cfcf856d2",
+   "dollars": [
+    "$1",
+    "$4",
+    "$8",
+    "$391"
+   ],
+   "keywords": {}
+  },
+  "https://www.tdhca.texas.gov/sites/default/files/community-affairs/wap/docs/25-DOE-WAP-StatePlan.pdf": {
+   "url": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/wap/docs/25-DOE-WAP-StatePlan.pdf",
+   "finalUrl": "https://www.tdhca.texas.gov/sites/default/files/community-affairs/wap/docs/25-DOE-WAP-StatePlan.pdf",
+   "label": "TDHCA — weatherization state plan and income limit (PDF)",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:25.273Z",
+   "length": 1589623,
+   "kind": "pdf",
+   "bytesHash": "5ecb499f19a24098"
+  },
+  "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap": {
+   "url": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
+   "finalUrl": "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
+   "label": "TDHCA — Comprehensive Energy Assistance Program",
+   "states": [
+    "TX"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:24.517Z",
+   "length": 87891,
+   "kind": "html",
+   "textHash": "103019c4b59e9f82",
+   "dollars": [],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.energy.gov/scep/home-energy-rebate-programs": {
+   "url": "https://www.energy.gov/scep/home-energy-rebate-programs",
+   "finalUrl": "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program",
+   "label": "U.S. DOE — Home Energy Rebate Programs",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:25.444Z",
+   "length": 128125,
+   "kind": "html",
+   "textHash": "a948113e59c70f3c",
+   "dollars": [
+    "$8,000",
+    "$14,000"
+   ],
+   "keywords": {
+    "now available": 1,
+    "coming soon": 1
+   }
+  },
+  "https://cdn.prod.website-files.com/65958228b169b942d36366af/684c7ffc6017392cafea9195_DEV-HEEP-2HPUP_v0625_Writable.pdf": {
+   "url": "https://cdn.prod.website-files.com/65958228b169b942d36366af/684c7ffc6017392cafea9195_DEV-HEEP-2HPUP_v0625_Writable.pdf",
+   "finalUrl": "https://cdn.prod.website-files.com/65958228b169b942d36366af/684c7ffc6017392cafea9195_DEV-HEEP-2HPUP_v0625_Writable.pdf",
+   "label": "Dominion Energy — Heat Pump Upgrade Rebate Application (v0625)",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:25.649Z",
+   "length": 463276,
+   "kind": "pdf",
+   "bytesHash": "6f1f192c1ecb395b"
+  },
+  "https://www.dominionenergy.com/virginia/save-energy/income-and-age-qualifying-home-improvements": {
+   "url": "https://www.dominionenergy.com/virginia/save-energy/income-and-age-qualifying-home-improvements",
+   "finalUrl": "https://www.dominionenergy.com/virginia/save-energy",
+   "label": "Dominion Energy — Income & Age Qualifying Program",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.509Z",
+   "length": 363487,
+   "kind": "html",
+   "textHash": "a07750140e698ac2",
+   "dollars": [
+    "$1.25",
+    "$25",
+    "$538",
+    "$44,776",
+    "$58,554",
+    "$72,331",
+    "$86,109",
+    "$89,552",
+    "$99,886",
+    "$113,663",
+    "$116,247",
+    "$117,108",
+    "$118,830",
+    "$144,662",
+    "$172,218",
+    "$199,772",
+    "$227,326",
+    "$232,494",
+    "$237,660"
+   ],
+   "keywords": {}
+  },
+  "https://www.dominionenergy.com/virginia/billing/billing-options/energyshare": {
+   "url": "https://www.dominionenergy.com/virginia/billing/billing-options/energyshare",
+   "finalUrl": "https://www.dominionenergy.com/virginia/paying-my-bill/billing-options/energyshare",
+   "label": "Dominion Energy — EnergyShare",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.225Z",
+   "length": 222220,
+   "kind": "html",
+   "textHash": "1813c53d0e9f8dd7",
+   "dollars": [
+    "$400",
+    "$500",
+    "$700"
+   ],
+   "keywords": {}
+  },
+  "https://takechargeva.com/programs/for-your-home/efficient-products-program-appliances": {
+   "url": "https://takechargeva.com/programs/for-your-home/efficient-products-program-appliances",
+   "finalUrl": "https://takechargeva.com/programs/for-your-home/efficient-products-program-appliances",
+   "label": "Appalachian Power — Efficient Products Program",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.021Z",
+   "length": 22991,
+   "kind": "html",
+   "textHash": "4fee2371fe7d8ea6",
+   "dollars": [
+    "$25",
+    "$40",
+    "$50",
+    "$100",
+    "$300",
+    "$400",
+    "$600",
+    "$700"
+   ],
+   "keywords": {}
+  },
+  "https://takechargeva.com/programs/for-your-home/home-performance-home-energy-assessments": {
+   "url": "https://takechargeva.com/programs/for-your-home/home-performance-home-energy-assessments",
+   "finalUrl": "https://takechargeva.com/programs/for-your-home/home-performance-home-energy-assessments",
+   "label": "Appalachian Power — Home Performance Program",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.406Z",
+   "length": 154387,
+   "kind": "html",
+   "textHash": "5bb9ec27b7672aeb",
+   "dollars": [
+    "$400",
+    "$2,000"
+   ],
+   "keywords": {}
+  },
+  "https://takechargeva.com/resources/docs/HP-Customer-Incentive-Guide-JAN26.pdf": {
+   "url": "https://takechargeva.com/resources/docs/HP-Customer-Incentive-Guide-JAN26.pdf",
+   "finalUrl": "https://takechargeva.com/resources/docs/hp-customer-incentive-guide-jan26.pdf",
+   "label": "Appalachian Power — Home Performance Incentive Guide (JAN26)",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.514Z",
+   "length": 585914,
+   "kind": "pdf",
+   "bytesHash": "c24ca635971e2b1c"
+  },
+  "https://www.harrisonburgelectric.com/programs/energy-save-earn-rebate/": {
+   "url": "https://www.harrisonburgelectric.com/programs/energy-save-earn-rebate/",
+   "finalUrl": "https://www.harrisonburgelectric.com/programs/energy-save-earn-rebate/",
+   "label": "Harrisonburg Electric Commission — Energy Save & Earn Rebate",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.291Z",
+   "length": 117246,
+   "kind": "html",
+   "textHash": "ab07ab6c819f6b60",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.charlottesville.gov/1916/Residential-Retrofit-Mini-Grant": {
+   "url": "https://www.charlottesville.gov/1916/Residential-Retrofit-Mini-Grant",
+   "finalUrl": "https://www.charlottesville.gov/1916/Residential-Retrofit-Mini-Grant",
+   "label": "Charlottesville — Residential Retrofit Mini-Grant",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.375Z",
+   "length": 100728,
+   "kind": "html",
+   "textHash": "13a1eb63fa02c9b0",
+   "dollars": [
+    "$250",
+    "$500",
+    "$800",
+    "$1,000",
+    "$2,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.columbiagasva.com/energy-efficiency/for-your-home/available-rebates": {
+   "url": "https://www.columbiagasva.com/energy-efficiency/for-your-home/available-rebates",
+   "finalUrl": "https://www.columbiagasva.com/energy-efficiency/for-your-home/available-rebates",
+   "label": "Columbia Gas of Virginia — Energy Efficiency Rebates",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:27.343Z",
+   "length": 244788,
+   "kind": "html",
+   "textHash": "c1c138e7108abc5b",
+   "dollars": [
+    "$1",
+    "$50",
+    "$100",
+    "$150",
+    "$200",
+    "$250",
+    "$300",
+    "$400",
+    "$500"
+   ],
+   "keywords": {
+    "first-come": 2
+   }
+  },
+  "https://www.virginianaturalgas.com/residential/ways-to-save/rebates.html": {
+   "url": "https://www.virginianaturalgas.com/residential/ways-to-save/rebates.html",
+   "finalUrl": "https://www.virginianaturalgas.com/residential/ways-to-save/rebates.html",
+   "label": "Virginia Natural Gas — Rebates",
+   "states": [
+    "VA"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:26.757Z",
+   "length": 135990,
+   "kind": "html",
+   "textHash": "9d35952978fa0f49",
+   "dollars": [
+    "$50",
+    "$75",
+    "$150",
+    "$300",
+    "$400",
+    "$500",
+    "$850"
+   ],
+   "keywords": {}
+  },
+  "https://www.roughriderelectric.com/heat-pump-rebates": {
+   "url": "https://www.roughriderelectric.com/heat-pump-rebates",
+   "finalUrl": "https://www.roughriderelectric.com/heat-pump-rebates",
+   "label": "Roughrider Electric — Heat Pump Rebates",
+   "states": [
+    "ND"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:27.782Z",
+   "length": 85744,
+   "kind": "html",
+   "textHash": "cc3b6a3dc49ccd0e",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://verendrye.com/rebates": {
+   "url": "https://verendrye.com/rebates",
+   "finalUrl": "https://verendrye.com/rebates",
+   "label": "Verendrye Electric — Rebates",
+   "states": [
+    "ND"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:27.531Z",
+   "length": 84394,
+   "kind": "html",
+   "textHash": "cd828894955532b8",
+   "dollars": [
+    "$0.50",
+    "$125",
+    "$250",
+    "$500",
+    "$600",
+    "$1,000",
+    "$5,000"
+   ],
+   "keywords": {}
+  },
+  "https://mcleanelectric.com/rebates": {
+   "url": "https://mcleanelectric.com/rebates",
+   "finalUrl": "https://mcleanelectric.com/rebates",
+   "label": "McLean Electric — Rebates",
+   "states": [
+    "ND"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:27.877Z",
+   "length": 43385,
+   "kind": "html",
+   "textHash": "3cfce92c55bf7783",
+   "dollars": [
+    "$75",
+    "$100",
+    "$150",
+    "$175",
+    "$300"
+   ],
+   "keywords": {}
+  },
+  "https://www.brightenergysolutions.com/members/valley-city-public-works?rebates=residential": {
+   "url": "https://www.brightenergysolutions.com/members/valley-city-public-works?rebates=residential",
+   "finalUrl": "https://www.brightenergysolutions.com/members/valley-city-public-works?rebates=residential",
+   "label": "Bright Energy Solutions — Valley City Home Rebates",
+   "states": [
+    "ND"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:27.485Z",
+   "length": 145274,
+   "kind": "html",
+   "textHash": "b45f6b4deba46495",
+   "dollars": [
+    "$4",
+    "$25",
+    "$40",
+    "$55",
+    "$75",
+    "$100",
+    "$144",
+    "$150",
+    "$200",
+    "$250",
+    "$350",
+    "$400",
+    "$550",
+    "$600",
+    "$900",
+    "$1,050"
+   ],
+   "keywords": {}
+  },
+  "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/electric-residential-rebates-south-dakota-and-weston": {
+   "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/electric-residential-rebates-south-dakota-and-weston",
+   "finalUrl": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/electric-residential-rebates-south-dakota-and-weston",
+   "label": "Black Hills Energy — SD Electric Residential Rebates",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:28.210Z",
+   "length": 35510,
+   "kind": "html",
+   "textHash": "a4051b56d8c70d85",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.brightenergysolutions.com/general-uploads/BES_2026_Home_TriFold_Brochure.pdf": {
+   "url": "https://www.brightenergysolutions.com/general-uploads/BES_2026_Home_TriFold_Brochure.pdf",
+   "finalUrl": "https://www.brightenergysolutions.com/general-uploads/BES_2026_Home_TriFold_Brochure.pdf",
+   "label": "Bright Energy Solutions — 2026 home rebates (PDF)",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:28.261Z",
+   "length": 2108028,
+   "kind": "pdf",
+   "bytesHash": "38728b7327bee6fc"
+  },
+  "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx": {
+   "url": "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx",
+   "finalUrl": "https://dss.sd.gov/economicassistance/energy_weatherization_assistance.aspx",
+   "label": "SD Dept. of Social Services — Weatherization",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:28.503Z",
+   "length": 38782,
+   "kind": "html",
+   "textHash": "57bc7b17d204bb3e",
+   "dollars": [
+    "$7,825",
+    "$10,575",
+    "$13,325",
+    "$16,075",
+    "$18,825",
+    "$21,575",
+    "$22,514",
+    "$23,014",
+    "$23,514",
+    "$24,325",
+    "$24,431",
+    "$27,075",
+    "$29,825",
+    "$32,575"
+   ],
+   "keywords": {
+    "coming soon": 1
+   }
+  },
+  "https://siouxfallsdevelopment.com/doing-business/infrastructure/utilities/": {
+   "url": "https://siouxfallsdevelopment.com/doing-business/infrastructure/utilities/",
+   "finalUrl": "https://siouxfallsdevelopment.com/doing-business/infrastructure/utilities/",
+   "label": "Sioux Falls Development Foundation — Local utilities",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:29.039Z",
+   "length": 89752,
+   "kind": "html",
+   "textHash": "2b6a444d8c428ea5",
+   "dollars": [
+    "$5.51"
+   ],
+   "keywords": {}
+  },
+  "https://www.centralec.coop/rebates-incentives": {
+   "url": "https://www.centralec.coop/rebates-incentives",
+   "finalUrl": "https://www.centralec.coop/rebates-incentives",
+   "label": "Central Electric Cooperative — Rebates",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:28.875Z",
+   "length": 121073,
+   "kind": "html",
+   "textHash": "5aaab13eff681c52",
+   "dollars": [
+    "$9",
+    "$50",
+    "$500",
+    "$600",
+    "$750",
+    "$20,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.northwesternenergy.com/billing-payment/ways-to-save": {
+   "url": "https://www.northwesternenergy.com/billing-payment/ways-to-save",
+   "finalUrl": "https://www.northwesternenergy.com/billing-payment/ways-to-save",
+   "label": "NorthWestern Energy — Ways to save",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:29.175Z",
+   "length": 56486,
+   "kind": "html",
+   "textHash": "83660e0ee4b4292a",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://sdlegislature.gov/Statutes/10-4-44": {
+   "url": "https://sdlegislature.gov/Statutes/10-4-44",
+   "finalUrl": "https://sdlegislature.gov/Statutes/10-4-44",
+   "label": "SDCL 10-4-44 — Geothermal property tax exemption",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:29.060Z",
+   "length": 5982,
+   "kind": "html",
+   "textHash": "19ae9a852a998702",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://hardinet.org/posts/advocacy/south-dakota-rejects-ira-funds-for-statewide-electrification-rebate-programs": {
+   "url": "https://hardinet.org/posts/advocacy/south-dakota-rejects-ira-funds-for-statewide-electrification-rebate-programs",
+   "finalUrl": "https://hardinet.org/posts/advocacy/south-dakota-rejects-ira-funds-for-statewide-electrification-rebate-programs",
+   "label": "HARDI — South Dakota rejects IRA rebate funds (August 2024)",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:29.801Z",
+   "length": 130978,
+   "kind": "html",
+   "textHash": "a22a46f3b3bc4845",
+   "dollars": [
+    "$3"
+   ],
+   "keywords": {}
+  },
+  "https://kornradio.com/latestnews/advocates-turn-in-petition-urging-acceptance-of-69m-for-energy-rebates-no-response-from-noem/": {
+   "url": "https://kornradio.com/latestnews/advocates-turn-in-petition-urging-acceptance-of-69m-for-energy-rebates-no-response-from-noem/",
+   "finalUrl": "https://kornradio.com/latestnews/advocates-turn-in-petition-urging-acceptance-of-69m-for-energy-rebates-no-response-from-noem/",
+   "label": "KORN News Radio — South Dakota’s rebate allocation (October 2024)",
+   "states": [
+    "SD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:30.606Z",
+   "length": 68440,
+   "kind": "html",
+   "textHash": "0e02785ee7c3e6c8",
+   "dollars": [
+    "$1",
+    "$9",
+    "$68.56",
+    "$69"
+   ],
+   "keywords": {
+    "no longer": 2
+   }
+  },
+  "https://www.wowt.com/2026/11/16/black-hills-northwestern-energy-complete-merger-bright-horizon-energy/": {
+   "url": "https://www.wowt.com/2026/11/16/black-hills-northwestern-energy-complete-merger-bright-horizon-energy/",
+   "finalUrl": "https://www.wowt.com/2026/11/16/black-hills-northwestern-energy-complete-merger-bright-horizon-energy/",
+   "label": "WOWT — Black Hills and NorthWestern complete merger (November 2026)",
+   "states": [
+    "SD",
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:29.567Z",
+   "length": 179229,
+   "kind": "html",
+   "textHash": "bb110cfb6e4f0e82",
+   "dollars": [],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://wattsmarthomes.com/rebates/dual-fuel-heat-pumps-wy/": {
+   "url": "https://wattsmarthomes.com/rebates/dual-fuel-heat-pumps-wy/",
+   "finalUrl": "https://wattsmarthomes.com/rebates/dual-fuel-heat-pumps-wy/",
+   "label": "Rocky Mountain Power — Wattsmart Dual-Fuel Heat Pumps (WY)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:31.042Z",
+   "length": 548,
+   "error": "HTTP 403"
+  },
+  "https://wattsmarthomes.com/rebates/ductless-heat-pumps-wy/": {
+   "url": "https://wattsmarthomes.com/rebates/ductless-heat-pumps-wy/",
+   "finalUrl": "https://wattsmarthomes.com/rebates/ductless-heat-pumps-wy/",
+   "label": "Rocky Mountain Power — Wattsmart Ductless Heat Pumps (WY)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:31.460Z",
+   "length": 548,
+   "error": "HTTP 403"
+  },
+  "https://wattsmarthomes.com/rebates/air-source-heat-pump-window-bundle-wy/": {
+   "url": "https://wattsmarthomes.com/rebates/air-source-heat-pump-window-bundle-wy/",
+   "finalUrl": "https://wattsmarthomes.com/rebates/air-source-heat-pump-window-bundle-wy/",
+   "label": "Rocky Mountain Power — Wattsmart Heat Pump and Window Bundle (WY)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:31.738Z",
+   "length": 548,
+   "error": "HTTP 403"
+  },
+  "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-wy/": {
+   "url": "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-wy/",
+   "finalUrl": "https://wattsmarthomes.com/rebates/heat-pump-water-heaters-wy/",
+   "label": "Rocky Mountain Power — Wattsmart Heat Pump Water Heaters (WY)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 403,
+   "fetchedAt": "2026-12-26T16:44:32.346Z",
+   "length": 548,
+   "error": "HTTP 403"
+  },
+  "https://www.enbridgegas.com/-/media/Extranet-Pages/utidwy/save-money/thermwise/appliance-rebates/Appl_HVAC-SF_WY.pdf": {
+   "url": "https://www.enbridgegas.com/-/media/Extranet-Pages/utidwy/save-money/thermwise/appliance-rebates/Appl_HVAC-SF_WY.pdf",
+   "finalUrl": "https://www.enbridgegas.com/-/media/Extranet-Pages/utidwy/save-money/thermwise/appliance-rebates/Appl_HVAC-SF_WY.pdf",
+   "label": "Enbridge Gas — ThermWise Wyoming 2026 (PDF)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:31.987Z",
+   "length": 206293,
+   "kind": "pdf",
+   "bytesHash": "4e1d635e891c806a"
+  },
+  "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/cheyenne-electric-laramie-county-residential-rebates": {
+   "url": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/cheyenne-electric-laramie-county-residential-rebates",
+   "finalUrl": "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/cheyenne-electric-laramie-county-residential-rebates",
+   "label": "Black Hills Energy — Wyoming Residential Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:31.990Z",
+   "length": 33620,
+   "kind": "html",
+   "textHash": "808b0ba459a629ae",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.carbonpower.com/rebates-2025": {
+   "url": "https://www.carbonpower.com/rebates-2025",
+   "finalUrl": "https://www.carbonpower.com/rebates-2025",
+   "label": "Carbon Power & Light — Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:32.538Z",
+   "length": 59154,
+   "kind": "html",
+   "textHash": "a981efbfe12ef834",
+   "dollars": [
+    "$1.50",
+    "$3.00",
+    "$4",
+    "$12",
+    "$16",
+    "$25.00",
+    "$25",
+    "$30",
+    "$50.00",
+    "$50",
+    "$60",
+    "$90",
+    "$100",
+    "$100.00",
+    "$150",
+    "$200.00",
+    "$250",
+    "$250.00",
+    "$300",
+    "$350",
+    "$500",
+    "$1000",
+    "$1,500",
+    "$3000",
+    "$5000",
+    "$7500"
+   ],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.highwest.coop/rebates/residential": {
+   "url": "https://www.highwest.coop/rebates/residential",
+   "finalUrl": "https://www.highwest.coop/rebates/residential",
+   "label": "High West Energy — Residential Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:32.875Z",
+   "length": 96826,
+   "kind": "html",
+   "textHash": "b5364a22af939a0c",
+   "dollars": [],
+   "keywords": {
+    "closed": 1
+   }
+  },
+  "https://www.wyrulec.com/rebates": {
+   "url": "https://www.wyrulec.com/rebates",
+   "finalUrl": "https://www.wyrulec.com/rebates",
+   "label": "Wyrulec — Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:32.460Z",
+   "length": 28823,
+   "kind": "html",
+   "textHash": "f81eb9a6b7d1d5ab",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.bighornrea.com/rebates": {
+   "url": "https://www.bighornrea.com/rebates",
+   "finalUrl": "https://www.bighornrea.com/rebates",
+   "label": "Big Horn REA — Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:33.152Z",
+   "length": 100500,
+   "kind": "html",
+   "textHash": "29c802604f1d39e6",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.lvenergy.com/energy-efficiency/conservation-residential/": {
+   "url": "https://www.lvenergy.com/energy-efficiency/conservation-residential/",
+   "finalUrl": "https://www.lvenergy.com/energy-efficiency/conservation-residential/",
+   "label": "Lower Valley Energy — Residential Conservation",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:33.073Z",
+   "length": 101342,
+   "kind": "html",
+   "textHash": "232d5b9adb6bcb84",
+   "dollars": [],
+   "keywords": {
+    "now available": 1
+   }
+  },
+  "https://www.lvenergy.com/wp-content/uploads/FY27-Residential-Incentive-Chart.pdf": {
+   "url": "https://www.lvenergy.com/wp-content/uploads/FY27-Residential-Incentive-Chart.pdf",
+   "finalUrl": "https://www.lvenergy.com/wp-content/uploads/FY27-Residential-Incentive-Chart.pdf",
+   "label": "Lower Valley Energy — Residential Incentive Amounts (PDF)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:33.144Z",
+   "length": 52140,
+   "kind": "pdf",
+   "bytesHash": "37c2ca0c16e149fe"
+  },
+  "https://www.wheatlandrea.com/rebates": {
+   "url": "https://www.wheatlandrea.com/rebates",
+   "finalUrl": "https://www.wheatlandrea.com/rebates",
+   "label": "Wheatland REA — Rebates",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:33.466Z",
+   "length": 77713,
+   "kind": "html",
+   "textHash": "85b3e669a93b9e4e",
+   "dollars": [],
+   "keywords": {}
+  },
+  "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-06-17/wyoming-energy-savings-program-rebooted-by-the-department-of-energy": {
+   "url": "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-06-17/wyoming-energy-savings-program-rebooted-by-the-department-of-energy",
+   "finalUrl": "https://www.wyomingpublicmedia.org/natural-resources-energy/2026-06-17/wyoming-energy-savings-program-rebooted-by-the-department-of-energy",
+   "label": "Wyoming Public Media — HESP Restarted by DOE (June 17, 2026)",
+   "states": [
+    "WY"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:34.226Z",
+   "length": 264552,
+   "kind": "html",
+   "textHash": "872ce8fbcef846fa",
+   "dollars": [
+    "$2",
+    "$8",
+    "$69"
+   ],
+   "keywords": {
+    "paused": 1,
+    "on hold": 1
+   }
+  },
+  "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances": {
+   "url": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances",
+   "finalUrl": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances",
+   "label": "SMUD — Appliance Rebates (heat pump water heater, induction)",
+   "states": [
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:34.045Z",
+   "length": 174622,
+   "kind": "html",
+   "textHash": "ff9e9d933bb3882e",
+   "dollars": [
+    "$50",
+    "$100",
+    "$750",
+    "$4,000"
+   ],
+   "keywords": {}
+  },
+  "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/heat-pump-water-heater": {
+   "url": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/heat-pump-water-heater",
+   "finalUrl": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/heat-pump-water-heater",
+   "label": "SMUD — Heat pump water heater rebates",
+   "states": [
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:33.835Z",
+   "length": 191390,
+   "kind": "html",
+   "textHash": "fb073f9f4b3ca498",
+   "dollars": [
+    "$800",
+    "$1,000",
+    "$1,594",
+    "$2,368",
+    "$2,555",
+    "$3,000",
+    "$3,250",
+    "$3,500",
+    "$4,000",
+    "$4,890",
+    "$5,213",
+    "$5,328",
+    "$5,500",
+    "$5,607",
+    "$5,738",
+    "$5,788",
+    "$6,017",
+    "$6,588",
+    "$10,298",
+    "$10,595",
+    "$10,825",
+    "$12,895",
+    "$13,395",
+    "$13,899"
+   ],
+   "keywords": {}
+  },
+  "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/induction-cooktop": {
+   "url": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/induction-cooktop",
+   "finalUrl": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/appliances/induction-cooktop",
+   "label": "SMUD — Induction rebates",
+   "states": [
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:34.116Z",
+   "length": 172997,
+   "kind": "html",
+   "textHash": "63f6afb1237232a2",
+   "dollars": [
+    "$100",
+    "$750"
+   ],
+   "keywords": {}
+  },
+  "https://www.smud.org/rebates-and-savings/rebates-for-my-home/go-electric-rebates": {
+   "url": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/go-electric-rebates",
+   "finalUrl": "https://www.smud.org/rebates-and-savings/rebates-for-my-home/go-electric-rebates",
+   "label": "SMUD — Go Electric rebates",
+   "states": [
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:34.496Z",
+   "length": 206818,
+   "kind": "html",
+   "textHash": "ed79ca3ecad50b2a",
+   "dollars": [
+    "$500",
+    "$750",
+    "$1,500",
+    "$2,000",
+    "$2,500",
+    "$5,500"
+   ],
+   "keywords": {}
+  },
+  "https://www.smud.org/about-smud/company-info/our-service-area": {
+   "url": "https://www.smud.org/about-smud/company-info/our-service-area",
+   "finalUrl": "https://www.smud.org/about-smud/company-info/our-service-area",
+   "label": "SMUD — Our service area",
+   "states": [
+    "SMUD"
+   ],
+   "httpStatus": 200,
+   "fetchedAt": "2026-12-26T16:44:34.555Z",
+   "length": 165491,
+   "kind": "html",
+   "textHash": "de391673f1385cd2",
+   "dollars": [],
    "keywords": {}
   }
  }
