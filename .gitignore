@@ -42,3 +42,6 @@ scraper-parse-*.txt
 accept-*.txt
 prune-*.txt
 internal-run-*.txt
+
+# saved copies of source pages (/check-state) - never commit
+_sources/
