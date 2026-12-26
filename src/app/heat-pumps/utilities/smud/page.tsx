@@ -45,7 +45,7 @@ export default function SmudPage() {
         name: "Can I stack SMUD heat pump rebates with other programs?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes in principle. SMUD states its heat pump rebates can be stacked with statewide and federal incentive programs, subject to each program's current rules. In practice the other layers are thin in 2026: federal tax credits expired December 31, 2025, and SMUD's own pages describe statewide TECH Clean CA incentives as available only for a limited time while funding lasts. Check the Switch Is On incentive lookup for anything currently open.",
+          text: "Yes in principle. SMUD states its heat pump rebates can be stacked with statewide and federal incentive programs, subject to each program's current rules. In practice the other layers are thin in 2026: federal tax credits expired December 31, 2025, and the statewide TECH Clean California incentives closed to single-family homes in November 2025. Check the Switch Is On incentive lookup for anything currently open.",
         },
       },
       {
@@ -129,8 +129,9 @@ export default function SmudPage() {
               SMUD&apos;s heat pump HVAC, heat pump water heater, Go Electric
               and induction rebates are all active as of {formattedDate}. The
               heat pump HVAC and heat pump water heater amounts went up in
-              February 2026. All rebates are subject to availability of funding and must be submitted through
-              the SMUD Contractor Network.
+              February 2026. All rebates are subject to availability of
+              funding, and all but induction must be submitted through the
+              SMUD Contractor Network.
             </p>
           </div>
         </div>
@@ -259,9 +260,9 @@ export default function SmudPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             All amounts below apply across SMUD&apos;s full service area and
             were verified against SMUD&apos;s own program pages. Every rebate
-            in this section is subject to availability of funding and must be
-            submitted by a participating contractor in the SMUD Contractor
-            Network.
+            in this section is subject to availability of funding. All but
+            induction must be submitted by a participating contractor in the
+            SMUD Contractor Network.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump HVAC rebates</h3>
@@ -468,8 +469,14 @@ export default function SmudPage() {
             SMUD states its heat pump rebates may stack with statewide and
             federal programs, subject to each program&apos;s current rules. In
             2026 the other layers are thin: federal credits expired December
-            31, 2025, and SMUD describes statewide TECH Clean CA incentives as
-            available only for a limited time while funding lasts. The real
+            31, 2025, and the statewide TECH Clean California incentives closed
+            to single-family homes in November 2025. Low-income homes in parts
+            of North and South Sacramento may qualify for a free heat pump from
+            the state. Our{" "}
+            <Link href="/heat-pumps/states/ca" className="text-brand-600 hover:underline">
+              California page
+            </Link>{" "}
+            explains how to apply. The real
             stacking on a SMUD project happens inside SMUD&apos;s own program
             &mdash; combining the HVAC, water heater, Go Electric and
             induction rebates in one conversion. SMUD&apos;s published
@@ -622,9 +629,8 @@ export default function SmudPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Statewide funding reopenings</p>
               <p className="text-sm text-gray-600 mt-1">
-                SMUD&apos;s pages describe TECH Clean CA incentives as
-                available for a limited time while funding lasts. If a
-                statewide layer reopens, it would stack on top of SMUD
+                TECH Clean California closed to single-family homes in
+                November 2025. If a statewide layer reopens, it would stack on top of SMUD
                 amounts &mdash; the Switch Is On incentive lookup is the
                 fastest way to check what is currently open.
               </p>
@@ -732,8 +738,9 @@ export default function SmudPage() {
               SMUD&apos;s Sacramento-area service territory in 2026. It does
               not calculate savings, guarantee eligibility, or represent SMUD
               or any incentive program. Rebates are subject to availability of
-              funding and must be submitted through SMUD&apos;s participating
-              contractor network. We verify status regularly but programs can
+              funding, and all but induction must be submitted through
+              SMUD&apos;s participating contractor network. We verify status
+              regularly but programs can
               change without notice. Always confirm current amounts and
               eligibility with SMUD and your contractor before making
               decisions.

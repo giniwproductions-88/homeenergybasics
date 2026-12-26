@@ -145,7 +145,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     lastVerified: "2026-12-25",
     lastUpdated: "2026-12-25",
     summary:
-      "California's state heat pump programs are closed for single-family homes: TECH Clean California since November 2025, and HEEHRA Phase I in 2026. Local utilities still pay, including up to $3,000 from SMUD, $2,500 per ton from LADWP, and $10,000 in Santa Clara. HOMES (~$291M) and HEEHRA Phase II ($152M) haven't opened. Federal tax credits ended December 31, 2025.",
+      "California's state heat pump rebates are closed for single-family homes: TECH Clean California since November 2025, and HEEHRA Phase I in 2026. Local utilities still pay, including up to $3,000 from SMUD, $2,500 per ton from LADWP, and $10,000 in Santa Clara. Low-income homes in selected communities can get a heat pump installed free through the state. HEEHRA Phase II ($152M) hasn't opened. Federal tax credits ended December 31, 2025.",
     sources: [
       {
         label: "TECH Clean California",
@@ -226,6 +226,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "EPA — Refrigerant rule fact sheet, May 2026 (PDF)",
         url: "https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf",
+      },
+      {
+        label: "CA Energy Commission — Free home upgrades (Equitable Building Decarbonization)",
+        url: "https://www.energy.ca.gov/programs-and-topics/programs/equitable-building-decarbonization-program/ebd-statewide-direct",
       },
     ],
   },

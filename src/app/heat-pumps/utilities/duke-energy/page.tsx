@@ -470,9 +470,9 @@ export default function DukeEnergyPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3 mt-8">Indiana — Smart $aver</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Indiana&apos;s Smart $aver uses its own table for projects
-            completed after July 31, 2025, with lower replacement tiers than
-            the Carolinas but the largest single rebate in Duke&apos;s system:
-            a $2,500&ndash;$3,000 dual-fuel conversion. Note that dual fuel
+            completed after July 31, 2025, with lower early-replacement
+            amounts for standard heat pumps than the Carolinas but the
+            largest single rebate in Duke&apos;s system: a $2,500&ndash;$3,000 dual-fuel conversion. Note that dual fuel
             pairs the heat pump with a gas furnace — the biggest number on
             this table is not an all-electric measure.
           </p>

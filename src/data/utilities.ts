@@ -182,7 +182,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     status: "open",
     lastVerified: "2026-07-20",
     lastUpdated: "2026-12-25",
-    summary: "Duke Energy pays residential heat pump rebates in 5 of its 6 states: up to $2,500 for conversions in North Carolina and South Carolina, $3,000 in Indiana, $1,000 in Florida, and $800 in Kentucky, plus $350–$500 heat pump water heater rebates. Duke Energy Ohio has no residential heat pump rebate. Federal 25C/25D credits ended Dec 31, 2025.",
+    summary: "Duke Energy pays residential heat pump rebates in 5 of its 6 states: up to $2,500 for conversions in North Carolina and South Carolina, $3,000 in Indiana, $1,000 in Florida, and $800 in Kentucky, plus $350–$800 heat pump water heater rebates. Duke Energy Ohio has no residential heat pump rebate. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "Duke Energy — Smart $aver Home Improvement Rebates (NC, SC, IN, KY — content set by site location)", url: "https://www.duke-energy.com/home/products/smart-saver" },
       { label: "Duke Energy — Smart $aver Heat Pump Water Heater Rebate (content set by site location)", url: "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater" },
@@ -302,7 +302,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     ],
     status: "open",
     lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-25",
     summary: "SMUD, Sacramento's community-owned utility, pays $2,000–$3,000 for gas-to-electric heat pump HVAC conversions and $3,000–$4,000 for heat pump water heaters, plus up to $5,500 in Go Electric rebates (up to $2,000 of it for a subpanel and circuits). With induction, the total is up to ~$9,750 counting $2,000 for a subpanel and circuits, or up to ~$13,250 if you qualify for the full $5,500. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "SMUD — Heating and Cooling Rebates (heat pump HVAC)", url: "https://www.smud.org/rebates-and-savings/rebates-for-my-home/heating-and-cooling/heat-pump-hvac" },

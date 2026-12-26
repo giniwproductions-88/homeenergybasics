@@ -56,7 +56,7 @@ const faqJsonLd = {
       name: "Which South Carolina utility offers the best heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on what you\u2019re replacing. Duke Energy and Dominion Energy both pay $1,500 to replace an electric furnace with a heat pump. Duke also pays $2,000\u2013$2,500 to convert an existing heat pump to a dual-fuel, cold-climate, or geothermal system. For heat pump water heaters, Dominion pays $750 and Duke pays $500. Santee Cooper pays $300\u2013$400 for a standard heat pump and up to $700 for a hybrid heat pump, and it has loans of up to $20,000.",
+        text: "It depends on what you\u2019re replacing. Duke Energy and Dominion Energy both pay $1,500 to replace an electric furnace with a heat pump. Duke also pays $2,000\u2013$2,500 to convert an existing heat pump to a dual-fuel, cold-climate, or geothermal system. A lower geothermal tier pays $700 or $900. For heat pump water heaters, Dominion pays $750 and Duke pays $500. Santee Cooper pays $300\u2013$400 for a standard heat pump and up to $700 for a hybrid heat pump, and it has loans of up to $20,000.",
       },
     },
     {
@@ -360,12 +360,16 @@ export default function SouthCarolinaPage() {
                   <td className="p-3 font-semibold">$2,000 (Replace on Failure) / $2,500 (Early Replacement)</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump → cold-climate heat pump</td>
+                  <td className="p-3">Heat pump → cold-climate heat pump or ducted mini-split</td>
                   <td className="p-3 font-semibold">$2,100 (Replace on Failure) / $2,400 (Early Replacement)</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump → geothermal (20.7+ EER2)</td>
                   <td className="p-3 font-semibold">$2,300 (Replace on Failure) / $2,500 (Early Replacement)</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump → geothermal, lower tier (19+ EER2)</td>
+                  <td className="p-3 font-semibold">$700 (Replace on Failure) / $900 (Early Replacement)</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Mini-split, 18+ SEER2</td>

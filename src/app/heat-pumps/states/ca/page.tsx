@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title:
     "California Heat Pump Rebates 2026: $3,000–$4,000 SMUD + LADWP $2,500/Ton | Home Energy Basics",
   description:
-    "State programs are closed, but local utilities still pay: up to $3,000 from SMUD, $2,500 per ton from LADWP, and $10,000 in Santa Clara. See rebates by area.",
+    "State rebates are closed, but local utilities still pay: up to $3,000 from SMUD, $2,500 per ton from LADWP, and $10,000 in Santa Clara. See rebates by area.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ca",
   },
@@ -47,7 +47,7 @@ export default function CaliforniaPage() {
         name: "What heat pump rebates are available in California in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It depends on who supplies your electricity. The state programs, TECH Clean California and HEEHRA, are closed for single-family homes, but many local programs still pay. SMUD pays up to $3,000 for a heat pump and up to $4,000 for a heat pump water heater. LADWP pays up to $2,500 per ton. Silicon Valley Power in Santa Clara pays up to $10,000. Palo Alto, San Jos\u00e9, Alameda, Burbank, Riverside, and several local power agencies have their own rebates. In much of Southern California, the GO ZERO program pays $500\u2013$1,000, or up to $2,000 in overburdened communities. Federal tax credits ended December 31, 2025.",
+          text: "It depends on who supplies your electricity. The state rebate programs, TECH Clean California and HEEHRA, are closed for single-family homes, but many local programs still pay. SMUD pays up to $3,000 for a heat pump and up to $4,000 for a heat pump water heater. LADWP pays up to $2,500 per ton. Silicon Valley Power in Santa Clara pays up to $10,000. Palo Alto, San Jos\u00e9, Alameda, Burbank, Riverside, and several local power agencies have their own rebates. Low-income homes in selected communities can get a heat pump installed free through the state. In much of Southern California, the GO ZERO program pays $500\u2013$1,000, or up to $2,000 in overburdened communities. Federal tax credits ended December 31, 2025.",
         },
       },
       {
@@ -55,7 +55,7 @@ export default function CaliforniaPage() {
         name: "Can I stack utility rebates with future state programs in California?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Often, yes, when more than one program is open to you. For example, South Coast AQMD says its GO ZERO rebate can be combined with other incentives. Some local programs cap the total at your project cost, so ask before you buy. The federally funded HOMES and HEEHRA Phase II rebates haven\u2019t opened, so don\u2019t count on them.",
+          text: "Often, yes, when more than one program is open to you. For example, South Coast AQMD says its GO ZERO rebate can be combined with other incentives. Some local programs cap the total at your project cost, so ask before you buy. HEEHRA Phase II and the part of HOMES that\u2019s open to every income level haven\u2019t started, so don\u2019t count on them.",
         },
       },
       {
@@ -63,7 +63,7 @@ export default function CaliforniaPage() {
         name: "Why are California heat pump rebates so limited right now?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "California\u2019s statewide programs were massively oversubscribed. TECH Clean California single-family incentives closed to new reservations on November 14, 2025. HEEHRA single-family rebates were fully reserved statewide by February 24, 2026, and the state says all of Phase I was fully reserved as of August 31, 2026. Federal tax credits expired December 31, 2025 under the One Big Beautiful Bill Act. Two major replacement programs \u2014 HOMES ($291 million) and HEEHRA Phase II ($152 million) \u2014 are funded but have not launched yet.",
+          text: "California\u2019s statewide programs were massively oversubscribed. TECH Clean California single-family incentives closed to new reservations on November 14, 2025. HEEHRA single-family rebates were fully reserved statewide by February 24, 2026, and the state says all of Phase I was fully reserved as of August 31, 2026. Federal tax credits expired December 31, 2025 under the One Big Beautiful Bill Act. HEEHRA Phase II ($152 million) is funded but has not launched. The first part of HOMES opened in November 2026, but only through free installs for low-income homes in selected communities.",
         },
       },
       {
@@ -103,7 +103,7 @@ export default function CaliforniaPage() {
             California Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            California&apos;s statewide heat pump programs are closed for single-family homes, so what you can get depends on where you live. SMUD pays up to <strong>$3,000</strong> for a heat pump, LADWP pays up to <strong>$2,500 per ton</strong>, and Santa Clara pays up to <strong>$10,000</strong>. Many other cities and local power agencies pay $1,000 or more. Federal tax credits ended December 31, 2025. Two more federally funded programs, HOMES (~$291 million) and HEEHRA Phase II ($152 million), haven&apos;t opened. This guide covers the state programs and the local rebates we could confirm.
+            California&apos;s statewide heat pump rebates are closed for single-family homes, so what you can get depends on where you live. SMUD pays up to <strong>$3,000</strong> for a heat pump, LADWP pays up to <strong>$2,500 per ton</strong>, and Santa Clara pays up to <strong>$10,000</strong>. Many other cities and local power agencies pay $1,000 or more. Federal tax credits ended December 31, 2025. Low-income homes in selected communities can get a heat pump installed free through the state. HEEHRA Phase II ($152 million), the next round of federally funded rebates, hasn&apos;t opened. This guide covers the state programs and the local rebates we could confirm.
           </p>
           <p className="text-sm text-gray-500">
             {caIncentive.lastUpdated === caIncentive.lastVerified ? (
@@ -145,6 +145,10 @@ export default function CaliforniaPage() {
               <p className="text-sm text-green-900">Santa Clara, Palo Alto, San Jos&#233;, Alameda, Burbank, Riverside, San Francisco, and several local power agencies pay their own rebates. Most only pay when you replace gas heat, and some need your application before the work starts. See the table below.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ Free heat pumps &#8212; low-income homes in selected communities</p>
+              <p className="text-sm text-green-900">The state&apos;s Equitable Building Decarbonization program installs a heat pump, a heat pump water heater, or both at no cost. Your income has to be at or below 80% of the area median, and your home has to use gas, propane, or another fossil fuel for heat or hot water. See the communities below.</p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ GoGreen Financing &#8212; Statewide</p>
               <p className="text-sm text-green-900">Low-interest loans for heat pumps and electrification, available statewide regardless of your utility. This is financing, not a rebate &#8212; but it&apos;s the one option open to every California homeowner while statewide rebates are exhausted.</p>
             </div>
@@ -154,7 +158,7 @@ export default function CaliforniaPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ TECH &amp; HEEHRA Phase I &#8212; Closed</p>
-              <p className="text-sm text-amber-900">TECH Clean California&apos;s single-family incentives closed in November 2025. The state says HEEHRA Phase I was fully reserved as of August 31, 2026, and no more reservations will be issued. HOMES (~$291M) and HEEHRA Phase II ($152M) haven&apos;t opened and have no start date. Rebates will not be retroactive.</p>
+              <p className="text-sm text-amber-900">TECH Clean California&apos;s single-family incentives closed in November 2025. The state says HEEHRA Phase I was fully reserved as of August 31, 2026, and no more reservations will be issued. HEEHRA Phase II ($152M) hasn&apos;t opened and has no start date. Its rebates won&apos;t be retroactive.</p>
             </div>
           </div>
         </div>
@@ -172,7 +176,7 @@ export default function CaliforniaPage() {
             </p>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            The loss of federal credits is especially significant in California, where statewide programs are also exhausted. Most California homeowners are now left with local rebates from a utility, a power agency, or an air district &#8212; a sharp change from 2024 when federal credits, TECH, HEEHRA, and utility programs could all stack.
+            The loss of federal credits is especially significant in California, where the statewide rebates are also gone. Most California homeowners are now left with local rebates from a utility, a power agency, or an air district &#8212; a sharp change from 2024 when federal credits, TECH, HEEHRA, and utility programs could all stack.
           </p>
         </div>
       </section>
@@ -208,17 +212,72 @@ export default function CaliforniaPage() {
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            HOMES Program &#8212; ~$291 Million (Not Yet Launched)
+            HOMES Program &#8212; Open Only Through Free Installs
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The HOMES (Home Efficiency Rebates) program provides rebates based on measured whole-home energy savings. California&apos;s DOE application was approved in January 2025.
+            HOMES is the second federally funded rebate program, worth about $291 million in California. The U.S. Department of Energy approved the first part of it in November 2026. For now, that money only reaches homes through the state&apos;s Equitable Building Decarbonization Direct Install Program, which does the work for free instead of paying a rebate.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            California&apos;s HOMES allocation will be split: 60% to the Equitable Building Decarbonization Direct Install Program and 40% to a new Pay for Performance program available to all income levels. This means HOMES will serve both income-qualified households through direct install and market-rate homeowners through performance-based rebates.
+            That program gets about 60% of the rebate money. The other 40% is for Pay for Performance, which will be open to every income level. It hasn&apos;t been approved to start. In November 2026, the state was still choosing a company to run it.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">
+            Free heat pumps for low-income homes
+          </h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Every home the program serves gets a heat pump for heating and cooling, a heat pump water heater, or both. It can also include insulation, wiring, and other electric appliances. The state says all of the work is free to the homeowner. To qualify:
+          </p>
+          <ul className="list-disc pl-6 text-gray-700 space-y-1 mb-6">
+            <li>Your household income has to be at or below 80% of the area median.</li>
+            <li>Your home has to have been built before 2020.</li>
+            <li>Gas, propane, or another fossil fuel has to be your main source of heat or hot water.</li>
+            <li>Your home has to be in one of the program&apos;s communities, and it focuses on certain neighborhoods in each one. Central California makes an exception for mobile and manufactured homes.</li>
+          </ul>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Region and where to apply</th>
+                  <th className="text-left p-3 font-semibold">First communities</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Northern California{" "}
+                    <span className="block text-gray-500">
+                      <a href="https://aea.us.org/ebd-northern/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">aea.us.org/ebd-northern</a>
+                    </span>
+                  </td>
+                  <td className="p-3">Contra Costa refinery corridor, East and West Oakland, East Palo Alto, Humboldt County, Morgan Hill and Gilroy, North and South Sacramento, Richmond, and east San Francisco</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Central California{" "}
+                    <span className="block text-gray-500">
+                      <a href="https://ebd.energycenter.org/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">ebd.energycenter.org</a>
+                    </span>
+                  </td>
+                  <td className="p-3">Bakersfield, Fresno, Los Banos, and Modesto. Mobile and manufactured homes can qualify anywhere in the region</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Southern California{" "}
+                    <span className="block text-gray-500">
+                      <a href="https://socalebd.org/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">socalebd.org</a> or <span className="whitespace-nowrap">1-424-285-6602</span>
+                    </span>
+                  </td>
+                  <td className="p-3">36 areas, including Carson, Chula Vista, Compton, El Centro, Fullerton, Lancaster, Moreno Valley, Oceanside, Pomona, San Bernardino, Santa Ana, and Victorville</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Single-family homes, manufactured homes, and apartment buildings can qualify, and so can rentals, though your landlord may have to start the application. The state expected to start taking applications from more communities in late 2026.
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Not Retroactive</p>
-            <p className="text-sm text-amber-900">Neither HOMES nor HEEHRA Phase II will apply retroactively. If you install a heat pump before these programs launch, you will not be eligible for their rebates. If you are counting on these programs, wait until they are officially accepting applications before beginning your project.</p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ Wait for Approval Before You Start</p>
+            <p className="text-sm text-amber-900">HOMES and HEEHRA Phase II won&apos;t pay for a heat pump you&apos;ve already installed. If you&apos;re counting on either one, wait until you&apos;re approved before you begin your project.</p>
           </div>
         </div>
       </section>
@@ -230,7 +289,7 @@ export default function CaliforniaPage() {
             Utility Rebates &#8212; The Primary Path in 2026
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With statewide programs exhausted, your utility service area is the most important factor in determining what&apos;s available. California has over 60 electric utilities, each running their own programs. Availability and amounts vary significantly.
+            With the statewide rebates gone, your utility service area is the most important factor in determining what&apos;s available. California has over 60 electric utilities, each running their own programs. Availability and amounts vary significantly.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
@@ -453,7 +512,7 @@ export default function CaliforniaPage() {
             How Programs Stack in California
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            California&apos;s stacking picture is unusual in 2026 because most statewide programs are exhausted. Stacking right now depends almost entirely on where you live. When HOMES and HEEHRA Phase II launch, stacking will improve significantly &#8212; both programs are expected to be stackable with utility incentives.
+            California&apos;s stacking picture is unusual in 2026 because most statewide rebates are gone. Stacking right now depends almost entirely on where you live. When HEEHRA Phase II and the rest of HOMES launch, stacking will improve significantly &#8212; both are expected to be stackable with utility incentives.
           </p>
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -486,7 +545,7 @@ export default function CaliforniaPage() {
                 <li>Federal tax credits: $0 (expired)</li>
                 <li>TECH/HEEHRA: $0 (closed)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Check the table above for your area. With no local program, it&apos;s $0 until HOMES / HEEHRA Phase II launch</p>
+              <p className="font-semibold text-green-700 mt-2">Check the table above for your area. With no local program, it&apos;s $0 for now</p>
             </div>
           </div>
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
@@ -506,7 +565,7 @@ export default function CaliforniaPage() {
             Weatherization &amp; Income-Eligible Programs
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            California operates several weatherization and low-income energy programs that may cover heat pump installations at no cost for qualifying households.
+            California operates several weatherization and low-income energy programs that may cover heat pump installations at no cost for qualifying households. The free installs described in the HOMES section above are the main one for heat pumps.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             <strong>PG&amp;E Energy Savings Assistance Program</strong> provides no-cost heat pump water heater and furnace upgrades for income-eligible homeowners in PG&amp;E territory. Participants must live in a home at least five years old and meet income guidelines. Check the current income limits with PG&amp;E before planning around it.
@@ -627,12 +686,12 @@ export default function CaliforniaPage() {
 
           <div className="mt-8 bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Common Mistake: Assuming HEEHRA Is Still Available</p>
-            <p className="text-sm text-amber-900">Many websites still advertise $8,000 HEEHRA rebates in California. HEEHRA is fully reserved statewide. Anyone claiming they can get you an immediate federal rebate for a single-family home in California is not being accurate. The California Energy Commission has issued warnings about scam contacts. Never provide financial information to unsolicited callers.</p>
+            <p className="text-sm text-amber-900">Many websites still advertise $8,000 HEEHRA rebates in California. HEEHRA is fully reserved statewide. Anyone who says they can get you a HEEHRA rebate for a single-family home in California right now is not being accurate. The California Energy Commission has issued warnings about scam contacts. Never provide financial information to unsolicited callers.</p>
           </div>
 
           <div className="mt-4 bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Installing Now</p>
-            <p className="text-sm text-green-900">SMUD customers (up to $9,000 combined for full conversion, counting $2,000 for a subpanel and circuits), LADWP customers (up to $10,000 for HVAC + HPWH), homes replacing gas heat in the local program areas listed above, and homeowners whose existing heating system is failing and cannot afford to wait for HOMES/HEEHRA Phase II.</p>
+            <p className="text-sm text-green-900">SMUD customers (up to $9,000 combined for full conversion, counting $2,000 for a subpanel and circuits), LADWP customers (up to $10,000 for HVAC + HPWH), low-income homes in the free-install communities, homes replacing gas heat in the local program areas listed above, and homeowners whose existing heating system is failing and cannot afford to wait for HEEHRA Phase II or the rest of HOMES.</p>
           </div>
         </div>
       </section>
@@ -645,8 +704,8 @@ export default function CaliforniaPage() {
           </h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HOMES Program Launch</p>
-              <p className="text-sm text-gray-600 mt-1">California&apos;s ~$291 million HOMES allocation is approved but the program has not launched. The 60/40 split between direct install and Pay for Performance means both income-qualified and market-rate homeowners will eventually benefit. No launch date has been announced. In November 2026, the state was still choosing a company to run the Pay for Performance part.</p>
+              <p className="font-semibold text-gray-900">The Rest of HOMES</p>
+              <p className="text-sm text-gray-600 mt-1">Pay for Performance, the part of HOMES that will be open to every income level, hasn&apos;t been approved to start. The state began looking for a company to run it in October 2026. There&apos;s no launch date.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEEHRA Phase II ($152 Million)</p>
@@ -654,7 +713,7 @@ export default function CaliforniaPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA Funding Runway</p>
-              <p className="text-sm text-gray-600 mt-1">Both HOMES and HEEHRA Phase II are funded through the IRA. Political uncertainty and potential federal funding freezes could affect timeline or availability. California&apos;s allocations are approved but not yet disbursed for consumer programs.</p>
+              <p className="text-sm text-gray-600 mt-1">Both HOMES and HEEHRA Phase II are funded through the IRA. Political uncertainty and potential federal funding freezes could affect timeline or availability. So far, only the free installs are open.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Refrigerant Transition</p>
