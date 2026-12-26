@@ -566,34 +566,382 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "OR",
     stateName: "Oregon",
     status: "open",
-    lastVerified: "2026-07-09",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "Energy Trust of Oregon is the primary rebate — $800–$1,000 for most homeowners, up to $3,000 income-qualified. ODOE's HP3 program adds up to $2,000 (owner-occupied funding reserved; rental and new construction still open). Oregon has no state tax credit (RETC expired 2017). Federal 25C/25D credits ended December 31, 2025. The state's $113M HEAR/HOMES rebates have not launched and have no announced launch date — ODOE's planned spring 2026 start did not happen and it now awaits U.S. DOE approval.",
+      "Your electric utility decides which Oregon rebate you can get. Energy Trust pays PGE and Pacific Power customers $800–$3,000 for most heat pumps, and up to $4,000 for some manufactured homes through December 31, 2026. Many co-ops, PUDs and city utilities pay their own rebates. The state’s $2,000 HP3 incentive is now mostly for rentals and new homes. HEAR, which will pay up to $8,000 for a heat pump if your income qualifies, and HOMES open for applications in early 2027. Federal rules say HEAR can’t pay to replace gas, propane or oil heat, but you can keep that system and add a heat pump. Federal tax credits ended December 31, 2025.",
     sources: [
       {
-        label: "Oregon Home Energy Rebates — official program site (no rebates available yet)",
+        label: "Oregon Home Energy Rebates — HEAR and HOMES",
         url: "https://www.homeenergyrebates.oregon.gov/",
       },
       {
-        label: "Energy Trust — Home incentives list",
+        label: "Oregon Home Energy Rebates — About and timeline",
+        url: "https://www.homeenergyrebates.oregon.gov/about",
+      },
+      {
+        label: "Oregon Home Energy Rebates — HEAR amounts and rules",
+        url: "https://www.homeenergyrebates.oregon.gov/hear",
+      },
+      {
+        label: "Oregon Home Energy Rebates — HOMES amounts and rules",
+        url: "https://www.homeenergyrebates.oregon.gov/homeprogram",
+      },
+      {
+        label: "Oregon Home Energy Rebates — Combining rebates and contractor rules",
+        url: "https://www.homeenergyrebates.oregon.gov/contractor-center",
+      },
+      {
+        label: "Oregon Home Energy Rebates — Renters",
+        url: "https://www.homeenergyrebates.oregon.gov/tenant",
+      },
+      {
+        label: "Oregon Home Energy Rebates — Installation manual (PDF)",
+        url: "https://www.homeenergyrebates.oregon.gov/s/Installation-manual.pdf",
+      },
+      {
+        label: "Oregon Home Energy Rebates — Contractor presentation, October 2026 (PDF)",
+        url: "https://cylinder-bat-dkr3.squarespace.com/s/Contractor-presentation100626.pdf",
+      },
+      {
+        label: "Oregon Dept of Energy — Home Energy Rebate Programs",
+        url: "https://www.oregon.gov/energy/incentives/pages/home-energy-rebates.aspx",
+      },
+      {
+        label: "U.S. Department of Energy — Program Notice 26-2 (HEAR rules)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Energy Trust of Oregon — Home rebates",
         url: "https://www.energytrust.org/residential/cash-incentives/",
       },
       {
-        label: "Energy Trust of Oregon — HOMES and HEAR (awaiting DOE approval)",
-        url: "https://www.energytrust.org/communities/homes-hear/",
+        label: "Energy Trust of Oregon — 2026 heat pump form PI 320I-HP (PDF)",
+        url: "https://www.energytrust.org/wp-content/uploads/2022/09/HES_PI0320I-HP.pdf",
       },
       {
-        label: "Oregon Dept of Energy — Home Energy Rebate Programs (HOMES/HEAR status)",
-        url: "https://www.oregon.gov/energy/incentives/pages/home-energy-rebates.aspx",
+        label: "Energy Trust of Oregon — Heating rebates and 60-day deadline",
+        url: "https://energytrust.org/incentives/residential-heating-solutions",
+      },
+      {
+        label: "Energy Trust Insider — Changes for January 1, 2027",
+        url: "https://insider.energytrust.org/home-retrofit-and-retail-incentive-changes-coming-january-1-2027/",
+      },
+      {
+        label: "Energy Trust Insider — 2026 extended capacity heat pump rules",
+        url: "https://insider.energytrust.org/?p=20133",
+      },
+      {
+        label: "Energy Trust Insider — 2026 amounts for duplexes to fourplexes and townhomes",
+        url: "https://insider.energytrust.org/?p=20137",
+      },
+      {
+        label: "Energy Trust Insider — Heat pump water heater discounts",
+        url: "https://insider.energytrust.org/?p=21095",
+      },
+      {
+        label: "PGE — High-Efficiency Heat Pumps (average prices)",
+        url: "https://portlandgeneral.com/save-money/save-money-home/heating-cooling/high-efficiency-heat-pumps",
+      },
+      {
+        label: "PGE — $200 heat pump offer terms (PDF)",
+        url: "https://assets.ctfassets.net/416ywc1laqmd/2jwsorPDBI5PwnM4NROjfw/fbbea549e976cd278c95dc6015573b6b/2026-2027_Heat_Pump_Offer_Terms___Conditions_ENG.pdf",
+      },
+      {
+        label: "Pacific Power — Home energy savings",
+        url: "https://www.pacificpower.net/savings-energy-choices/home.html",
       },
       {
         label: "Oregon Dept of Energy — Heat Pump Purchase Program (HP3)",
         url: "https://www.oregon.gov/energy/Incentives/Pages/HP3.aspx",
       },
       {
-        label: "IRS 25C (expired)",
+        label: "Oregon Dept of Energy — HP3 questions and answers (PDF)",
+        url: "https://www.oregon.gov/energy/incentives/Documents/HP3-FAQ.pdf",
+      },
+      {
+        label: "Oregon Dept of Energy — Community Heat Pump Deployment Program",
+        url: "https://www.oregon.gov/energy/incentives/Pages/chpdp.aspx",
+      },
+      {
+        label: "Oregon Dept of Energy — Community program report, 2026 (PDF)",
+        url: "https://www.oregon.gov/energy/data-and-reports/Documents/2026-CHPDP-Legislative-Report.pdf",
+      },
+      {
+        label: "Oregon Dept of Energy — Rental Home Heat Pump Program",
+        url: "https://www.oregon.gov/energy/incentives/Pages/orhhpp.aspx",
+      },
+      {
+        label: "Oregon Dept of Energy — Rental program report, 2026 (PDF)",
+        url: "https://www.oregon.gov/energy/data-and-reports/Documents/2026-OR-Rental-Heat-Pumps-Legislative-Report.pdf",
+      },
+      {
+        label: "Oregon Dept of Energy — List of Oregon utilities",
+        url: "https://www.oregon.gov/energy/energy-oregon/Pages/Oregon-Utilities.aspx",
+      },
+      {
+        label: "Ashland — Residential Incentives",
+        url: "https://www.ashlandoregon.gov/584/Residential-Incentives",
+      },
+      {
+        label: "Ashland — Rental Unit Heat Pump Program",
+        url: "https://www.ashlandoregon.gov/1121/Rental-Unit-Heat-Pump-Program",
+      },
+      {
+        label: "Bandon — Rebates",
+        url: "https://directefficiency.com/bandon-rebates/",
+      },
+      {
+        label: "Blachly-Lane Electric — Residential Rebates",
+        url: "https://www.blachlylane.coop/conservation/energy-efficiency-rebates/residential-rebates/",
+      },
+      {
+        label: "Canby Utility — Home Efficiency Incentives",
+        url: "https://canbyutilityor.gov/efficiency-rebates/home-efficiency-incentives/",
+      },
+      {
+        label: "Cascade Locks — Rebates",
+        url: "https://directefficiency.com/cascade-locks-rebates/",
+      },
+      {
+        label: "Central Electric Co-op — Heat Pumps and Duct Sealing",
+        url: "https://www.cec.coop/energy-programs/residential-efficiency/heat-pumps-duct-sealing/",
+      },
+      {
+        label: "Central Electric Co-op — Heat pump rebate rules",
+        url: "https://www.cec.coop/energy-programs/residential-efficiency/heat-pumps-duct-sealing/heat-pump-and-duct-sealing-program-description-rebate-flow-chart/",
+      },
+      {
+        label: "Central Electric Co-op — Ductless Heat Pumps",
+        url: "https://www.cec.coop/energy-programs/residential-efficiency/ductless-heat-pumps/",
+      },
+      {
+        label: "Central Electric Co-op — Heat Pump Water Heaters",
+        url: "https://www.cec.coop/energy-programs/residential-efficiency/heat-pump-water-heaters/",
+      },
+      {
+        label: "Central Electric Co-op — Income-Qualified Programs",
+        url: "https://www.cec.coop/energy-programs/residential-efficiency/income-qualified-programs/",
+      },
+      {
+        label: "Central Lincoln PUD — Residential Rebates",
+        url: "https://clpud.org/energy-efficiency/residential-rebates/",
+      },
+      {
+        label: "Central Lincoln PUD — Electric furnace conversion form",
+        url: "https://directefficiency.com/clpud-air-source-heat-pump-ef-conversion-rebate/",
+      },
+      {
+        label: "Central Lincoln PUD — Heat Pump Water Heaters",
+        url: "https://clpud.org/energy-efficiency/residential-rebates/heat-pump-water-heaters/",
+      },
+      {
+        label: "Clatskanie PUD — Residential Incentives",
+        url: "https://www.clatskaniepud.com/energy-savings/residential-incentives/",
+      },
+      {
+        label: "Columbia Basin Electric — Efficiency Programs",
+        url: "https://cbec.cc/efficiency-programs",
+      },
+      {
+        label: "Columbia River PUD — Residential Rebates",
+        url: "https://www.crpud.net/ways-to-save/at-home/residential-rebates/",
+      },
+      {
+        label: "Columbia River PUD — Ductless Heat Pumps",
+        url: "https://www.crpud.net/ways-to-save/at-home/residential-rebates/heating-systems/ductless-heat-pumps/",
+      },
+      {
+        label: "Columbia River PUD — Electric furnace conversion form",
+        url: "https://directefficiency.com/crpud-air-source-heat-pump-rebate/",
+      },
+      {
+        label: "Consumers Power — Rebates",
+        url: "https://directefficiency.com/cpi-rebates/",
+      },
+      {
+        label: "Coos-Curry Electric — Heat pump form, 2026 (PDF)",
+        url: "https://ccec.coop/wp-content/uploads/CCEC-HVAC-Rebate-2026.pdf",
+      },
+      {
+        label: "Coos-Curry Electric — Ductless form, 2026 (PDF)",
+        url: "https://ccec.coop/wp-content/uploads/CCEC-DHP-Rebate-2026.pdf",
+      },
+      {
+        label: "Coos-Curry Electric — Water heater form, 2026 (PDF)",
+        url: "https://ccec.coop/wp-content/uploads/CCEC-HPWH-Rebate-2026.pdf",
+      },
+      {
+        label: "Douglas Electric — Rebate Programs",
+        url: "https://www.dec.coop/rebates/",
+      },
+      {
+        label: "Douglas Electric — Electric furnace conversion form",
+        url: "https://www.directefficiency.com/dec-air-source-heat-pump-rebate/",
+      },
+      {
+        label: "Emerald PUD — Ducted Heat Pump Application",
+        url: "https://www.epud.org/res-ducted-hp-inc/",
+      },
+      {
+        label: "Emerald PUD — Ductless Heat Pump Application",
+        url: "https://www.epud.org/residential-ductless-heat-pump-incentive-application/",
+      },
+      {
+        label: "Emerald PUD — Heat Pump Water Heater Application",
+        url: "https://www.epud.org/res-hpwh-inc/",
+      },
+      {
+        label: "Emerald PUD — Split System Water Heater Application",
+        url: "https://www.epud.org/res-split-system-hpwh-inc/",
+      },
+      {
+        label: "Eugene Water & Electric Board — Ducted Heat Pumps",
+        url: "https://www.eweb.org/rebates-and-savings/residential-incentives-rebates-loans-and-conservation/ducted-heat-pumps",
+      },
+      {
+        label: "Eugene Water & Electric Board — Ductless Heat Pumps",
+        url: "https://www.eweb.org/rebates-and-savings/residential-incentives-rebates-loans-and-conservation/ductless-heat-pump",
+      },
+      {
+        label: "Eugene Water & Electric Board — Heat Pump Water Heaters",
+        url: "https://www.eweb.org/rebates-and-savings/residential-incentives-rebates-loans-and-conservation/heat-pump-water-heaters",
+      },
+      {
+        label: "Forest Grove Light & Power — Energy Efficiency Rebates",
+        url: "https://or-forestgrove.civicplus.com/206/Energy-Efficiency-and-Conservation-Progr",
+      },
+      {
+        label: "Hermiston Energy Services — Conservation Programs",
+        url: "https://www.hermiston.gov/energy/page/conservation-programs",
+      },
+      {
+        label: "Hood River Electric — Rebates",
+        url: "https://hoodriver.coop/electric-service/rebates/",
+      },
+      {
+        label: "Idaho Power — Ducted Air-Source Heat Pump",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-air-source-heat-pump-existing-homes/",
+      },
+      {
+        label: "Idaho Power — Ductless Heat Pump",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ductless-heat-pump-existing-homes/",
+      },
+      {
+        label: "Idaho Power — Ground-Source Heat Pump",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/ducted-ground-source-heat-pump-existing-homes/",
+      },
+      {
+        label: "Idaho Power — Heat Pump Water Heater",
+        url: "https://www.idahopower.com/savings-rebates/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/heat-pump-water-heater/",
+      },
+      {
+        label: "Idaho Power — Rebate terms and conditions",
+        url: "https://www.idahopower.com/ways-to-save/savings-for-your-home/rebates-and-offers/heating-and-cooling-efficiency-program/terms-conditions/",
+      },
+      {
+        label: "Idaho Power — Proposed sale of its Oregon service area",
+        url: "https://www.idahopower.com/accounts-service/oregon-frequently-asked-questions/",
+      },
+      {
+        label: "Lane Electric — Heat Pump Program",
+        url: "https://www.laneelectric.com/energy-efficiency/heat-pump-program/",
+      },
+      {
+        label: "Lane Electric — Ductless Rebate Packet (PDF)",
+        url: "https://www.laneelectric.com/wp-content/uploads/0-Regular-DHP-Packet-16.pdf",
+      },
+      {
+        label: "Lane Electric — Income-Qualified Ductless Grant (PDF)",
+        url: "https://www.laneelectric.com/wp-content/uploads/0-LI-DHP-Packet.pdf",
+      },
+      {
+        label: "Lane Electric — Heat Pump Water Heaters",
+        url: "https://www.laneelectric.com/energy-efficiency/heat-pump-water-heaters/",
+      },
+      {
+        label: "McMinnville Water & Light — Rebates",
+        url: "https://www.mc-power.com/energy-efficiency/energy-efficiency-rebates-incentives/",
+      },
+      {
+        label: "Midstate Electric — Residential Incentives",
+        url: "https://www.midstateelectric.coop/energy-efficiency/incentives/residential/",
+      },
+      {
+        label: "Milton-Freewater — Residential Rebates",
+        url: "https://www.mfcity.com/electric/page/residential-rebates",
+      },
+      {
+        label: "Northern Wasco County PUD — Rebate list, July 2026 (PDF)",
+        url: "https://www.nwascopud.org/wp-content/uploads/TEEUP-Measure-Resource-List-v10.3-072726.pdf",
+      },
+      {
+        label: "Northern Wasco County PUD — Income-qualified rebate list, July 2026 (PDF)",
+        url: "https://www.nwascopud.org/wp-content/uploads/IQEEUP-Measure-Resource-List-v5.3-072726.pdf",
+      },
+      {
+        label: "Oregon Trail Electric — Rebates",
+        url: "https://www.otec.coop/rebates",
+      },
+      {
+        label: "Salem Electric — Incentives",
+        url: "https://www.salemelectric.com/energy-efficiency/incentives/",
+      },
+      {
+        label: "Springfield Utility Board — Ducted Heat Pumps",
+        url: "https://www.subutil.com/conservation/for-your-home/rebates-loans/heat-pumps-ducted/",
+      },
+      {
+        label: "Springfield Utility Board — Ductless Heat Pumps",
+        url: "https://www.subutil.com/conservation/for-your-home/rebates-loans/ductless-heat-pumps/",
+      },
+      {
+        label: "Springfield Utility Board — Heat Pump Water Heaters",
+        url: "https://www.subutil.com/conservation/for-your-home/rebates-loans/heat-pump-water-heaters/",
+      },
+      {
+        label: "Tillamook PUD — Residential Heat Pump Program",
+        url: "https://www.tpud.org/ways-to-save/heat-pump-programs/residential-heat-pump-program/",
+      },
+      {
+        label: "Tillamook PUD — Water Heater Rebates",
+        url: "https://www.tpud.org/ways-to-save/appliance-water-heater-rebates/",
+      },
+      {
+        label: "Umatilla Electric — Heat Pump Program",
+        url: "https://www.umatillaelectric.com/energy-efficiency/residential-rebates-programs/heat-pump-hvac-program/",
+      },
+      {
+        label: "Umatilla Electric — Heat Pump Water Heaters",
+        url: "https://www.umatillaelectric.com/energy-efficiency/residential-rebates-programs/heat-pump-water-heater/",
+      },
+      {
+        label: "Wasco Electric — Residential Rebates",
+        url: "https://www.wascoelectric.com/rebates-energy-efficiency/residential-rebates/",
+      },
+      {
+        label: "West Oregon Electric — Rebates",
+        url: "https://www.westoregon.org/members/rebates/",
+      },
+      {
+        label: "Oregon Housing and Community Services — Weatherization",
+        url: "https://www.oregon.gov/ohcs/energy-weatherization/Pages/weatherization-services.aspx",
+      },
+      {
+        label: "Oregon Housing and Community Services — Weatherization fact sheet, 2026 (PDF)",
+        url: "https://www.oregon.gov/ohcs/energy-weatherization/Documents/factsheets/oliwap-factsheet-2026.pdf",
+      },
+      {
+        label: "Portland — Cooling Portland",
+        url: "https://www.portland.gov/bps/cleanenergy/heat-response-program",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit (25C)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "IRS — Residential Clean Energy Credit (25D)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
     ],
   },
