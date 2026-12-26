@@ -1293,10 +1293,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "VA",
     stateName: "Virginia",
     status: "limited",
-    lastVerified: "2026-06-03",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-25",
+    lastUpdated: "2026-12-25",
     summary:
-      "Federal tax credits expired Dec 31, 2025. Virginia's $188M in IRA-funded HOMES and HEAR rebates remain pending — Virginia Energy is assessing the impact of federal funding freezes. Utility rebates are the primary incentive: Washington Gas offers up to $2,000 for dual-fuel heat pumps in Northern Virginia, Dominion Energy offers HPWH rebates of $250–$400 and central HP rebates through its Home Retrofit Program, and Appalachian Power provides $300–$400 for mini-splits. Most electric cooperatives offer no direct rebates. Low-income households can access free upgrades through WAP and Dominion's EnergyShare program.",
+      "Federal tax credits expired Dec 31, 2025. Virginia's HEAR and HOMES rebates have not launched — Virginia Energy submitted updated application materials to DOE in September 2026 and gives no launch date. Utility rebates are the main incentive: Washington Gas pays up to $2,000 for a dual-fuel heat pump replacing central AC, Dominion Energy pays $1,000–$1,500 to replace electric baseboard heat with an air-source heat pump, and Appalachian Power pays $300–$400 for mini-splits. Dominion's and Appalachian Power's current programs end Dec 31, 2026, and 2027 amounts aren't posted. None of the 11 electric cooperatives we checked lists its own heat pump rebate, but customers of Powell Valley Electric Cooperative and BVU Authority can use TVA's rebates. Income-qualified households can get free upgrades through WAP and Dominion's Income and Age Qualifying program.",
     sources: [
       {
         label: "Virginia Energy — Home Energy Rebates FAQ",
@@ -1333,6 +1333,74 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Virginia Energy Sense — Incentives & Rebates",
         url: "https://www.virginiaenergysense.org/incentives-and-rebates/",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit (25C)",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "IRS — Residential Clean Energy Credit (25D)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+      },
+      {
+        label: "U.S. DOE — Home Energy Rebate Programs",
+        url: "https://www.energy.gov/scep/home-energy-rebate-programs",
+      },
+      {
+        label: "Dominion Energy — Home Energy Evaluation Program",
+        url: "https://domsavings.com/home-program/home-energy-evaluation",
+      },
+      {
+        label: "Dominion Energy — Home Energy Evaluation Measures Chart (v0826)",
+        url: "https://cdn.prod.website-files.com/65958228b169b942d36366af/6ac9495e3480e78342e0b7a8_DEV-DENC_HEEP_Measures_Chart_v0826_7-29-26.pdf",
+      },
+      {
+        label: "Dominion Energy — Heat Pump Upgrade Rebate Application (v0625)",
+        url: "https://cdn.prod.website-files.com/65958228b169b942d36366af/684c7ffc6017392cafea9195_DEV-HEEP-2HPUP_v0625_Writable.pdf",
+      },
+      {
+        label: "Dominion Energy — Income & Age Qualifying Program",
+        url: "https://www.dominionenergy.com/virginia/save-energy/income-and-age-qualifying-home-improvements",
+      },
+      {
+        label: "Dominion Energy — EnergyShare",
+        url: "https://www.dominionenergy.com/virginia/billing/billing-options/energyshare",
+      },
+      {
+        label: "Appalachian Power — Efficient Products Program",
+        url: "https://takechargeva.com/programs/for-your-home/efficient-products-program-appliances",
+      },
+      {
+        label: "Appalachian Power — Home Performance Program",
+        url: "https://takechargeva.com/programs/for-your-home/home-performance-home-energy-assessments",
+      },
+      {
+        label: "Appalachian Power — Home Performance Incentive Guide (JAN26)",
+        url: "https://takechargeva.com/resources/docs/HP-Customer-Incentive-Guide-JAN26.pdf",
+      },
+      {
+        label: "Harrisonburg Electric Commission — Energy Save & Earn Rebate",
+        url: "https://www.harrisonburgelectric.com/programs/energy-save-earn-rebate/",
+      },
+      {
+        label: "TVA EnergyRight — Residential Rebates",
+        url: "https://energyright.com/residential/rebates/",
+      },
+      {
+        label: "Charlottesville — Residential Retrofit Mini-Grant",
+        url: "https://www.charlottesville.gov/1916/Residential-Retrofit-Mini-Grant",
+      },
+      {
+        label: "Columbia Gas of Virginia — Energy Efficiency Rebates",
+        url: "https://www.columbiagasva.com/energy-efficiency/for-your-home/available-rebates",
+      },
+      {
+        label: "Virginia Natural Gas — Rebates",
+        url: "https://www.virginianaturalgas.com/residential/ways-to-save/rebates.html",
+      },
+      {
+        label: "EIA — Home Heating Fuels by State (2020 survey)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
       },
     ],
   },
