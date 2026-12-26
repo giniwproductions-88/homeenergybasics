@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Texas Heat Pump Rebates 2026: $0\u2013$3,000+ Utility + $690M HEAR Pending | Home Energy Basics",
+    "Texas Heat Pump Rebates 2026: Up to $3,500, Depending on Your Utility | Home Energy Basics",
   description:
-    "TX has no statewide program. Austin Energy offers ~$3,000. Oncor and CenterPoint offer hundreds. $690M HEAR pending. Federal credits ended. Here\u2019s every Texas incentive in 2026.",
+    "Texas has no statewide heat pump rebate. SWEPCO pays up to $3,500, Austin Energy $650–$1,600, CPS Energy $90–$310 a ton. Oncor’s 2026 money is gone.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/tx",
   },
   openGraph: {
-    title: "Texas Heat Pump Rebates 2026",
+    title: "Texas Heat Pump Rebates 2026: Up to $3,500, Depending on Your Utility",
     description:
-      "Utility-by-utility heat pump rebate guide for Texas \u2014 Austin Energy, Oncor, CenterPoint, CPS Energy plus $690M HEAR pending after federal credits expired.",
+      "Texas has no statewide heat pump rebate. SWEPCO pays up to $3,500, Austin Energy $650–$1,600, CPS Energy $90–$310 a ton. Oncor’s 2026 money is gone.",
     url: "https://homeenergybasics.com/heat-pumps/states/tx",
     type: "article",
     publishedTime: "2026-03-22T13:43:35-05:00",
@@ -32,15 +32,31 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Texas in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Texas has no statewide heat pump rebate program. Rebates come from your local utility. Austin Energy offers approximately $3,000 for whole-home projects plus 0% APR financing. Oncor provides performance-based incentives through approved contractors. CenterPoint HVAC incentives start at $200, vary by installation, and are applied to your installation invoice through a participating contractor. CPS Energy pays $100\u2013$275 per ton. Federal Section 25C and 25D tax credits expired December 31, 2025. Texas has no state income tax, so no state-level credits are possible.",
+        text: "Texas has no statewide heat pump rebate, so it depends on your electric utility. SWEPCO pays up to $3,500 through an approved contractor. Austin Energy pays $650–$950 for a heat pump alone, or $1,000–$1,600 in a whole-home project. CPS Energy in San Antonio pays $90–$310 a ton, and CenterPoint in Houston starts at $200. The other city utilities and co-ops on this page pay $100–$2,500. Oncor, AEP Texas, TNMP and Entergy Texas are closed for 2026.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I stack utility rebates with HEAR in Texas?",
+      name: "Which Texas utility pays the most for a heat pump?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "When SECO launches the HEAR program, utility rebates should be stackable with federal HEAR rebates. Total combined incentives cannot exceed total project cost. Currently, only utility rebates are available. Austin Energy customers have the strongest stacking opportunity today with ~$3,000 in rebates plus 0% financing.",
+        text: "SWEPCO has the highest maximum without an income limit, up to $3,500. Denton Municipal Electric is next, at $2,000–$2,500 for a central heat pump. In San Antonio, CPS Energy’s Casa Verde program can pay more if you’re income-qualified. It pays $345–$930 a ton, so a 4-ton system at the top rate gets $3,720. You can only use the rebate from the utility that serves your home, so check the table for yours.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "When will Texas open HOMES and HEAR rebates?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "There is no date yet. Texas was allocated $690 million, and the State Energy Conservation Office (SECO) hired APTIM Federal Services in April 2026 to help design and run the programs. SECO says it will set a launch date once it has approval from the U.S. Department of Energy. It advises against signing any agreement for these rebates before launch.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Can I combine a utility rebate with HOMES or HEAR?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Not today, because HOMES and HEAR haven’t opened in Texas. Texas hasn’t published its own rules yet, so plan on your utility rebate alone.",
       },
     },
     {
@@ -48,31 +64,15 @@ const faqJsonLd = {
       name: "What is the difference between a TDU and a REP in Texas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In Texas\u2019s deregulated electricity market, your TDU (Transmission and Distribution Utility) owns the power lines and administers energy efficiency rebate programs. Your REP (Retail Electric Provider) sells you electricity. Your TDU is determined by your address and cannot be changed. Switching REPs does not affect your rebate eligibility. Major TDUs: Oncor (DFW), CenterPoint (Houston), AEP Texas (South TX), TNMP (select areas).",
+        text: "Your TDU is the company that delivers your electricity, such as Oncor, CenterPoint, AEP Texas or TNMP. Your REP is the company that sells it to you. Heat pump rebates come from the delivery company, so switching your REP doesn’t change which rebate you can get.",
       },
     },
     {
       "@type": "Question",
-      name: "What happened to the $690 million in IRA rebates for Texas?",
+      name: "What SEER2 rating do I need for a Texas rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Texas was allocated $690 million in federal HOMES and HEAR rebate funding through the Inflation Reduction Act \u2014 the largest allocation in the country. The State Energy Conservation Office (SECO) selected APTIM Federal Services as program implementer and signed a roughly $689 million contract in April 2026. SECO has set no launch date; it says one will be established once the state has DOE approval. The program has not launched and there are no approved contractors. When launched, income-qualified households could receive up to $8,000 for heat pump installations.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Which Texas utility offers the best heat pump rebate?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Austin Energy offers the most generous rebates in Texas, with whole-home heat pump projects averaging $3,000 in rebates plus 0% APR financing through Velocity Credit Union. CPS Energy in San Antonio offers $100\u2013$275 per ton. In the deregulated market, Oncor provides performance-based incentives; per-project caps run $2,000 at 2 tons to $3,400 at 5 tons.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What SEER2 rating should I get for a heat pump in Texas?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "The DOE minimum for Texas is SEER2 14.3, but this does not qualify for most utility rebates. SEER2 16+ is recommended for Texas\u2019s cooling-dominant climate. Variable-speed compressors are important for humidity control, especially in Houston and the Gulf Coast. Higher-efficiency systems also qualify for larger utility rebates.",
+        text: "It depends on your utility. A heat pump rated 15.3 SEER2 meets the SEER2 minimum at Austin Energy, CPS Energy, CenterPoint, Garland, Kerrville and Brownsville. GVEC needs 17 and New Braunfels needs 18. Many utilities also set minimums for EER2 or HSPF2, and higher ratings often pay more.",
       },
     },
   ],
@@ -88,6 +88,202 @@ const articleJsonLd = {
   publisher: { "@type": "Organization", name: "Home Energy Basics", url: "https://homeenergybasics.com" },
   mainEntityOfPage: "https://homeenergybasics.com/heat-pumps/states/tx",
 };
+
+const openRebates: { utility: string; area?: string; rebate: string; rules: string; ends: string }[] = [
+  {
+    utility: "Austin Energy",
+    rebate: "$650–$950 alone; $1,000–$1,600 in a whole-home project",
+    rules: "Participating contractor; home 10+ years old. For the rebate alone, the old system must also be 10+ years old and your contractor must apply within 90 days. Ask about backup heat strips (see below)",
+    ends: "While money lasts; 0% loan ends Sept 30, 2027",
+  },
+  {
+    utility: "CPS Energy",
+    area: "San Antonio and nearby areas",
+    rebate: "$90–$275 a ton if your system failed; $115–$310 a ton if it still works",
+    rules: "At least 14.3 SEER2; one-for-one replacement in an existing home; Texas-licensed contractor; apply within 30 days",
+    ends: "Jan 31, 2027, or when the money runs out",
+  },
+  {
+    utility: "CPS Casa Verde (income-qualified)",
+    area: "San Antonio and nearby areas",
+    rebate: "$345–$930 a ton, plus $200 if the AC is over 15 years old or the heat pump is over 10",
+    rules: "Apply first, because CPS must approve the work; contractor must be registered with the program; current system must still work",
+    ends: "Funded through July 31, 2027",
+  },
+  {
+    utility: "SWEPCO",
+    area: "East Texas and part of the Panhandle",
+    rebate: "Up to $3,500",
+    rules: "Approved contractor; amount shown in your quote",
+    ends: "No date given",
+  },
+  {
+    utility: "CenterPoint",
+    area: "Greater Houston",
+    rebate: "Starts at $200 and may go up depending on the installation",
+    rules: "15.2 SEER2; participating contractor takes it off the invoice",
+    ends: "No date given",
+  },
+  {
+    utility: "El Paso Electric",
+    area: "Its Texas customers only",
+    rebate: "$20–$370; $25–$476 if income-qualified",
+    rules: "Licensed contractor; buy and install in the current program year; apply within 45 days of the invoice or completion",
+    ends: "Dec 31, 2026, or when the money runs out",
+  },
+  {
+    utility: "Denton Municipal Electric",
+    rebate: "$2,000 (1–2.5 tons); $2,500 (3–5 tons); mini-split 30%, up to $750",
+    rules: "15.2 SEER2; existing homes only; registered installer; replace both the outdoor unit and evaporator coil; city permit and inspection; apply within 90 days",
+    ends: "Until funds run out",
+  },
+  {
+    utility: "New Braunfels Utilities",
+    rebate: "$550–$1,150; mini-split $200",
+    rules: "18 SEER2; mini-splits must be ENERGY STAR; apply within one year",
+    ends: "No date given",
+  },
+  {
+    utility: "Garland Power & Light",
+    rebate: "$700–$900",
+    rules: "15.3 SEER2; replace the whole system; city permit; apply within 30 days",
+    ends: "Sept 30, 2027, or when the money runs out",
+  },
+  {
+    utility: "College Station Utilities",
+    rebate: "$600–$800",
+    rules: "16 SEER; existing homes only; replace both the indoor coil and outdoor unit; city inspection",
+    ends: "No date given",
+  },
+  {
+    utility: "Kerrville (KPUB)",
+    area: "Kerrville, Ingram, Hunt, Center Point and nearby Kerr County",
+    rebate: "$350–$450; mini-split $200",
+    rules: "15.3 SEER2",
+    ends: "Sept 30, 2027, or when the money runs out",
+  },
+  {
+    utility: "Brownsville (BPUB)",
+    rebate: "$350–$400",
+    rules: "14.3 SEER2; third-party rater must approve the installation; apply within 45 days",
+    ends: "Sept 30, 2027, or when the money runs out",
+  },
+  {
+    utility: "GVEC",
+    area: "13 South Central Texas counties",
+    rebate: "$650",
+    rules: "17 SEER2; all-electric; no mini-splits; load calculation (Manual J) required",
+    ends: "No date given",
+  },
+  {
+    utility: "Magic Valley",
+    area: "Rio Grande Valley",
+    rebate: "$400–$600",
+    rules: "Must replace a ducted system; apply within 30 days",
+    ends: "Install by Dec 31 each year",
+  },
+  {
+    utility: "Wise",
+    area: "Clay, Cooke, Denton, Jack, Montague, Parker and Wise counties",
+    rebate: "$200; $400–$600 replacing strip heat",
+    rules: "16+ SEER to replace strip heat, 18+ otherwise; contact them before work starts",
+    ends: "No date given",
+  },
+  {
+    utility: "Farmers",
+    area: "12 Northeast Texas counties",
+    rebate: "$500; mini-split $250",
+    rules: "19 SEER; ducted must replace ducted, and mini-split must replace mini-split; buy in 2026",
+    ends: "Apply by Dec 31, 2026, or when the money runs out",
+  },
+  {
+    utility: "Medina",
+    area: "17 counties, including Medina, Uvalde and Webb",
+    rebate: "$400",
+    rules: "18 SEER; apply within 30 days",
+    ends: "No date given",
+  },
+  {
+    utility: "MidSouth",
+    area: "Offices in Navasota and Montgomery",
+    rebate: "$200–$400",
+    rules: "15 SEER; usually one reward category a year; apply within 90 days",
+    ends: "While money lasts",
+  },
+  {
+    utility: "United",
+    area: "14 North Texas counties, including Erath, Hood and Johnson",
+    rebate: "$200",
+    rules: "16.2 SEER2, or geothermal; apply within 60 days",
+    ends: "While 2026 money lasts",
+  },
+  {
+    utility: "Tri-County",
+    area: "16 North Texas counties",
+    rebate: "Up to $200",
+    rules: "15.2 SEER2; mini-split 19 SEER2",
+    ends: "While 2026 money lasts",
+  },
+  {
+    utility: "Heart of Texas",
+    area: "Bell, Bosque, Coryell, Falls, Hamilton, McLennan and Milam counties",
+    rebate: "$100–$200",
+    rules: "15 SEER; all-electric; send invoices and receipts in the same calendar year as the work",
+    ends: "While money lasts",
+  },
+  {
+    utility: "Bartlett",
+    area: "Bell, Burleson, Lee, Milam and Williamson counties",
+    rebate: "$100–$200",
+    rules: "15 SEER; all-electric home; replacements only; apply within 60 days",
+    ends: "While money lasts",
+  },
+  {
+    utility: "Fayette",
+    area: "Austin, Bastrop, Colorado, Fayette, Lavaca, Lee and Washington counties",
+    rebate: "$150",
+    rules: "14 SEER; apply within six months",
+    ends: "No date given",
+  },
+  {
+    utility: "Southwest Rural",
+    area: "North central Texas",
+    rebate: "$200 for a new home or replacing gas heat; $100 replacing an electric unit",
+    rules: "Limited money",
+    ends: "No date given",
+  },
+];
+
+const closedRebates: { utility: string; area: string; amount: string; paidTo: string; status: string }[] = [
+  {
+    utility: "Oncor",
+    area: "Dallas–Fort Worth and parts of West, Central and East Texas",
+    amount: "Capped at $2,000 (2 tons) to $3,400 (5 tons)",
+    paidTo: "Contractor, who decides how much to pass on",
+    status: "Money gone; check back January 2027",
+  },
+  {
+    utility: "AEP Texas",
+    area: "South and West Texas",
+    amount: "Failed system: $200–$450, or $500–$1,000 replacing an electric furnace (AEP’s table doesn’t say per ton or per system). Early replacement: $300–$800 a ton, or $700–$1,200 a ton replacing an electric furnace",
+    paidTo: "Contractor, who doesn’t have to pass it on",
+    status: "Ended Nov 30, 2026",
+  },
+  {
+    utility: "TNMP",
+    area: "Parts of North-Central, Gulf Coast and West Texas",
+    amount: "Central: $50–$300 a ton, or $1,400–$2,200 per system replacing electric resistance heat (less in multifamily buildings). Mini-split: $75–$400 a ton, or $250–$750 a ton replacing electric resistance heat",
+    paidTo: "Contractor, who doesn’t have to pass it on",
+    status: "Ended Nov 30, 2026",
+  },
+  {
+    utility: "Entergy Texas",
+    area: "Southeast Texas",
+    amount: "$80–$1,080 by size and efficiency; three times that replacing electric resistance heat",
+    paidTo: "Distributor; ask your installer",
+    status: "Paperwork was due Dec 1, 2026",
+  },
+];
 
 export default function TexasPage() {
   const txIncentive = incentives.TX;
@@ -111,7 +307,7 @@ export default function TexasPage() {
             Texas Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Texas has no statewide heat pump program and no state income tax. Your rebate depends entirely on which utility serves your home. Austin Energy offers approximately <strong>$3,000</strong> for whole-home projects with 0% financing. In the deregulated market, Oncor provides performance-based incentives and CenterPoint incentives start at <strong>$200</strong>, applied to your invoice through a participating contractor. The state&apos;s <strong>$690 million</strong> IRA allocation &mdash; the largest in the country &mdash; has not launched. This guide covers all major Texas heat pump incentives available in 2026, including Austin Energy, Oncor, CenterPoint, CPS Energy, AEP Texas, CoServ, and the pending HEAR/HOMES programs. Here&apos;s what&apos;s actually available.
+            Texas has no statewide heat pump rebate, so what you get depends on your electric utility. SWEPCO pays <strong>up to $3,500</strong>, Austin Energy <strong>$650–$1,600</strong>, and CPS Energy in San Antonio <strong>$90–$310 a ton</strong>. Replacing electric resistance heat, such as an electric furnace or heat strips, often pays the most. Oncor, AEP Texas, TNMP and Entergy Texas are closed for 2026, and 2027 amounts aren&apos;t out. This page leaves out some co-ops, so ask yours.
           </p>
           <p className="text-sm text-gray-500">
             {txIncentive.lastUpdated === txIncentive.lastVerified ? (
@@ -139,191 +335,210 @@ export default function TexasPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Austin Energy: ~$3,000 + 0% financing</p>
-              <p className="text-sm text-green-900">Whole-home projects average $3,000 in rebates, including duct sealing, insulation, and solar screen add-ons. 0% financing through September 30, 2026, subject to credit score and projected savings.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Your utility is where the money is</p>
+              <p className="text-sm text-green-900">SWEPCO pays up to $3,500 through an approved contractor. Denton Municipal Electric pays $2,000–$2,500 for a central heat pump. Austin Energy pays $650–$950 for a heat pump alone, or $1,000–$1,600 in a whole-home project with a loan as low as 0% if you qualify.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Deregulated TDU rebates: from $200</p>
-              <p className="text-sm text-green-900">Oncor: performance-based; per-project caps run $2,000 at 2 tons to $3,400 at 5 tons. CenterPoint: from $200, varies by installation, via participating contractor. CPS Energy: $100&ndash;$275/ton. AEP Texas: contractor-channel only.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Replacing electric resistance heat often pays the most</p>
+              <p className="text-sm text-green-900">Wise co-op pays $400–$600 for it, against $200 for other heat pumps. In 2026, TNMP paid $1,400–$2,200 per system and Entergy Texas paid three times its normal amount.</p>
             </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Potential savings: $0 to $11,000+</p>
-              <p className="text-sm text-green-900">$0 (CoServ territory) to $11,000+ (below 80% AMI, Austin Energy + HEAR when launched). Full electrification packages can reach ~$14,000 total for income-qualified households.</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">&#9888; Four big utilities are closed for 2026</p>
+              <p className="text-sm text-amber-900">These are Oncor, AEP Texas, TNMP and Entergy Texas. Oncor says to check back in January 2027.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
-              <p className="font-semibold text-red-800 mb-1">&#10007; Federal tax credits expired + no state credits</p>
-              <p className="text-sm text-red-900">Section 25C and 25D both ended December 31, 2025. Texas has no state income tax, so no state tax credits for heat pumps are possible. Your utility is your only incentive source.</p>
+              <p className="font-semibold text-red-800 mb-1">&#10007; Federal tax credits have ended</p>
+              <p className="text-sm text-red-900">Nothing installed after December 31, 2025 qualifies.</p>
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">&#9888; $690M in IRA rebates allocated but not launched</p>
-              <p className="text-sm text-amber-900">Texas received the largest IRA rebate allocation in the country &mdash; $690 million for HOMES and HEAR &mdash; and has distributed none of it. SECO has signed APTIM Federal Services as implementer and has set no launch date; it says one will be established once the state has DOE approval. The program is not yet open and there are no approved contractors. Do not sign contracts based on HEAR rebate amounts until the program officially opens.</p>
+              <p className="font-semibold text-amber-800 mb-1">&#9888; HOMES and HEAR: $690 million, not open yet</p>
+              <p className="text-sm text-amber-900">The state says there are no approved contractors and advises against signing any agreement for these rebates before launch. Under a federal notice effective May 29, 2026, HEAR can&apos;t pay to replace a gas, propane or oil heating system. Federal rules do let you keep that system and add a heat pump, but Texas hasn&apos;t published its own rules yet. Texas must follow the federal notice when it launches.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 4. FEDERAL EXPIRED */}
+      {/* 4. REBATE TABLE */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits: both expired</h2>
-          <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
-            <p className="text-red-900 leading-relaxed">
-              <strong>Section 25C</strong> (Energy Efficient Home Improvement Credit) and <strong>Section 25D</strong> (Residential Clean Energy Credit) both terminated for any property placed in service after December 31, 2025. The One Big Beautiful Bill Act (OBBBA) accelerated the sunset of both credits. Texas has <strong>no state income tax</strong>, so no state-level tax credits for heat pumps are possible regardless of federal policy. For more details, see our{" "}
-              <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
-                federal heat pump tax credit explainer
-              </Link>.
-            </p>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Equipment purchased in 2025 but installed in 2026 does not qualify &mdash; the &quot;placed in service&quot; date is the controlling event. Homeowners who completed installations by December 31, 2025 can still claim credits on their 2025 tax return using IRS Form 5695.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            The OBBBA did <strong>not</strong> repeal the IRA&apos;s HOMES and HEAR rebate programs. These are separately appropriated federal funds, not tax-code provisions. They survive &mdash; but Texas has not launched them yet.
-          </p>
-        </div>
-      </section>
-
-      {/* 5. HEAR/HOMES — pending */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">$690 million in IRA rebates: allocated but not launched</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Texas heat pump rebates by utility</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Texas was allocated <strong>$690 million</strong> in federal HOMES (~$346M) and HEAR (~$344M) rebate funding &mdash; the largest allocation in the country. The State Energy Conservation Office (SECO) selected APTIM Federal Services as its program implementer, signing a roughly $689 million contract in April 2026, and APTIM has begun early implementation work &mdash; building rebate-processing systems, developing contractor networks, and creating customer tools. SECO has set no launch date; it says one will be established once the state has DOE approval. <strong>The program has not launched and there are no approved contractors.</strong>
+            Find the company that delivers your electricity. If your bill comes from a retail electric provider (REP), look for the delivery company, also called a TDU, on the bill. Rebates come from the delivery company, so switching your REP doesn&apos;t change which one you can get.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts (when launched)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Open now</h3>
           <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
+            <table className="min-w-full text-sm bg-white">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Income tier</th>
-                  <th className="text-left p-3 font-semibold">Coverage</th>
-                  <th className="text-left p-3 font-semibold">Heat pump cap</th>
-                  <th className="text-left p-3 font-semibold">Household cap</th>
+                  <th className="text-left p-3 font-semibold">Utility</th>
+                  <th className="text-left p-3 font-semibold">Heat pump rebate</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
+                  <th className="text-left p-3 font-semibold">Ends</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Below 80% AMI</td>
-                  <td className="p-3">100% of costs</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                  <td className="p-3 font-semibold">$14,000</td>
+                {openRebates.map((row) => (
+                  <tr key={row.utility} className="border-b align-top">
+                    <td className="p-3">
+                      <span className="font-semibold">{row.utility}</span>
+                      {row.area && <span className="block text-xs text-gray-500">{row.area}</span>}
+                    </td>
+                    <td className="p-3 font-semibold">{row.rebate}</td>
+                    <td className="p-3">{row.rules}</td>
+                    <td className="p-3">{row.ends}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Denton Municipal Electric&apos;s money starts fresh each October 1 and lasts until funds run out, so check with the utility before you buy.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            <strong>Heat pump water heaters have separate rebates.</strong> SWEPCO pays $1,650, as a prepaid gift card. Austin Energy pays $1,000. El Paso Electric pays $300, or $400 if you&apos;re income-qualified, through December 31, 2026 or until the money runs out. Kerrville pays $300, Magic Valley $250 and United $150. Denton pays 30% of the invoice, up to $300. CenterPoint also offers one, so ask for the amount. Check the size limits and deadlines before you buy. El Paso Electric only covers tanks of 55 gallons or less, and Magic Valley gives you 30 days from purchase to apply.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-1">Closed for 2026</h3>
+          <p className="text-gray-700 leading-relaxed mb-3">2026 amounts are only a guide. 2027 amounts aren&apos;t out.</p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm bg-white">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Utility</th>
+                  <th className="text-left p-3 font-semibold">2026 heat pump amount</th>
+                  <th className="text-left p-3 font-semibold">Who got paid</th>
+                  <th className="text-left p-3 font-semibold">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {closedRebates.map((row) => (
+                  <tr key={row.utility} className="border-b align-top">
+                    <td className="p-3">
+                      <span className="font-semibold">{row.utility}</span>
+                      <span className="block text-xs text-gray-500">{row.area}</span>
+                    </td>
+                    <td className="p-3">{row.amount}</td>
+                    <td className="p-3">{row.paidTo}</td>
+                    <td className="p-3">{row.status}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm text-gray-600">
+            AEP Texas and TNMP paid more for low-income homes. CoServ says it has no rebates. If you have Xcel Energy, Lubbock Power &amp; Light or a utility not listed here, ask your utility.
+          </p>
+        </div>
+      </section>
+
+      {/* 5. UTILITY PROGRAMS DETAIL */}
+      <section className="py-12">
+        <div className="container-narrow">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">The bigger programs in detail</h2>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Austin Energy</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            You can get a heat pump rebate two ways. On its own, a heat pump earns <strong>$650, $750 or $950</strong>, depending on its efficiency. In a Home Energy Savings whole-home project with at least three upgrades, it earns <strong>$1,000, $1,300 or $1,600</strong>. If you take the first one and join Home Energy Savings within six months, you could get another $200.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Your home must be at least 10 years old and a participating contractor must do the work. Mobile and manufactured homes can&apos;t use the whole-home project. For the heat pump rebate on its own, the system you&apos;re replacing must also be at least 10 years old, and your contractor must apply within 90 days of installation. Replace the whole system, including the indoor coil and the furnace or air handler. If the old system got a rebate in the last 10 years, the new one won&apos;t qualify.
+          </p>
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
+            <p className="font-semibold text-amber-800 mb-1">&#9888; Ask about backup heat strips</p>
+            <p className="text-sm text-amber-900">Austin Energy says &quot;Air conditioning systems with electric resistance heating elements do not qualify.&quot; If your new heat pump would come with backup heat strips, ask Austin Energy whether it qualifies before you sign.</p>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            Home Energy Savings also comes with a loan from Velocity Credit Union at rates as low as 0%, through September 30, 2027. You need a credit score of at least 600, at least three upgrades and enough projected energy savings.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">CPS Energy (San Antonio)</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            CPS pays by the ton, and more efficient systems earn more. You get <strong>$115–$310 a ton</strong> if your old system still works, and <strong>$90–$275 a ton</strong> if it failed. For the higher amount, the old heat pump must be under 20 years old, or the old central system under 25. Take photos and write down its model and serial numbers before it&apos;s removed, because CPS pays the lower amount if that information is missing.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            The work must be finished by January 31, 2027, and your application is due within 30 days after that work is done. Any Texas-licensed heating and cooling contractor can do it. Inside San Antonio city limits, you also need the permit number. <strong>Casa Verde</strong> is a separate CPS program for lower-income homes, and its rules are stricter. It pays $345–$930 a ton to replace a system that still works, but you have to apply first, use a contractor registered with the program (CPS calls them Trade Allies) and wait for CPS to approve the work.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">SWEPCO and CenterPoint</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            <strong>SWEPCO</strong> helps pay for a new or replacement heat pump in Texas, up to $3,500. Start with one of its approved contractors. The rebate appears in your quote, and you can turn the quote down.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            <strong>CenterPoint</strong>&apos;s rebate starts at $200 and may go up depending on the installation. Heat pumps and mini-splits both qualify at 15.2 SEER2 or higher. A participating contractor takes the rebate off your invoice.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">If your utility is closed for 2026</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Oncor&apos;s programs normally run February through November. In 2026 it paid the contractor, not the homeowner, so ask how much of the rebate you&apos;ll get before you sign. Its 2026 rules also turned down projects where the old system came out before the paperwork was signed. If you can wait for a 2027 rebate, keep the old system in place until your contractor says the paperwork is done.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            AEP Texas and TNMP also paid the contractor. Entergy Texas paid the equipment distributor, so ask your installer about it.
+          </p>
+        </div>
+      </section>
+
+      {/* 6. HOMES AND HEAR */}
+      <section className="bg-gray-50 py-12">
+        <div className="container-narrow">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">HOMES and HEAR: $690 million, not open yet</h2>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Texas was allocated <strong>$690 million</strong> for two federal rebate programs: about $346 million for HOMES and $344 million for HEAR. The State Energy Conservation Office (SECO) is in charge of both. In April 2026, it hired APTIM Federal Services to help design and run them. SECO says it will set a launch date once it has approval from the U.S. Department of Energy (DOE).
+          </p>
+
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm bg-white">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Program</th>
+                  <th className="text-left p-3 font-semibold">Who it&apos;s for</th>
+                  <th className="text-left p-3 font-semibold">What Texas says it could pay</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3 font-semibold">HOMES</td>
+                  <td className="p-3">Households of all income levels</td>
+                  <td className="p-3">Up to $8,000, based on income and expected energy savings</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">80&ndash;150% AMI</td>
-                  <td className="p-3">50% of costs</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 text-gray-500">Above 150% AMI</td>
-                  <td className="p-3 text-gray-500" colSpan={3}>Not eligible for HEAR (may qualify for HOMES)</td>
+                  <td className="p-3 font-semibold">HEAR</td>
+                  <td className="p-3">Income-qualified households</td>
+                  <td className="p-3">Up to $14,000 per household for efficient electric appliances and related upgrades</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">&#9888; Common mistake: signing contracts based on HEAR amounts</p>
-            <p className="text-sm text-amber-900">SECO warns against signing any agreement tied to these rebates until the programs formally launch and an approved contractor list is published. Installations before program launch are not eligible.</p>
+            <p className="font-semibold text-amber-800 mb-1">&#9888; Don&apos;t sign a contract based on these rebates</p>
+            <p className="text-sm text-amber-900">SECO says there are no approved contractors yet. It strongly advises against signing any agreement tied to HOMES or HEAR until the programs launch and it publishes a list of approved contractors.</p>
           </div>
 
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">Texas received the largest IRA allocation and has distributed none of it</p>
-            <p className="text-sm text-blue-900">At $690 million, Texas&apos;s HOMES/HEAR allocation dwarfs every other state. New York ($318M), California ($290M), and Pennsylvania ($259M) have all made more progress toward launch. The gap between funding allocated and funding deployed is larger in Texas than anywhere else &mdash; meaning the eventual launch will represent the single biggest shift in heat pump economics for any state.</p>
-          </div>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">What the federal rules already say</h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed">
+            <li><strong>Gas, propane and oil heat:</strong> HEAR can&apos;t pay to replace it. A DOE notice effective May 29, 2026 limits HEAR in existing homes to replacing electric equipment with more efficient electric equipment, and Texas must follow it when it launches.</li>
+            <li><strong>Keeping your current system:</strong> Federal rules do let you keep a gas, propane or oil system and add a heat pump, but Texas hasn&apos;t published its own rules yet.</li>
+            <li><strong>Insulation first:</strong> For HEAR, a home that needs insulation or air sealing has to do that work before it gets a heat pump rebate.</li>
+            <li><strong>Work done before launch:</strong> HEAR can&apos;t pay for it. HOMES can cover work begun on or after August 16, 2022 if it meets both state and federal rules, so wait for the Texas rules before you count on it.</li>
+          </ul>
         </div>
       </section>
 
-      {/* 6. TDU/REP EXPLANATION */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How Texas is different: TDU vs. REP</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Most of Texas operates in a deregulated electricity market. Your <strong>TDU</strong> (Transmission &amp; Distribution Utility) owns the power lines and administers energy efficiency rebate programs. Your <strong>REP</strong> (Retail Electric Provider) sells you electricity. Your TDU is determined by your address and <strong>cannot be changed</strong>. Switching REPs does not affect your rebate eligibility. Some areas are regulated &mdash; Austin (Austin Energy) and San Antonio (CPS Energy) handle everything.
-          </p>
-
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Utility / TDU</th>
-                  <th className="text-left p-3 font-semibold">Service area</th>
-                  <th className="text-left p-3 font-semibold">Heat pump rebate range</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3 font-semibold">Austin Energy</td>
-                  <td className="p-3">Austin metro (regulated)</td>
-                  <td className="p-3 font-semibold">~$3,000 whole-home + 0% financing</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 font-semibold">Oncor</td>
-                  <td className="p-3">DFW, Lubbock, Waco, Tyler (deregulated TDU)</td>
-                  <td className="p-3 font-semibold">Performance-based; per-project caps run $2,000 at 2 tons to $3,400 at 5 tons</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 font-semibold">CPS Energy</td>
-                  <td className="p-3">San Antonio, Bexar County (regulated)</td>
-                  <td className="p-3 font-semibold">$100&ndash;$275/ton ($400&ndash;$1,100 typical)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 font-semibold">CenterPoint</td>
-                  <td className="p-3">Houston, Galveston (deregulated TDU)</td>
-                  <td className="p-3 font-semibold">From $200, varies by installation</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">AEP Texas</td>
-                  <td className="p-3">South &amp; West Texas (deregulated TDU)</td>
-                  <td className="p-3">Contractor-channel only</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 text-gray-500">CoServ</td>
-                  <td className="p-3">Denton/Collin County</td>
-                  <td className="p-3 text-gray-500">No heat pump rebates</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      {/* 7. UTILITY PROGRAMS DETAIL */}
+      {/* 7. FEDERAL EXPIRED */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility programs in detail</h2>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Austin Energy &mdash; best rebates in Texas</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Austin Energy operates the most generous heat pump incentive program in Texas. The <strong>Home Energy Savings</strong> whole-home program averages <strong>~$3,000</strong> in total rebates (covering duct sealing, insulation, smart thermostats, and solar screens alongside the equipment). The standalone AC/heat pump rebate averages <strong>~$800</strong>. Austin Energy also offers financing through Velocity Credit Union on 5- or 10-year terms with no prepayment penalty. The 0% APR rate is not automatic: it requires a credit score of at least 600 and a participating contractor&apos;s determination that the project&apos;s projected energy savings meet the program&apos;s minimum criteria. Borrowers who do not qualify may still be offered Velocity&apos;s standard home improvement loans. Austin Energy also pays $1,000 for an ENERGY STAR certified heat pump water heater, and runs Home Energy Savings Essential, a lower-cost alternative to the standard whole-home program. Completing Home Energy Savings also exempts you from ECAD disclosure requirements when you sell, inside Austin city limits.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Income-qualified customers (&#8804;80% MFI) can access free weatherization plus rebates and 0% financing on heat pump systems through the Customer Assistance Program.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Oncor &mdash; DFW, Lubbock, Waco, Tyler</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Oncor&apos;s Home Energy Efficiency (HEE) Standard Offer Program pays registered service providers, not homeowners directly. The incentive is calculated from verified kilowatt and kilowatt-hour savings, and the 2025 program manual caps it per project by system size: $2,000 at 2 tons, $2,600 at 3 tons, $3,200 at 4 tons, and $3,400 at 5 tons. Those are ceilings, not typical payments. Your service provider distributes the incentive to you and is only required to state the value it has chosen to pass through, and the final amount is not set until Oncor approves the production report &mdash; so ask your contractor what you will actually receive before signing. Sites outside the seven-county Metroplex (Dallas, Tarrant, Rockwall, Denton, Ellis, Johnson and Collin) earn an additional 15%. Approved contractor required. 2026 cycle runs approximately February through November (first-come, first-served &mdash; funds have historically run out before year-end). The manual sets minimums of 11.6 EER and 6.8 HSPF, with cooling capacity from 1.5 tons up to 65,000 Btu/h; new construction requires 18+ SEER. One trap: if the existing equipment has already been removed, or the new system installed, before your provider&apos;s program paperwork is executed, the project is disallowed. Line up the contractor before the old system comes out. Oncor also offers a Retail Products Program with point-of-sale HPWH discounts up to $500.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">CenterPoint Energy &mdash; Houston metro</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            CenterPoint&apos;s Residential and Hard-to-Reach Standard Offer Program provides HVAC incentives that start at <strong>$200</strong> and may increase depending on your installation. Central A/C, heat pumps, and mini-splits are all eligible; equipment must be at least <strong>15.2 SEER2</strong>. Texas law prevents CenterPoint from offering programs directly to residential customers: every program is delivered by a third-party participating contractor, who applies the incentive to your installation invoice, and CenterPoint is not a party to your agreement with that contractor. The ComfortCheck tune-up requires a system at least one year old and operational, with no tune-up in the past five years, and excludes apartments. The Hard-to-Reach track is likewise contractor-delivered.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">CPS Energy &mdash; San Antonio</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Tiered per-ton rebates of <strong>$100&ndash;$275 per ton</strong> depending on efficiency and replacement type. For a typical 4-ton system at the highest tier, that&apos;s roughly $1,100 in rebates. TDLR-licensed contractor required. 2026 program dates: February 1, 2026 &ndash; January 31, 2027. Casa Verde Weatherization provides ~$5,000 in free improvements for income-qualified customers.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Other utilities</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>AEP Texas</strong> (South/West TX): contractor-channel incentives only, no simple homeowner-facing rebate. Targeted Low-Income Program available. <strong>TNMP</strong>: tiered rebates, amounts vary. <strong>CoServ</strong> (Denton/Collin): no heat pump rebates. Some co-ops (Tri-County, United Cooperative) offer $150&ndash;$200 with limited funding.
-          </p>
-
-          <p className="text-gray-700 leading-relaxed mb-4">
-            <strong>Note about gas utilities:</strong> In the deregulated market, gas utilities like Atmos Energy do not offer electric heat pump rebates. CPS Energy is an exception as a dual-service provider.
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits have ended</h2>
+          <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
+            <p className="text-red-900 leading-relaxed">
+              <strong>Section 25C</strong>, which paid up to $2,000 a year for a heat pump, and <strong>Section 25D</strong>, the clean energy credit, both ended December 31, 2025. The installation date is what counts, so a system bought in 2025 and installed in 2026 gets no credit. For more details, see our{" "}
+              <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
+                federal heat pump tax credit explainer
+              </Link>.
+            </p>
+          </div>
+          <p className="text-gray-700 leading-relaxed">
+            If your installation was finished by December 31, 2025, you may still be able to claim it on your 2025 tax return.
           </p>
         </div>
       </section>
@@ -331,166 +546,102 @@ export default function TexasPage() {
       {/* 8. STACKING */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack in Texas</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            With no federal tax credit and no state programs, Texas homeowners currently rely on a single utility rebate plus manufacturer promotions. When HEAR launches, income-qualified households can stack utility + HEAR. Total combined incentives cannot exceed project cost.
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">What you can combine in Texas</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            For most homes, the answer today is one utility rebate. It comes from the utility that serves your home, and HOMES, HEAR and the federal tax credits can&apos;t add to it right now.
           </p>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-8">
+            <li><strong>Austin Energy:</strong> count the heat pump once, either on its own or in a whole-home project. A whole-home project can add rebates for other work, such as insulation and duct sealing.</li>
+            <li><strong>CPS Energy:</strong> ask before you count on both the regular rebate and Casa Verde for the same heat pump.</li>
+          </ul>
 
-          <div className="space-y-4 mb-8">
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI &mdash; Austin Energy territory ($14,000 whole-home project)</p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>Austin Energy whole-home rebate: ~$3,000</li>
-                <li>HEAR: not eligible</li>
-                <li>HOMES (when launched, 20%+ savings): $2,000</li>
-                <li>0% APR financing: available now</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,000&ndash;$5,000</p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Oncor territory ($12,000 heat pump)</p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>Oncor HEE incentive: depends on verified savings; capped at $2,600 for a 3-ton system</li>
-                <li>HEAR (when launched, 50% of cost): up to $6,000</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: HEAR up to $6,000 plus an Oncor incentive that cannot be predicted before the production report is approved</p>
-            </div>
-
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI &mdash; Austin Energy territory ($14,000 whole-home)</p>
-              <ul className="text-sm text-green-900 space-y-1">
-                <li>Austin Energy rebate: ~$3,000</li>
-                <li>HEAR (when launched, 100% of cost): up to $8,000</li>
-                <li>Austin Energy Weatherization: additional free upgrades</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,000+</p>
-            </div>
-          </div>
-
-          <div className="bg-gray-100 rounded-lg p-5 mb-6">
+          <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical Texas heat pump installation costs <strong>$8,000&ndash;$16,000</strong>. Today, Austin Energy customers pay <strong>$5,000&ndash;$11,000</strong> after rebates. Most deregulated-market homeowners pay <strong>$7,500&ndash;$15,500</strong> after a few hundred dollars in TDU incentives. When HEAR launches, income-qualified households below 80% AMI in Austin could see costs drop to <strong>$3,000&ndash;$6,000</strong>. In CoServ territory with no active utility rebates, expect to pay full price.</p>
+            <p className="text-sm text-gray-700">
+              We estimate <strong>$12,000–$18,000</strong> installed for a typical ducted whole-home heat pump. That&apos;s our own estimate, and{" "}
+              <Link href="/heat-pumps/cost" className="text-brand-600 hover:underline">our cost guide</Link>{" "}
+              explains it. SWEPCO&apos;s full $3,500 would bring that to <strong>$8,500–$14,500</strong>. With no rebate, you pay full price.
+            </p>
           </div>
-
-          <p className="text-xs text-gray-400">
-            Texas has no state income tax and no state heat pump incentive program. The stacking scenarios above do not include manufacturer rebates ($150&ndash;$1,665 seasonal, varies by brand).
-          </p>
         </div>
       </section>
 
-      {/* 9. WEATHERIZATION */}
+      {/* 9. LOW-INCOME HELP */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization and income-qualified programs</h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Texas operates a statewide Weatherization Assistance Program (WAP) through the Texas Department of Housing and Community Affairs (TDHCA) for households at or below 200% of the federal poverty level. WAP provides <strong>free</strong> whole-house energy improvements &mdash; including HVAC replacement &mdash; at no cost. Contact your local subrecipient agency, call 877-541-7905, or dial 2-1-1.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The Comprehensive Energy Assistance Program (CEAP) provides utility bill payment assistance, emergency energy crisis services, and equipment for households at or below 150% of federal poverty guidelines.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            Several utilities run additional low-income programs: Austin Energy Weatherization Assistance, Oncor Low-Income Weatherization, CPS Energy Casa Verde (~$5,000 average), CenterPoint Hard-to-Reach (contractor-delivered), and AEP Texas Targeted Low-Income.
-          </p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Help for lower-income homes</h2>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-6">
+            <li><strong>Weatherization Assistance Program:</strong> for households at or below 200% of the federal poverty guidelines. It covers insulation, sealing and duct work, and can repair or replace inefficient heating and cooling systems. The Texas Department of Housing and Community Affairs (TDHCA) runs it through local agencies.</li>
+            <li><strong>Comprehensive Energy Assistance Program (CEAP):</strong> helps low-income households with energy costs, through local agencies covering all 254 counties.</li>
+            <li><strong>CPS Casa Verde (San Antonio):</strong> $345–$930 a ton toward replacing a working heat pump or AC, plus help with other approved work.</li>
+            <li><strong>Austin Energy Weatherization Assistance:</strong> free home energy improvements for customers in its Customer Assistance Program, or on its Medically Vulnerable Registry with income under its limit. Homes in the program can also get a rebate and 0% financing on a new air conditioning system. Limits on home size, age and value apply.</li>
+            <li><strong>SWEPCO Texas Weatherization:</strong> insulation, LED lighting and air sealing, at no cost for households that meet its income limits.</li>
+            <li><strong>Oncor Low-Income Weatherization:</strong> its 2026 money is gone. Oncor says to check back in January 2027.</li>
+          </ul>
+
+          <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+            <p className="font-semibold text-green-800 mb-1">&#10003; Who gets the most from Texas rebates</p>
+            <ul className="text-sm text-green-900 space-y-1">
+              <li>SWEPCO customers, with up to $3,500</li>
+              <li>Denton Municipal Electric customers, with $2,000–$2,500 for a central heat pump</li>
+              <li>Austin Energy customers doing a whole-home project, with $1,000–$1,600 for the heat pump and a 0% loan if they qualify</li>
+              <li>Homes replacing an electric furnace or heat strips, where the utility pays extra for it</li>
+              <li>CPS Energy customers who qualify for Casa Verde</li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      {/* 10. CLIMATE */}
+      {/* 10. CHOOSING A HEAT PUMP */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Texas climate and heat pump selection</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Texas is a <strong>cooling-dominant</strong> market &mdash; cooling accounts for 70&ndash;80% of annual HVAC energy use. Your SEER2 rating (cooling efficiency) has 2&ndash;3x more impact on annual energy bills than HSPF2 (heating efficiency). Texas spans IECC Climate Zones 2A through 3B.
-          </p>
-
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
-                  <th className="text-left p-3 font-semibold">ASHRAE 99% design temp</th>
-                  <th className="text-left p-3 font-semibold">Climate zone</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Houston</td>
-                  <td className="p-3 font-semibold">29&#176;F</td>
-                  <td className="p-3">2A (Hot-Humid)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Dallas</td>
-                  <td className="p-3 font-semibold">22&#176;F</td>
-                  <td className="p-3">3A (Warm-Humid)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">San Antonio</td>
-                  <td className="p-3 font-semibold">27&#176;F</td>
-                  <td className="p-3">2A (Hot-Humid)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Austin</td>
-                  <td className="p-3 font-semibold">26&#176;F</td>
-                  <td className="p-3">2A (Hot-Humid)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">El Paso</td>
-                  <td className="p-3 font-semibold">24&#176;F</td>
-                  <td className="p-3">3B (Warm-Dry)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Choosing a heat pump that qualifies</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The DOE minimum for Texas is SEER2 14.3, but that <strong>does not qualify for most utility rebates</strong>. Most programs require ENERGY STAR (SEER2 15.2+), and top tiers require SEER2 16+. For Houston and the Gulf Coast, <strong>variable-speed compressors are strongly recommended</strong> for humidity control. All installations require a TDLR-licensed HVAC contractor and most cities require mechanical permits.
+            SEER2 measures cooling efficiency, and a higher number is better. A heat pump rated <strong>15.3 SEER2</strong> meets the SEER2 minimum at Austin Energy, CPS Energy, CenterPoint, Garland, Kerrville and Brownsville. GVEC needs 17 and New Braunfels needs 18. Many utilities also set minimums for EER2 or HSPF2, so ask your contractor for the AHRI certificate and compare it with your utility&apos;s list.
           </p>
-
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Pairing a heat pump with a <Link href="/battery" className="text-brand-600 hover:underline">home battery system</Link> can reduce energy costs further, especially for homeowners with solar or on time-of-use rates.
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Some co-ops still use the older SEER rating, which gives the same system a higher number. Garland, for example, treats 16 SEER and 15.3 SEER2 as the same level.
           </p>
-
-          <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">&#10003; Best candidates for a heat pump in Texas</p>
-            <p className="text-sm text-green-900"><strong>Austin Energy customers</strong> &mdash; highest rebates and 0% financing available today. <strong>Homes with high cooling demand</strong> &mdash; heat pumps excel in Texas&apos;s long cooling season and SEER2 improvements pay back fastest here. <strong>Homeowners upgrading a full HVAC system</strong> &mdash; whole-home programs (Austin, Oncor) offer the best stacking. <strong>Income-qualified households willing to wait for HEAR</strong> &mdash; up to $8,000 when it launches. <strong>Homes replacing electric resistance or aging AC</strong> &mdash; largest efficiency gains regardless of rebate level.</p>
-          </div>
+          <p className="text-gray-700 leading-relaxed">
+            Considering pairing a heat pump with battery storage?{" "}
+            <Link href="/battery" className="text-brand-600 hover:underline">
+              See our guide to whether home batteries are worth it in 2026
+            </Link>.
+          </p>
         </div>
       </section>
 
       {/* 11. HOW TO APPLY */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How to apply for Texas incentives</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Because there is no statewide program, the process depends entirely on your utility.
-          </p>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">How to get a Texas heat pump rebate</h2>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
-                <p className="font-semibold text-gray-900">Identify your utility / TDU</p>
-                <p className="text-sm text-gray-700">Check your electric bill. In the deregulated market, your TDU (Oncor, CenterPoint, AEP Texas, TNMP) administers rebates &mdash; not your REP. In Austin or San Antonio, your single utility handles everything.</p>
+                <p className="font-semibold text-gray-900">Find your utility</p>
+                <p className="text-sm text-gray-700">Check your electric bill for the company that delivers your power, then find it in the table above.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
-                <p className="font-semibold text-gray-900">Use an approved/participating contractor</p>
-                <p className="text-sm text-gray-700">Oncor, CenterPoint, CPS Energy, and the Austin Energy whole-home program all require approved or participating contractors. The contractor handles the incentive application and passes savings through &mdash; CenterPoint applies its incentive directly to your invoice. Get at least 3 quotes.</p>
+                <p className="font-semibold text-gray-900">Call before you sign</p>
+                <p className="text-sm text-gray-700">Ask whether money is left, whether your current system and the new one both qualify, and whether you need a contractor from the utility&apos;s list.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
-                <p className="font-semibold text-gray-900">Confirm equipment meets rebate requirements</p>
-                <p className="text-sm text-gray-700">ENERGY STAR certified minimum. SEER2 16+ recommended for best rebate value and Texas performance. Variable-speed for Houston/Gulf Coast humidity control.</p>
+                <p className="font-semibold text-gray-900">Record your old system before it goes</p>
+                <p className="text-sm text-gray-700">Take photos and write down the model and serial numbers. If your heat is electric resistance, make sure the paperwork says so, because that can raise the rebate.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">4</div>
               <div>
-                <p className="font-semibold text-gray-900">Apply early &mdash; budgets deplete</p>
-                <p className="text-sm text-gray-700">Oncor&apos;s HEE program is first-come, first-served and has historically exhausted funds before year-end. Austin Energy applications due within 90 days. CPS Energy within 30 days.</p>
+                <p className="font-semibold text-gray-900">Apply on time</p>
+                <p className="text-sm text-gray-700">Some utilities give you only 30 days. Keep the invoice and the AHRI certificate, and ask who sends in the application, you or your contractor.</p>
               </div>
             </div>
           </div>
@@ -503,16 +654,20 @@ export default function TexasPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">What to watch for in Texas</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA funding runway</p>
-              <p className="text-sm text-gray-600 mt-1">Texas&apos;s $690 million HOMES/HEAR allocation is authorized through September 30, 2031 or until depleted. The OBBBA did not rescind these funds. SECO has set no launch date; it says one will be established once the state has DOE approval. SECO hired APTIM in April 2026 and spent 2026 on early planning and public engagement; a programmatic monitoring RFP closed June 22, 2026. That is pre-launch procurement, not an imminent opening.</p>
+              <p className="font-semibold text-gray-900">2027 utility rebates</p>
+              <p className="text-sm text-gray-600 mt-1">Oncor says to check back in January 2027. AEP Texas, TNMP and Entergy Texas also ended their 2026 programs, so ask them for 2027 amounts before you buy.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Oncor budget depletion</p>
-              <p className="text-sm text-gray-600 mt-1">Oncor&apos;s HEE program is first-come, first-served and has historically exhausted funds before year-end. Apply early in the calendar year for best chances.</p>
+              <p className="font-semibold text-gray-900">Programs with an end date coming up</p>
+              <p className="text-sm text-gray-600 mt-1">El Paso Electric and Farmers end their 2026 rebates on December 31, 2026. Magic Valley&apos;s program year ends that day too, and Heart of Texas needs invoices and receipts in the same calendar year as the work. CPS Energy&apos;s current rebates end January 31, 2027.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Austin Energy 0% APR window</p>
-              <p className="text-sm text-gray-600 mt-1">The Velocity 0% offer runs December 1 through September 30. Austin Energy has not published what follows it, so September 30, 2026 is the close of the current offer rather than a stated end of the program. The rate also depends on credit score and projected savings.</p>
+              <p className="font-semibold text-gray-900">HOMES and HEAR</p>
+              <p className="text-sm text-gray-600 mt-1">Watch SECO&apos;s website for a launch date, the state&apos;s own rules and the list of approved contractors.</p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">Austin Energy&apos;s 0% loan</p>
+              <p className="text-sm text-gray-600 mt-1">The current offer runs through September 30, 2027.</p>
             </div>
           </div>
         </div>
@@ -593,7 +748,7 @@ export default function TexasPage() {
         <div className="container-narrow">
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main utility and IRA-related heat pump incentives available to Texas homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Texas has no statewide heat pump program &mdash; rebates vary entirely by utility territory and may change without notice. Oncor incentives are performance-based and amounts shown are estimates. CenterPoint&apos;s figure is a published starting amount that varies by installation. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility and your contractor before making decisions.
+              <strong>Disclaimer:</strong> This page covers the main utility and federally funded heat pump incentives available to Texas homeowners in 2026. It does not calculate savings, guarantee eligibility, or represent any incentive program. Rebates vary by utility and can change without notice. Always confirm current amounts and eligibility with your utility and your contractor before making decisions.
             </p>
           </div>
           <p className="text-sm text-gray-600 mt-4">

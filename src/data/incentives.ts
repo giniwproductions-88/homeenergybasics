@@ -1057,50 +1057,242 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "TX",
     stateName: "Texas",
     status: "limited",
-    lastVerified: "2026-09-08",
-    lastUpdated: "2026-09-11",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "Texas has no statewide heat pump rebate program and no state income tax. Rebates come from your local utility and vary widely. Austin Energy offers approximately $3,000 for whole-home projects plus 0% APR financing. Oncor provides performance-based incentives through approved contractors. CenterPoint HVAC incentives start at $200, vary by installation, and are applied to your installation invoice through a participating contractor. CPS Energy pays $100–$275 per ton. Federal tax credits (25C/25D) ended December 31, 2025. Texas received $690 million in IRA HOMES/HEAR funding; SECO signed APTIM as implementer and has not opened the program. SECO has set no launch date; it says one will be established once the state has DOE approval.",
+      "Texas has no statewide heat pump rebate, so what you get depends on your electric utility. SWEPCO pays up to $3,500, Austin Energy $650–$1,600, and CPS Energy in San Antonio $90–$310 a ton. Many city utilities and co-ops have their own rebates. Oncor, AEP Texas, TNMP and Entergy Texas are closed for 2026. Federal tax credits ended December 31, 2025, and the state’s HOMES and HEAR rebates ($690 million) haven’t opened.",
     sources: [
       {
-        label: "Austin Energy — Rebates & Incentives",
-        url: "https://austinenergy.com/energy-efficiency/rebates-incentives/residential",
+        label: "Austin Energy — heat pump rebate on its own",
+        url: "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/cooling-heating/ac",
+      },
+      {
+        label: "Austin Energy — Home Energy Savings (whole-home project and loan)",
+        url: "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/home-energy-savings",
+      },
+      {
+        label: "Velocity Credit Union — Austin Energy loans",
+        url: "https://www.velocitycu.com/loans/austin-energy/",
+      },
+      {
+        label: "Austin Energy — Weatherization Assistance",
+        url: "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/home-improvements/weatherization",
+      },
+      {
+        label: "Austin Energy — heat pump water heater rebate",
+        url: "https://austinenergy.com/energy-efficiency/rebates-incentives/residential/appliances-equipment/hp-water-heater",
+      },
+      {
+        label: "CPS Energy — heating and cooling rebate amounts",
+        url: "https://resi-savenow.cpsenergy.com/cps-energy/savings/hvac-rebates-specifications/",
+      },
+      {
+        label: "CPS Energy — rebate application and dates (PDF)",
+        url: "https://resi-savenow.cpsenergy.com/cps-energy/sites/cps-energy/files/2026-09/PY5_HeatingCoolingApp_Fillable.pdf",
+      },
+      {
+        label: "CPS Energy — rebate questions and answers",
+        url: "https://resi-savenow.cpsenergy.com/cps-energy/faq/",
+      },
+      {
+        label: "CPS Energy — Casa Verde rebate amounts (PDF)",
+        url: "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Weatherization_Rebate_Incentive_Summary_102125_ADA.pdf",
+      },
+      {
+        label: "CPS Energy — Casa Verde program manual (PDF)",
+        url: "https://www.cpsenergy.com/content/dam/corporate/en/Documents/casa-verde/Casa_Verde_Weatherization_Program_Manual_ADA_81926.pdf",
+      },
+      {
+        label: "SWEPCO — Texas HVAC Incentive Program",
+        url: "https://www.swepcosolutions.com/programs/residential-programs/texas-hvac-incentive-program/",
+      },
+      {
+        label: "SWEPCO — Texas water heater and appliance rebates",
+        url: "https://swepcosolutions.com/rebates/texas/",
+      },
+      {
+        label: "SWEPCO — Texas Weatherization Program",
+        url: "https://www.swepcosolutions.com/programs/residential-programs/texas-weatherization-program/",
+      },
+      {
+        label: "CenterPoint Energy — heating and cooling incentives (Houston)",
+        url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/heating-cooling",
+      },
+      {
+        label: "El Paso Electric — Texas cooling and heat pump rebates",
+        url: "https://www.epelectric.com/energy-efficiency/texas-residential-energy-efficiency-programs/texas-residential-energy-rebates-and-incentives/refrigerated-cooling",
+      },
+      {
+        label: "El Paso Electric — 2026 rebate application (PDF)",
+        url: "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_tx_evap_refrigerated-air_rebate_app-july.pdf",
+      },
+      {
+        label: "El Paso Electric — 2026 heat pump water heater application (PDF)",
+        url: "https://www.epelectric.com/el-paso-electric/uploads/energy-efficiency/2026_epe_tx_hpwh_rebate_app.pdf",
+      },
+      {
+        label: "Denton Municipal Electric — GreenSense program manual (PDF)",
+        url: "https://www.cityofdenton.com/DocumentCenter/View/10308",
+      },
+      {
+        label: "New Braunfels Utilities — rebates",
+        url: "https://www.nbutexas.com/ways-to-save/rebates/",
+      },
+      {
+        label: "New Braunfels Utilities — heat pump rebate application",
+        url: "https://forms.nbutexas.com/Forms/rebate-air-conditioner-and-heat-pump-application",
+      },
+      {
+        label: "Garland Power & Light — EnergySaver program",
+        url: "https://www.gpltexas.org/save-energy-money/energysaver-program",
+      },
+      {
+        label: "Garland Power & Light — rebate amounts and dates (PDF)",
+        url: "https://www.gpltexas.org/home/showpublisheddocument/744/639264396674000000",
+      },
+      {
+        label: "College Station Utilities — Energy Back rebates",
+        url: "https://www.cstx.gov/living-here/utilities/energy-conservation-and-rebates/energy-back-rebates/",
+      },
+      {
+        label: "Kerrville (KPUB) — rebates",
+        url: "https://www.kpub.com/save-energy-money/",
+      },
+      {
+        label: "Kerrville (KPUB) — 2027 heating and cooling application (PDF)",
+        url: "https://www.kpub.com/wp-content/uploads/2026/10/KPUB_HVAC_Energy-Rebate-Application_2027.pdf",
+      },
+      {
+        label: "Brownsville (BPUB) — Go Green rebates",
+        url: "https://www.bpub.com/programs/go-green-rebates",
+      },
+      {
+        label: "GVEC — heat pump rebate",
+        url: "https://www.gvec.org/electric/hvac_rebate/",
+      },
+      {
+        label: "Magic Valley Electric Cooperative — rebates",
+        url: "https://www.magicvalley.coop/rebate/",
+      },
+      {
+        label: "Wise Electric Cooperative — rebates",
+        url: "https://www.wiseec.com/energy-services/rebates-savings/",
+      },
+      {
+        label: "Farmers Electric Cooperative — rebates",
+        url: "https://farmerselectric.coop/energy-solutions/rebates-incentives/",
+      },
+      {
+        label: "Medina Electric Cooperative — rebates",
+        url: "https://www.medinaec.org/rebates",
+      },
+      {
+        label: "MidSouth Electric Co-op — rewards",
+        url: "https://www.midsouthelectric.com/services/residential-services/energy-efficiency/midsouthrewards/",
+      },
+      {
+        label: "United Cooperative Services — rebates",
+        url: "https://ucs.net/rebate-programs",
+      },
+      {
+        label: "Tri-County Electric Cooperative — rebates",
+        url: "https://www.tcectexas.com/energy-efficiency-rebates",
+      },
+      {
+        label: "Heart of Texas Electric Cooperative — rebates",
+        url: "https://www.hotec.coop/rebates",
+      },
+      {
+        label: "Bartlett Electric Cooperative — rebates",
+        url: "https://www.bartlettec.coop/b-green-rebates",
+      },
+      {
+        label: "Fayette Electric Cooperative — rebates",
+        url: "https://fayette.coop/rebates",
+      },
+      {
+        label: "Southwest Rural Electric — rebates",
+        url: "https://swre.com/products-rebates",
       },
       {
         label: "Oncor — Home Energy Efficiency Program",
         url: "https://www.oncor.com/content/oncorwww/talot/en/home/get-started/residential/home-efficiency.html",
       },
       {
-        label: "CenterPoint Energy — Heating & Cooling Incentives (Houston Electric)",
-        url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/heating-cooling",
+        label: "Oncor — 2026 program manual (PDF)",
+        url: "https://www.oncor.com/content/dam/oncorwww/eepm/documents/residential-resources/2026/2026%20HEE%20SOP%20Program%20Manual%20final.pdf.coredownload.pdf",
       },
       {
-        label: "CenterPoint Energy — Energy Efficiency Programs Hub",
-        url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency",
+        label: "Oncor — who gets paid",
+        url: "https://www.oncor.com/content/oncorwww/talot/en/home/faq.html",
       },
       {
-        label: "CPS Energy — SaveNow Rebates",
-        url: "https://resi-savenow.cpsenergy.com/",
+        label: "Oncor — Low-Income Weatherization",
+        url: "https://www.oncor.com/content/oncorwww/talot/en/home/get-started/residential/weatherization.html",
       },
       {
-        label: "SECO — IRA Rebates (HOMES/HEAR Status)",
+        label: "AEP Texas — 2026 program manual (PDF)",
+        url: "https://aeptxsaves.com/wp-content/uploads/2026-AEP-Texas-Combo-RSOP_HTR-Manual-v1.2.pdf",
+      },
+      {
+        label: "AEP Texas — residential program",
+        url: "https://aeptxsaves.com/residential-programs/residential-standard-offer/",
+      },
+      {
+        label: "TNMP — 2026 program manual (PDF)",
+        url: "https://tnmp.com/sites/default/files/inline-images/2026%20RESHTR%20Program%20Manual%20Updated_0.pdf",
+      },
+      {
+        label: "Entergy Texas — heat pump amounts",
+        url: "https://www.entergytexas.com/energyefficiency/residential/hvac",
+      },
+      {
+        label: "Entergy Texas — 2026 program guide (PDF)",
+        url: "https://www.entergytexas.com/wp-content/uploads/EntergyTexas_2026-Distributed-Products-Program-HVAC-Program-Guide.pdf",
+      },
+      {
+        label: "CoServ — energy saving programs",
+        url: "https://www.coserv.com/energy-solutions/energy-savings/energy-saving-programs/",
+      },
+      {
+        label: "SECO — HOMES and HEAR rebates",
         url: "https://comptroller.texas.gov/programs/seco/funding/ira/",
       },
       {
-        label: "IRS 25C (expired)",
+        label: "SECO — warning about signing early",
+        url: "https://comptroller.texas.gov/programs/seco/",
+      },
+      {
+        label: "U.S. Department of Energy — state rebate allocations",
+        url: "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+      },
+      {
+        label: "U.S. Department of Energy — HEAR Program Notice 26-2",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "U.S. Department of Energy — rebates for earlier work",
+        url: "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program/articles/doe-provides-states-and-territories-retroactive",
+      },
+      {
+        label: "IRS — Section 25C credit (ended)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
       },
       {
-        label: "AEP Texas — Residential Programs",
-        url: "https://aeptxsaves.com/residential-programs/",
-      },
-      {
-        label: "CoServ — Energy Saving Programs",
-        url: "https://www.coserv.com/energy-solutions/energy-savings/energy-saving-programs/",
+        label: "IRS — when the 25C and 25D credits ended",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
       },
       {
         label: "TDHCA — Weatherization Assistance Program",
         url: "https://www.tdhca.texas.gov/ca/wap",
+      },
+      {
+        label: "TDHCA — weatherization state plan and income limit (PDF)",
+        url: "https://www.tdhca.texas.gov/sites/default/files/community-affairs/wap/docs/25-DOE-WAP-StatePlan.pdf",
+      },
+      {
+        label: "TDHCA — Comprehensive Energy Assistance Program",
+        url: "https://www.tdhca.texas.gov/comprehensive-energy-assistance-program-ceap",
       },
     ],
   },
