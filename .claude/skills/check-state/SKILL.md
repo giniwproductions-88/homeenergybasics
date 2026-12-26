@@ -39,6 +39,8 @@ This is where we have failed most. A page can match all its own links and still 
 - On sites that serve several states, confirm the page is showing this state.
 - HEAR and HOMES: read this state's own rules. Is it open? Who qualifies? Can a home keep its gas system? What do
   middle incomes get? Never carry an answer over from another state.
+- The federal HEAR rule since May 29, 2026: it won't pay to REPLACE gas, propane or oil heat, but a home may keep that
+  system and add a heat pump. Don't write that gas homes get nothing. A state can be stricter.
 - Note everything that ends December 31. Give next year's amount, or say it isn't posted yet.
 
 WebSearch and WebFetch are for finding pages. Then save the page with `source-proof.mjs fetch $0 <url>` and quote that.
@@ -49,6 +51,10 @@ Write `_sources/$0/facts.json`. The format is in the comment above `evaluate` in
 
 - One entry for every amount, deadline, rule and open or closed claim the page will make, with the exact words copied
   from the saved text. Never retype a quote from memory.
+- For every rebate, look for five things: who qualifies, what it has to replace, the deadline to apply, when the
+  program ends, and the date on the source. Application forms often have a deadline the web page leaves out.
+- Include each program's heat pump water heater rebate, listed separately from the heat pump amounts.
+- If a source is more than a year old, give its year on the page and tell the reader to confirm.
 - Figures we work out go in `math`. Figures with no official source, such as a typical price, go in `assumptions`.
 - Something we can't prove comes off the page, or the page says it isn't confirmed.
 
@@ -60,6 +66,11 @@ Write `_sources/$0/facts.json`. The format is in the comment above `evaluate` in
 - Don't count one heat pump under two programs unless the rules allow it. Keep water heater rebates out of heat pump
   totals.
 - Don't write "every incentive" or "complete guide". Change them where you find them.
+- "Largest", "one of the best" and similar claims need a source too, or they come off.
+- Write for a homeowner. No double negatives: say "as long as it isn't replacing gas, propane or oil heat", not "that
+  doesn't replace a non-electric system". Don't describe our own checking ("didn't load for us"); say what to ask and who.
+- Keep the title short. Don't put one "up to" amount in front of a list of companies that don't all pay it.
+- For a typical install price, use the range on our cost page unless the state has a sourced one.
 - New source links go in the `sources` list.
 - Then search the rest of `src/` for this state's facts. Do NOT edit other pages. List each line that is now wrong in
   the report, with the new wording. `rebates-by-state`, `stacking-rebates`, `vs-furnace` and `when-not-to` have 2027
@@ -85,11 +96,19 @@ pages, not your conclusions. Ask it for:
 - any sentence the saved pages don't support
 - any rebate in the saved pages that our page leaves out
 
+Wait for it. Run it in the foreground if you can. If it has to run in the background, don't write a report or anything
+that looks like one until it's back.
+
 Check each finding against the saved text yourself. Fix the real ones in one pass, then run section 5 again.
 
 ## 7. Report and stop
 
-Short and plain, most important first:
+First save the two files the operator sends to chat. Save them again after any later fix, so they're never out of date:
+
+- `git diff --output=_sources/$0/$0-changes.txt -- src`
+- copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`
+
+Then report. Short and plain, most important first:
 
 1. What was wrong or missing on our page, and what it says now
 2. NEEDS YOUR EYE: each link, what to look for, and the amount
@@ -98,6 +117,13 @@ Short and plain, most important first:
 5. The proof result, word for word: proven, need your eye, failed, no proof
 6. The files changed, and the exact `git add` command for them
 
-End with: "Read the diff and the report at `_sources/$0/report.md`. To move 'Sources last checked', reply with the date."
+The operator can't tell from the chat whether you're finished. So the LAST line of every message, from section 1 on, is
+one of these three, in capitals:
 
-When the operator replies with a date, set `lastVerified` to it, build once more, and stop.
+- `STILL WORKING. Don't send anything yet.`
+- `WAITING FOR YOU:` and the one thing you need
+- `DONE. Send $0-changes.txt and $0-report.md to chat. They're in _sources/$0.`
+
+The operator will usually come back with one fix list and the date. Make every fix at once, set `lastVerified` to the
+date given, and run steps 1, 3 and 4 of section 5. Save the two files again. Report only the results and the exact
+`git add` command, and end with `DONE. Ready to commit.` Never set `lastVerified` without a date from the operator.
