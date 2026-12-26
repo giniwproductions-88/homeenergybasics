@@ -2213,61 +2213,154 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "AZ",
     stateName: "Arizona",
     status: "open",
-    lastVerified: "2026-09-19",
-    lastUpdated: "2026-09-19",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "Efficiency Arizona HEAR offers up to $8,000 per heat pump for households below 150% AMI. New state guidelines apply to every rebate reservation made on or after September 1, 2026: no gas-to-electric projects, electric-to-electric only (existing heat pumps included), and heat pumps no longer need to be the home's primary heating and cooling source. SRP Cool Cash provides up to $1,125 for variable-capacity systems. APS ended its AC and heat pump rebates January 1, 2026. Federal tax credits expired December 31, 2025. HOMES has not launched; no date announced.",
+      "Efficiency Arizona, the state’s HEAR program, pays up to $8,000 toward a heat pump if your household earns 150% of the area median income or less. It can’t pay to replace gas, propane or oil heat, but you can keep that system and add a heat pump. SRP pays up to $1,125, TEP up to $720 and UniSource up to $450, and some co-ops have rebates too. APS doesn’t list a heat pump rebate, and Flagstaff’s program is closed until July 1, 2027. Federal tax credits ended December 31, 2025. The state planned to open HOMES in November 2026, but its rebate website’s HOMES page doesn’t say it has opened.",
     sources: [
       {
-        label: "Efficiency Arizona \u2014 Program Guideline Changes (July 21, 2026)",
-        url: "https://efficiencyarizona.com/significant-changes-coming-to-the-efficiency-arizona-program-due-to-federal-government-notice/",
+        label: "Efficiency Arizona — Products and rebate amounts",
+        url: "https://efficiencyarizona.com/products/",
       },
       {
-        label: "Efficiency Arizona \u2014 Frequently Asked Questions",
+        label: "Efficiency Arizona — Frequently Asked Questions",
         url: "https://efficiencyarizona.com/frequently-asked-questions/",
       },
       {
-        label: "Efficiency Arizona \u2014 HEAR Program",
-        url: "https://efficiencyarizona.com/the-hear-program/",
+        label: "Efficiency Arizona — Eligibility",
+        url: "https://efficiencyarizona.com/eligibility/",
       },
       {
-        label:
-          "Arizona Governor\u2019s Office of Resiliency \u2014 Efficiency Arizona",
+        label: "Efficiency Arizona — Program Guideline Changes (July 2026)",
+        url: "https://efficiencyarizona.com/significant-changes-coming-to-the-efficiency-arizona-program-due-to-federal-government-notice/",
+      },
+      {
+        label: "Efficiency Arizona — HOMES Program",
+        url: "https://efficiencyarizona.com/the-homes-program/",
+      },
+      {
+        label: "Efficiency Arizona — 2026 plans, including HOMES (PDF slides)",
+        url: "https://buildingssummit.naseo.org/data/energymeetings/presentations/Efficiency%20Arizona%20-%20Joe%20Vollmar.pdf",
+      },
+      {
+        label: "Arizona Governor’s Office of Resiliency — Efficiency Arizona",
         url: "https://resilient.az.gov/resiliency-programs/energy-programs/energy-affordability/efficiency-arizona",
       },
       {
-        label: "SRP \u2014 Air Conditioner Rebates (Cool Cash)",
+        label: "U.S. Department of Energy — Home Energy Rebates Program",
+        url: "https://www.energy.gov/cmei/scep/slsc/home-energy-rebates-program",
+      },
+      {
+        label: "U.S. Department of Energy — Program Notice 26-2 (HEAR rules)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "SRP — Air Conditioner Rebates (Cool Cash)",
         url: "https://www.srpnet.com/energy-savings-rebates/home/rebates/air-conditioner",
       },
       {
-        label: "SRP \u2014 Heat Pump Water Heater Rebates",
+        label: "SRP — Heat Pump Water Heater Rebates",
         url: "https://www.srpnet.com/energy-savings-rebates/home/rebates/heat-pump-water-heater",
       },
       {
-        label: "TEP \u2014 Efficient Home Program",
+        label: "TEP — Efficient Home Program",
         url: "https://www.tep.com/efficient-home-program/",
       },
       {
-        label: "UniSource \u2014 Efficient Home Program",
+        label: "TEP — Heat Pump Water Heater Rebate",
+        url: "https://www.tep.com/efficient-home-water-heating/",
+      },
+      {
+        label: "UniSource — Efficient Home Program",
         url: "https://www.uesaz.com/efficient-home/",
       },
       {
-        label: "APS \u2014 Rebates (AC and heat pump rebates discontinued)",
-        url: "https://www.aps.com/rebates",
+        label: "Mohave Electric — Heat Pump Rebate",
+        url: "https://www.mohaveelectric.com/energy-solutions/rebates/heat-pump-rebate/",
       },
       {
-        label:
-          "City of Flagstaff \u2014 Home Weatherization and Energy Rebate Program",
+        label: "Mohave Electric — Ductless Mini-Split Rebate",
+        url: "https://www.mohaveelectric.com/energy-solutions/rebates/mini-split-rebate/",
+      },
+      {
+        label: "Columbus Electric — 2026 Heat Pump Rebate Application (PDF)",
+        url: "https://www.columbusco-op.org/sites/default/files/Heat%20Pump%20Whole%20House%20Fan%20Evap%20Rebate%20Application%202026.pdf",
+      },
+      {
+        label: "SSVEC — Rebate Programs",
+        url: "https://www.ssvec.org/rebate-programs",
+      },
+      {
+        label: "ED3 — Residential Rebates",
+        url: "https://ed3online.org/energy-services/residential-rebates",
+      },
+      {
+        label: "Garkane Energy — Energy Efficient Rebates",
+        url: "https://www.garkaneenergy.com/energy-efficient-rebates",
+      },
+      {
+        label: "Garkane Energy — Heat Pump Water Heater Application (PDF)",
+        url: "https://www.garkaneenergy.com/sites/default/files/files/Water%20Heater%20application.pdf",
+      },
+      {
+        label: "Garkane Energy — Heat Pump Rebate Application (2023, PDF)",
+        url: "https://www.garkaneenergy.com/sites/default/files/files/ac%20heatpump2023.pdf",
+      },
+      {
+        label: "Dixie Power — Rebates",
+        url: "https://www.dixiepower.com/services/rebates/",
+      },
+      {
+        label: "Trico Electric — Energy Efficiency Loan Program",
+        url: "https://trico.coop/sustainable-programs/energy-efficiency-loan-program/",
+      },
+      {
+        label: "APS — Energy savings options",
+        url: "https://www.aps.com/en/Residential/Save-Money-and-Energy/Your-Energy-Your-Options",
+      },
+      {
+        label: "APS — Assistance Programs",
+        url: "https://www.aps.com/en/Residential/Account/Assistance-Programs",
+      },
+      {
+        label: "City of Flagstaff — Home Weatherization and Energy Rebate Program",
         url: "https://www.flagstaff.az.gov/2912/Home-Weatherization-and-Energy-Rebate-Pr",
       },
       {
-        label:
-          "Arizona Department of Housing \u2014 Weatherization Assistance Program",
+        label: "City of Flagstaff — Switch Together Heat Pump Co-op",
+        url: "https://www.flagstaff.az.gov/5229/Switch-Together-Heat-Pump-Co-op",
+      },
+      {
+        label: "City of Flagstaff — Energy Upgrades for Healthy Homes",
+        url: "https://www.flagstaff.az.gov/4856/Energy-Upgrades-for-Healthy-Homes",
+      },
+      {
+        label: "Arizona Department of Housing — Weatherization Assistance Program",
         url: "https://housing.az.gov/general-public/weatherization-assistance-program",
       },
       {
-        label: "IRS \u2014 25C/25D Termination FAQ",
+        label: "City of Phoenix — Weatherization Assistance Program",
+        url: "https://www.phoenix.gov/administration/departments/nsd/housing-repairs/weatherization.html",
+      },
+      {
+        label: "UniSource — Weatherization income limits",
+        url: "https://www.uesaz.com/weatherization-assistance/",
+      },
+      {
+        label: "SHILA — Home Improvement Loans",
+        url: "https://shilaaz.org/home-improvement/",
+      },
+      {
+        label: "Arizona Corporation Commission — Energy Efficiency Rules Repealed (July 8, 2026)",
+        url: "https://azcc.gov/news/home/2026/07/08/acc-repeals-outdated-electric-energy-efficiency-standards-rules--eliminating-surcharges",
+      },
+      {
+        label: "IRS — 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
       },
     ],
   },

@@ -8,16 +8,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Arizona Heat Pump Rebates 2026: Up to $8,000 HEAR + SRP Cool Cash | Home Energy Basics",
+    "Arizona Heat Pump Rebates 2026: Up to $8,000 if You Qualify | Home Energy Basics",
   description:
-    "Efficiency Arizona HEAR offers up to $8,000. SRP Cool Cash covers up to $1,125. Federal credits ended. Every Arizona heat pump incentive in 2026.",
+    "Efficiency Arizona pays up to $8,000 toward a heat pump if your income qualifies. SRP pays up to $1,125 and TEP up to $720. APS doesn’t list a heat pump rebate.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/az",
   },
   openGraph: {
-    title: "Arizona Heat Pump Rebates 2026",
+    title: "Arizona Heat Pump Rebates 2026: Up to $8,000 if You Qualify",
     description:
-      "Efficiency Arizona HEAR up to $8,000, SRP Cool Cash up to $1,125 — the complete guide to Arizona heat pump incentives after federal credits expired.",
+      "Efficiency Arizona pays up to $8,000 toward a heat pump if your income qualifies. SRP pays up to $1,125 and TEP up to $720. APS doesn’t list a heat pump rebate.",
     url: "https://homeenergybasics.com/heat-pumps/states/az",
     type: "article",
     publishedTime: "2026-03-23T11:16:55-05:00",
@@ -36,6 +36,72 @@ const articleJsonLd = {
   mainEntityOfPage: "https://homeenergybasics.com/heat-pumps/states/az",
 };
 
+const utilityRebates: { utility: string; area: string; rebate: string; rules: string; ends: string }[] = [
+  {
+    utility: "SRP",
+    area: "Phoenix area",
+    rebate: "$75–$225 a ton, up to $1,125",
+    rules: "15.2 SEER2; replace or add to a central heat pump or central AC; existing homes only; Arizona-licensed contractor; apply within 6 months",
+    ends: "Install before April 30, 2027",
+  },
+  {
+    utility: "TEP",
+    area: "Tucson area",
+    rebate: "Up to $720; mini-split up to $100 a ton",
+    rules: "Must replace an older unit that still works, or an AC that doesn’t; participating contractor takes it off the price",
+    ends: "No date given",
+  },
+  {
+    utility: "UniSource",
+    area: "Electric customers in Mohave and Santa Cruz counties",
+    rebate: "Up to $450",
+    rules: "ENERGY STAR; participating contractor takes it off the price",
+    ends: "No date given",
+  },
+  {
+    utility: "Mohave Electric",
+    area: "Bullhead City area",
+    rebate: "$200–$2,000; mini-split $200–$500",
+    rules: "Meant for lower-income homeowners; the heat pump pays $200 at 15 SEER, $750 at 16, $1,500 at 17 and $2,000 at 18 or higher; call (928) 763-1100 to see if you qualify; apply within 1 year of installation",
+    ends: "No date given",
+  },
+  {
+    utility: "Columbus Electric",
+    area: "Part of southeastern Arizona",
+    rebate: "$500 up to 1.5 tons; $1,500 above 1.5 tons; ground-source $250–$500 a ton; air-to-water $500 a ton",
+    rules: "ENERGY STAR 6.1 or 7.8 HSPF2, so ask which applies; mini-splits capped at half the equipment cost; $500 more for a ducted system paired with gas or propane heat, if the heat pump covers at least half the heated area down to 17°F; apply within 90 days of purchase",
+    ends: "No date given",
+  },
+  {
+    utility: "SSVEC",
+    area: "Part of southeastern Arizona",
+    rebate: "$500 all-electric; $200 paired with a gas furnace",
+    rules: "15.2 SEER2 and 7.5 HSPF2, or 14.3 and 6.7 for an all-in-one packaged unit; mini-splits need at least 2 tons; the $200 rebate needs a furnace at least 81% efficient, and an invoice signed by your contractor saying the outside thermistor is set at 30 degrees; apply within 60 days of installation",
+    ends: "No date given",
+  },
+  {
+    utility: "ED3",
+    area: "City of Maricopa area",
+    rebate: "$350–$500 per new HVAC unit",
+    rules: "16 SEER2 or higher; home must be more than 5 years old; licensed contractor; one per home; extra rules for mini-splits; lower-income homes may get up to 50% more; apply within 60 days of purchase",
+    ends: "Buy and install in the same calendar year, while money lasts",
+  },
+  {
+    utility: "Garkane",
+    area: "Part of north-central Arizona",
+    rebate: "$100 a ton; ground-source $400 a ton",
+    rules: "16 SEER for most home systems; load calculation and receipt required. These amounts come from a 2023 form, so confirm them",
+    ends: "No date given",
+  },
+  {
+    utility: "Dixie Power",
+    area: "Part of northern Arizona",
+    rebate: "$200 a ton",
+    rules: "New homes only; at least 14 SEER and 2 tons; apply within 60 days of installation",
+    ends: "No date given",
+  },
+];
+
 export default function ArizonaPage() {
   const azIncentive = incentives.AZ;
   const formattedDate = formatDate(azIncentive.lastVerified);
@@ -49,39 +115,47 @@ export default function ArizonaPage() {
         name: "What heat pump rebates are available in Arizona in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Arizona heat pump rebates in 2026 come from two main sources: the Efficiency Arizona HEAR program (up to $8,000 per heat pump for households below 150% AMI) and utility rebates. Efficiency Arizona moved to new program guidelines on September 1, 2026: gas-to-electric projects no longer qualify, replacing an existing electric system or an existing heat pump does, and a heat pump no longer has to be the home's primary heating and cooling source. The cutoff keys on when a rebate reservation was secured, not when you applied. SRP offers up to $225 per ton through Cool Cash, while TEP offers up to $720. APS discontinued its AC and heat pump equipment rebates effective January 1, 2026. Federal tax credits under Sections 25C and 25D expired December 31, 2025.",
+          text: "Efficiency Arizona, the state’s rebate program, pays up to $8,000 if your household earns 150% of the area median income or less. Your electric utility may pay too: up to $1,125 from SRP, up to $720 from TEP, up to $450 from UniSource, and $500 for an all-electric heat pump from SSVEC. Columbus Electric, Mohave Electric, ED3 and Garkane also have rebates, and Dixie Power has one for new homes. APS doesn’t list one. Federal tax credits ended December 31, 2025.",
         },
       },
       {
         "@type": "Question",
-        name: "Can I stack Efficiency Arizona HEAR rebates with utility rebates?",
+        name: "Can I get a rebate if I heat with gas, propane or oil?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Efficiency Arizona HEAR rebates can be combined with utility rebates from SRP, TEP, or UniSource. However, HEAR and the upcoming HOMES program cannot both apply to the same individual measure. A low-income household in SRP territory could receive up to $11,375 by combining HEAR with SRP Cool Cash for a heat pump and heat pump water heater.",
+          text: "Yes, as long as the heat pump isn’t replacing that heat. Efficiency Arizona can help pay for a heat pump you add while keeping your gas furnace, but it can’t pay to remove or replace the furnace. Utilities set their own rules. Columbus Electric’s application, for example, includes natural gas and propane heat among the systems you can replace.",
         },
       },
       {
         "@type": "Question",
-        name: "Do heat pumps make sense in Arizona's hot climate?",
+        name: "Can I combine Efficiency Arizona with a utility rebate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Heat pumps use the same vapor-compression cycle as traditional air conditioners for cooling, so they cool just as effectively. The advantage is they also provide efficient heating in winter — important because Phoenix design temperatures drop to 38°F and Tucson to 31°F. For northern Arizona cities like Flagstaff (design temp 3.9°F), cold-climate rated heat pumps are essential. About 60% of Arizona homes already heat with electricity, making heat pumps a direct efficiency upgrade.",
+          text: "Often, yes. Efficiency Arizona allows its rebate to be combined with utility rebates, depending on each program’s rules, as long as the total isn’t more than the project cost. Ask both programs before you sign a contract.",
         },
       },
       {
         "@type": "Question",
-        name: "Who administers Arizona's HEAR program?",
+        name: "Does APS offer a heat pump rebate?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "The Efficiency Arizona HEAR program is administered by the Arizona Governor's Office of Resiliency and funded from Arizona's roughly $153 million federal Home Energy Rebates allocation \u2014 about half of which funds HEAR, with the rest reserved for the HOMES program. It operates through qualified contractors and participating retailers statewide. The federal deadline for spending the funds is September 30, 2031, but the Governor's Office of Resiliency says funding is anticipated to be available through 2029. Applications are processed at efficiencyarizona.com.",
+          text: "APS doesn’t list a heat pump rebate on its website. It does list up to $85 off a smart thermostat, and limited-income homeowners may qualify for help to fix or replace a broken air conditioner. APS customers can still apply to Efficiency Arizona if their income qualifies.",
         },
       },
       {
         "@type": "Question",
-        name: "Why did APS stop offering heat pump rebates?",
+        name: "When will HOMES rebates open in Arizona?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Arizona Public Service discontinued its AC rebate, its smart thermostat rebate and its Home Performance with ENERGY STAR Checkup rebates effective January 1, 2026, following Arizona Corporation Commission Decision No. 81584. APS customers in the Phoenix metro area currently have no utility rebate on a new heat pump itself. Income-qualifying APS customers can still access Efficiency Arizona HEAR rebates, and the upcoming HOMES program will serve all income levels.",
+          text: "The state planned to launch HOMES in November 2026, but Efficiency Arizona’s HOMES page doesn’t say it has opened. The U.S. Department of Energy says HOMES is for all income levels, so it could help if you earn too much for Efficiency Arizona’s current rebates. Call (480) 866-7788 to ask whether it’s open and covers your income.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Do heat pumps make sense in Arizona?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. One heat pump both cools and heats your home, so it can take the place of an air conditioner and an electric furnace. In colder places such as Flagstaff, ask for a model rated for cold climates.",
         },
       },
     ],
@@ -105,7 +179,7 @@ export default function ArizonaPage() {
             Arizona Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Arizona&apos;s heat pump incentives changed dramatically in 2026. Federal tax credits are gone, but the state&apos;s Efficiency Arizona program now offers up to <strong>$8,000</strong> per heat pump for income-qualified households. Utility rebates vary widely — SRP&apos;s Cool Cash program offers up to <strong>$1,125</strong> for a 5-ton variable-capacity system, while APS ended its AC and heat pump rebates entirely. Efficiency Arizona&apos;s own rules changed on <strong>September 1, 2026</strong>: gas-to-electric projects no longer qualify, and a heat pump no longer has to be the home&apos;s primary heating and cooling source. This guide covers all major Arizona heat pump incentives available in 2026, including Efficiency Arizona HEAR, SRP Cool Cash, TEP, and the City of Flagstaff program. Here&apos;s what&apos;s actually available.
+            Efficiency Arizona, the state&apos;s rebate program, pays up to <strong>$8,000</strong> toward a heat pump if your household earns 150% of the area median income or less. Your electric utility may pay too, such as up to <strong>$1,125</strong> from SRP or up to <strong>$720</strong> from TEP. APS doesn&apos;t list a heat pump rebate, and Flagstaff&apos;s program is closed until July 1, 2027. This page leaves out some co-ops and city utilities, so ask yours.
           </p>
           <p className="text-sm text-gray-500">
             {azIncentive.lastUpdated === azIncentive.lastVerified ? (
@@ -130,223 +204,176 @@ export default function ArizonaPage() {
       {/* 3. SHORT VERSION */}
       <section className="py-8">
         <div className="container-narrow">
-          <h2 id="short-version" className="text-2xl font-bold text-gray-900 mb-4">Short version</h2>
+          <h2 id="short-version" className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Efficiency Arizona HEAR — up to $8,000 per heat pump</p>
-              <p className="text-sm text-green-900">Point-of-sale rebate for households below 150% of Area Median Income (AMI) upgrading from existing electric equipment — since 26-2, gas, propane, and oil <em>replacements</em> no longer qualify, though adding a heat pump alongside a gas furnace still does. Applications are still being accepted — Arizona put this into its own guidelines for reservations made on or after <strong>September 1, 2026</strong>, and loosened a separate rule at the same time: a heat pump no longer has to be the home&apos;s primary heating and cooling source. Covers 100% of costs for below 80% AMI, 50% for 80–150% AMI. Must use a qualified contractor and apply before installation.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Efficiency Arizona pays up to $8,000</p>
+              <p className="text-sm text-green-900">It covers up to the full product cost if you earn less than 80% of the area median income (AMI), or half from 80% to 150% AMI, with an $8,000 limit either way. You must own and live in the home, and your rebate must be reserved before work starts.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ SRP Cool Cash — up to $225 per ton</p>
-              <p className="text-sm text-green-900">Salt River Project offers $75–$225 per ton depending on compressor type. A 5-ton variable-capacity heat pump yields <strong>$1,125</strong>. Plus <strong>$500</strong> for a heat pump water heater. Available to all SRP customers.</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Some utilities pay too</p>
+              <p className="text-sm text-green-900">SRP pays $75–$225 a ton, up to $1,125. TEP pays up to $720, UniSource up to $450, and SSVEC $500 for an all-electric heat pump. Columbus Electric pays $1,500 for systems above 1.5 tons. Mohave Electric pays $200–$2,000, meant for lower-income homeowners.</p>
             </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Total potential: $1,625 (above 150% AMI) to $11,375+ (below 80% AMI)</p>
-              <p className="text-sm text-green-900">$1,625 (above 150% AMI, SRP territory) to $11,375+ (below 80% AMI). Full electrification packages through HEAR can reach ~$14,000 total incentives including electrical panel and wiring upgrades.</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">&#9888; You can&apos;t use Efficiency Arizona to replace gas heat</p>
+              <p className="text-sm text-amber-900">Its rules changed September 1, 2026. It can&apos;t pay to replace gas, propane or oil heat, but you can keep that system and add a heat pump.</p>
+            </div>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">&#9888; APS and Flagstaff</p>
+              <p className="text-sm text-amber-900">APS doesn&apos;t list a heat pump rebate. Flagstaff&apos;s city rebate is out of money until July 1, 2027. If your income qualifies, you can still apply to Efficiency Arizona.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
-              <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
-              <p className="text-sm text-red-900">Section 25C and Section 25D both ended December 31, 2025. No federal tax credit is available for any heat pump — air-source or geothermal — installed in 2026.</p>
+              <p className="font-semibold text-red-800 mb-1">&#10007; Federal tax credits have ended</p>
+              <p className="text-sm text-red-900">Nothing installed after December 31, 2025 qualifies.</p>
             </div>
-            <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">⚠ Above 150% AMI + APS territory = no rebates currently available</p>
-              <p className="text-sm text-amber-900">APS discontinued its AC and heat pump rebates in 2026 and HEAR is income-restricted. If you&apos;re above 150% AMI in APS territory, your only path is the HOMES program, which will serve all income levels with performance-based rebates up to $4,000 — but it has not launched and no launch date has been announced. (One exception: Flagstaff residents qualify for the city&apos;s rebate program at every income level.)</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">&#9888; Earn more than 150% AMI? Ask about HOMES</p>
+              <p className="text-sm text-amber-900">The U.S. Department of Energy says this rebate program is for all income levels. Arizona planned to launch it in November 2026, but Efficiency Arizona&apos;s HOMES page doesn&apos;t say it has opened. Call (480) 866-7788 to ask.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 4. FEDERAL EXPIRED */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 id="federal-expired" className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits are gone</h2>
-          <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
-            <p className="text-red-900 leading-relaxed">
-              <strong>Section 25C</strong> (Energy Efficient Home Improvement Credit) and <strong>Section 25D</strong> (Residential Clean Energy Credit) were both repealed effective December 31, 2025, under the One Big Beautiful Bill Act. These credits were originally scheduled to run through 2032–2034 under the Inflation Reduction Act but were terminated roughly seven years early. There is no &quot;placed in service&quot; exception — a heat pump purchased in 2025 but installed in 2026 does not qualify. No replacement legislation has been introduced as of June 2026.
-            </p>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The only surviving clean energy tax credits apply to <strong>commercial and third-party-owned systems</strong> under the Section 48E Investment Tax Credit — not to homeowner-purchased equipment. For more details, see our{" "}
-            <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
-              complete guide to federal heat pump tax credit changes
-            </Link>.
-          </p>
-        </div>
-      </section>
-
-      {/* 5. HEAR / PRIMARY PROGRAM */}
+      {/* 4. EFFICIENCY ARIZONA (HEAR) */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 id="hear-program" className="text-2xl font-bold text-gray-900 mb-4">Efficiency Arizona HEAR program</h2>
+          <h2 id="hear-program" className="text-2xl font-bold text-gray-900 mb-4">Efficiency Arizona: up to $8,000 for a heat pump</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Arizona&apos;s Home Electrification and Appliance Rebates (HEAR) program — branded <strong>Efficiency Arizona</strong> — is the largest heat pump incentive currently operating in the state. Administered by the Arizona Governor&apos;s Office of Resiliency, it is funded from Arizona&apos;s roughly <strong>$153 million</strong> federal Home Energy Rebates allocation — about half of which funds HEAR, with the rest reserved for the HOMES program. The program launched in late 2024. The federal deadline for spending the funds is <strong>September 30, 2031</strong>, but the Governor&apos;s Office says funding is anticipated to be available <strong>through 2029</strong>. As of June 30, 2026, the program had issued <strong>1,415 rebates</strong> statewide, investing <strong>$4,754,936</strong> and saving an estimated 532,928 kWh, with more than 75% going to low-income households.
+            Efficiency Arizona is the state&apos;s version of the federal HEAR rebate program. The Governor&apos;s Office of Resiliency runs it. The program says rebates are available through 2031, as long as the money lasts. Your contractor takes the rebate off the invoice, so you don&apos;t wait for a check.
           </p>
 
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ New guidelines apply from September 1, 2026 — and they key on your reservation, not your application</p>
-            <p className="text-sm text-amber-900">The Governor&apos;s Office of Resiliency announced revised Efficiency Arizona guidelines on July 21, 2026. <strong>The program is still open and still taking applications</strong> — what changed is the rules, not availability. Efficiency Arizona&apos;s own banner puts it as applications still being accepted, but they must meet the new program guidelines. <strong>Every rebate reservation made on or after September 1, 2026 falls under the new rules.</strong> Two earlier dates closed out the old ones: <strong>August 1</strong> was the last day to apply under the previous guidelines for a gas-to-electric project, and <strong>August 28</strong> was the final day to secure a reservation — which required an approved application, a completed home assessment where one was required, and an approved contractor scope of work. Installation, redemption and payment can still happen after August for reservations secured by that date. The distinction is the part that catches people: applying in July was not enough. If you applied but never reached an approved reservation by August 28, your project is under the new guidelines.</p>
-          </div>
-
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-2">What the new guidelines change — and what they do not</p>
-            <ul className="text-sm text-blue-900 space-y-1 list-disc pl-5">
-              <li><strong>No more fuel switching.</strong> No rebates for replacing gas appliances with electric ones, matching DOE Program Notice 26-2.</li>
-              <li><strong>Electric-to-electric only.</strong> Rebates apply when replacing existing electric appliances — and existing heat pumps count.</li>
-              <li><strong>Expanded heat pump flexibility.</strong> A heat pump no longer has to serve as the home&apos;s primary heating and cooling source. This is the one change that widens eligibility rather than narrowing it.</li>
-              <li><strong>Weatherization standards.</strong> Insulation and air sealing standards may now be required alongside a heat pump project.</li>
-              <li><strong>A gas furnace does not disqualify you.</strong> The program will still rebate a heat pump <em>added</em> alongside a fossil-fuel appliance — what it will not do is pay to replace or remove the gas heat source. This is the practical payoff of the flexibility change above, and it is the case most Arizona households with gas heat get wrong.</li>
-            </ul>
-            <p className="text-sm text-blue-900 mt-3">Unchanged: the qualified product list and the maximum rebate amounts below; replacing standard electric HVAC, electric water heaters or electric dryers with heat pump alternatives; wiring and panel upgrades, which still have to pair with an eligible appliance rebate; and retail purchase options. The program runs through 2031, pending funding.</p>
-          </div>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts</h3>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Measure</th>
-                  <th className="text-left p-3 font-semibold">Maximum rebate</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Heat pump (space heating/cooling), ENERGY STAR certified</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump water heater, ENERGY STAR certified</td>
-                  <td className="p-3 font-semibold">$1,750</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Electrical panel/breaker box (only with qualified appliance)</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Electric wiring (only with qualified appliance)</td>
-                  <td className="p-3 font-semibold">$2,500</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Insulation, air sealing, ventilation</td>
-                  <td className="p-3 font-semibold">$1,600</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump clothes dryer, ENERGY STAR certified</td>
-                  <td className="p-3 font-semibold">$840</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Electric cooking appliance, ENERGY STAR certified</td>
-                  <td className="p-3 font-semibold">$840</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3"><strong>Total per household</strong></td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Income eligibility</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">How much of the cost it covers</h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Household income</th>
-                  <th className="text-left p-3 font-semibold">Coverage</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Below 80% of Area Median Income (AMI)</td>
-                  <td className="p-3 font-semibold">100% of project costs (up to per-item caps)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">80–150% AMI</td>
-                  <td className="p-3 font-semibold">50% of project costs (up to per-item caps)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 text-gray-500">Above 150% AMI</td>
-                  <td className="p-3 text-gray-500">Not eligible for HEAR</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p className="text-gray-700 leading-relaxed mb-4">
-            HEAR operates as a <strong>point-of-sale rebate</strong> — the discount appears directly on the contractor&apos;s invoice, not as a post-purchase reimbursement. Projects must be approved before installation begins; completed or in-progress projects are not eligible. Under DOE Program Notice 26-2, effective May 29, 2026, the heat pump rebate applies when upgrading from existing electric equipment — an electric furnace, boiler, baseboard units, an existing AC, or an older heat pump — to more efficient electric equipment, and new construction remains eligible. Replacing a gas, propane, or oil system no longer qualifies for HEAR. Arizona wrote this into its own guidelines for reservations made on or after September 1, 2026, and the program&apos;s own FAQ confirms that replacing an <strong>existing heat pump</strong> with a more efficient one qualifies.
-          </p>
-
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Rebates reach you through <strong>two pathways</strong>, and which one applies depends on the measure. The <strong>contractor pathway</strong> runs through a Qualified Contractor, who applies the rebate directly to your invoice. The <strong>retail pathway</strong> lets you buy at a participating retailer using an approved coupon, and it covers only <strong>heat pump water heaters, heat pump clothes dryers, and electric cooking appliances</strong>. <strong>Heat pumps themselves are contractor-only</strong> — there is no retail route for a space-heating heat pump, so a Qualified Contractor is required for the $8,000 rebate. Electrical panel and wiring rebates are not standalone either: both are eligible only alongside a qualifying appliance installation. One more scope limit: the program currently serves <strong>homeowners who live in their own home</strong>. Renters and multifamily owners are named for future phases, not this one.
-          </p>
-
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">The 150% AMI cliff is the defining feature of Arizona&apos;s incentive landscape</p>
-            <p className="text-sm text-blue-900">Because federal credits are gone and APS dropped its rebates, households above 150% AMI in APS territory — outside Flagstaff — currently have access to zero heat pump incentives. The upcoming HOMES program will partially address this gap by offering performance-based rebates up to $4,000 at all income levels.</p>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. HOMES / SECONDARY */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 id="homes-program" className="text-2xl font-bold text-gray-900 mb-4">HOMES program — pending launch</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Arizona&apos;s Home Efficiency Rebates (HOMES) program has <strong>not yet launched</strong> as of September 2026, and no launch date has been announced — the Governor&apos;s Office of Resiliency&apos;s most recent timeline statement (May 2026) covers only HEAR&apos;s expansion to multifamily units &quot;in the coming months.&quot; Unlike HEAR, HOMES uses a whole-home performance approach and will be available to <strong>all income levels</strong> — making it the first Arizona incentive available to above-150% AMI households since federal credits expired.
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Household income</th>
-                  <th className="text-left p-3 font-semibold">Expected maximum (modeled pathway)</th>
+                  <th className="text-left p-3 font-semibold">Heat pump rebate</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Below 80% AMI</td>
-                  <td className="p-3 font-semibold">Up to $8,000</td>
+                  <td className="p-3 font-semibold">Up to the full product cost, with an $8,000 limit</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">80–150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3">80% to 150% AMI</td>
+                  <td className="p-3 font-semibold">Half the product cost, with an $8,000 limit</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Above 150% AMI</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3">Not eligible</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            AMI depends on where you live and how many people are in your household. You may also qualify if someone in your home is enrolled in a program such as AHCCCS, SNAP, SSI, LIHEAP, Lifeline or free school lunch. The program puts the average cost of a qualifying heat pump at <strong>$13,263</strong>. After the full $8,000, that leaves <strong>$5,263</strong>. At half the cost, it leaves <strong>$6,631.50</strong>. A utility rebate could lower either one. The program says you also cover taxes and installation fees, so ask your contractor what counts toward the rebate and what doesn&apos;t.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Main rules</h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-6">
+            <li><strong>What the heat pump can do:</strong> replace an electric furnace, electric baseboard heat or a less efficient heat pump, or be added to the system you already have.</li>
+            <li><strong>Gas, propane and oil heat:</strong> the program can&apos;t pay to replace it. You can keep it and add a heat pump, and the heat pump doesn&apos;t have to be your main system.</li>
+            <li><strong>Insulation:</strong> you may have to add insulation or air sealing as part of the project.</li>
+            <li><strong>Equipment:</strong> the heat pump must be ENERGY STAR certified.</li>
+            <li><strong>Contractor:</strong> you must use an Efficiency Arizona Qualified Contractor. Store coupons only cover water heaters, dryers and cooking appliances.</li>
+            <li><strong>Timing:</strong> projects that are already finished don&apos;t qualify. Before work starts, get confirmation that your rebate is reserved. That takes an approved application, a home assessment if one is required, and an approved scope of work from your contractor.</li>
+            <li><strong>Who can apply:</strong> homeowners who live in the home. Renters and apartment owners can&apos;t apply yet. The state planned to add apartment buildings in fall 2026 and rental homes in 2027, so ask if that&apos;s you.</li>
+          </ul>
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-8">
+            <p className="font-semibold text-amber-800 mb-1">&#9888; Replacing an old heat pump? It can qualify now</p>
+            <p className="text-sm text-amber-900">Some older pages on the program&apos;s website still say homes with a heat pump aren&apos;t eligible. Its current rules say a more efficient replacement can get a rebate. Confirm yours at (480) 866-7788 before you sign.</p>
+          </div>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Other upgrades it helps pay for</h3>
+          <div className="overflow-x-auto mb-4">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Upgrade</th>
+                  <th className="text-left p-3 font-semibold">Most it pays</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Electrical panel, with a qualifying appliance</td>
+                  <td className="p-3 font-semibold">$4,000</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Electric wiring, with a qualifying appliance</td>
+                  <td className="p-3 font-semibold">$2,500</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3 font-semibold">$1,750</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Insulation, air sealing and ventilation combined</td>
+                  <td className="p-3 font-semibold">$1,600</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump clothes dryer</td>
+                  <td className="p-3 font-semibold">$840</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Electric stove, cooktop, range or oven</td>
+                  <td className="p-3 font-semibold">$840</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            HOMES requires modeled energy savings of 20% or greater (modeled pathway) or measured savings of 15% or greater (measured pathway). HEAR and HOMES can be combined for different measures in the same home but cannot both apply to the same individual measure.
+            The most one household can get is <strong>$14,000</strong>, including the heat pump. Water heaters, dryers and cooking appliances must replace electric ones, not gas.
           </p>
         </div>
       </section>
 
-      {/* 7. UTILITY PROGRAMS */}
-      <section className="py-12">
+      {/* 5. UTILITY REBATES */}
+      <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 id="utility-rebates" className="text-2xl font-bold text-gray-900 mb-4">Utility rebates by service territory</h2>
+          <h2 id="utility-rebates" className="text-2xl font-bold text-gray-900 mb-4">Arizona heat pump rebates by utility</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebate availability in Arizona varies dramatically by service territory. SRP customers retain meaningful rebates while APS customers have none on the equipment itself.
+            Find the company on your electric bill. You can only use the rebate from the utility that serves your home.
           </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">APS — AC and heat pump rebates discontinued</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Arizona Public Service discontinued its AC rebate, its smart thermostat rebate and its Home Performance with ENERGY STAR Checkup rebates effective January 1, 2026, following Arizona Corporation Commission Decision No. 81584. No replacement equipment rebate has been announced. APS still lists some smaller offers on its rebates page — duct sealing, insulation, a water heater timer, and Cool Rewards thermostat bill credits — so it is worth checking aps.com/rebates for anything outside the heat pump itself.
-          </p>
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: assuming APS still offers heat pump rebates</p>
-            <p className="text-sm text-amber-900">Many contractors and third-party sites still list APS rebates that no longer exist. The APS equipment rebate on a new AC or heat pump ended January 1, 2026. If you&apos;re an APS customer, your options are Efficiency Arizona HEAR (if income-qualified), the City of Flagstaff rebate (if you live in Flagstaff), or waiting for the HOMES program launch.</p>
+          <div className="overflow-x-auto mb-4">
+            <table className="min-w-full text-sm bg-white">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Utility</th>
+                  <th className="text-left p-3 font-semibold">Heat pump rebate</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
+                  <th className="text-left p-3 font-semibold">Ends</th>
+                </tr>
+              </thead>
+              <tbody>
+                {utilityRebates.map((row) => (
+                  <tr key={row.utility} className="border-b align-top">
+                    <td className="p-3">
+                      <span className="font-semibold">{row.utility}</span>
+                      <span className="block text-xs text-gray-500">{row.area}</span>
+                    </td>
+                    <td className="p-3 font-semibold">{row.rebate}</td>
+                    <td className="p-3">{row.rules}</td>
+                    <td className="p-3">{row.ends}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            If your utility isn&apos;t listed, such as Navopache or Graham County Electric, call and ask about heat pump rebates, income limits and deadlines.
+          </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">SRP Cool Cash — active through April 30, 2027</h3>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">SRP Cool Cash</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            SRP pays by the ton, and the compressor type sets the rate. Every type needs at least 15.2 SEER2.
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="min-w-full text-sm bg-white">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Compressor type</th>
-                  <th className="text-left p-3 font-semibold">Minimum SEER2</th>
                   <th className="text-left p-3 font-semibold">Rebate per ton</th>
                   <th className="text-left p-3 font-semibold">5-ton system</th>
                 </tr>
@@ -354,197 +381,195 @@ export default function ArizonaPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Single-stage</td>
-                  <td className="p-3">15.2</td>
                   <td className="p-3 font-semibold">$75</td>
                   <td className="p-3">$375</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Multi-stage</td>
-                  <td className="p-3">15.2</td>
                   <td className="p-3 font-semibold">$150</td>
                   <td className="p-3">$750</td>
                 </tr>
-                <tr className="border-b bg-green-50">
+                <tr className="border-b">
                   <td className="p-3">Variable-capacity</td>
-                  <td className="p-3">15.2</td>
                   <td className="p-3 font-semibold">$225</td>
                   <td className="p-3">$1,125</td>
                 </tr>
-                <tr className="border-b bg-green-50">
+                <tr className="border-b">
                   <td className="p-3">Inverter-driven mini-split</td>
-                  <td className="p-3">15.2</td>
                   <td className="p-3 font-semibold">$225</td>
-                  <td className="p-3">—</td>
+                  <td className="p-3">Depends on size</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            SRP also offers a <strong>$500</strong> rebate for heat pump water heaters with a UEF of 2.8 or better, limited to one HPWH rebate per customer every 10 years. Both programs require installation by an Arizona-licensed contractor. Cool Cash systems must replace or supplement an existing central heat pump or central AC — on split systems, both the air handler and the condensing unit must be replaced — and single-stage systems require Manual J load calculations with the application. Applications must be submitted within 6 months of installation, with a limit of 5 cooling-system rebates per customer. There are no income-qualified tiers — Cool Cash is available to all SRP customers.
+          <p className="text-gray-700 leading-relaxed mb-8">
+            On a split system, you must replace both the indoor air handler and the outdoor unit. A single-stage system also needs a Manual J load calculation. Your application must include an SRP contractor agreement signed by your contractor. If you replace more than one system, send a separate application for each, up to five per customer. Garages, window units and new homes don&apos;t qualify. SRP can change or cancel the rebate at any time, so confirm it at (602) 264-3108 before you buy.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">TEP — Efficient Home Program</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Tucson Electric Power offers up to <strong>$720</strong> for a high-efficiency heat pump installation and <strong>$400</strong> for a heat pump water heater equipped with a wireless programmable timer, which you must agree to program so the unit does not run from 4–7 PM. Mini-split heat pumps qualify for up to <strong>$100 per ton</strong>. The program uses instant rebates through participating Trade Ally contractors.
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">APS</h3>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            APS doesn&apos;t list a heat pump rebate on its website. If a contractor or an older web page mentions one, ask APS before you count on it. APS does list up to <strong>$85</strong> off a smart thermostat bought through its online marketplace. Limited-income homeowners may also qualify for help to fix or replace a broken air conditioner (see below).
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">UniSource Energy Services</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            UniSource operates a parallel Efficient Home Program with lower rebate levels: up to <strong>$450</strong> for a heat pump. UniSource serves parts of northern and southern Arizona including portions of Santa Cruz and Mohave counties.
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">City of Flagstaff: closed until July 1, 2027</h3>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            The city&apos;s 2026–27 money is gone. It says more will be available July 1, 2027, for projects finished on or after that date. The 2026–27 rebate paid 5% to 25% of the cost, depending on income. The limit was $2,000 for a heat pump used as the main heat, or $1,500 for one that shares the job with another system. A heat pump used as the main heat also needed a home energy audit. Ask the city for the 2027–28 amounts and rules before you install anything. The city also works with Switch Together, a group discount program for heat pumps, which is taking names for future rounds.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Southwest Gas</h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            As a natural gas utility, Southwest Gas offers <strong>no heat pump or electrification rebates</strong>. Its rebate program exclusively promotes gas appliance efficiency.
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Trico: a loan instead of a rebate</h3>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            Trico Electric serves communities around Tucson. It offers a <strong>1.99%</strong> loan that you repay on your electric bill, and it can cover an electric heat pump or a switch from gas to electric. You need a credit score of at least 620, or 701 and a lien for a loan above $10,000.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">City of Flagstaff — Home Weatherization and Energy Rebate Program</h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            No Arizona city or county other than Flagstaff offers direct financial rebates for heat pump installations. For the FY26–27 cycle (work completed July 1, 2026 through June 30, 2027), Flagstaff offers up to <strong>$2,000</strong> for a primary-source heat pump or <strong>$1,500</strong> for a non-primary-source installation — down from $3,000/$2,500 in the prior cycle — through a sliding income-based scale: 25% of project cost for the lowest income tier, 15% for the middle tier, and 5% for the highest, meaning all income levels qualify at some percentage. Both homeowners and renters (with landlord authorization) are eligible, limited to one heat pump rebate per household. Heat pumps must be <strong>cold climate rated</strong> and listed on the NEEP Product List; air-to-water heat pumps on the city&apos;s qualified product list are also eligible. Primary-source rebates additionally require a BPI energy audit showing the home meets minimum weatherization standards (air sealing, attic and crawl space insulation, duct sealing).
-          </p>
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Flagstaff is nearly out of money for this cycle</p>
-            <p className="text-sm text-amber-900">The FY25–26 cycle exhausted 100% of its funding by March 25, 2026 — months before the fiscal year ended. The FY26–27 cycle opened July 1, 2026 and is going the same way: the city&apos;s funding tracker showed <strong>$10,186.73 remaining</strong> as of September 15, 2026, down from $41,670 in mid-July. Funds are awarded first-come, first-served. Check the tracker on the city&apos;s program page before you count on this rebate.</p>
-          </div>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump water heaters have separate rebates</h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed">
+            <li><strong>SRP:</strong> $500 for an ENERGY STAR model rated at least 2.8 UEF. Your home must have had SRP service for more than a year, and a licensed plumbing contractor must install it before April 30, 2027. Apply within six months.</li>
+            <li><strong>TEP:</strong> $400, as a credit on your bill, for water heaters bought and installed in 2024–2026. It must be an ENERGY STAR model, put in by a licensed installer with a permit, with a Wi-Fi timer set to keep it off from 3 to 7 p.m. TEP hasn&apos;t posted 2027 terms yet, so ask before you buy.</li>
+            <li><strong>Garkane:</strong> $350. Apply before you buy, because the co-op has to approve it first. The model must meet the Northern Climate Specification, and your paperwork is due within 180 days of installation.</li>
+            <li><strong>ED3:</strong> up to $250 for an ENERGY STAR model rated at least 2.8 UEF, in a home more than 5 years old. Use a licensed contractor, buy and install it in the same calendar year, and apply within 60 days of purchase.</li>
+            <li><strong>SSVEC:</strong> $100 for an electric storage water heater rated at least 0.93 UEF. Ask whether your heat pump model counts, and apply within 60 days of installation.</li>
+          </ul>
         </div>
       </section>
 
-      {/* 9. STACKING */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 id="stacking" className="text-2xl font-bold text-gray-900 mb-4">How programs stack</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Efficiency Arizona HEAR rebates can be combined with utility rebates from SRP, TEP, or UniSource — the program explicitly allows &quot;stacking,&quot; with the condition that total rebates and discounts may not exceed the total project cost. HEAR and HOMES cannot stack on the same measure but can apply to different measures in the same home. Federal credits are no longer available.
-          </p>
-          <div className="space-y-4 mb-8">
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — heat pump + HPWH (SRP territory)</p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>Efficiency Arizona HEAR: $0 (not eligible)</li>
-                <li>SRP Cool Cash (5-ton variable): $1,125</li>
-                <li>SRP HPWH rebate: $500</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$1,625</p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">80–150% AMI — heat pump + HPWH (SRP territory)</p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>Efficiency Arizona HEAR (50% of $10,000 install): $5,000</li>
-                <li>HEAR HPWH (50% of $3,000 install): $1,500</li>
-                <li>SRP Cool Cash (5-ton variable): $1,125</li>
-                <li>SRP HPWH rebate: $500</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,125</p>
-            </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — heat pump + HPWH (SRP territory)</p>
-              <ul className="text-sm text-green-900 space-y-1">
-                <li>Efficiency Arizona HEAR (100% of costs): up to $8,000</li>
-                <li>HEAR HPWH (100% of costs): up to $1,750</li>
-                <li>SRP Cool Cash (5-ton variable): $1,125</li>
-                <li>SRP HPWH rebate: $500</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,375</p>
-            </div>
-          </div>
-
-          <div className="bg-gray-100 rounded-lg p-5 mb-4">
-            <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">For a typical ducted heat pump installation ($8,000–$12,000 before incentives), with HEAR figures assuming an upgrade from existing electric equipment: above 150% AMI in SRP territory, expect <strong>$6,875–$10,875 out of pocket</strong> after SRP Cool Cash. At 80–150% AMI with SRP, expect <strong>$2,875–$4,875</strong> after HEAR covers half the project cost and Cool Cash is applied. Below 80% AMI, out-of-pocket costs can approach <strong>$0</strong> when project costs fall within the rebate caps — though the program&apos;s own published figures show an average qualified heat pump project costing <strong>$13,263</strong>, leaving roughly <strong>$5,263</strong> out of pocket after the $8,000 cap — that figure works from the program&apos;s own average project cost rather than the range above, and before any utility rebate. In APS territory, above 150% AMI, expect to pay <strong>full price</strong> until HOMES launches.</p>
-          </div>
-          <p className="text-sm text-gray-500">
-            Arizona has no state tax credit for heat pumps and no state-level loan program specifically for heat pumps. SHILA (Sustainable Home Improvement Loans of Arizona) offers flexible-term home improvement loans at shilaaz.org.
-          </p>
-        </div>
-      </section>
-
-      {/* 10. WEATHERIZATION */}
+      {/* 6. HOMES */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 id="weatherization" className="text-2xl font-bold text-gray-900 mb-4">Weatherization Assistance Program</h2>
+          <h2 id="homes-program" className="text-2xl font-bold text-gray-900 mb-4">HOMES: planned for November 2026</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The Arizona Weatherization Assistance Program (WAP), administered by the Arizona Department of Housing, provides <strong>free weatherization services</strong> — including potential HVAC replacement — to income-eligible households. The Department of Housing publishes the current income limits; homeowners and renters with landlord permission both qualify, and applications are taken by ten regional sub-grantee agencies rather than by the state. WAP is funded by DOE, LIHEAP, and contributions from APS, SRP, and Southwest Gas.
+            HOMES is a separate federal program that pays for whole-home projects, based on how much energy they&apos;re expected to save. The state asked the U.S. Department of Energy (DOE) to let it launch on November 1, 2026. Efficiency Arizona&apos;s HOMES page still gives an early 2025 date and doesn&apos;t say the program has opened.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Governor Hobbs announced a <strong>$5 million POWER AZ investment</strong> on March 10, 2026, to expand energy-saving upgrades for income-eligible households. However, federal funding faces uncertainty — the FY2026 presidential budget proposed eliminating WAP and LIHEAP entirely.
+          <p className="text-gray-700 leading-relaxed">
+            DOE says HOMES is for all income levels and pays up to $8,000, with at least 20% energy savings required. States can pay more to households below 80% AMI. If you earn too much for Efficiency Arizona&apos;s current rebates, call (480) 866-7788 before you start a project. Ask whether HOMES is open, whether it covers your income, what it pays, and whether work done before you apply can count.
           </p>
-          <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">✓ Best candidates for Arizona heat pump incentives in 2026</p>
-            <p className="text-sm text-green-900">Households below 80% AMI in SRP territory replacing an existing AC or electric resistance system with a heat pump — an electric-to-electric upgrade, which is what HEAR now covers. This group can stack HEAR (up to $8,000) + SRP Cool Cash (up to $1,125) + free WAP weatherization for the lowest possible out-of-pocket cost — in the best cases approaching zero, though the program&apos;s published averages show most below-80% AMI heat pump projects still involve several thousand dollars out of pocket. Homeowners replacing electric resistance heat gain the largest efficiency improvement — roughly 2–3× the heating output per kilowatt-hour consumed.</p>
-          </div>
         </div>
       </section>
 
-      {/* 11. CLIMATE */}
+      {/* 7. FEDERAL EXPIRED */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 id="climate" className="text-2xl font-bold text-gray-900 mb-4">Arizona climate context</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Arizona is overwhelmingly cooling-dominant in its populated areas. The primary motivation for heat pump adoption here is replacing aging AC systems with equipment that provides both more efficient cooling and efficient heating from a single system. About 60% of Arizona homes heat with electricity — many using inefficient electric resistance systems — and 33% use natural gas.
+          <h2 id="federal-expired" className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits have ended</h2>
+          <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
+            <p className="text-red-900 leading-relaxed">
+              <strong>Section 25C</strong>, which paid up to $2,000 a year for a heat pump, and <strong>Section 25D</strong>, the clean energy credit, both ended December 31, 2025. The installation date is what counts, so a system bought in 2025 and installed in 2026 gets no credit. For more details, see our{" "}
+              <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
+                federal heat pump tax credit explainer
+              </Link>.
+            </p>
+          </div>
+          <p className="text-gray-700 leading-relaxed">
+            If your installation was finished by December 31, 2025, you may still be able to claim it on your 2025 tax return.
           </p>
-          <div className="overflow-x-auto mb-6">
+        </div>
+      </section>
+
+      {/* 8. STACKING */}
+      <section className="py-12">
+        <div className="container-narrow">
+          <h2 id="stacking" className="text-2xl font-bold text-gray-900 mb-4">What you can combine in Arizona</h2>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-8">
+            <li><strong>Efficiency Arizona and your utility:</strong> Efficiency Arizona allows this, depending on each program&apos;s rules, as long as the total isn&apos;t more than the project cost. Ask both before you sign.</li>
+            <li><strong>Efficiency Arizona and other federal money:</strong> federal rules don&apos;t let you use another federal grant or rebate for the same upgrade. If you&apos;re also applying for free weatherization, ask which program should pay for the heat pump.</li>
+          </ul>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">What you&apos;ll actually pay: an SRP example</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            We estimate <strong>$12,000–$18,000</strong> installed for a typical ducted whole-home heat pump. That&apos;s our own estimate, and{" "}
+            <Link href="/heat-pumps/cost" className="text-brand-600 hover:underline">our cost guide</Link>{" "}
+            explains it. This example uses SRP&apos;s highest rebate, for a 5-ton variable-capacity system. It assumes the project meets both programs&apos; rules and the whole price counts toward the Efficiency Arizona rebate. If taxes or installation fees don&apos;t count, you&apos;d pay more.
+          </p>
+          <div className="overflow-x-auto mb-4">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
-                  <th className="text-left p-3 font-semibold">Heating design temp (99.6%)</th>
-                  <th className="text-left p-3 font-semibold">Cooling design temp (0.4%)</th>
-                  <th className="text-left p-3 font-semibold">Climate zone</th>
+                  <th className="text-left p-3 font-semibold">Household income</th>
+                  <th className="text-left p-3 font-semibold">Efficiency Arizona</th>
+                  <th className="text-left p-3 font-semibold">SRP</th>
+                  <th className="text-left p-3 font-semibold">You pay</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Phoenix</td>
-                  <td className="p-3 font-semibold">38.6°F</td>
-                  <td className="p-3">110.2°F</td>
-                  <td className="p-3">2B (Hot-Dry)</td>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Below 80% AMI</td>
+                  <td className="p-3">$8,000</td>
+                  <td className="p-3">$1,125</td>
+                  <td className="p-3 font-semibold">$2,875–$8,875</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Tucson</td>
-                  <td className="p-3 font-semibold">31.7°F</td>
-                  <td className="p-3">105.9°F</td>
-                  <td className="p-3">2B (Hot-Dry)</td>
+                  <td className="p-3">80% to 150% AMI</td>
+                  <td className="p-3">$6,000–$8,000</td>
+                  <td className="p-3">$1,125</td>
+                  <td className="p-3 font-semibold">$4,875–$8,875</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Prescott</td>
-                  <td className="p-3 font-semibold">17.5°F</td>
-                  <td className="p-3">94.3°F</td>
-                  <td className="p-3">4B (Mixed-Dry)</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Flagstaff</td>
-                  <td className="p-3 font-semibold">3.9°F</td>
-                  <td className="p-3">85.5°F</td>
-                  <td className="p-3">5B (Cold-Dry)</td>
+                  <td className="p-3">Above 150% AMI</td>
+                  <td className="p-3">Not eligible</td>
+                  <td className="p-3">$1,125</td>
+                  <td className="p-3 font-semibold">$10,875–$16,875</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            In Phoenix and Tucson, <strong>EER2 matters more than SEER2</strong> because EER2 measures efficiency at 95°F — closer to sustained operating conditions where outdoor temperatures exceed 100°F for months. Standard heat pumps perform excellently year-round in southern Arizona. For northern Arizona, cold-climate rated heat pumps (maintaining COP ≥1.75 at 5°F) are essential — Flagstaff&apos;s design temperature of 3.9°F is comparable to Minneapolis.
-          </p>
           <p className="text-gray-700 leading-relaxed">
-            For homeowners considering pairing solar with a heat pump installation, see our{" "}
-            <Link href="/battery" className="text-brand-600 hover:underline">
-              guide to home batteries
-            </Link>{" "}
-            — Arizona&apos;s high solar resource makes battery storage particularly relevant for managing time-of-use electricity rates.
+            Your quote may be outside this range, and a smaller or simpler system earns less from SRP. If your utility has no rebate, you&apos;d pay $1,125 more than each figure shown.
           </p>
         </div>
       </section>
 
-      {/* 12. HOW TO APPLY */}
+      {/* 9. LOW-INCOME HELP */}
+      <section className="bg-gray-50 py-12">
+        <div className="container-narrow">
+          <h2 id="weatherization" className="text-2xl font-bold text-gray-900 mb-4">Help for lower-income homes</h2>
+          <ul className="list-disc pl-5 space-y-2 text-gray-700 leading-relaxed mb-6">
+            <li><strong>Weatherization Assistance Program:</strong> free improvements for households at or below 200% of the federal poverty level. In 2026, that&apos;s $31,920 a year for one person or $66,000 for four. In some cases, it can repair or replace heating and cooling equipment. Local agencies run it, and both homeowners and renters can apply. In Phoenix, call 602-534-4444.</li>
+            <li><strong>Broken air conditioner (APS customers):</strong> limited-income homeowners may get help to fix or replace it. APS says AllThrive365 covers La Paz, Maricopa, Pinal, Yavapai and Yuma counties, and Wildfire covers all of Arizona.</li>
+            <li><strong>Flagstaff Energy Upgrades for Healthy Homes:</strong> home energy upgrades for lower-income and vulnerable households. The city says it&apos;s accepting applications. Households above 100% AMI aren&apos;t eligible.</li>
+            <li><strong>SHILA loans:</strong> a nonprofit lender for Arizona homeowners, with rates between 8% and 11% and no minimum credit score. Air conditioning is one of the projects it funds, so ask whether a heat pump counts.</li>
+          </ul>
+          <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+            <p className="font-semibold text-green-800 mb-1">&#10003; Who gets the most from Arizona rebates</p>
+            <ul className="text-sm text-green-900 space-y-1">
+              <li>Homeowners below 80% AMI, with up to $8,000 from Efficiency Arizona plus any utility rebate</li>
+              <li>Homeowners from 80% to 150% AMI, with half the product cost covered up to $8,000</li>
+              <li>Lower-income Mohave Electric homeowners, with up to $2,000 for a heat pump rated 18 SEER or higher</li>
+              <li>Columbus Electric members, with $1,500 for a system above 1.5 tons</li>
+              <li>SRP customers who choose a variable-capacity system, with $225 a ton up to $1,125</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 10. CHOOSING A HEAT PUMP */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 id="how-to-apply" className="text-2xl font-bold text-gray-900 mb-4">How to apply</h2>
+          <h2 id="choosing" className="text-2xl font-bold text-gray-900 mb-4">Choosing a heat pump that qualifies</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            SEER2 measures cooling efficiency and HSPF2 measures heating efficiency. Higher is better for both. Efficiency Arizona needs an ENERGY STAR certified model. SRP needs 15.2 SEER2, ED3 starts at 16 SEER2, and SSVEC needs 15.2 SEER2 and 7.5 HSPF2 for a split system. Ask your contractor for the AHRI certificate and compare it with your utility&apos;s list.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            In colder places such as Flagstaff, ask for a model rated for cold climates. Flagstaff&apos;s 2026–27 rebate required one.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            Considering pairing a heat pump with battery storage?{" "}
+            <Link href="/battery" className="text-brand-600 hover:underline">
+              See our guide to whether home batteries are worth it in 2026
+            </Link>.
+          </p>
+        </div>
+      </section>
+
+      {/* 11. HOW TO APPLY */}
+      <section className="bg-gray-50 py-12">
+        <div className="container-narrow">
+          <h2 id="how-to-apply" className="text-2xl font-bold text-gray-900 mb-4">How to get an Arizona heat pump rebate</h2>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
                 1
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Check income eligibility for Efficiency Arizona HEAR</p>
-                <p className="text-sm text-gray-700">Use the Eligibility Screening Tool at <a href="https://efficiencyarizona.com" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">efficiencyarizona.com</a> to see if your household income falls at or below 150% AMI — or qualifies categorically through enrollment in programs like LIHEAP, SNAP, AHCCCS, WIC, or SSI. Households above 150% AMI should wait for the HOMES program or proceed with utility rebates only.</p>
+                <p className="font-semibold text-gray-900">Check your income and your utility</p>
+                <p className="text-sm text-gray-700">Use the eligibility tool at <a href="https://efficiencyarizona.com" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">efficiencyarizona.com</a>, then find your electric company in the table above.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -552,8 +577,8 @@ export default function ArizonaPage() {
                 2
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Submit your application at efficiencyarizona.com</p>
-                <p className="text-sm text-gray-700">Homeowners apply directly — the application takes about 10–15 minutes with income documentation ready. Approval is required before any work begins; completed or in-progress projects are not eligible. Note that the program tracks your <strong>reservation</strong>, not your application: a reservation needs an approved application, a home assessment where one is required, and an approved contractor scope of work, and it is the reservation date that determines which guidelines apply to you.</p>
+                <p className="font-semibold text-gray-900">Apply to Efficiency Arizona before any work starts</p>
+                <p className="text-sm text-gray-700">The online form takes about 10 to 15 minutes if your income documents are ready. If your income qualifies, the program may schedule a home assessment. The application and assessment are free.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -561,8 +586,8 @@ export default function ArizonaPage() {
                 3
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Work with your assigned Qualified Contractor</p>
-                <p className="text-sm text-gray-700">After approval, a Qualified Contractor is assigned to your project — or you can select your preferred contractor from the network list. The rebate is applied to the contractor&apos;s invoice and deducted from the project cost. An approved retail coupon pathway is available <em>only</em> for heat pump water heaters, heat pump clothes dryers, and electric cooking appliances — a space-heating heat pump has to go through a Qualified Contractor.</p>
+                <p className="font-semibold text-gray-900">Use the right contractor, and wait for your rebate to be reserved</p>
+                <p className="text-sm text-gray-700">After approval, Efficiency Arizona assigns you a Qualified Contractor unless you&apos;re already working with one. An approved application alone isn&apos;t enough to start work, so ask Efficiency Arizona to confirm your rebate is reserved. TEP and UniSource also need a contractor from their own lists. If you want both rebates, ask whether one contractor can handle both.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -570,34 +595,34 @@ export default function ArizonaPage() {
                 4
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Claim your utility rebate</p>
-                <p className="text-sm text-gray-700">SRP Cool Cash is submitted after installation — within 6 months, with a limit of 5 cooling-system rebates per customer. TEP and UniSource rebates are instant: the participating contractor deducts the rebate from your final project cost. Confirm your utility&apos;s current program before starting.</p>
+                <p className="font-semibold text-gray-900">Claim your utility rebate on time</p>
+                <p className="text-sm text-gray-700">TEP and UniSource contractors take the heat pump rebate off your price. For the others, send in the form yourself or ask your contractor to. SRP gives you six months after installation, but some utilities give you only 60 days. Keep your paid invoice.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 13. WHAT TO WATCH */}
-      <section className="bg-gray-50 py-12">
+      {/* 12. WHAT TO WATCH */}
+      <section className="py-12">
         <div className="container-narrow">
-          <h2 id="what-to-watch" className="text-2xl font-bold text-gray-900 mb-4">What to watch</h2>
+          <h2 id="what-to-watch" className="text-2xl font-bold text-gray-900 mb-4">What to watch for in Arizona</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA funding runway</p>
-              <p className="text-sm text-gray-600 mt-1">The Governor&apos;s Office of Resiliency says HEAR funding is anticipated to be available through 2029 — well before the September 30, 2031 federal spending deadline. HEAR draws on roughly half of Arizona&apos;s $153 million Home Energy Rebates allocation, and 1,415 rebates worth $4,754,936 had been issued as of June 30, 2026. If adoption accelerates — especially as contractors become more familiar with the program — funds could deplete faster than projected.</p>
+              <p className="font-semibold text-gray-900">HOMES opening</p>
+              <p className="text-sm text-gray-600 mt-1">Watch efficiencyarizona.com. This matters most if you earn more than 150% AMI.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HOMES program launch</p>
-              <p className="text-sm text-gray-600 mt-1">Not yet launched, and no launch date has been announced — the Governor&apos;s Office of Resiliency&apos;s most recent timeline statement (May 2026) covers only HEAR&apos;s expansion to multifamily units &quot;in the coming months.&quot; HOMES will be the first incentive available to above-150% AMI households since federal credits expired. Watch efficiencyarizona.com for launch announcements.</p>
+              <p className="font-semibold text-gray-900">Programs with an end date coming up</p>
+              <p className="text-sm text-gray-600 mt-1">TEP&apos;s water heater rebate covers installations through 2026. ED3 needs you to buy and install in the same calendar year. SRP&apos;s current rebates need the work done before April 30, 2027.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">SRP Cool Cash renewal</p>
-              <p className="text-sm text-gray-600 mt-1">SRP renewed Cool Cash for the new program year at the same rebate levels ($75/$150/$225 per ton, up to $1,125), with qualifying installs now accepted through April 30, 2027. SRP can change or cancel the program at any time, so confirm current terms before scheduling.</p>
+              <p className="font-semibold text-gray-900">TEP and UniSource heat pump rebates</p>
+              <p className="text-sm text-gray-600 mt-1">Neither one gives an end date. In July 2026, the Arizona Corporation Commission repealed its energy efficiency rules for electric utilities. It says programs it has already approved will continue. Confirm the amount before you sign.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">APS regulatory proceedings</p>
-              <p className="text-sm text-gray-600 mt-1">APS discontinued its AC rebate, its smart thermostat rebate and its Home Performance with ENERGY STAR Checkup rebates following ACC Decision 81584, and its rebates page still carries that notice. Future rate cases or policy changes could restore an equipment rebate; none had been as of September 2026. The same page continues to list several smaller offers, so the picture there is worth a periodic look.</p>
+              <p className="font-semibold text-gray-900">Flagstaff&apos;s next round</p>
+              <p className="text-sm text-gray-600 mt-1">New money is due July 1, 2027, for projects finished on or after that date.</p>
             </div>
           </div>
         </div>
@@ -640,7 +665,7 @@ export default function ArizonaPage() {
             </li>
             <li>
               <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
-                Federal Heat Pump Tax Credit Changes
+                Federal Heat Pump Tax Credits Ended &mdash; What It Means
               </Link>
             </li>
             <li>
@@ -678,13 +703,12 @@ export default function ArizonaPage() {
         <div className="container-narrow">
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main statewide,
-              utility, and IRA heat pump incentives available to Arizona
-              homeowners in 2026. It does not calculate savings, guarantee
+              <strong>Disclaimer:</strong> This page covers the main state,
+              utility and federal heat pump incentives for Arizona homeowners
+              in 2026. It does not calculate savings, guarantee
               eligibility, or represent any incentive program. Utility rebates
-              vary by service territory — APS, SRP, TEP, and UniSource each
-              operate independently. We verify status regularly but programs can
-              change without notice. Always confirm current amounts and
+              depend on which company delivers your electricity. We verify status
+              regularly but programs can change without notice. Always confirm current amounts and
               eligibility with Efficiency Arizona, your utility, and your
               contractor before making decisions.
             </p>
