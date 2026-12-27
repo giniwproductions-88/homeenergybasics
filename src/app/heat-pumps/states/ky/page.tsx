@@ -6,16 +6,16 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Kentucky Heat Pump Rebates 2026: $250–$1,500 Utility Rebates + HEAR Coming | Home Energy Basics",
+    "Kentucky Heat Pump Rebates 2026: $400 From LG&E and KU | Home Energy Basics",
   description:
-    "KY utility heat pump rebates range from $250 to $1,500. HEAR rebates up to $8,000 pending. Federal credits expired. Every Kentucky incentive in 2026.",
+    "LG&E and KU pay $400 for a heat pump. If your home already heats with electricity, East Kentucky Power co-ops pay $500–$1,000 and TVA pays $500–$800.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ky",
   },
   openGraph: {
-    title: "Kentucky Heat Pump Rebates 2026",
+    title: "Kentucky Heat Pump Rebates 2026: $400 From LG&E and KU",
     description:
-      "Utility rebates $250–$1,500, HEAR up to $8,000 pending launch — the complete guide to Kentucky heat pump incentives after federal credits expired.",
+      "LG&E and KU pay $400 for a heat pump. If your home already heats with electricity, East Kentucky Power co-ops pay $500–$1,000 and TVA pays $500–$800.",
     url: "https://homeenergybasics.com/heat-pumps/states/ky",
     type: "article",
     publishedTime: "2026-03-24T08:17:07-05:00",
@@ -32,39 +32,39 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Kentucky in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Kentucky heat pump rebates come exclusively from utility programs right now. LG&E and KU offer $400 for air-source heat pumps and $300 for heat pump water heaters. EKPC cooperatives offer $500–$1,000, with $1,000 for cold-climate models. Duke Energy Kentucky offers $300–$800 for heat pump replacements through its Smart $aver program, plus $800 for converting from electric resistance heat. TVA-served western Kentucky utilities offer $500–$800 for heat pumps and up to $1,500 for geothermal. Federal tax credits expired December 31, 2025, and the state\u0027s IRA-funded HEAR/HOMES programs have not yet launched.",
+        text: "It depends on your electric company. LG&E and KU pay $400 for an air source or ductless heat pump. In homes that already heat with electricity, East Kentucky Power\u2019s 16 co-ops pay $500\u2013$1,000 for a ducted heat pump, TVA EnergyRight pays $500\u2013$800 ($1,500 for geothermal), and Kentucky Power pays $400 or $500 for an air source heat pump. Duke Energy Kentucky pays $300\u2013$800 for a heat pump replacement, and Henderson\u2019s city utility pays $150\u2013$350. Federal tax credits (Sections 25C and 25D) expired December 31, 2025, and Kentucky\u2019s HEAR and HOMES rebates haven\u2019t opened.",
       },
     },
     {
       "@type": "Question",
-      name: "Can I stack utility rebates with HEAR in Kentucky?",
+      name: "Can I get a rebate for replacing my gas furnace with a heat pump?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, once HEAR launches. The Kentucky Energy Rebates FAQ confirms that HEAR rebates can stack with utility rebates. The utility rebate reduces your project cost first, then HEAR covers a percentage of the remaining balance. For example, an EKPC co-op member below 80% AMI replacing electric resistance heat could receive a $1,000 co-op rebate plus up to $8,000 from HEAR, potentially covering the full cost of a heat pump installation; under DOE Program Notice 26-2, HEAR no longer covers replacing a gas, propane, or oil system.",
+        text: "It depends on your electric company. East Kentucky Power says its co-ops\u2019 rebates are only for homes that heat with electricity, and Kentucky Power doesn\u2019t allow switching fuels. TVA\u2019s program guidelines from October 2023, which Decatur Utilities in Alabama still posts for its customers, say new all-electric equipment has to replace existing all-electric equipment. The exception is a dual-fuel heat pump that replaces a dual-fuel or all-electric heat pump. If LG&E, KU, Duke or Henderson serves you, ask whether your old heating system matters before you sign. Paducah Power offers cash for a dual-fuel system that uses natural gas, but doesn\u2019t post the amount. HEAR won\u2019t pay to replace a gas furnace when it opens. Federal rules do let a home keep the furnace and add a heat pump, and Kentucky\u2019s December 2024 draft plan allows that too.",
       },
     },
     {
       "@type": "Question",
-      name: "When will Kentucky\u0027s HEAR and HOMES rebate programs launch?",
+      name: "When will Kentucky\u2019s HEAR and HOMES rebates open?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No confirmed launch date has been announced. The Kentucky Energy and Environment Cabinet\u0027s Office of Energy Policy administers both programs with a combined allocation of approximately $134 million. The official site at energyrebates.ky.gov warns that anyone currently offering these rebates is misinformed. The federal spending deadline is September 30, 2031, but political uncertainty around IRA repeal efforts could affect the timeline.",
+        text: "There\u2019s no date. Kentucky can\u2019t open them until the Department of Energy gives its unconditional approval, tells the state it can start, and releases the money. Kentucky also hasn\u2019t set its final rebate amounts. The state\u2019s site, energyrebates.ky.gov, says anyone offering these rebates now is misinformed. Work finished before the program opens won\u2019t qualify. The federal deadline for spending the money is September 30, 2031.",
       },
     },
     {
       "@type": "Question",
-      name: "Which Kentucky utility offers the best heat pump rebates?",
+      name: "Can I combine a utility rebate with HEAR in Kentucky?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "TVA-served utilities in western Kentucky offer the highest rebates: $500–$800 for air-source heat pumps and $1,500 for geothermal systems. EKPC cooperatives in central and eastern Kentucky are second best at $500–$1,000, with a notable $1,000 incentive for cold-climate heat pumps. LG&E/KU customers in Louisville and Lexington receive more modest $300–$400 rebates.",
+        text: "Don\u2019t count on a combined amount yet. Kentucky\u2019s FAQ says households can receive home energy rebates and a utility rebate, but the state hasn\u2019t finished the program\u2019s rules or set its amounts. When HEAR opens, ask the state and your utility how the two work on the same heat pump. HEAR and HOMES can\u2019t both pay for the same upgrade.",
       },
     },
     {
       "@type": "Question",
-      name: "Are heat pumps a good choice for Kentucky\u0027s climate?",
+      name: "Are there rebates for heat pump water heaters in Kentucky?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Kentucky sits in IECC Climate Zone 4A (Mixed-Humid) with ASHRAE design temperatures ranging from 7°F in Northern Kentucky to 14°F in Bowling Green. Modern inverter-driven heat pumps operate effectively throughout Kentucky winters. The state\u0027s low electricity rates ($0.10–$0.12/kWh) make heat pumps especially economical for homes currently using propane or electric resistance heat, where annual savings can exceed $1,000–$2,000.",
+        text: "Yes, from several utilities. TVA takes $900 off with a coupon, Kentucky Power pays $500, Duke Energy Kentucky pays $350, LG&E and KU pay $300, and East Kentucky Power\u2019s co-ops pay $250. Each program has its own rules, and these are separate from the heat pump rebates.",
       },
     },
   ],
@@ -104,7 +104,12 @@ export default function KentuckyPage() {
             Kentucky Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Kentucky heat pump rebates and incentives are still available in 2026, but the landscape is narrower than a year ago. Federal tax credits ended December 31, 2025, and the state&apos;s IRA-funded HEAR program has not yet launched. Utility rebates of <strong>$250–$1,500</strong> are the primary incentive today, with TVA-served and EKPC cooperative territories offering the strongest programs. This guide covers all major Kentucky heat pump incentives available in 2026, including LG&amp;E/KU, Duke Energy, EKPC cooperatives, TVA EnergyRight, and the pending HEAR/HOMES programs. Here&apos;s what&apos;s actually available.
+            Kentucky&apos;s statewide rebates haven&apos;t opened, so what you get depends on your
+            electric company. LG&amp;E and KU pay <strong>$400</strong> for a heat pump. If your
+            home already heats with electricity, East Kentucky Power&apos;s 16 co-ops pay{" "}
+            <strong>$500–$1,000</strong> for a ducted heat pump, and TVA EnergyRight pays{" "}
+            <strong>$500–$800</strong>, or <strong>$1,500</strong> for geothermal. Federal tax
+            credits ended December 31, 2025.
           </p>
           <p className="text-sm text-gray-500">
             {kyIncentive.lastUpdated === kyIncentive.lastVerified ? (
@@ -132,24 +137,79 @@ export default function KentuckyPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Utility rebates are active</p>
-              <p className="text-sm text-green-900">$250–$1,500 for heat pump equipment, depending on your utility. TVA-served and EKPC cooperative areas offer the strongest rebates.</p>
-            </div>
-            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates have not launched</p>
-              <p className="text-sm text-amber-900">Up to $8,000 per heat pump for households below 80% of Area Median Income (AMI). At 80–150% AMI, 50% of the cost, up to $8,000. Will stack with utility rebates once live — requires existing electric equipment or new construction.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ LG&amp;E and KU: $400</p>
+              <p className="text-sm text-green-900">
+                For an air source or ductless heat pump rated at least 15.2 SEER2 and 7.8 HSPF2.
+                Apply online with your invoice, photos of the equipment, and the AHRI certificate
+                if you have it.
+              </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $300–$9,000+</p>
-              <p className="text-sm text-green-900">$300 (above 150% AMI, lowest Duke Smart $aver tier) to $9,000+ (below 80% AMI, once HEAR launches; requires existing electric equipment or new construction). Full electrification packages can reach ~$14,000 total incentives.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ East Kentucky Power co-ops: $500–$1,000</p>
+              <p className="text-sm text-green-900">
+                For homes that heat with electricity. A ducted ENERGY STAR heat pump gets $500, and
+                a cold-climate or geothermal one gets $1,000. Replacing an electric furnace or
+                baseboard heat gets $750 or $1,000, or $500 per indoor unit, up to three, for a
+                ductless mini split.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ TVA EnergyRight: $500–$800</p>
+              <p className="text-sm text-green-900">
+                For homes that already heat with electricity. TVA pays $800 for a heat pump
+                rated 17 SEER2 or higher, $500 for one rated 15–16.99, $800 for a ductless mini
+                split rated 17 or higher, and $1,500 for geothermal. Replacing a gas furnace
+                doesn&apos;t qualify. If you heat with gas, ask your power company before you
+                sign. A dual-fuel system counts only if it replaces a dual-fuel or all-electric
+                heat pump. A Quality Contractor Network member must do the work.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ Kentucky Power: $400 or $500</p>
+              <p className="text-sm text-green-900">
+                For an air source heat pump in a home that already has electric heat. Ductless
+                systems get $200 or $400. Homes that heat with gas don&apos;t qualify. The pilot
+                program ends February 27, 2028, or sooner if the money runs out.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ Duke Energy Kentucky: $300–$800</p>
+              <p className="text-sm text-green-900">
+                For a heat pump replacement. The amount depends on how efficient the new system is
+                and whether the old one still works. Replacing an electric furnace or baseboard heat
+                pays $800. One of Duke&apos;s participating contractors must do the work.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ Henderson: $150–$350. Paducah: call</p>
+              <p className="text-sm text-green-900">
+                Henderson Municipal Power &amp; Light pays only when you replace existing equipment,
+                and the form is due within 30 days of installation. Paducah Power offers cash but
+                doesn&apos;t post the amounts. Call 270-575-4032.
+              </p>
+            </div>
+            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
+              <p className="font-semibold text-green-800 mb-1">✓ Heat pump water heaters are separate</p>
+              <p className="text-sm text-green-900">
+                TVA takes $900 off with a coupon, Kentucky Power pays $500, Duke pays $350,
+                LG&amp;E and KU pay $300, and East Kentucky Power&apos;s co-ops pay $250.
+              </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
-              <p className="text-sm text-red-900">Section 25C ($2,000 heat pump credit) and Section 25D (30% geothermal credit) both ended December 31, 2025 under the One Big Beautiful Bill Act.</p>
+              <p className="text-sm text-red-900">
+                The Section 25C credit (up to $2,000 a year for heat pumps) and the Section 25D
+                credit (30% for geothermal) ended December 31, 2025.
+              </p>
             </div>
-            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
-              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR has no launch date — don&apos;t wait indefinitely</p>
-              <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is still waiting for full federal approval and has no launch date. If your heating system needs replacement now, utility rebates are available today. Waiting for HEAR is a gamble — political efforts to repeal IRA funding add uncertainty.</p>
+            <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ HEAR rebates haven&apos;t opened</p>
+              <p className="text-sm text-amber-900">
+                Under the federal limits, HEAR could pay up to $8,000 toward a heat pump for
+                households earning up to 150% of area median income, but Kentucky hasn&apos;t set
+                a date or its own amounts. It won&apos;t pay to replace gas, propane or oil heat. A
+                home that heats that way may keep its system and add a heat pump.
+              </p>
             </div>
           </div>
         </div>
@@ -158,23 +218,23 @@ export default function KentuckyPage() {
       {/* 4. FEDERAL EXPIRED */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits have expired</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Federal tax credits have ended</h2>
           <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
             <p className="text-red-900 leading-relaxed">
-              <strong>Section 25C</strong> (Energy Efficient Home Improvement Credit) and <strong>Section 25D</strong> (Residential Clean Energy Credit) both expired on <strong>December 31, 2025</strong>. The One Big Beautiful Bill Act (P.L. 119-21), signed July 4, 2025, accelerated the termination of these credits, which the Inflation Reduction Act had originally extended through 2032 and 2034 respectively. No federal tax credit is available for heat pumps installed in 2026.
+              The <strong>Section 25C</strong> Energy Efficient Home Improvement Credit and{" "}
+              <strong>Section 25D</strong> Residential Clean Energy Credit both ended{" "}
+              <strong>December 31, 2025</strong>, under the One Big Beautiful Bill Act. A system
+              you paid for in 2025 but had installed in 2026 doesn&apos;t qualify, because the
+              IRS goes by when the installation was finished.{" "}
+              <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
+                Full details on the federal credit expiration →
+              </Link>
             </p>
           </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Through 2025, Section 25C offered Kentucky homeowners <strong>30% of costs up to $2,000</strong> for qualifying air-source heat pumps and heat pump water heaters. Section 25D provided an uncapped <strong>30% credit for geothermal heat pumps</strong>.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The <strong>placed-in-service rule</strong> applies: only equipment installed by December 31, 2025 qualifies. A heat pump purchased in 2025 but installed in January 2026 or later does not qualify. One exception — Section 25D allows carryforward of unused credits from qualifying 2025 installations.
-          </p>
           <p className="text-gray-700 leading-relaxed">
-            For full details, see{" "}
-            <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
-              Federal Heat Pump Tax Credits Have Expired
-            </Link>.
+            The HEAR and HOMES rebates below are separate from those tax credits. Their federal
+            money is available through September 30, 2031, but Kentucky hasn&apos;t opened either
+            one.
           </p>
         </div>
       </section>
@@ -182,117 +242,125 @@ export default function KentuckyPage() {
       {/* 5. HEAR (PRIMARY STATE PROGRAM) */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Electrification and Appliance Rebates (HEAR)</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">HEAR rebates: not open in Kentucky yet</h2>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            HEAR stands for Home Electrification and Appliance Rebates. The Department of Energy now
+            calls it High-Efficiency Electric Home Rebates (HEEHR). It&apos;s a federal program that
+            states run. Kentucky has <strong>$134 million</strong> for HEAR and HOMES together, and
+            its Office of Energy Policy will run both.
+          </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Not yet launched</p>
-            <p className="text-sm text-amber-900">Kentucky&apos;s HEAR program is not accepting applications. The state is still waiting for full federal approval. The official site at energyrebates.ky.gov states that anyone currently offering these rebates is misinformed. No launch date has been announced.</p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ Kentucky needs full federal approval first</p>
+            <p className="text-sm text-amber-900">
+              The Department of Energy has to give its unconditional approval, tell Kentucky it can
+              start, and release the money. There&apos;s no opening date. The state&apos;s site,
+              energyrebates.ky.gov, says anyone offering these rebates now is misinformed.
+            </p>
           </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            The Kentucky Energy and Environment Cabinet&apos;s Office of Energy Policy administers HEAR with a combined state allocation of approximately <strong>$134 million</strong> (HEAR plus HOMES). When launched, HEAR will offer point-of-sale rebates for individual equipment based on household income relative to Area Median Income (AMI).
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The amounts below are the <strong>federal limits</strong>. Kentucky hasn&apos;t set its
+            final amounts, and it has asked to raise the limits based on its own income data.
           </p>
-
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Under DOE Program Notice 26-2 (effective May 29, 2026), replacing a gas, propane, or oil
-            heating system no longer qualifies for HEAR, and a program that hasn&apos;t launched must
-            align with this before it opens. Eligibility now turns on new construction or on the
-            home&apos;s existing heating equipment already being electric — replacing electric
-            resistance heat with a heat pump is the clearest qualifying case. Programs differ on
-            whether replacing an existing heat pump counts, so confirm with yours before committing.
-            The notice also requires a home to use rebates for insulation and air sealing before a
-            heating or cooling upgrade, unless it already meets a state-specified level.
-            Fuel-switching projects can still route to HOMES, which sets no fuel condition.
-          </p>
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts (when available)</h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Equipment</th>
-                  <th className="text-left p-3 font-semibold">≤80% AMI</th>
-                  <th className="text-left p-3 font-semibold">80–150% AMI</th>
-                  <th className="text-left p-3 font-semibold">&gt;150% AMI</th>
+                  <th className="text-left p-3 font-semibold">Household income</th>
+                  <th className="text-left p-3 font-semibold">Federal limit for a heat pump</th>
+                  <th className="text-left p-3 font-semibold">Share of cost covered</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Heat pump (HVAC)</td>
-                  <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
-                  <td className="p-3 font-semibold">Up to $8,000 — requires existing electric equipment or new construction</td>
-                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">Below 80% of area median income (AMI)</td>
+                  <td className="p-3 font-semibold">Up to $8,000</td>
+                  <td className="p-3">Up to 100%</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3 font-semibold">Up to $1,750</td>
-                  <td className="p-3 font-semibold">Up to $1,750</td>
-                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3">80–150% AMI</td>
+                  <td className="p-3 font-semibold">Up to $8,000</td>
+                  <td className="p-3">Up to 50%</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Electrical panel upgrade</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
-                  <td className="p-3 font-semibold">Up to $4,000</td>
+                  <td className="p-3 text-gray-500">Above 150% AMI</td>
                   <td className="p-3 text-gray-500">—</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Insulation / air sealing</td>
-                  <td className="p-3 font-semibold">Up to $1,600</td>
-                  <td className="p-3 font-semibold">Up to $1,600</td>
-                  <td className="p-3 text-gray-500">—</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 font-semibold">Household cap</td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                  <td className="p-3 font-semibold">$14,000</td>
-                  <td className="p-3 text-gray-500">—</td>
+                  <td className="p-3 text-gray-500">Not eligible</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            HEAR also has separate federal limits of <strong>$1,750</strong> for a heat pump water
+            heater, <strong>$4,000</strong> for an electrical panel, <strong>$2,500</strong> for
+            wiring, and <strong>$1,600</strong> for insulation, air sealing and ventilation. The
+            most one household can get is <strong>$14,000</strong>.
+          </p>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">If you heat with gas, propane or oil</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Low-income households (≤80% AMI) receive <strong>100% of costs</strong> up to item caps. Moderate-income households (80–150% AMI) receive <strong>50% of costs</strong> up to item caps. Households above 150% AMI are not eligible for HEAR. Kentucky has not set its final rebate amounts, so these are the federal limits.
+            The federal rules changed on May 29, 2026, and Kentucky has to follow the new ones
+            before it opens. HEAR can pay to replace electric equipment with more efficient
+            electric equipment, but it won&apos;t pay to replace a gas, propane or oil system. The
+            federal rules do let you keep that system and add a heat pump. Insulation and air
+            sealing come first, unless your home already meets the level the state sets.
           </p>
-          <p className="text-gray-700 leading-relaxed">
-            AMI thresholds vary by county and are determined using HUD income limits. Categorical eligibility through LIHEAP, Medicaid, SNAP, or SSI may allow automatic qualification without income documentation.
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Kentucky&apos;s own rule comes from a December 2024 draft plan, which the Department of
+            Energy was still reviewing at the time. Under that draft, HEAR won&apos;t pay to replace
+            gas equipment with electric equipment. It does allow a heat pump in a dual-fuel setup,
+            where another heating system stays in place, and it allows insulation and air sealing
+            whatever you heat with. The final rules could be different.
           </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            The state&apos;s FAQ says an approved contractor has to do the work. Renters can apply
+            with the owner&apos;s permission, people in manufactured and mobile homes can qualify,
+            and HEAR is planned to cover new construction too.
+          </p>
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+            <p className="font-semibold text-amber-800 mb-1">⚠ Don&apos;t wait for HEAR if your system is failing</p>
+            <p className="text-sm text-amber-900">
+              There&apos;s no opening date, and your utility&apos;s rebate may be available now.
+              Kentucky says work finished before the program opens won&apos;t qualify.
+            </p>
+          </div>
         </div>
       </section>
 
       {/* 6. HOMES (SECONDARY STATE PROGRAM) */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Efficiency Rebates (HOMES)</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">HOMES rebates: not open yet either</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The HOMES program takes a whole-home approach, offering rebates based on modeled energy savings rather than individual equipment. Like HEAR, HOMES has not yet launched in Kentucky.
+            HOMES pays for whole-home projects based on how much energy they save. Kentucky calls it
+            Home Efficiency Rebates (HER) and plans to use estimated savings. Any income can
+            qualify, but lower-income households get more. These are the federal limits, not
+            Kentucky&apos;s final amounts:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Income tier</th>
-                  <th className="text-left p-3 font-semibold">Maximum rebate</th>
-                  <th className="text-left p-3 font-semibold">Cost coverage</th>
+                  <th className="text-left p-3 font-semibold">Energy savings</th>
+                  <th className="text-left p-3 font-semibold">Income below 80% AMI</th>
+                  <th className="text-left p-3 font-semibold">Everyone else</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">≤80% AMI</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                  <td className="p-3">Up to 80% of project costs</td>
+                <tr className="border-b">
+                  <td className="p-3">35% or more</td>
+                  <td className="p-3">Up to $8,000 or 80% of the cost, whichever is less</td>
+                  <td className="p-3">Up to $4,000 or 50% of the cost, whichever is less</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">80–150% AMI</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                  <td className="p-3">Up to 50% of project costs</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">&gt;150% AMI</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                  <td className="p-3">Up to 50% of project costs</td>
+                  <td className="p-3">20% to under 35%</td>
+                  <td className="p-3">Up to $4,000 or 80% of the cost, whichever is less</td>
+                  <td className="p-3">Up to $2,000 or 50% of the cost, whichever is less</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed">
-            HOMES requires minimum energy savings thresholds (typically 20–35%+) demonstrated through modeling. Unlike HEAR, households above 150% AMI are eligible at the same rate as moderate-income households. Program details published so far indicate no retroactive rebates for pre-launch projects, mandatory use of program-registered contractors, and delivery as upfront point-of-sale discounts — but rules are not final until Kentucky launches the program.
+            The state&apos;s FAQ says a dual-fuel heat pump can qualify for HOMES if the whole
+            project reaches the minimum savings.
           </p>
         </div>
       </section>
@@ -300,52 +368,81 @@ export default function KentuckyPage() {
       {/* 7. UTILITY PROGRAMS */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates by provider</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebate programs</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Your rebate comes from the company that sends your electric bill. If yours isn&apos;t
+            listed here, call and ask what it offers before you buy. SEER2 and HSPF2 are cooling and
+            heating efficiency ratings, and a higher number is better.
+          </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With federal credits gone and state IRA programs pending, <strong>utility rebate programs are the most accessible incentives</strong> for Kentucky homeowners in 2026. Amounts, equipment requirements, and program structures vary significantly by service territory.
+            LG&amp;E, KU, Kentucky Power and East Kentucky Power haven&apos;t posted separate 2027
+            amounts. Whichever utility you have, confirm the amount before you sign.
           </p>
 
           {/* LG&E / KU */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Louisville Gas &amp; Electric and Kentucky Utilities (LG&amp;E/KU)</h3>
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">LG&amp;E and KU</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            LG&amp;E and KU, both PPL subsidiaries, serve Louisville, Lexington, and much of central Kentucky — roughly <strong>1 million customers</strong> combined. Their Residential Rebates program, expanded in April 2025, offers:
+            Louisville Gas &amp; Electric and Kentucky Utilities pay the same rebates. They cover
+            equipment bought and installed on or after January 1, 2025. You need LG&amp;E or KU
+            electric service for the electric equipment, and gas service for the furnace rebate.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Minimum rating</th>
                   <th className="text-left p-3 font-semibold">Rebate</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Air-source heat pump (ducted or ductless)</td>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Air source heat pump (split system)</td>
+                  <td className="p-3">15.2 SEER2 and 7.8 HSPF2</td>
+                  <td className="p-3 font-semibold">$400</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Ductless heat pump (mini split)</td>
+                  <td className="p-3">15.2 SEER2, 11.7 EER2 and 7.8 HSPF2</td>
                   <td className="p-3 font-semibold">$400</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3">Central air conditioner (split system)</td>
+                  <td className="p-3">15.2 SEER2</td>
                   <td className="p-3 font-semibold">$300</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Central air conditioner</td>
-                  <td className="p-3 font-semibold">$300</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Natural gas furnace</td>
+                  <td className="p-3">Natural gas furnace, through December 31, 2028</td>
+                  <td className="p-3">95% AFUE</td>
                   <td className="p-3 font-semibold">$250</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Equipment must be ENERGY STAR certified, and an AHRI certificate is required for HVAC systems. Applications are submitted online through the My Account portal after installation. The <strong>WeCare program</strong> provides free weatherization to households at or below 200% of the federal poverty level, and WeCare Plus serves homeowners at or below 50% AMI.
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Apply online after the work is done, through My Account or as a guest. Have photos of
+            your paid invoice, the installed equipment and its model number, plus the AHRI
+            certificate if available. Before you buy, email EECustomerSupport@lge-ku.com to ask
+            about the deadline to apply and whether your current heating system matters.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            LG&amp;E and KU also run WeCare, which gives income-qualified homeowners and renters
+            free upgrades. That can include insulation and duct sealing in some homes. You can
+            qualify if your income is at or below 200% of the federal poverty level, or if you
+            already get help such as LIHEAP, Medicaid or SNAP. Call 502-589-1444 (LG&amp;E) or
+            800-981-0600 (KU).
           </p>
 
-          {/* Duke Energy Kentucky */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Kentucky</h3>
+          {/* EKPC Cooperatives */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">East Kentucky Power co-ops</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Duke Energy Kentucky serves approximately <strong>145,000 customers</strong> in Northern Kentucky (Covington, Florence, Burlington, Fort Thomas, Newport). Its residential rebate program is <strong>Smart $aver</strong> — the same program Duke runs in the Carolinas and Indiana, but Kentucky&apos;s amounts and eligible measures differ from those states.
+            All 16 of East Kentucky Power&apos;s member co-ops take part: Big Sandy RECC,
+            Blue Grass Energy, Clark Energy, Cumberland Valley Electric, Farmers RECC,
+            Fleming-Mason Energy, Grayson RECC, Inter-County Energy, Jackson Energy, Licking Valley
+            RECC, Nolin RECC, Owen Electric, Salt River Electric, Shelby Energy, South Kentucky RECC
+            and Taylor County RECC. East Kentucky Power says the rebates are only for homes that
+            heat with electricity, so call first if you heat with gas or propane. Check that your
+            co-op offers the rebate you want before you sign.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -353,207 +450,570 @@ export default function KentuckyPage() {
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
                   <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump replacement (three efficiency tiers)</td>
-                  <td className="p-3 font-semibold">$300–$800</td>
+                  <td className="p-3">ENERGY STAR heat pump, such as an upgrade from an older heat pump</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3">Ducted, and the home&apos;s main heat. 15.2 SEER2 and 7.8 HSPF2 for a split system, or 7.2 HSPF2 for a package system</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Heat pump replacing electric resistance heat</td>
+                  <td className="p-3">Cold-climate or geothermal heat pump</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                  <td className="p-3">Ducted, and the home&apos;s main heat. ENERGY STAR certified</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">ENERGY STAR heat pump replacing electric resistance heat</td>
+                  <td className="p-3 font-semibold">$1,000</td>
+                  <td className="p-3">Same ratings as the first row. The old heat must be at least two years old</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Standard heat pump replacing electric resistance heat</td>
+                  <td className="p-3 font-semibold">$750</td>
+                  <td className="p-3">14.3 SEER2 and 7.5 HSPF2 for a split system, or 13.4 and 6.7 for a package system. The old heat must be at least two years old</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless mini split replacing electric resistance heat</td>
+                  <td className="p-3 font-semibold">$500 per indoor unit, up to three</td>
+                  <td className="p-3">14.3 SEER2 and 7.5 HSPF2. The old heat must be at least two years old</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Electric resistance heat means an electric furnace, baseboard heat, ceiling cable heat or
+            electric thermal storage. It has to be your main heat. For those rebates your home must
+            be at least two years old, but new manufactured homes qualify too. East Kentucky
+            Power&apos;s filed rates say the rebates in the first two rows can also go to new homes.
+            You can&apos;t get two of these rebates for the same heat pump. The rebates are ongoing,
+            with no set end date. Send in the application with your receipt and the AHRI
+            certificate, which your installer can give you, and ask your co-op about its deadline.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The co-ops&apos; Button-Up program pays up to <strong>$1,875</strong> for insulation, air
+            sealing and similar work. Your home must be at least two years old and heat with
+            electricity. The co-op has to review it before and after the work, so call before you
+            start. East Kentucky Power&apos;s filed rates also list <strong>$500</strong> for sealing
+            leaky ducts in unheated spaces, so ask whether your co-op offers that.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            CARES is for members who qualify for weatherization through their local community action
+            agency. It provides up to <strong>$3,000</strong> per household in homes that heat with
+            electricity, and that can go toward a heat pump. Some homes that heat another way can get
+            up to <strong>$1,250</strong> for insulation, air sealing and duct work. The money goes
+            to the agency doing the work, not to you.
+          </p>
+
+          {/* TVA EnergyRight */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">TVA EnergyRight</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            TVA&apos;s rebates come through your local power company. In Kentucky that includes these
+            city utilities: Benton, Bowling Green, Franklin, Fulton, Glasgow, Hickman, Hopkinsville,
+            Mayfield, Murray and Russellville. It also includes five co-ops: Gibson Electric,
+            Pennyrile Electric, Tri-County Electric, Warren RECC and West Kentucky RECC. TVA&apos;s
+            rebate page has the full list of its power companies. If one of them sends your electric
+            bill, these are your rebates.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            They&apos;re for existing homes, not new construction. In a building with three or more
+            units, ask first, because some of these rebates aren&apos;t offered there.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Heat pump, 17+ SEER2</td>
+                  <td className="p-3 font-semibold">$800</td>
+                  <td className="p-3">Replaces electric equipment</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Heat pump, 15–16.99 SEER2</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3">Replaces electric equipment</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless mini split, 17+ SEER2</td>
+                  <td className="p-3 font-semibold">$800</td>
+                  <td className="p-3">Replaces electric equipment</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Geothermal heat pump</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3">Keeps the same heating fuel, or serves a newly finished area</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Duct sealing and insulation</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Duct system must be brought to TVA standards</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Attic insulation</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Must meet TVA standards</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Wall insulation</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Must meet TVA standards</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Air sealing</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">Must meet TVA standards</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">⚠ Heat with gas? Ask before you sign</p>
+            <p className="text-sm text-amber-900">
+              TVA&apos;s program guidelines from October 2023, which Decatur Utilities in Alabama
+              still posts for its customers, say &quot;the new all-electric equipment must replace
+              existing all-electric equipment.&quot; So replacing a gas furnace with a heat pump
+              doesn&apos;t qualify. The exception is a dual-fuel heat pump that replaces a
+              dual-fuel or all-electric heat pump. Hopkinsville Electric also says a heat pump has
+              to replace the home&apos;s main electric heat, unless it serves a newly finished area.
+              TVA&apos;s own rebate pages don&apos;t mention this rule, so check with your power
+              company first. The rule covers heating and cooling equipment and water heaters. Ask
+              whether it affects the duct, insulation and air sealing rebates too.
+            </p>
+          </div>
+
+          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-blue-800 mb-1">TVA lets you combine upgrades</p>
+            <p className="text-sm text-blue-900">
+              A home that already heats with electricity can get up to <strong>$1,400</strong> for
+              a 17+ SEER2 heat pump, duct sealing and attic insulation. If your income is limited,
+              look at TVA&apos;s Home Uplift first. It gives eligible customers an average of{" "}
+              <strong>$10,000</strong> in free home energy upgrades, but only some power companies
+              offer it. It&apos;s for single-family homes and some manufactured homes. Call
+              1-888-986-7262 to ask whether you qualify.
+            </p>
+          </div>
+
+          <p className="text-gray-700 leading-relaxed mb-6">
+            A TVA Quality Contractor Network member must do the work. The contractor sends in the
+            rebate, and TVA emails you a code to claim it. Some power companies also offer $0 down
+            financing from $2,500 to $20,000, and you may qualify with a credit score of 625 or
+            higher. The equipment secures the loan. Warren RECC and Tri-County Electric both list
+            heat pump loans at 8% interest for 10 years.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            For TVA&apos;s rebates across the whole region, financing and Home Uplift, see our{" "}
+            <Link href="/heat-pumps/utilities/tva-energyright" className="text-brand-600 hover:underline">TVA EnergyRight guide</Link>.
+          </p>
+
+          {/* Kentucky Power */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Kentucky Power</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The EnergyAdvantage at Home program is for homes that already have electric heat. Homes
+            that heat with gas don&apos;t qualify, because the program doesn&apos;t allow switching
+            fuels.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Minimum rating</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Air source heat pump, tier 2</td>
+                  <td className="p-3">16.2 SEER2 and 7.8 HSPF2</td>
+                  <td className="p-3 font-semibold">$500</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Air source heat pump, tier 1</td>
+                  <td className="p-3">15.2 SEER2 and 7.8 HSPF2</td>
+                  <td className="p-3 font-semibold">$400</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless heat pump, multi-zone</td>
+                  <td className="p-3">16.2 SEER2 and 7.8 HSPF2</td>
+                  <td className="p-3 font-semibold">$400</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Ductless heat pump, single zone</td>
+                  <td className="p-3">16.2 SEER2 and 7.8 HSPF2</td>
+                  <td className="p-3 font-semibold">$200</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Smart thermostat</td>
+                  <td className="p-3">ENERGY STAR listed</td>
+                  <td className="p-3 font-semibold">$50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Heat pumps have to be new and ENERGY STAR certified. The program&apos;s FAQ says you can
+            use your own contractor if you send in proof of their license with the invoice. The filed
+            rates call for a participating dealer, so ask before you hire. The program is a
+            three-year pilot that ends <strong>February 27, 2028</strong>, or sooner if the money
+            runs out, according to{" "}
+            <a href="https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">Kentucky Power&apos;s filed rates</a>.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            The rebate guide doesn&apos;t show a date or a deadline to apply, so call 844-657-1230
+            before you buy to confirm the amount and the deadline. Kentucky Power also offers a free
+            home energy assessment, but you don&apos;t need one to get a rebate.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            It pays 20 cents a square foot for attic or floor insulation too. Attic insulation has to
+            add at least R-20 and bring the attic up to R-38. The guide also lists duct sealing and
+            air sealing at no cost to you, so ask how to sign up. If your income is limited, ask your
+            community action agency about Targeted Energy Efficiency, a Kentucky Power program that
+            pays for upgrades in homes with electric heat that use an average of 700 kWh a month.
+            Heat pumps are on its list of possible upgrades.
+          </p>
+
+          {/* Duke Energy Kentucky */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Duke Energy Kentucky</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Duke&apos;s rebate program is called <strong>Smart $aver</strong>. Duke runs programs
+            under that name in other states too, but Kentucky&apos;s amounts are different. Duke pays
+            more if you replace a system that still heats and cools than if you wait until it fails.
+          </p>
+          <div className="overflow-x-auto mb-6">
+            <table className="min-w-full text-sm">
+              <thead>
+                <tr className="bg-gray-100">
+                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Minimum rating</th>
+                  <th className="text-left p-3 font-semibold">Old system failed</th>
+                  <th className="text-left p-3 font-semibold">Old system still works</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b">
+                  <td className="p-3">Air source heat pump</td>
+                  <td className="p-3">15.2 SEER2 and 7.5 HSPF2</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3 font-semibold">$600</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Air source heat pump</td>
+                  <td className="p-3">16 SEER2 and 7.5 HSPF2</td>
+                  <td className="p-3 font-semibold">$400</td>
+                  <td className="p-3 font-semibold">$700</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Air source heat pump</td>
+                  <td className="p-3">17 SEER2 and 7.5 HSPF2</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 font-semibold">$800</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Mini split that serves at least 1,000 square feet</td>
+                  <td className="p-3">18 SEER2 and 9.0 HSPF2</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 font-semibold">$800</td>
+                </tr>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Heat pump or mini split replacing an electric furnace, baseboard or radiant heat</td>
+                  <td className="p-3">15.2 SEER2 and 7.5 HSPF2</td>
+                  <td className="p-3 font-semibold">$800</td>
                   <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3 font-semibold">$500–$800</td>
+                  <td className="p-3">19 EER2 at full load</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3 font-semibold">$800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Central air conditioner (early replacement only)</td>
+                  <td className="p-3">Central air conditioner</td>
+                  <td className="p-3">15.2 SEER2</td>
+                  <td className="p-3 font-semibold">—</td>
                   <td className="p-3 font-semibold">$300</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Smart thermostat</td>
+                  <td className="p-3">Smart thermostat, bought and installed with the new system</td>
+                  <td className="p-3">—</td>
+                  <td className="p-3 font-semibold">$65</td>
                   <td className="p-3 font-semibold">$65</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Amounts within the ranges above depend on the replacement path: <strong>replace-on-failure</strong> (your existing equipment has already died) and <strong>early replacement</strong> (proactively replacing working equipment) pay different amounts, with early replacement qualifying for the higher figures. Equipment needs AHRI certification and an ECM blower motor, and duct sealing is included with replacements. Your contractor submits the rebate application within 60 days of installation, and rebates are paid as a prepaid Mastercard.
+            One of Duke&apos;s participating contractors has to do the work and send in the
+            application. Duke has to approve it <strong>within 60 days</strong> of the work, so ask
+            your contractor to send it right away. Duke also requires its own duct sealing with a new
+            air source heat pump, geothermal heat pump or central air conditioner. The new equipment
+            needs AHRI certification and an ECM motor. The rebate comes as a card in the mail or a
+            digital Mastercard. Mobile homes qualify only if they&apos;re on a permanent foundation.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Duke Energy Kentucky also offers a Smart $aver rebate for <strong>heat pump water heaters</strong> (ENERGY STAR certified, UEF ≥3.3; tankless and standard electric models don&apos;t qualify, and the unit must be installed and operable before applying). We haven&apos;t been able to verify the current Kentucky rebate amount for this measure — confirm the figure on{" "}
-            <a href="https://www.duke-energy.com/home/products/smart-saver" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">Duke&apos;s Smart $aver page</a>{" "}
-            or with your contractor before purchase. For Duke&apos;s programs across all six states it serves, see our{" "}
+          <p className="text-gray-700 leading-relaxed mb-8">
+            Confirm the amount on{" "}
+            <a href="https://www.duke-energy.com/home/products/smart-saver/hvac-install" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">Duke&apos;s HVAC rebate page</a>{" "}
+            before you sign, with your location set to Kentucky. For Duke&apos;s programs across all
+            six states it serves, see our{" "}
             <Link href="/heat-pumps/utilities/duke-energy" className="text-brand-600 hover:underline">Duke Energy heat pump rebates</Link>{" "}
             breakdown.
           </p>
 
-          {/* EKPC Cooperatives */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">East Kentucky Power Cooperative (EKPC) — 16 member co-ops</h3>
+          {/* Henderson */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Henderson Municipal Power &amp; Light (HMP&amp;L)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            EKPC coordinates the Together We Save program across 16 member distribution cooperatives (including Blue Grass Energy, Clark Energy, Farmers RECC, Owen Electric, South Kentucky RECC, and others), serving over <strong>530,000 customers</strong> across central and eastern Kentucky.
+            Henderson&apos;s city utility pays only when you replace existing equipment. New homes
+            don&apos;t qualify.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Rating</th>
                   <th className="text-left p-3 font-semibold">Rebate</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump retrofit (ENERGY STAR)</td>
-                  <td className="p-3 font-semibold">$500</td>
+                <tr className="border-b bg-green-50">
+                  <td className="p-3">Air source heat pump</td>
+                  <td className="p-3">15, 16 or 17 SEER2</td>
+                  <td className="p-3 font-semibold">$150, $250 or $350</td>
                 </tr>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Cold-climate heat pump (ENERGY STAR ccASHP)</td>
-                  <td className="p-3 font-semibold">$1,000</td>
+                  <td className="p-3">Ductless heat pump (8.6 HSPF)</td>
+                  <td className="p-3">18, 19, 20 or above 20 SEER2</td>
+                  <td className="p-3 font-semibold">$200, $250, $300 or $350</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump replacing electric resistance</td>
-                  <td className="p-3 font-semibold">Up to $1,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3">Smart thermostat, bought with the new system</td>
+                  <td className="p-3">—</td>
+                  <td className="p-3 font-semibold">$50</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">EKPC&apos;s $1,000 cold-climate heat pump rebate is unique in Kentucky</p>
-            <p className="text-sm text-blue-900">No other Kentucky utility offers a dedicated cold-climate heat pump incentive. The $1,000 ccASHP rebate is double the standard $500 amount and reflects the performance advantage of cold-climate models in eastern Kentucky&apos;s higher elevations and colder design temperatures.</p>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Pre- and post-inspections are required, and homes must be electrically heated. The CARES program supplements weatherization for income-qualified members (up to <strong>$3,000</strong> per household through Community Action Agencies). A Button-Up weatherization program provides up to <strong>$1,875</strong> for air sealing and insulation.
-          </p>
-
-          {/* Kentucky Power */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Kentucky Power (AEP) — Eastern Kentucky</h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Kentucky Power serves roughly <strong>164,000 customers</strong> in eastern Kentucky&apos;s Appalachian region. The Targeted Energy Efficiency (TEE) program provides a <strong>$400 rebate</strong> for heat pump installations replacing electric resistance heat (SEER ≥13, HSPF ≥7.7 under legacy ratings). No dedicated heat pump water heater or mini-split rebates were found. Homeowners should call 800-572-1113 to confirm current availability.
-          </p>
-
-          {/* TVA EnergyRight */}
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">TVA EnergyRight — Western and south-central Kentucky</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            TVA-served local power companies — including Bowling Green Municipal Utilities, Murray Electric, Hopkinsville Electric, Paducah Power, Glasgow Electric Plant Board, and West Kentucky RECC — participate in the EnergyRight program across roughly 28 western and south-central Kentucky counties.
+            Send in the home energy audit form first, and wait to hear that you&apos;re eligible
+            before you install anything. Then get the application in{" "}
+            <strong>within 30 days of installation</strong>. HMP&amp;L&apos;s web page says 90 days,
+            but its form says 30, so go by the shorter one. Include an itemized invoice from a
+            licensed contractor, the AHRI certificate and photos of the old system. If HMP&amp;L
+            doesn&apos;t have your final receipt within six months of approving the project, it may
+            give the money to someone else.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Each customer can do one project a year, counted from June 1 to May 31, and the money is
+            limited. The form asks whether the old system was electric resistance heat or an air
+            source heat pump, so if you heat with gas, ask whether you qualify. The rebate sheet
+            isn&apos;t dated, so confirm the amount at conservation@hmpl.net before you buy.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            HMP&amp;L also helps pay for attic insulation materials, but not labor, in existing homes
+            with very high energy use. The insulation has to be R-38 or higher, and you need to send
+            in an energy audit form before the work starts.
+          </p>
+
+          {/* Paducah */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Paducah Power System</h3>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            Paducah Power offers cash for air source heat pumps, dual-fuel systems that use natural
+            gas, and geothermal heat pumps in existing homes. It doesn&apos;t post the amounts, so
+            call <strong>270-575-4032</strong> before you buy. Paducah Power isn&apos;t on
+            TVA&apos;s list of power companies, so don&apos;t go by the TVA amounts above.
+          </p>
+
+          {/* Other co-ops and city utilities */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Other co-ops and city utilities</h3>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            Jackson Purchase Energy&apos;s heat pump rebate ended June 30, 2019, according to its
+            filed rates. If your bill comes from Kenergy or Meade County RECC, call and ask whether
+            it has a heat pump rebate now. Do the same if your city utility isn&apos;t listed on this
+            page. That includes Owensboro, Frankfort, Princeton and other cities that run their own
+            electric system.
+          </p>
+
+          {/* Heat pump water heaters */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump water heater rebates</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            These are separate from the heat pump amounts above.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
                 <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Equipment</th>
+                  <th className="text-left p-3 font-semibold">Utility</th>
                   <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Main rules</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Air-source heat pump (17+ SEER2)</td>
-                  <td className="p-3 font-semibold">$800</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Air-source heat pump (15–16.99 SEER2)</td>
-                  <td className="p-3 font-semibold">$500</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Ductless mini-split (17+ SEER2)</td>
-                  <td className="p-3 font-semibold">$800</td>
-                </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3 font-semibold">$1,500</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump water heater (retail coupon)</td>
+                  <td className="p-3">TVA EnergyRight</td>
                   <td className="p-3 font-semibold">$900</td>
+                  <td className="p-3">Get the coupon before you buy. ENERGY STAR model on TVA&apos;s list, participating retailer, limit two per address, installed within 60 days of purchase. Coupons are first come, first served</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Kentucky Power</td>
+                  <td className="p-3 font-semibold">$500</td>
+                  <td className="p-3">ENERGY STAR model, in a home with electric heat. Same pilot program and end date as its heat pump rebates</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">Duke Energy Kentucky</td>
+                  <td className="p-3 font-semibold">$350</td>
+                  <td className="p-3">ENERGY STAR model with a Uniform Energy Factor (UEF) of at least 3.3, installed and working before you apply. A participating contractor applies within 60 days of installation. If you buy from a participating store, you can apply online yourself</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">LG&amp;E and KU</td>
+                  <td className="p-3 font-semibold">$300</td>
+                  <td className="p-3">UEF of at least 2.2, with LG&amp;E or KU electric service</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">East Kentucky Power co-ops</td>
+                  <td className="p-3 font-semibold">$250</td>
+                  <td className="p-3">ENERGY STAR model, in a home that heats with electricity. Include the AHRI certificate. New manufactured homes don&apos;t qualify. The rebate ends once federal standards require heat pump water heaters</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-gray-700 leading-relaxed mb-8">
+            TVA&apos;s 2023 guidelines say a new electric water heater has to replace an electric
+            one. If yours runs on gas, ask your power company whether the coupon covers it. Paducah
+            Power has a separate rebate for standard electric water heaters. Call to ask whether a
+            heat pump model counts.
+          </p>
+
+          {/* Smart thermostat programs */}
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Smart thermostat programs</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Apart from the water heater coupon, all work must be completed by a TVA Quality Contractor Network member, and heat pumps must replace an existing primary electric heat source. TVA&apos;s Home Uplift program provides free comprehensive energy upgrades to qualifying low-income households. TVA also offers <strong>$0-down fixed-rate financing</strong> for qualifying upgrades through participating local power companies.
+            These utilities pay you to enroll a smart thermostat. In return, they can adjust it when
+            electricity demand is high. Confirm the amount before you sign up.
           </p>
-          <p className="text-gray-700 leading-relaxed">
-            TVA also takes $900 off a heat pump water heater with a coupon from the EnergyRight Marketplace, and water heaters can be financed through the $0-down loans. For the full region-wide menu, financing terms, and Home Uplift details, see our{" "}
-            <Link href="/heat-pumps/utilities/tva-energyright" className="text-brand-600 hover:underline">complete TVA EnergyRight guide</Link>.
-          </p>
+          <ul className="list-disc pl-6 space-y-2 text-gray-700">
+            <li>
+              <strong>East Kentucky Power co-ops:</strong> $100 per thermostat and a $10 sign-up
+              bonus, then up to $20 a year.
+            </li>
+            <li>
+              <strong>TVA EnergyRight:</strong> $65 for a thermostat you already own, or up to $100
+              for one bought on TVA&apos;s Marketplace. After that it&apos;s $65 a year, or $20 if
+              you only take part in summer. Ask whether your power company takes part.
+            </li>
+            <li>
+              <strong>LG&amp;E and KU:</strong> up to $50, plus up to $10 each time they adjust it,
+              according to their filed rates.
+            </li>
+          </ul>
         </div>
       </section>
 
-      {/* 8. LOCAL PROGRAMS — skipped, none exist */}
+      {/* 8. LOCAL PROGRAMS: covered under city utilities above */}
 
       {/* 9. STACKING */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">What you can combine in Kentucky</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            With federal credits gone and HEAR/HOMES pending, the current stack is limited to utility rebates alone. When HEAR launches, stacking becomes significantly more powerful. The Kentucky Energy Rebates FAQ confirms that HEAR rebates can stack with utility programs — the utility rebate reduces your project cost first, then HEAR covers a percentage of the remaining balance.
+            Your rebates come from the one electric company that serves your home, so you
+            can&apos;t mix offers from different companies. These examples leave out water heaters.
           </p>
 
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">Stacking scenarios for a ducted air-source heat pump (~$10,000 installed)</h3>
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — any utility territory</p>
+              <p className="font-semibold text-gray-900 mb-2">LG&amp;E or KU customer</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Utility rebate: $300–$1,000 (varies by utility and equipment tier)</li>
-                <li>HEAR: not eligible</li>
-                <li>HOMES: not yet launched</li>
-                <li>Federal credit: expired</li>
+                <li>Air source heat pump, 15.2 SEER2 and 7.8 HSPF2: $400</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$300–$1,000</p>
+              <p className="font-semibold text-green-700 mt-2">Total: $400</p>
             </div>
-
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">80–150% AMI — once HEAR launches</p>
+              <p className="font-semibold text-gray-900 mb-2">East Kentucky Power co-op member replacing an electric furnace</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Utility rebate: $300–$1,000</li>
-                <li>HEAR: $4,500–$4,850 (50% of remaining cost)</li>
-                <li>Federal credit: expired</li>
+                <li>ENERGY STAR ducted heat pump: $1,000</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,150–$5,500</p>
+              <p className="font-semibold text-green-700 mt-2">Total: $1,000</p>
             </div>
-
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Below 80% AMI — once HEAR launches (best case)</p>
-              <ul className="text-sm text-green-900 space-y-1">
-                <li>Utility rebate: $300–$1,000</li>
-                <li>HEAR: up to $8,000 (100% of remaining cost; requires existing electric equipment or new construction)</li>
-                <li>WAP: potentially full cost if qualified</li>
-                <li>Federal credit: expired</li>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900 mb-2">East Kentucky Power co-op member replacing baseboard heat</p>
+              <ul className="text-sm text-gray-700 space-y-1">
+                <li>Ductless mini split with three indoor units, at $500 each: $1,500</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,300–$9,000+</p>
+              <p className="font-semibold text-green-700 mt-2">Total: $1,500</p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900 mb-2">TVA customer, home already heats with electricity</p>
+              <ul className="text-sm text-gray-700 space-y-1">
+                <li>Heat pump, 17+ SEER2: $800</li>
+                <li>Duct sealing: $300</li>
+                <li>Attic insulation: $300</li>
+              </ul>
+              <p className="font-semibold text-green-700 mt-2">Total: up to $1,400</p>
+            </div>
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900 mb-2">Kentucky Power customer, home already heats with electricity</p>
+              <ul className="text-sm text-gray-700 space-y-1">
+                <li>Air source heat pump, 16.2 SEER2 and 7.8 HSPF2: $500</li>
+              </ul>
+              <p className="font-semibold text-green-700 mt-2">Total: $500</p>
             </div>
           </div>
 
-          <div className="bg-gray-100 rounded-lg p-5 mb-6">
+          <p className="text-gray-700 leading-relaxed mb-6">
+            When HEAR opens, it could pay up to <strong>$8,000</strong> toward a heat pump for
+            households earning up to 150% of area median income. That&apos;s the federal limit.
+            Kentucky&apos;s FAQ says households can receive home energy rebates and a utility rebate,
+            but the state hasn&apos;t finished its rules, so don&apos;t plan on a combined amount
+            yet. Federal law doesn&apos;t let HEAR and HOMES both pay for the same upgrade.
+          </p>
+
+          <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
             <p className="text-sm text-gray-700">
-              For a typical <strong>$8,000–$12,000</strong> ducted heat pump installation: above 150% AMI homeowners pay <strong>$7,000–$11,700 out of pocket</strong> today (utility rebate only). Once HEAR launches, 80–150% AMI homeowners could pay roughly <strong>$3,500–$5,850</strong>, and below 80% AMI homeowners could pay <strong>$0–$3,700</strong> — at the lower end of project costs, HEAR&apos;s $8,000 cap can cover the entire post-rebate balance for income-qualified households, for projects that meet HEAR&apos;s existing-electric-equipment or new-construction condition.
+              We estimate <strong>$12,000–$18,000</strong> installed for a typical ducted
+              whole-home heat pump. That&apos;s our own estimate, and{" "}
+              <Link href="/heat-pumps/cost" className="text-brand-600 hover:underline">our cost guide</Link>{" "}
+              explains it. After LG&amp;E or KU&apos;s $400, that&apos;s about{" "}
+              <strong>$11,600–$17,600</strong>. After Kentucky Power&apos;s $500, it&apos;s about{" "}
+              <strong>$11,500–$17,500</strong>. After TVA&apos;s $800, it&apos;s about{" "}
+              <strong>$11,200–$17,200</strong>. After an East Kentucky Power co-op&apos;s $1,000,
+              it&apos;s about <strong>$11,000–$17,000</strong>. These rebates are only for models
+              that meet the ratings above, which may cost more. TVA&apos;s duct and insulation
+              rebates aren&apos;t subtracted here, because that work costs extra.
             </p>
           </div>
-          <p className="text-sm text-gray-500">
-            Kentucky has no state tax credit, no state loan program, and no PACE financing for residential properties. The $14,000 HEAR household cap is unlikely to be a binding constraint for single-equipment installations.
-          </p>
         </div>
       </section>
 
       {/* 10. WEATHERIZATION */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization Assistance Program (WAP)</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Weatherization Assistance Program</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Kentucky&apos;s WAP is administered by the Kentucky Housing Corporation through 22 local Community Action Agencies. The program serves households at or below <strong>200% of the federal poverty level</strong> (roughly $66,000 for a family of four in 2026) and can cover heating system replacement, insulation, air sealing, and duct work at no cost.
+            Kentucky&apos;s Weatherization Assistance Program improves lower-income homes for free.
+            The Kentucky Housing Corporation runs it through community action agencies and other
+            nonprofits. Your household income has to be within{" "}
+            <strong>200% of the federal poverty guidelines</strong>, which is $31,920 for one person
+            or <strong>$66,000</strong> for a family of four in 2026.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Priority goes to elderly, disabled, and high-energy-burden households. Applications go through local Community Action Agencies listed at capky.org/network.
+          <p className="text-gray-700 leading-relaxed mb-6">
+            The work can include insulation, air sealing, duct repairs and, if needed, new heating
+            equipment. Ask your agency whether that could be a heat pump. To find your agency, call
+            211 or text your ZIP code to 898211.
           </p>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">✓ Best candidates for Kentucky heat pump incentives</p>
-            <p className="text-sm text-green-900">Homeowners replacing electric resistance heat or propane furnaces see the strongest payback — often $1,000–$2,000+ in annual savings even before rebates. Low-income households in EKPC or TVA territories are especially well-positioned: co-op rebates up to $1,000, plus WAP and eventual HEAR coverage, can eliminate most or all out-of-pocket costs. Note that EKPC&apos;s rebates require an electrically heated home and TVA&apos;s require replacing an existing primary electric heat source, so a propane household&apos;s savings case rests on fuel costs rather than on those rebates or on HEAR.</p>
+            <p className="font-semibold text-green-800 mb-1">✓ Who gets the most from Kentucky&apos;s rebates</p>
+            <ul className="text-sm text-green-900 space-y-1">
+              <li>East Kentucky Power co-op members replacing an electric furnace or baseboard heat</li>
+              <li>TVA customers whose homes already heat with electricity</li>
+              <li>Lower-income households that qualify for weatherization (any utility), WeCare (LG&amp;E and KU), Home Uplift (TVA customers), CARES (East Kentucky Power co-ops) or Targeted Energy Efficiency (Kentucky Power)</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -562,47 +1022,18 @@ export default function KentuckyPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Kentucky&apos;s climate and heat pumps</h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Kentucky sits entirely within IECC Climate Zone 4A (Mixed-Humid), making it well-suited for heat pump technology. Temperatures below 0°F are rare and short-lived statewide.
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
-                  <th className="text-left p-3 font-semibold">ASHRAE 99% heating design temp</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Bowling Green</td>
-                  <td className="p-3 font-semibold">14°F</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Louisville</td>
-                  <td className="p-3 font-semibold">12°F</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Lexington</td>
-                  <td className="p-3 font-semibold">10°F</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Covington / Northern Kentucky</td>
-                  <td className="p-3 font-semibold">7°F</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Standard modern inverter-driven heat pumps operate effectively throughout Kentucky&apos;s winter. Cold-climate heat pumps (ccASHP), which maintain rated capacity down to 5°F or lower, provide extra margin in Northern Kentucky and higher-elevation eastern counties but are not strictly necessary across most of the state.
+            All of Kentucky is in climate zone 4A. TVA, which serves part of the state, says heat
+            pumps are very efficient in mild and moderate climates. East Kentucky Power says
+            cold-climate models do a great job even on the most extreme winter days. A heat pump
+            also cools your home, so one system covers both seasons.
           </p>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Approximately <strong>55% of Kentucky homes heat with electricity</strong> (including both heat pumps and electric resistance), <strong>35% with natural gas</strong>, and <strong>7% with propane</strong>. At Kentucky&apos;s low electricity rates ($0.10–$0.12/kWh), a heat pump with a seasonal COP of 3.0 delivers heat at roughly <strong>$10–$11 per million BTU</strong> — competitive with a 95%-efficient gas furnace ($11–$14/MMBTU) and dramatically cheaper than propane ($29–$36/MMBTU) or electric resistance ($32–$35/MMBTU).
+          <p className="text-gray-700 leading-relaxed mb-4">
+            In a 2020 federal survey, <strong>49%</strong> of Kentucky homes heated mainly with
+            electricity, <strong>43%</strong> with natural gas and <strong>4%</strong> with propane.
+            Your current heating fuel matters, because many of the rebates on this page and
+            HEAR&apos;s rules depend on what you&apos;re replacing.
           </p>
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">Propane and electric resistance homes see the fastest payback</p>
-            <p className="text-sm text-blue-900">Homeowners replacing propane or electric resistance heat can save $1,000–$2,000+ annually — often recouping utility rebate gaps within one to two heating seasons. For natural gas homes, the economics are closer to break-even and depend on local gas rates, though a dual-fuel (heat pump + gas furnace backup) hybrid configuration is a popular middle path.</p>
-          </div>
           <p className="text-gray-700 leading-relaxed">
             Considering a battery to pair with your heat pump? See our guide:{" "}
             <Link href="/battery" className="text-brand-600 hover:underline">
@@ -615,15 +1046,21 @@ export default function KentuckyPage() {
       {/* 12. HOW TO APPLY */}
       <section className="py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">How to claim Kentucky heat pump rebates</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">How to apply</h2>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            The steps depend on which electric company serves your home.
+          </p>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
                 1
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Identify your electric utility</p>
-                <p className="text-sm text-gray-700">Check your electric bill for your provider: LG&amp;E/KU, Duke Energy Kentucky, an EKPC cooperative, Kentucky Power, or a TVA-served local power company. Your utility determines which rebate program applies.</p>
+                <p className="font-semibold text-gray-900">Check your electric bill</p>
+                <p className="text-sm text-gray-700">
+                  The company that sends it decides which rebates you can get. Find it in the
+                  utility section above. If it isn&apos;t on this page, call and ask.
+                </p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -631,8 +1068,14 @@ export default function KentuckyPage() {
                 2
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Confirm rebate requirements before installation</p>
-                <p className="text-sm text-gray-700">Each utility has specific requirements — ENERGY STAR certification, AHRI certificates, and efficiency minimums. TVA requires a Quality Contractor Network member. EKPC co-ops require pre- and post-inspections. Duke Energy requires AHRI-certified equipment with an ECM blower motor.</p>
+                <p className="font-semibold text-gray-900">Call before you sign</p>
+                <p className="text-sm text-gray-700">
+                  Confirm the current amount and the deadline, and ask whether your current heating
+                  system, your type of home and the new system all qualify. For TVA, choose a Quality
+                  Contractor Network member. For Duke, choose one of its participating contractors.
+                  In Henderson, send in the energy audit form before the work starts. TVA suggests
+                  asking for a Manual J load calculation, so the system is the right size.
+                </p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -640,8 +1083,15 @@ export default function KentuckyPage() {
                 3
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Install qualifying equipment through a licensed contractor</p>
-                <p className="text-sm text-gray-700">Use a licensed HVAC contractor and keep all receipts, AHRI certificates, and equipment model numbers. TVA customers must use a Quality Contractor Network contractor for rebate eligibility.</p>
+                <p className="font-semibold text-gray-900">Install it and send in the paperwork on time</p>
+                <p className="text-sm text-gray-700">
+                  Keep your invoice, the AHRI certificate, the model numbers and photos of the old
+                  and new systems. LG&amp;E and KU: apply online. East Kentucky Power co-ops: send
+                  your co-op the application, receipt and AHRI certificate. TVA: your contractor
+                  sends in the rebate, then you watch for an email with your code. Kentucky Power:
+                  you or your contractor can apply. Duke: your contractor applies, and Duke has to
+                  approve it within 60 days of the work. Henderson: within 30 days of installation.
+                </p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -649,17 +1099,12 @@ export default function KentuckyPage() {
                 4
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Submit your rebate application</p>
-                <p className="text-sm text-gray-700">LG&amp;E/KU: apply online through My Account. Duke Energy: your contractor submits the Smart $aver application within 60 days of installation. EKPC co-ops: contact your local cooperative directly. TVA: rebates may be applied automatically through your contractor.</p>
-              </div>
-            </div>
-            <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
-                5
-              </div>
-              <div>
-                <p className="font-semibold text-gray-900">Monitor energyrebates.ky.gov for HEAR/HOMES launch</p>
-                <p className="text-sm text-gray-700">Sign up for updates at energyrebates.ky.gov. When HEAR launches, it will offer additional point-of-sale discounts that stack with utility rebates you&apos;ve already received or are claiming alongside HEAR.</p>
+                <p className="font-semibold text-gray-900">Check on HEAR from time to time</p>
+                <p className="text-sm text-gray-700">
+                  If your household earns up to 150% of area median income, look at{" "}
+                  <a href="https://energyrebates.ky.gov/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">energyrebates.ky.gov</a>{" "}
+                  to see whether the program has opened.
+                </p>
               </div>
             </div>
           </div>
@@ -672,16 +1117,25 @@ export default function KentuckyPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">What to watch</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HEAR/HOMES launch timeline</p>
-              <p className="text-sm text-gray-600 mt-1">Kentucky has not launched its $134 million in IRA rebates and is still waiting for full federal approval. The energyrebates.ky.gov site is the official source for updates. Once live, these rebates could cover up to $8,000 per heat pump for qualifying households replacing existing electric equipment.</p>
+              <p className="font-semibold text-gray-900">HEAR and HOMES opening</p>
+              <p className="text-sm text-gray-600 mt-1">
+                There&apos;s no date yet, because Kentucky is waiting for full federal approval. The
+                federal deadline for spending the money is September 30, 2031.
+              </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA funding runway and repeal risk</p>
-              <p className="text-sm text-gray-600 mt-1">The federal spending deadline is September 30, 2031, but the U.S. House passed H.R. 4758 (Homeowner Energy Freedom Act) seeking to repeal HEAR nationally. The impact on already-allocated state funds remains unclear. Kentucky homeowners should not assume HEAR will be available indefinitely.</p>
+              <p className="font-semibold text-gray-900">Kentucky&apos;s own HEAR rules</p>
+              <p className="text-sm text-gray-600 mt-1">
+                Watch for the final amounts, whether the state keeps its 2024 draft rule for homes
+                that heat with gas, and how HEAR works with your utility&apos;s rebate.
+              </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">LG&amp;E/KU program expansion</p>
-              <p className="text-sm text-gray-600 mt-1">LG&amp;E/KU expanded their residential rebate program in April 2025. Further increases are possible as the utility adjusts energy efficiency targets under Kentucky Public Service Commission oversight.</p>
+              <p className="font-semibold text-gray-900">Utility amounts for 2027</p>
+              <p className="text-sm text-gray-600 mt-1">
+                Rebate amounts can change. If your project runs into the new year, confirm the
+                amount with your utility before you sign.
+              </p>
             </div>
           </div>
         </div>
