@@ -54,6 +54,15 @@ Write `_sources/$0/facts.json`. The format is in the comment above `evaluate` in
 - For every rebate, look for five things: who qualifies, what it has to replace, the deadline to apply, when the
   program ends, and the date on the source. Application forms often have a deadline the web page leaves out.
 - Include each program's heat pump water heater rebate, listed separately from the heat pump amounts.
+- Write `_sources/$0/finder.md`, a table with one row for each heat pump and heat pump water heater rebate. Columns:
+  company or program (name every co-op or city it covers), rebate, amount, old heat pump, electric furnace or baseboard,
+  gas/propane/oil, the source's exact words, link.
+  - The three heat columns answer: can a home that heats this way now get this rebate? Write `yes`, `no`,
+    `only if it keeps that system`, or `not stated`.
+  - `not stated` is a good answer. Never guess, and never carry an answer over from another utility or state.
+  - For a water heater, the columns are still about the home's heat. Say in the rebate column what kind of water heater
+    it has to replace.
+  - If gas/propane/oil is `not stated`, our page tells the reader to ask before buying, and who to ask.
 - If a source is more than a year old, give its year on the page and tell the reader to confirm.
 - Figures we work out go in `math`. Figures with no official source, such as a typical price, go in `assumptions`.
 - Something we can't prove comes off the page, or the page says it isn't confirmed.
@@ -88,13 +97,14 @@ Run these, and fix problems together, not one at a time:
 
 ## 6. Get a second reader
 
-Start one subagent that hasn't seen your work. Give it only `_sources/$0/built-page.txt`, `report.md` and the saved
-pages, not your conclusions. Ask it for:
+Start one subagent that hasn't seen your work. Give it only `_sources/$0/built-page.txt`, `report.md`, `finder.md`
+and the saved pages, not your conclusions. Ask it for:
 
 - any two lines on the page that disagree
 - any amount sitting under the wrong program, utility, state or year
 - any sentence the saved pages don't support
 - any rebate in the saved pages that our page leaves out
+- any answer in `finder.md` that its quote doesn't support
 
 Wait for it. Run it in the foreground if you can. If it has to run in the background, don't write a report or anything
 that looks like one until it's back.
@@ -106,7 +116,7 @@ Check each finding against the saved text yourself. Fix the real ones in one pas
 First save the two files the operator sends to chat. Save them again after any later fix, so they're never out of date:
 
 - `git diff --output=_sources/$0/$0-changes.txt -- src`
-- copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`
+- copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`, then add `finder.md` to the end of that copy
 
 Then report. Short and plain, most important first:
 
