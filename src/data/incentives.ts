@@ -3477,50 +3477,278 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "MO",
     stateName: "Missouri",
     status: "limited",
-    lastVerified: "2026-06-10",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "No statewide rebate or state tax credit. Utility rebates range $200\u2013$5,000: Ameren offers $2,000 for ducted ASHPs, Evergy $650\u2013$1,200, Columbia W&L up to $2,600. HEAR/HOMES ($151M) pending. Federal credits expired.",
+      "It depends on your electric company. Ameren and Evergy are closed, but some city utilities and many co-ops are open. Columbia pays $800 to $2,400 for an existing home, Springfield pays $400 to $500, and many co-ops pay $300 or $500 a ton with gas or propane backup. HEAR and HOMES haven\u2019t opened, and federal tax credits have ended.",
     sources: [
       {
-        label: "Missouri DNR \u2014 IRA Home Energy Rebates Programs",
+        label: "Missouri DNR \u2014 Home Energy Rebates (HEAR and HOMES)",
         url: "https://dnr.mo.gov/energy/what-were-doing/inflation-reduction-act-home-energy-rebates-programs",
       },
       {
-        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
-        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+        label: "Ameren Missouri \u2014 PAYS is closed for 2026",
+        url: "https://www.ameren.com/efficiency/programs/PAYS",
       },
       {
-        label: "Ameren Missouri \u2014 PAYS 2026 Incentive Chart (PDF)",
-        url: "https://www.ameren.com/-/media/files/save-money-energy/energy-efficiency/pays-incentives.ashx",
+        label: "Evergy \u2014 FastTrack HVAC PAYS ends December 31, 2026",
+        url: "https://www.evergy.com/ways-to-save/programs-link/research-and-pilot-program/fasttrack-hvac-pays",
       },
       {
-        label: "Evergy \u2014 Heat Pump Rebates",
-        url: "https://www.evergy.com/ways-to-save/discounts-link/heating-and-cooling/heat-pump",
+        label: "City Utilities of Springfield \u2014 Heating and cooling rebate form (PDF)",
+        url: "https://www.cityutilities.net/DocumentCenter/View/251",
       },
       {
-        label: "Columbia Water & Light \u2014 Heat Pump Rebates",
+        label: "Columbia \u2014 Air Conditioner and Heat Pump Rebates",
         url: "https://www.como.gov/utilities/columbia-power-partners/residential-programs-and-tools/air-conditioner-and-heat-pump-rebates/",
+      },
+      {
+        label: "Independence Power & Light \u2014 Residential Programs",
+        url: "https://www.independencemo.gov/government/city-departments/power-and-light/customers/residential-programs",
+      },
+      {
+        label: "Boone Electric \u2014 Take Control & Save",
+        url: "https://booneelectric.coop/energy-solutions/take-control-saver/",
+      },
+      {
+        label: "Cuivre River Electric \u2014 Rebates",
+        url: "https://www.cuivre.com/rebates",
+      },
+      {
+        label: "Ameren Missouri \u2014 2026 PAYS amounts (PDF, closed)",
+        url: "https://www.ameren.com/-/media/files/save-money-energy/energy-efficiency/hvac-pays-incentives.ashx",
+      },
+      {
+        label: "Ameren Missouri \u2014 September 2026 filing on its efficiency programs",
+        url: "https://ameren.mediaroom.com/2026-09-29-Ameren-Missouri-seeks-to-continue-programs-that-help-customers-save-energy-and-money",
+      },
+      {
+        label: "Missouri DNR \u2014 Contractor picked for Home Energy Rebates (August 2026)",
+        url: "https://dnr.mo.gov/communications/news/department-natural-resources-selects-firm-deliver-home-energy-rebates-program",
+      },
+      {
+        label: "Missouri DNR \u2014 HOMES application to the U.S. Department of Energy (PDF)",
+        url: "https://eiera.mo.gov/wp-content/uploads/sites/11/2026/06/Attachment-1-MoDNR-IRA-50121-Narrative-Document.pdf",
+      },
+      {
+        label: "Missouri Public Service Commission \u2014 Ameren order, November 2026",
+        url: "https://efis.psc.mo.gov/Document/Display/898580",
+      },
+      {
+        label: "Missouri Public Service Commission \u2014 Evergy order, December 2026",
+        url: "https://www.efis.psc.mo.gov/Document/Display/902008",
+      },
+      {
+        label: "Liberty (Empire District) \u2014 2025 program list filed with the state",
+        url: "https://efis.psc.mo.gov/Document/Display/821743",
+      },
+      {
+        label: "Columbia \u2014 Efficient Electrification Rebate",
+        url: "https://www.como.gov/utilities/columbia-power-partners/residential-programs-and-tools/efficient-electrification/",
+      },
+      {
+        label: "Columbia \u2014 Heat Pump Water Heater Rebate",
+        url: "https://www.como.gov/utilities/columbia-power-partners/residential-programs-and-tools/residential-heat-pump-water-heater-rebate/",
+      },
+      {
+        label: "Columbia \u2014 Home Performance Rebates and Loans",
+        url: "https://www.como.gov/utilities/columbia-power-partners/residential-programs-and-tools/home-performance-rebates-and-loans/",
+      },
+      {
+        label: "Columbia \u2014 Utility Rates",
+        url: "https://www.como.gov/utilities/utility-rates/",
       },
       {
         label: "City Utilities of Springfield \u2014 HVAC Rebate",
         url: "https://www.cityutilities.net/269/HVAC-Rebate",
       },
       {
-        label: "Missouri Rural Electric Cooperative \u2014 Rebates",
+        label: "City Utilities of Springfield \u2014 Water Heater Rebate",
+        url: "https://www.cityutilities.net/650/Water-Heater-Rebate",
+      },
+      {
+        label: "Independence Power & Light \u2014 Heat pump rebate form (PDF)",
+        url: "https://www.independencemo.gov/sites/default/files/2023-08/Residential%20Heat%20Pump%20rebate.pdf",
+      },
+      {
+        label: "Atchison-Holt Electric \u2014 Rebates",
+        url: "https://ahec.coop/index.php/products-services/rebate-information/",
+      },
+      {
+        label: "Black River Electric \u2014 Rebates",
+        url: "https://www.brec.coop/rebate-programs",
+      },
+      {
+        label: "Callaway Electric \u2014 Rebates",
+        url: "https://callawayelectric.com/rebates",
+      },
+      {
+        label: "Central Missouri Electric \u2014 Rebates",
+        url: "https://www.cmecinc.com/rebates",
+      },
+      {
+        label: "Consolidated Electric \u2014 Rebates",
+        url: "https://consolidatedelectric.com/rebates",
+      },
+      {
+        label: "Crawford Electric \u2014 Rebates",
+        url: "https://crawfordelec.com/Rebates",
+      },
+      {
+        label: "Farmers\u2019 Electric \u2014 Rebates",
+        url: "https://fec-co.com/rebate-program",
+      },
+      {
+        label: "Gascosage Electric \u2014 Rebates",
+        url: "https://gascosage.coop/rebates",
+      },
+      {
+        label: "Howard Electric \u2014 Rebates",
+        url: "https://howardelectric.com/rebates-0",
+      },
+      {
+        label: "Howell-Oregon Electric \u2014 Rebates",
+        url: "https://www.hoecoop.org/rebates",
+      },
+      {
+        label: "Intercounty Electric \u2014 Rebates",
+        url: "https://ieca.coop/rebate-program",
+      },
+      {
+        label: "Laclede Electric \u2014 Rebates",
+        url: "https://lacledeelectric.com/rebate/",
+      },
+      {
+        label: "Lewis County REC \u2014 Rebates",
+        url: "https://lewiscountyrec.org/program-rebates",
+      },
+      {
+        label: "Macon Electric \u2014 Rebates",
+        url: "https://maconelectric.com/rebates",
+      },
+      {
+        label: "Missouri Rural Electric \u2014 Rebates",
         url: "https://www.morec.org/rebates-products/",
+      },
+      {
+        label: "New-Mac Electric \u2014 Rebates",
+        url: "https://newmac.com/rebates",
+      },
+      {
+        label: "Osage Valley Electric \u2014 Rebates",
+        url: "https://www.osagevalley.com/energy-center/rebates",
+      },
+      {
+        label: "Ozark Border Electric \u2014 Rebates",
+        url: "https://www.ozarkborder.org/rebate-info.php",
+      },
+      {
+        label: "Ozark Electric \u2014 Rebates",
+        url: "https://www.ozarkelectric.com/rebates",
+      },
+      {
+        label: "Ralls County Electric \u2014 July 2025 rebate changes (PDF)",
+        url: "https://rallscountyelectric.com/sites/default/files/files/documents/Rebate%20update-member%20version%206.2025%20PDF.pdf",
+      },
+      {
+        label: "Se-Ma-No Electric \u2014 Rebates",
+        url: "https://semano.com/rebates",
+      },
+      {
+        label: "Southwest Electric \u2014 Rebates and Audits",
+        url: "https://www.swec.org/rebates-audits",
+      },
+      {
+        label: "Three Rivers Electric \u2014 Rebates",
+        url: "https://threeriverselectric.com/other-rebates",
+      },
+      {
+        label: "Three Rivers Electric \u2014 Geothermal rebate",
+        url: "https://threeriverselectric.com/gshp-rebate",
+      },
+      {
+        label: "United Electric \u2014 Rebates",
+        url: "https://ueci.coop/rebate-program",
+      },
+      {
+        label: "Webster Electric \u2014 Rebates",
+        url: "https://www.websterec.com/member-services/rebates/",
+      },
+      {
+        label: "West Central Electric \u2014 Rebates",
+        url: "https://westcentralelectric.coop/energy-saving-rebates",
+      },
+      {
+        label: "White River Valley Electric \u2014 Rebates and Audits",
+        url: "https://www.whiteriver.org/member-center/rebates-audits/",
+      },
+      {
+        label: "Citizens Electric \u2014 Rebates",
+        url: "https://www.cecmo.com/residential-rebates",
+      },
+      {
+        label: "Grundy Electric \u2014 Rebates",
+        url: "https://grundyec.com/rebates",
+      },
+      {
+        label: "Sac Osage Electric \u2014 Heat pump rebates",
+        url: "https://sacosage.com/heat-pump-rebate-program",
+      },
+      {
+        label: "Tri-County Electric \u2014 Rebates",
+        url: "https://www.tricountyelectric.org/rebates-efficiency",
       },
       {
         label: "Missouri DNR \u2014 Weatherization Assistance",
         url: "https://dnr.mo.gov/energy/weatherization",
       },
       {
+        label: "Evergy \u2014 Income-Eligible Weatherization",
+        url: "https://www.evergy.com/ways-to-save/programs-link/income-qualified-support/income-eligible-weatherization",
+      },
+      {
+        label: "Missouri Department of Revenue \u2014 Show Me Green Sales Tax Holiday",
+        url: "https://dor.mo.gov/faq/taxation/business/show-me-green-tax-holiday.html",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HOMES rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
+      },
+      {
+        label: "U.S. Department of Energy \u2014 HEAR rule change, May 29, 2026",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "U.S. Code \u2014 HOMES rebate rules (42 U.S.C. 18795)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795",
+      },
+      {
+        label: "IRS \u2014 End dates for the 25C and 25D credits",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
         label: "IRS \u2014 Energy Efficient Home Improvement Credit (25C, expired)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
       },
       {
-        label: "Missouri Energy Office \u2014 Financing and Rebates",
-        url: "https://energy.mo.gov/grants-financing",
+        label: "IRS \u2014 Residential Clean Energy Credit (25D, expired)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+      },
+      {
+        label: "ENERGY STAR \u2014 Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "EIA \u2014 Missouri home heating fuels, 2020 (PDF)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
+      },
+      {
+        label: "EIA \u2014 Electricity prices by state",
+        url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_b",
       },
     ],
   },
