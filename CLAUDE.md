@@ -255,7 +255,7 @@ verification date or a condition, never to a promised future date
 ```
 src/app/heat-pumps/states/<xx>/page.tsx   state pages (51)
 src/app/heat-pumps/utilities/             utility hub
-src/components/                           shared components (StatusCard.tsx)
+src/components/                           shared components (StatusCard.tsx, SourceList.tsx)
 src/data/incentives.ts                    canonical state data
 src/data/utilities.ts                     canonical utility data
 scripts/check-sources.mjs                 scraper
@@ -266,6 +266,9 @@ _sources/<XX>/                            saved pages and report (gitignored)
 ```
 
 Conventions:
+- Sources sections use `<SourceList>`. Past 12 links it shows the first link
+  for each of the first eight programs and puts the rest behind a button, so
+  in the data list the state program and the biggest utilities first.
 - Canonical data lives in `src/data/`. The hub derives its inventory from
   `shippedUtilities()` — never render raw `utilities.ts` entries, and
   shipping a new utility page must require **zero edits to the hub**.

@@ -1863,36 +1863,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.pa.gov/agencies/dep/residents/saving-energy/inflation-reduction-act",
       },
       {
-        label: "DOE \u2014 Home Energy Rebates FAQ, September 2026 (posted by NASEO)",
-        url: "https://www.naseo.org/Data/Sites/1/media/tknaseo/home-energy-rebates-faq-september-2026.pdf",
-      },
-      {
-        label: "Claverack Rural Electric Cooperative \u2014 Rebate programs",
-        url: "https://claverack.com/claverack-rebate-programs",
-      },
-      {
-        label: "Tri-County Rural Electric Cooperative \u2014 Energy Star rebates",
-        url: "https://www.tri-countyrec.com/energy-star-appliances/",
-      },
-      {
         label: "Penn Energy Savers (consumer site)",
         url: "https://www.pennenergysavers.com",
-      },
-      {
-        label: "Pittsburgh Post-Gazette — Penn Energy Savers pilot and spring 2027 launch",
-        url: "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/",
-      },
-      {
-        label: "PHFA HEELP Loan Program",
-        url: "https://www.phfa.org/programs/repairs/heelp.aspx",
-      },
-      {
-        label: "KEEP Home Energy Loan (NEIF)",
-        url: "https://neifund.org/keepenergyloan",
-      },
-      {
-        label: "EAP Residential HVAC Rebate Program (fall 2026 round, closed)",
-        url: "https://www.eap.org/rebate/2026-hvac-rebate",
       },
       {
         label: "PECO Heating & Cooling Rebates",
@@ -1903,12 +1875,20 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://pecohomerebateprogram.com/water-heating-rebates.html",
       },
       {
-        label: "PPL Electric Savings Portal",
+        label: "PPL — Electric Savings Portal",
         url: "https://ppl.clearesult.com/",
       },
       {
-        label: "PPL Rebates Overview PDF (published June 1, 2026)",
+        label: "PPL — Rebates overview (PDF, published June 1, 2026)",
         url: "https://www.pplelectricsavings.com/ppl/media/allresrebates_612026.pdf",
+      },
+      {
+        label: "FirstEnergy PA — HVAC Rebates",
+        url: "https://firstenergy.clearesult.com/rebates/hvac",
+      },
+      {
+        label: "FirstEnergy PA — HVAC Rebate Form (Rev. 12/01/2026)",
+        url: "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
       },
       {
         label: "Duquesne Light — Energy Rebates hub",
@@ -1923,16 +1903,20 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://dlcinstantdiscount.com/wp-content/uploads/2026/12/DLC-Residential-HVAC-Product-Incentives-Customers-v261201.pdf",
       },
       {
-        label: "FirstEnergy PA — HVAC Rebates",
-        url: "https://firstenergy.clearesult.com/rebates/hvac",
-      },
-      {
-        label: "FirstEnergy PA — HVAC Rebate Form (Rev. 12/01/2026)",
-        url: "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
-      },
-      {
         label: "UGI Electric Equipment Rebates",
         url: "https://www.ugi.com/rebates-for-home/electric/equipment-rebate-program/",
+      },
+      {
+        label: "EAP Residential HVAC Rebate Program (fall 2026 round, closed)",
+        url: "https://www.eap.org/rebate/2026-hvac-rebate",
+      },
+      {
+        label: "PHFA HEELP Loan Program",
+        url: "https://www.phfa.org/programs/repairs/heelp.aspx",
+      },
+      {
+        label: "KEEP Home Energy Loan (NEIF)",
+        url: "https://neifund.org/keepenergyloan",
       },
       {
         label: "Philadelphia Energy Authority — Built to Last",
@@ -1941,6 +1925,22 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Philadelphia Energy Authority — FY26 Q2 Board Update",
         url: "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf",
+      },
+      {
+        label: "Claverack Rural Electric Cooperative \u2014 Rebate programs",
+        url: "https://claverack.com/claverack-rebate-programs",
+      },
+      {
+        label: "Tri-County Rural Electric Cooperative \u2014 Energy Star rebates",
+        url: "https://www.tri-countyrec.com/energy-star-appliances/",
+      },
+      {
+        label: "DOE \u2014 Home Energy Rebates FAQ, September 2026 (posted by NASEO)",
+        url: "https://www.naseo.org/Data/Sites/1/media/tknaseo/home-energy-rebates-faq-september-2026.pdf",
+      },
+      {
+        label: "Pittsburgh Post-Gazette — Penn Energy Savers pilot and spring 2027 launch",
+        url: "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/",
       },
       {
         label: "PA PUC — Act 129 Phase V Approval",
@@ -3655,30 +3655,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyrebates.ky.gov/wp-content/uploads/2025/01/KY-Home-Energy-Rebates-Gas-Utility-Companies-Presentation_FINAL-12.4.2024-v2.pdf",
       },
       {
-        label: "Kentucky Energy and Environment Cabinet — Home Energy Rebates",
-        url: "https://eec.ky.gov/Energy/Pages/Kentucky-Home-Energy-Rebates.aspx",
-      },
-      {
-        label: "DOE — Program Notice 26-2 (updated HEAR guidance)",
-        url: "https://www.energy.gov/documents/program-notice-26-2",
-      },
-      {
-        label: "ENERGY STAR — Federal HEAR rebate limits",
-        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
-      },
-      {
-        label: "ENERGY STAR — Federal HOMES rebate limits",
-        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
-      },
-      {
-        label: "U.S. Code — HEAR rebate law (42 U.S.C. 18795a)",
-        url: "https://www.law.cornell.edu/uscode/text/42/18795a",
-      },
-      {
-        label: "U.S. Code — HOMES rebate law (42 U.S.C. 18795)",
-        url: "https://www.law.cornell.edu/uscode/text/42/18795",
-      },
-      {
         label: "LG&E and KU — Residential Rebates",
         url: "https://lge-ku.com/residential-rebates",
       },
@@ -3691,28 +3667,36 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://lge-ku.com/energy-efficiency-programs",
       },
       {
-        label: "KU — Filed rates, for the smart thermostat amounts (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf",
-      },
-      {
-        label: "LG&E — Filed rates, for the smart thermostat amounts (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf",
-      },
-      {
         label: "East Kentucky Power Cooperative — Energy Efficiency",
         url: "https://www.ekpc.coop/energy-efficiency",
       },
       {
-        label: "East Kentucky Power Cooperative — Filed rates (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/East%20Kentucky%20Power%20Cooperative,%20Inc/Tariff.pdf",
+        label: "Duke Energy — Smart $aver Rebates",
+        url: "https://www.duke-energy.com/home/products/smart-saver",
       },
       {
-        label: "Together We Save Kentucky — The 16 member co-ops",
-        url: "https://togetherwesaveky.com/cooperatives",
+        label: "Duke Energy — HVAC Rebate Amounts (choose Kentucky)",
+        url: "https://www.duke-energy.com/home/products/smart-saver/hvac-install",
       },
       {
-        label: "Jackson Energy — Filed rates, for the geothermal amount (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/Jackson%20Energy%20Coop.%20Corp/Tariff.pdf",
+        label: "Duke Energy — Heat Pump Water Heater Rebate (choose Kentucky)",
+        url: "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater",
+      },
+      {
+        label: "Kentucky Power — EnergyAdvantage at Home",
+        url: "https://www.kentuckypower.com/savings/home/energy-advantage/",
+      },
+      {
+        label: "Kentucky Power — EnergyAdvantage at Home FAQ (PDF)",
+        url: "https://www.kentuckypower.com/lib/docs/savings/home/EnergyAdvantage_for_Home_FAQ.pdf",
+      },
+      {
+        label: "Kentucky Power — Targeted Energy Efficiency",
+        url: "https://www.kentuckypower.com/savings/home/targeted-energy-efficiency",
+      },
+      {
+        label: "Kentucky Power — Homeowner Incentive Guide (PDF)",
+        url: "https://trccontenthub.com/wp-content/uploads/2025/07/HEI-Incentive-Guide.pdf",
       },
       {
         label: "TVA EnergyRight — Residential Rebates",
@@ -3759,50 +3743,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyright.com/residential/rebates/smartthermostat/",
       },
       {
-        label: "Hopkinsville Electric — Energy Efficiency Rebates, for the electric heat rule",
-        url: "https://hop-electric.com/program/energy-efficiency-rebates/",
-      },
-      {
-        label: "Warren RECC — Heat Pump Loan",
-        url: "https://www.wrecc.com/heat-pump-loan-program/",
-      },
-      {
-        label: "Tri-County Electric — Heat Pump Loans",
-        url: "https://tcemc.org/heat-pump-loans/",
-      },
-      {
-        label: "Kentucky Power — EnergyAdvantage at Home",
-        url: "https://www.kentuckypower.com/savings/home/energy-advantage/",
-      },
-      {
-        label: "Kentucky Power — Homeowner Incentive Guide (PDF)",
-        url: "https://trccontenthub.com/wp-content/uploads/2025/07/HEI-Incentive-Guide.pdf",
-      },
-      {
-        label: "Kentucky Power — EnergyAdvantage at Home FAQ (PDF)",
-        url: "https://www.kentuckypower.com/lib/docs/savings/home/EnergyAdvantage_for_Home_FAQ.pdf",
-      },
-      {
-        label: "Kentucky Power — Filed rates, for the end date and contractor rule (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf",
-      },
-      {
-        label: "Kentucky Power — Targeted Energy Efficiency",
-        url: "https://www.kentuckypower.com/savings/home/targeted-energy-efficiency",
-      },
-      {
-        label: "Duke Energy — Smart $aver Rebates",
-        url: "https://www.duke-energy.com/home/products/smart-saver",
-      },
-      {
-        label: "Duke Energy — HVAC Rebate Amounts (choose Kentucky)",
-        url: "https://www.duke-energy.com/home/products/smart-saver/hvac-install",
-      },
-      {
-        label: "Duke Energy — Heat Pump Water Heater Rebate (choose Kentucky)",
-        url: "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater",
-      },
-      {
         label: "Henderson Municipal Power & Light — HVAC Rebate Program",
         url: "https://www.hmpl.com/hvac-system-rebate-program.html",
       },
@@ -3819,12 +3759,24 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.hmpl.com/residential-attic-insulation-program.html",
       },
       {
-        label: "Paducah Power System — Ways to Save",
-        url: "https://paducahpower.com/pps-tips/ways-to-save/",
+        label: "Together We Save Kentucky — The 16 member co-ops",
+        url: "https://togetherwesaveky.com/cooperatives",
       },
       {
-        label: "Jackson Purchase Energy — Filed rates (PDF)",
-        url: "https://psc.ky.gov/tariffs/Electric/Jackson%20Purchase%20Electric%20Coop%20Corp/Tariff.pdf",
+        label: "Hopkinsville Electric — Energy Efficiency Rebates, for the electric heat rule",
+        url: "https://hop-electric.com/program/energy-efficiency-rebates/",
+      },
+      {
+        label: "Warren RECC — Heat Pump Loan",
+        url: "https://www.wrecc.com/heat-pump-loan-program/",
+      },
+      {
+        label: "Tri-County Electric — Heat Pump Loans",
+        url: "https://tcemc.org/heat-pump-loans/",
+      },
+      {
+        label: "Paducah Power System — Ways to Save",
+        url: "https://paducahpower.com/pps-tips/ways-to-save/",
       },
       {
         label: "Kentucky Housing Corporation — Weatherization",
@@ -3833,6 +3785,54 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Kentucky Housing Corporation — 2026 Weatherization Plan (PDF)",
         url: "https://www.kyhousing.org/sites/default/files/2026-11/Attachment%205%2C%20Master%20File.pdf",
+      },
+      {
+        label: "Kentucky Energy and Environment Cabinet — Home Energy Rebates",
+        url: "https://eec.ky.gov/Energy/Pages/Kentucky-Home-Energy-Rebates.aspx",
+      },
+      {
+        label: "DOE — Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "ENERGY STAR — Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
+        label: "ENERGY STAR — Federal HOMES rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
+      },
+      {
+        label: "U.S. Code — HEAR rebate law (42 U.S.C. 18795a)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795a",
+      },
+      {
+        label: "U.S. Code — HOMES rebate law (42 U.S.C. 18795)",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795",
+      },
+      {
+        label: "KU — Filed rates, for the smart thermostat amounts (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf",
+      },
+      {
+        label: "LG&E — Filed rates, for the smart thermostat amounts (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf",
+      },
+      {
+        label: "East Kentucky Power Cooperative — Filed rates (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/East%20Kentucky%20Power%20Cooperative,%20Inc/Tariff.pdf",
+      },
+      {
+        label: "Jackson Energy — Filed rates, for the geothermal amount (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Jackson%20Energy%20Coop.%20Corp/Tariff.pdf",
+      },
+      {
+        label: "Kentucky Power — Filed rates, for the end date and contractor rule (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf",
+      },
+      {
+        label: "Jackson Purchase Energy — Filed rates (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Jackson%20Purchase%20Electric%20Coop%20Corp/Tariff.pdf",
       },
       {
         label: "HHS — 2026 Poverty Guidelines",

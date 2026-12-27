@@ -6,6 +6,7 @@ import { utilities } from "@/data/utilities";
 import { formatDate, type ISODate } from "@/data/incentives";
 import StatusCard from "@/components/StatusCard";
 import JsonLd from "@/components/JsonLd";
+import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
@@ -467,20 +468,7 @@ export default function FplPage() {
       <section className="py-12">
         <div className="container-narrow">
           <h2 className="text-xl font-bold text-gray-900 mb-4">Sources</h2>
-          <ul className="space-y-2 text-sm">
-            {utility.sources.map((source, index) => (
-              <li key={index}>
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-brand-600 hover:underline"
-                >
-                  {source.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <SourceList sources={utility.sources} />
         </div>
       </section>
 

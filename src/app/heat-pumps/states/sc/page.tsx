@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { incentives, formatDate } from "@/data/incentives";
 import StatusCard from "@/components/StatusCard";
 import JsonLd from "@/components/JsonLd";
+import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
@@ -149,7 +150,7 @@ export default function SouthCarolinaPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ HEAR/HOMES rebates have not launched in South Carolina</p>
-              <p className="text-sm text-amber-900">South Carolina&apos;s $137 million in federally funded HEAR and HOMES rebates still aren&apos;t available, and the state&apos;s page gives no launch date. When they launch they will do so under DOE Program Notice 26-2, which limits HEAR to upgrades from existing electric equipment — and about 71% of SC homes already heat with electricity, so most households fall inside that rule rather than outside it. HEAR could cover up to <strong>$8,000</strong> for a heat pump, subject to the income limits.</p>
+              <p className="text-sm text-amber-900">South Carolina&apos;s $137 million in federally funded HEAR and HOMES rebates still aren&apos;t available, and the state&apos;s page gives no launch date. When they launch they will do so under DOE Program Notice 26-2, which won&apos;t let HEAR pay to replace gas or propane heat. About 71% of SC homes already heat with electricity, so most fit that rule, and the federal rules let a gas or propane home keep its system and add a heat pump. HEAR could cover up to <strong>$8,000</strong> for a heat pump, subject to the income limits.</p>
             </div>
           </div>
         </div>
@@ -439,7 +440,7 @@ export default function SouthCarolinaPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Dominion Energy SC doesn&apos;t pay for <strong>fuel switching</strong>, so a heat pump that replaces gas heat doesn&apos;t qualify. Replacing an electric furnace does, and it pays the most. HEAR will also cover only electric-to-electric upgrades when it launches, so a Dominion customer replacing electric equipment may be able to use both.
+            Dominion Energy SC doesn&apos;t pay for <strong>fuel switching</strong>, so a heat pump that replaces gas heat doesn&apos;t qualify. Replacing an electric furnace does, and it pays the most. HEAR won&apos;t pay to replace gas heat either. When it launches, a Dominion customer replacing electric equipment may be able to use both.
           </p>
 
           {/* Santee Cooper */}
@@ -496,7 +497,7 @@ export default function SouthCarolinaPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper doesn&apos;t pay for <strong>fuel switching</strong>: a new heat pump has to replace an electric system or a hybrid heat pump, not gas heat. The 2027 program runs December 1, 2026 through November 30, 2027, or until the money runs out. Santee Cooper also offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill. The rate was 5.0% in December 2026. Don&apos;t start work until Santee Cooper approves your proposal.
+            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper doesn&apos;t pay for <strong>fuel switching</strong>: a new heat pump has to replace an electric system or a hybrid heat pump, not gas heat. The 2027 program runs December 1, 2026 through November 30, 2027, or until the money runs out. Santee Cooper also offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill. The rate was 5.0% in December 2026. If you want the loan, don&apos;t start work until Santee Cooper approves your proposal.
           </p>
 
           {/* Electric Cooperatives */}
@@ -572,6 +573,7 @@ export default function SouthCarolinaPage() {
                 <li>Duke Smart $aver — heat pump water heater: $500</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,000</p>
+              <p className="text-sm text-gray-700 mt-1">If you convert a working heat pump to a dual-fuel or geothermal system instead, Duke pays up to $2,500, or about $3,000 with the water heater.</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -815,20 +817,7 @@ export default function SouthCarolinaPage() {
       <section className="py-12">
         <div className="container-narrow">
           <h2 className="text-xl font-bold text-gray-900 mb-4">Sources</h2>
-          <ul className="space-y-2 text-sm">
-            {scIncentive.sources.map((source: { label: string; url: string }, index: number) => (
-              <li key={index}>
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-brand-600 hover:underline"
-                >
-                  {source.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <SourceList sources={scIncentive.sources} />
         </div>
       </section>
 
