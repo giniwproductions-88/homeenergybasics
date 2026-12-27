@@ -1854,13 +1854,25 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Pennsylvania",
     status: "limited",
     lastVerified: "2026-12-22",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-26",
     summary:
-      "Five utilities now pay heat pump rebates: FirstEnergy $750\u2013$1,000 ($1,500 when replacing working electric resistance heat), UGI Electric $500 (mini-splits up to $1,500), PPL $225\u2013$475, PECO $150\u2013$300, and Duquesne Light $80\u2013$215 off at purchase. Penn Energy Savers ($258.9M HEAR/HOMES) has not opened; its site lists spring 2027. The Philadelphia-area EAP fall rebate closed to new contracts November 13. Federal 25C/25D ended Dec 31, 2025. Also available: HEELP (1% APR) and KEEP loans, WAP, LIHEAP, and Philadelphia's Built to Last (waitlist).",
+      "Five large utilities now pay heat pump rebates: FirstEnergy $750\u2013$1,000 ($1,500 when replacing working electric resistance heat), UGI Electric $500 (mini-splits up to $1,500), PPL $225\u2013$475, PECO $150\u2013$300, and Duquesne Light $80\u2013$215 off at purchase. Some rural co-ops pay smaller amounts. Penn Energy Savers ($258.9M HEAR/HOMES) has not opened; its site lists spring 2027. HEAR won't pay to replace gas, oil, or propane heat. The Philadelphia-area EAP fall rebate closed to new contracts November 13. Federal 25C/25D ended Dec 31, 2025. Also available: HEELP (1% APR) and KEEP loans, WAP, LIHEAP, and Philadelphia's Built to Last (waitlist).",
     sources: [
       {
         label: "PA DEP — Inflation Reduction Act / Penn Energy Savers",
         url: "https://www.pa.gov/agencies/dep/residents/saving-energy/inflation-reduction-act",
+      },
+      {
+        label: "DOE \u2014 Home Energy Rebates FAQ, September 2026 (posted by NASEO)",
+        url: "https://www.naseo.org/Data/Sites/1/media/tknaseo/home-energy-rebates-faq-september-2026.pdf",
+      },
+      {
+        label: "Claverack Rural Electric Cooperative \u2014 Rebate programs",
+        url: "https://claverack.com/claverack-rebate-programs",
+      },
+      {
+        label: "Tri-County Rural Electric Cooperative \u2014 Energy Star rebates",
+        url: "https://www.tri-countyrec.com/energy-star-appliances/",
       },
       {
         label: "Penn Energy Savers (consumer site)",
@@ -1907,8 +1919,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://dlcinstantdiscount.com/",
       },
       {
-        label: "Duquesne Light — Residential HVAC Discount Table (August 6, 2026)",
-        url: "https://dlcinstantdiscount.com/wp-content/uploads/2026/08/DLC-Residential-HVAC-Product-Incentives-Customers-v260806.pdf",
+        label: "Duquesne Light — Residential HVAC Discount Table (December 1, 2026)",
+        url: "https://dlcinstantdiscount.com/wp-content/uploads/2026/12/DLC-Residential-HVAC-Product-Incentives-Customers-v261201.pdf",
       },
       {
         label: "FirstEnergy PA — HVAC Rebates",

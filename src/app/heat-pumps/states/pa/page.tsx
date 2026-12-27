@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   title:
     "Pennsylvania Heat Pump Rebates 2026: Up to $1,500 by Utility | Home Energy Basics",
   description:
-    "Five Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
+    "Five large Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/pa",
   },
   openGraph: {
     title: "Pennsylvania Heat Pump Rebates 2026: Up to $1,500 by Utility",
     description:
-      "Five Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
+      "Five large Pennsylvania utilities now pay air-source heat pump rebates, from $80 to $1,500. See each utility's amounts, deadlines, and what opens in 2027.",
     url: "https://homeenergybasics.com/heat-pumps/states/pa",
     type: "article",
     publishedTime: "2026-03-22T16:55:34-05:00",
@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "What is the Penn Energy Savers program?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Penn Energy Savers is Pennsylvania\u2019s IRA-funded rebate program (HEAR/HOMES), allocated $258.9 million (about $129 million each for HEAR and HOMES). When launched, HEAR will cover up to 100% of costs for households below 80% AMI (heat pump cap $8,000) and 50% of costs for households at 81\u2013150% AMI. DEP estimates it will serve 12,000\u201316,000 residents. It has not opened yet. The program\u2019s site lists a spring 2027 launch, and a limited pilot is planned first.",
+        text: "Penn Energy Savers is Pennsylvania\u2019s IRA-funded rebate program (HEAR/HOMES), allocated $258.9 million (about $129 million each for HEAR and HOMES). When launched, HEAR will cover up to 100% of costs for households below 80% AMI (heat pump cap $8,000) and 50% of costs for households at 81\u2013150% AMI. DEP estimates it will serve 12,000\u201316,000 residents. Federal rules don\u2019t let HEAR pay to replace gas, oil, or propane heat. It has not opened yet. The program\u2019s site lists a spring 2027 launch, and a limited pilot is planned first.",
       },
     },
     {
@@ -111,7 +111,7 @@ export default function PennsylvaniaPage() {
             Pennsylvania Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Five Pennsylvania electric utilities now have heat pump rebates open. FirstEnergy pays <strong>$750&ndash;$1,000</strong> for a ducted heat pump, or <strong>$1,500</strong> if it replaces working electric resistance heat. UGI Electric pays <strong>$500</strong>, PPL <strong>$225&ndash;$475</strong>, PECO <strong>$200&ndash;$300</strong>, and Duquesne Light takes <strong>$215</strong> off at purchase. Federal tax credits ended December 31, 2025, and Penn Energy Savers is listed for spring 2027. This guide covers all major Pennsylvania heat pump incentives available in 2026, including each utility&apos;s current amounts, the 1% HEELP loan, and what to watch for. Here&apos;s what&apos;s actually available.
+            Five large Pennsylvania electric utilities and some rural co-ops have heat pump rebates open. FirstEnergy pays <strong>$750&ndash;$1,000</strong> for a ducted heat pump, or <strong>$1,500</strong> if it replaces working electric resistance heat. UGI Electric pays <strong>$500</strong>, PPL <strong>$225&ndash;$475</strong>, PECO <strong>$200&ndash;$300</strong>, and Duquesne Light takes <strong>$215</strong> off at purchase. Federal tax credits ended December 31, 2025, and Penn Energy Savers is listed for spring 2027. This guide covers all major Pennsylvania heat pump incentives available in 2026, including each utility&apos;s current amounts, the 1% HEELP loan, and what to watch for. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {paIncentive.lastUpdated === paIncentive.lastVerified ? (
@@ -139,7 +139,7 @@ export default function PennsylvaniaPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The short version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">&#10003; Five utilities now pay heat pump rebates</p>
+              <p className="font-semibold text-green-800 mb-1">&#10003; Five large utilities and some co-ops pay heat pump rebates</p>
               <p className="text-sm text-green-900">FirstEnergy: $750&ndash;$1,000, or $1,500 when replacing working electric resistance heat. UGI Electric: $500, or up to $1,500 for a mini-split. PPL: $225&ndash;$475. PECO: $150&ndash;$300. Duquesne Light: $80&ndash;$215 off at purchase.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -156,7 +156,7 @@ export default function PennsylvaniaPage() {
             </div>
             <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">&#9888; Penn Energy Savers: listed for spring 2027</p>
-              <p className="text-sm text-amber-900">Pennsylvania was allocated $258.9 million in HEAR/HOMES funding. The program&apos;s site now lists a spring 2027 launch, with a limited pilot first. Its income tiers stop at 150% of Area Median Income (AMI). Do not sign contracts that depend on this money until the program opens.</p>
+              <p className="text-sm text-amber-900">Pennsylvania was allocated $258.9 million in HEAR/HOMES funding. The program&apos;s site now lists a spring 2027 launch, with a limited pilot first. Its income tiers stop at 150% of Area Median Income (AMI). Federal rules don&apos;t let HEAR pay to replace gas, oil, or propane heat. Do not sign contracts that depend on this money until the program opens.</p>
             </div>
           </div>
         </div>
@@ -224,6 +224,10 @@ export default function PennsylvaniaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-4">
+            <strong>If you heat with gas, oil, or propane:</strong> the federal rules changed in 2026. HEAR can pay to replace electric equipment with more efficient electric equipment, but it won&apos;t pay to replace a gas, oil, or propane system. The rules do let you keep that system and add a heat pump. Pennsylvania hasn&apos;t published its own rules yet. HOMES has no fuel rule.
+          </p>
+
+          <p className="text-gray-700 leading-relaxed mb-4">
             The OBBBA did <strong>not</strong> rescind HEAR/HOMES funding. These are direct federal grants to states, not tax code provisions. Funds remain available until depleted or September 30, 2031. Sign up for updates at{" "}
             <a href="https://www.pennenergysavers.com" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">pennenergysavers.com</a>.
           </p>
@@ -238,7 +242,7 @@ export default function PennsylvaniaPage() {
       {/* 6. UTILITY PROGRAMS */}
       <section className="bg-gray-50 py-12">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates &mdash; five utilities now paying</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility rebates &mdash; five large utilities and some co-ops</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">&#9888; Rules differ by utility, so check before you buy</p>
             <p className="text-sm text-amber-900">PECO, PPL, Duquesne Light, and FirstEnergy run their rebates under Act 129 Phase V (June 1, 2026 through May 31, 2031). UGI Electric is too small to fall under Act 129 and runs its own voluntary program. Efficiency minimums, size minimums, and deadlines all differ. Amounts below were checked December 22, 2026.</p>
@@ -339,7 +343,7 @@ export default function PennsylvaniaPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Duquesne Light (Pittsburgh area &mdash; ~600K customers)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Duquesne Light&apos;s rebates came back on August 1, 2026 as <strong>instant discounts</strong>. Your contractor buys the equipment from a participating distributor and the discount comes off at purchase, so there is no application to file. Ask for it in writing on the quote. The program runs through May 31, 2031 or until funding runs out.
+            Duquesne Light&apos;s rebates came back on August 1, 2026 as <strong>instant discounts</strong>. A participating contractor has to buy and install the equipment. The discount comes off at purchase, so there is no application to file. Ask for it in writing on the quote. The program runs through May 31, 2031 or until funding runs out.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -351,7 +355,7 @@ export default function PennsylvaniaPage() {
               </thead>
               <tbody>
                 <tr className="border-b bg-green-50">
-                  <td className="p-3">Ducted air-source heat pump, under 5.4 tons (SEER2 &#8805;16.3, HSPF2 &#8805;8.2)</td>
+                  <td className="p-3">Ducted air-source heat pump, under 5.4 tons (SEER2 &#8805;16.3, HSPF2 &#8805;8.2, and EER2 &#8805;12.0 for a split system or &#8805;11.7 for a packaged one)</td>
                   <td className="p-3 font-semibold">$215</td>
                 </tr>
                 <tr className="border-b">
@@ -359,12 +363,16 @@ export default function PennsylvaniaPage() {
                   <td className="p-3 font-semibold">$80</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater, under 120 gallons (UEF &#8805;2.20 at 120V, &#8805;3.30 at 240V)</td>
+                  <td className="p-3">Heat pump water heater, under 120 gallons (see the note below on ratings)</td>
                   <td className="p-3 font-semibold">$150</td>
                 </tr>
               </tbody>
             </table>
           </div>
+
+          <p className="text-gray-700 leading-relaxed mb-6">
+            For water heaters, Duquesne Light&apos;s December 2026 table asks for an efficiency rating (UEF) of at least 3.30 for 120-volt and split-system models and 2.20 for 240-volt models. Its August table had those two numbers the other way round. Choose a model rated 3.30 or higher, or have your contractor confirm the rating first.
+          </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">FirstEnergy &mdash; Met-Ed, Penelec, Penn Power, West Penn Power</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -455,6 +463,11 @@ export default function PennsylvaniaPage() {
             </table>
           </div>
 
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">Rural electric co-ops</h3>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            If a co-op sends your electric bill, the five programs above don&apos;t apply to you. Each co-op sets its own rebates. <strong>Claverack</strong> gives a <strong>$100</strong> bill credit for an ENERGY STAR air-source or geothermal heat pump and <strong>$50</strong> for a heat pump water heater, bought in the current calendar year. <strong>Tri-County</strong> pays <strong>15% of the cost, up to $175</strong>, for an ENERGY STAR heat pump, mini-split, or hybrid water heater, with a $225 limit per member while funds last. We haven&apos;t confirmed amounts at the other co-ops, so call yours before you buy.
+          </p>
+
           <h3 className="text-lg font-semibold text-gray-900 mb-3">EAP HVAC rebate (Philadelphia area) &mdash; fall 2026 round closed</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             The Electrical Association of Philadelphia runs a separate, seasonal instant-rebate program through participating contractors. It is a trade-association program, not a utility rebate, and it <strong>can be combined with PECO rebates</strong> but not with manufacturer rebates. The fall 2026 round paid <strong>$500&ndash;$1,400</strong> for a ducted heat pump, <strong>$250</strong> for a single-zone mini-split or <strong>$200 per zone</strong> for a multizone system, and an extra <strong>$250</strong> for dual-fuel systems. Contracts had to be signed by November 13, 2026, and EAP&apos;s program page lists no 2027 round as of December 22, 2026.
@@ -465,8 +478,8 @@ export default function PennsylvaniaPage() {
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">Pennsylvania is the only large Northeast state where your utility matters more than your income</p>
-            <p className="text-sm text-blue-900">In New York, Massachusetts, and Connecticut, the biggest rebates scale by income level. In Pennsylvania, your utility territory is still the primary variable. For a ducted heat pump, a FirstEnergy customer gets <strong>$750&ndash;$1,000</strong>, a UGI customer <strong>$500</strong>, a PECO customer <strong>$200&ndash;$300</strong>, and a Duquesne Light customer <strong>$215</strong>. Income matters most at PPL, which pays <strong>$350&ndash;$475</strong> instead of <strong>$225&ndash;$325</strong> for households at or below 250% of the federal poverty level.</p>
+            <p className="font-semibold text-blue-800 mb-1">In Pennsylvania, your utility matters more than your income</p>
+            <p className="text-sm text-blue-900">For a ducted heat pump, a FirstEnergy customer gets <strong>$750&ndash;$1,000</strong>, a UGI customer <strong>$500</strong>, a PECO customer <strong>$200&ndash;$300</strong>, and a Duquesne Light customer <strong>$215</strong>. Income matters most at PPL, which pays <strong>$350&ndash;$475</strong> instead of <strong>$225&ndash;$325</strong> for households at or below 250% of the federal poverty level.</p>
           </div>
         </div>
       </section>
@@ -498,7 +511,7 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How programs stack in Pennsylvania</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebates, EAP&apos;s seasonal program, Penn Energy Savers, and loan programs draw on different funding sources and can generally be combined. Today the utility rebates are open. EAP&apos;s fall round has closed, and Penn Energy Savers has not opened. The scenarios below use a typical 3-ton ducted heat pump costing <strong>$10,000&ndash;$14,000</strong>:
+            Utility rebates, EAP&apos;s seasonal program, Penn Energy Savers, and loan programs draw on different funding sources and can generally be combined. Today the utility rebates are open. EAP&apos;s fall round has closed, and Penn Energy Savers has not opened. The HEAR lines apply only if you replace electric heat, or keep your gas, oil, or propane system and add a heat pump. The scenarios below use a typical 3-ton ducted heat pump costing <strong>$10,000&ndash;$14,000</strong>:
           </p>
 
           <div className="space-y-4 mb-8">
@@ -535,12 +548,12 @@ export default function PennsylvaniaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">On a $10,000&ndash;$14,000 ducted heat pump, a FirstEnergy customer gets $750&ndash;$1,000 back ($1,500 when replacing working electric resistance heat), a UGI customer $500, a PPL customer $225&ndash;$475, a PECO customer $200&ndash;$300, and a Duquesne Light customer $215 &mdash; helpful, but most of the cost stays out of pocket, offset by financing (HEELP at 1% APR, KEEP) and, for income-qualified households, Weatherization Assistance or, after a long wait, Philadelphia&apos;s Built to Last. If you are income-eligible for Penn Energy Savers (up to $8,000 for a heat pump) and your current system still works, waiting for its launch remains the biggest lever &mdash; it cannot reimburse equipment purchased before it opens.</p>
+            <p className="text-sm text-gray-700">On a $10,000&ndash;$14,000 ducted heat pump, a FirstEnergy customer gets $750&ndash;$1,000 back ($1,500 when replacing working electric resistance heat), a UGI customer $500, a PPL customer $225&ndash;$475, a PECO customer $200&ndash;$300, and a Duquesne Light customer $215 &mdash; helpful, but most of the cost stays out of pocket, offset by financing (HEELP at 1% APR, KEEP) and, for income-qualified households, Weatherization Assistance or, after a long wait, Philadelphia&apos;s Built to Last. If you are income-eligible for Penn Energy Savers (up to $8,000 for a heat pump) and you heat with electricity, waiting for its launch could save the most if your system still works. It cannot reimburse equipment purchased before it opens, and it won&apos;t pay to replace gas, oil, or propane heat.</p>
           </div>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">Timing: why waiting may pay</p>
-            <p className="text-sm text-blue-900">Penn Energy Savers cannot fund work completed before your application is approved, and its site lists a spring 2027 launch. If your household is at or below 150% AMI and your current system still works, waiting could be worth up to <strong>$8,000</strong>. If you are over that limit or your system is failing, the utility rebates are open now. Mind the deadlines: 90 days at PECO, 180 days at PPL, and 90 days to be safe at FirstEnergy.</p>
+            <p className="text-sm text-blue-900">Penn Energy Savers cannot fund work completed before your application is approved, and its site lists a spring 2027 launch. If your household is at or below 150% AMI, you heat with electricity, and your system still works, waiting could be worth up to <strong>$8,000</strong>. HEAR won&apos;t pay to replace gas, oil, or propane heat, so don&apos;t wait for it if that&apos;s your plan. If you are over the income limit or your system is failing, the utility rebates are open now. Mind the deadlines: 90 days at PECO, 180 days at PPL, and 90 days to be safe at FirstEnergy.</p>
           </div>
 
           <p className="text-xs text-gray-400">
@@ -630,7 +643,7 @@ export default function PennsylvaniaPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">&#10003; Best candidates for a heat pump in Pennsylvania</p>
-            <p className="text-sm text-green-900">Heating oil or propane users in rural PA and the northern tier &mdash; fuel cost savings alone can justify the switch, with no rebate required. Income-qualified households below 80% AMI, who will benefit most when Penn Energy Savers launches and who may qualify for Weatherization Assistance today. Homeowners with aging electric resistance heat &mdash; heat pumps cut electricity use by 30&ndash;50%, and FirstEnergy pays $1,500 for the switch if the old system still works. Income-qualified homeowners who can wait: Penn Energy Savers is expected to be the largest rebate and cannot reimburse equipment bought before it launches.</p>
+            <p className="text-sm text-green-900">Heating oil or propane users in rural PA and the northern tier &mdash; fuel cost savings alone can justify the switch, with no rebate required. Households below 80% AMI that heat with electricity, who will benefit most when Penn Energy Savers launches. Households at or below 200% of the federal poverty level may qualify for Weatherization Assistance today. Homeowners with aging electric resistance heat &mdash; heat pumps cut electricity use by 30&ndash;50%, and FirstEnergy pays $1,500 for the switch if the old system still works. Income-qualified homeowners with electric heat who can wait: Penn Energy Savers cannot reimburse equipment bought before it launches.</p>
           </div>
         </div>
       </section>
@@ -640,21 +653,21 @@ export default function PennsylvaniaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How to apply for Pennsylvania incentives</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Five Pennsylvania utilities are paying heat pump rebates right now. Here is the path:
+            Five large Pennsylvania utilities and some rural co-ops are paying heat pump rebates right now. Here is the path:
           </p>
           <div className="space-y-4">
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
                 <p className="font-semibold text-gray-900">Identify your electric utility</p>
-                <p className="text-sm text-gray-700">Check your electric bill &mdash; PECO, PPL, Duquesne Light, Met-Ed, Penelec, Penn Power, West Penn Power, or UGI Electric. Your utility determines your rebate.</p>
+                <p className="text-sm text-gray-700">Check your electric bill &mdash; PECO, PPL, Duquesne Light, Met-Ed, Penelec, Penn Power, West Penn Power, UGI Electric, or a rural co-op. Your utility determines your rebate.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
                 <p className="font-semibold text-gray-900">Check rebate eligibility and get quotes</p>
-                <p className="text-sm text-gray-700">Confirm your equipment meets your utility&apos;s efficiency and size minimums before you sign anything. FirstEnergy requires at least 2.75 tons for a ducted heat pump and 1.5 tons for a mini-split. Duquesne Light&apos;s discount only applies if your contractor buys from a participating distributor, so get it in writing on the quote.</p>
+                <p className="text-sm text-gray-700">Confirm your equipment meets your utility&apos;s efficiency and size minimums before you sign anything. FirstEnergy requires at least 2.75 tons for a ducted heat pump and 1.5 tons for a mini-split. Duquesne Light&apos;s discount only applies if a participating contractor buys and installs the equipment, so get it in writing on the quote.</p>
               </div>
             </div>
             <div className="flex gap-4">
