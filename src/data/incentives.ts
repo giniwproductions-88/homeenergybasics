@@ -3410,7 +3410,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "South Carolina",
     status: "limited",
     lastVerified: "2026-12-25",
-    lastUpdated: "2026-12-25",
+    lastUpdated: "2026-12-26",
     summary:
       "Utility rebates of $300\u2013$2,500 are open. Duke and Dominion both pay $1,500 to replace an electric furnace, and Santee Cooper pays $300\u2013$700. The state's geothermal tax credit covers 25% of the cost, up to $3,500 a year. HEAR and HOMES rebates haven't launched and have no date. Federal tax credits expired December 31, 2025.",
     sources: [
@@ -3437,6 +3437,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Santee Cooper \u2014 EmpowerHome",
         url: "https://www.santeecooper.com/programs-incentives/empowerhome/",
+      },
+      {
+        label: "Santee Cooper \u2014 2027 rebate program manual (PDF)",
+        url: "https://www.santeecooper.com/Programs-Incentives/EmpowerHome/_pdfs/SEEH-Program-Manual.pdf",
       },
       {
         label: "SC DOR Form TC-38 (Geothermal Credit)",

@@ -48,7 +48,7 @@ const faqJsonLd = {
       name: "Do most South Carolina homes qualify for HEAR heat pump rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Most likely yes, on the equipment test. About 71% of South Carolina homes already heat with electricity, and under DOE Program Notice 26-2 \u2014 effective May 29, 2026, which South Carolina\u2019s program must follow when it launches \u2014 HEAR covers upgrades from existing electric equipment to more efficient electric equipment. Replacing electric resistance heat or an older heat pump qualifies; replacing a gas, propane, or oil system no longer does. That puts roughly three quarters of SC homes inside the rule rather than outside it, subject to the 150% AMI income limit.",
+        text: "Most likely yes, on the equipment test. About 71% of South Carolina homes already heat with electricity, and under DOE Program Notice 26-2 \u2014 effective May 29, 2026, which South Carolina\u2019s program must follow when it launches \u2014 HEAR covers upgrades from existing electric equipment to more efficient electric equipment. Replacing electric resistance heat or an older heat pump qualifies; replacing a gas, propane, or oil system no longer does. That puts most SC homes inside the rule, subject to the 150% AMI income limit. A home with gas, propane, or oil heat can still keep that system and add a heat pump under the federal rules.",
       },
     },
     {
@@ -140,8 +140,8 @@ export default function SouthCarolinaPage() {
               <p className="text-sm text-green-900">South Carolina&apos;s income tax credit covers <strong>25% of the cost</strong> of a geothermal heat pump. You can use up to <strong>$3,500 a year</strong>, or half your state income tax if that&apos;s less, and carry the rest forward for up to 10 years. Air-source heat pumps don&apos;t qualify.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: $2,000 to $14,250, plus HOMES</p>
-              <p className="text-sm text-green-900">$2,000–$2,250 (above 150% AMI) to $14,250 (below 80% AMI, when HEAR/HOMES launch). Full electrification packages can reach ~$14,250, plus up to $8,000 from HOMES for other upgrades, for income-qualified households upgrading existing electric equipment.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Potential savings: up to $3,000 today, $14,250 later, plus HOMES</p>
+              <p className="text-sm text-green-900">Up to about $3,000 today at any income (Duke pays $2,500 to convert a working heat pump and $500 for a heat pump water heater), and up to $14,250 below 80% AMI when HEAR and HOMES launch. Full electrification packages can reach ~$14,250, plus up to $8,000 from HOMES for other upgrades, for income-qualified households upgrading existing electric equipment.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -186,7 +186,7 @@ export default function SouthCarolinaPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-green-800 mb-1">✓ Why South Carolina is unusually well positioned for HEAR</p>
-            <p className="text-sm text-green-900">About 71% of SC homes already heat with electricity. Under DOE Program Notice 26-2 — which South Carolina&apos;s program must follow when it launches — HEAR covers upgrades from existing electric equipment to more efficient electric equipment. Electric resistance heat and older heat pumps are exactly that case, so the state&apos;s high electric-heating share puts most households inside HEAR&apos;s equipment rule rather than outside it. The households now excluded are the gas (23%) and propane (3.5%) minority.</p>
+            <p className="text-sm text-green-900">About 71% of SC homes already heat with electricity. Under DOE Program Notice 26-2 — which South Carolina&apos;s program must follow when it launches — HEAR covers upgrades from existing electric equipment to more efficient electric equipment. Electric resistance heat and older heat pumps are exactly that case, so the state&apos;s high electric-heating share puts most households inside HEAR&apos;s equipment rule rather than outside it. HEAR won&apos;t pay to replace gas (23% of homes) or propane (3.5%) heat, but the federal rules let those homes keep that system and add a heat pump.</p>
           </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">HEAR rebate amounts (when program launches)</h3>
@@ -276,7 +276,7 @@ export default function SouthCarolinaPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Home Efficiency Rebates (HOMES)</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            HOMES is the second IRA-funded rebate program, with approximately <strong>$68 million</strong> allocated to South Carolina. Unlike HEAR, HOMES is available to <strong>all income levels</strong> and pays on whole-home energy savings rather than on what equipment you are replacing. That makes HOMES the route for the households HEAR now excludes — gas, propane, and oil homes — and for anyone above 150% AMI, since HEAR is income-limited. South Carolina&apos;s program materials advertise HOMES rebates ranging up to <strong>$16,000</strong> for income-qualified households achieving the deepest whole-home energy savings; the amounts in the table below reflect the standard modeled-savings caps, with final rebate tiers to be confirmed at launch.
+            HOMES is the second IRA-funded rebate program, with approximately <strong>$68 million</strong> allocated to South Carolina. Unlike HEAR, HOMES is available to <strong>all income levels</strong> and pays on whole-home energy savings rather than on what equipment you are replacing. That makes HOMES the route for homes that want to replace gas, propane, or oil heat, which HEAR won&apos;t pay for, and for anyone above 150% AMI, since HEAR is income-limited. South Carolina&apos;s program materials advertise HOMES rebates ranging up to <strong>$16,000</strong> for income-qualified households achieving the deepest whole-home energy savings; the amounts in the table below reflect the standard modeled-savings caps, with final rebate tiers to be confirmed at launch.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -314,7 +314,7 @@ export default function SouthCarolinaPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Where HOMES matters more than HEAR in South Carolina</p>
-            <p className="text-sm text-blue-900">With 71% of SC homes on electric heat, HEAR&apos;s electric-to-electric rule reaches most households — so for them HEAR is likely to be the larger rebate. HOMES is the better route for the minority heating with gas, propane, or oil, whom HEAR no longer covers, and for households above 150% AMI, who fall outside HEAR&apos;s income limit regardless of equipment.</p>
+            <p className="text-sm text-blue-900">With 71% of SC homes on electric heat, HEAR&apos;s electric-to-electric rule reaches most households — so for them HEAR is likely to be the larger rebate. HOMES is the better route for homes that want to replace gas, propane, or oil heat, which HEAR no longer pays for, and for households above 150% AMI, who fall outside HEAR&apos;s income limit regardless of equipment.</p>
           </div>
         </div>
       </section>
@@ -496,7 +496,7 @@ export default function SouthCarolinaPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper also offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill. The rate was 5.0% in December 2026. Don&apos;t start work until Santee Cooper approves your proposal.
+            Maximum 3 qualifying HP units per address. Trade Ally contractor required for HP installations (not required for HPWH). Santee Cooper doesn&apos;t pay for <strong>fuel switching</strong>: a new heat pump has to replace an electric system or a hybrid heat pump, not gas heat. The 2027 program runs December 1, 2026 through November 30, 2027, or until the money runs out. Santee Cooper also offers <strong>low-interest loans up to $20,000</strong> for qualifying equipment, with payments added to the monthly electric bill. The rate was 5.0% in December 2026. Don&apos;t start work until Santee Cooper approves your proposal.
           </p>
 
           {/* Electric Cooperatives */}
@@ -601,7 +601,7 @@ export default function SouthCarolinaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-4">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$6,000–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,000</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
+            <p className="text-sm text-gray-700">A typical heat pump installation in South Carolina costs <strong>$8,000–$15,000</strong>. With only utility rebates (the current reality), expect <strong>$5,500–$14,700 out of pocket</strong>. When HEAR/HOMES launch, income-qualified homeowners upgrading existing electric equipment could pay <strong>$0–$6,000</strong>. Most SC homeowners in 2026 will fall in the <strong>$7,000–$12,000</strong> range unless they qualify for future federal rebates. Pairing with <Link href="/battery" className="text-brand-600 hover:underline">a home battery</Link> or time-of-use rates can further offset ongoing energy costs.</p>
           </div>
           <p className="text-sm text-gray-500">
             South Carolina has no state air-source heat pump tax credit and no state residential loan program. The 25% geothermal tax credit applies only to ground-source systems.
@@ -731,8 +731,8 @@ export default function SouthCarolinaPage() {
           </div>
 
           <div className="mt-6 bg-amber-50 border border-amber-200 rounded-lg p-5">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: assuming Dominion allows fuel switching</p>
-            <p className="text-sm text-amber-900">Dominion Energy SC won&apos;t pay for fuel switching. If you&apos;re replacing a gas furnace with a heat pump in Dominion territory, its rebate doesn&apos;t apply, and HEAR won&apos;t cover it either. Replacing an all-electric furnace does qualify, for $1,500. If you heat with gas, check whether your cooperative has a dual-fuel rebate, or look to HOMES when it launches, because it doesn&apos;t depend on fuel type.</p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: assuming Dominion or Santee Cooper allows fuel switching</p>
+            <p className="text-sm text-amber-900">Dominion Energy SC and Santee Cooper won&apos;t pay for fuel switching. If you&apos;re replacing a gas furnace with a heat pump, their rebates don&apos;t apply, and HEAR won&apos;t cover it either. Replacing an all-electric furnace does qualify at Dominion, for $1,500. If you heat with gas, check whether your cooperative has a dual-fuel rebate, or look to HOMES when it launches, because it doesn&apos;t depend on fuel type.</p>
           </div>
         </div>
       </section>
