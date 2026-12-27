@@ -3865,50 +3865,166 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "LA",
     stateName: "Louisiana",
     status: "limited",
-    lastVerified: "2026-06-10",
-    lastUpdated: "2026-12-23",
+    lastVerified: "2026-12-26",
+    lastUpdated: "2026-12-26",
     summary:
-      "Utility rebates up to $3,500 from SWEPCO and Cleco. Entergy Louisiana offers $500. Energy Smart (New Orleans) offers $200\u2013$500. Federal 25C/25D credits expired. IRA-funded HEAR ($8,000) and HOMES ($2,000\u2013$4,000) programs allocated but not yet launched.",
+      "Entergy Louisiana, the largest utility, lists no heat pump rebate, only up to $400 for a heat pump water heater. SWEPCO pays up to $3,500 for a heat pump. Energy Smart in New Orleans pays $200\u2013$500 through December 31, 2026, or while funds last. Claiborne Electric pays up to $500 per unit. Cleco\u2019s 2026 heat pump work ended December 18, with no 2027 amounts posted. HEAR and HOMES haven\u2019t opened. Federal tax credits ended December 31, 2025.",
     sources: [
       {
-        label: "SWEPCO \u2014 Louisiana HVAC Incentive Program",
-        url: "https://www.swepcosolutions.com/programs/residential-programs/louisiana-hvac-incentive-program/",
-      },
-      {
-        label: "Cleco \u2014 Power Wise HVAC Rebate Program",
-        url: "https://clecomarketplace.com/air-conditioning-heat-pump-rebate/",
-      },
-      {
-        label: "Entergy Louisiana \u2014 Residential Energy Efficiency",
-        url: "https://www.entergylouisiana.com/energyefficiency/residential",
-      },
-      {
-        label: "Energy Smart New Orleans \u2014 A/C Solutions",
-        url: "https://energysmartnola.info/a-c-solutions/",
-      },
-      {
-        label: "Louisiana DENR \u2014 Home Energy Rebates Programs",
+        label: "Louisiana Department of Conservation and Energy \u2014 Home Energy Rebates",
         url: "https://denr.louisiana.gov/page/home-energy-rebates-programs",
       },
       {
-        label: "SWEPCO \u2014 Heat Pump Water Heater Rebate Rules (PDF)",
-        url: "https://www.swepco.com/lib/docs/savings/home/money/rebates/HEATPUMPWATER_HEATER_REBATE_PROGRAM_RULES_AND_GUIDELINES_FOR_LOUISIANA_AND_TEXAS.pdf",
+        label: "Entergy Louisiana \u2014 Rebate list",
+        url: "https://www.entergylouisiana.com/energyefficiency/residential/retail",
       },
       {
-        label: "Louisiana Housing Corporation \u2014 WAP",
+        label: "Cleco \u2014 2026 program manual: heat pump amounts and deadlines (PDF)",
+        url: "https://www.cleco.com/docs/default-source/energy-efficiency/contractor/cleco-residential-solutions-program-manual.pdf?sfvrsn=ecea9a9f_48",
+      },
+      {
+        label: "SWEPCO \u2014 Louisiana heat pump and A/C rebate",
+        url: "https://www.swepcosolutions.com/programs/residential-programs/louisiana-hvac-incentive-program/",
+      },
+      {
+        label: "Energy Smart New Orleans \u2014 2026 heat pump rebate form (PDF)",
+        url: "https://energysmartnola.info/wp-content/uploads/2026/02/ENO_AC_Replacement_Rebate_2026_Fillable.pdf",
+      },
+      {
+        label: "Claiborne Electric \u2014 Heat pump rebate",
+        url: "https://our.coop/programs/electric-heat-pump-program/",
+      },
+      {
+        label: "Louisiana Housing Corporation \u2014 Weatherization",
         url: "https://www.lhc.la.gov/weatherization",
+      },
+      {
+        label: "Louisiana Public Service Commission \u2014 Energy efficiency programs",
+        url: "https://www.lpsc.louisiana.gov/Efficiency",
+      },
+      {
+        label: "SWEPCO \u2014 Louisiana rebate list, including water heaters",
+        url: "https://swepcosolutions.com/rebates/louisiana/",
+      },
+      {
+        label: "SWEPCO \u2014 Water heater rebate rules, August 2026 (PDF)",
+        url: "https://swepcosolutions.com/wp-content/uploads/2026/08/Heat-PumpWater-Heater-Rebate-2026.pdf",
+      },
+      {
+        label: "SWEPCO \u2014 Louisiana weatherization program",
+        url: "https://www.swepcosolutions.com/programs/residential-programs/louisiana-weatherization-program/",
+      },
+      {
+        label: "Entergy Louisiana \u2014 Rebate application (water heater rule)",
+        url: "https://entergylaincentives.com/",
+      },
+      {
+        label: "Entergy Louisiana \u2014 2025 water heater form (PDF)",
+        url: "https://www.entergylouisiana.com/wp-content/uploads/ELL_HeatPumpWaterHeater_RebateForm_2025.pdf",
+      },
+      {
+        label: "Entergy Louisiana \u2014 Tune-ups, insulation, and sealing",
+        url: "https://www.entergylouisiana.com/energyefficiency/residential/homes",
+      },
+      {
+        label: "Entergy Louisiana \u2014 Income-qualified program",
+        url: "https://www.entergylouisiana.com/energyefficiency/residential/low-income",
+      },
+      {
+        label: "Entergy Louisiana \u2014 Service area",
+        url: "https://www.entergylouisiana.com/about",
+      },
+      {
+        label: "Energy Smart New Orleans \u2014 Appliance rebates",
+        url: "https://energysmartnola.info/residential-appliances/",
+      },
+      {
+        label: "Energy Smart New Orleans \u2014 2026 appliance rebate form (PDF)",
+        url: "https://energysmartnola.info/wp-content/uploads/2026/02/ENO_Home_Appliance_Rebate_Form_2026_Fillable.pdf",
+      },
+      {
+        label: "Cleco \u2014 Heat pump and A/C rebate",
+        url: "https://clecomarketplace.com/air-conditioning-heat-pump-rebate/",
+      },
+      {
+        label: "Cleco \u2014 Water heater rebate",
+        url: "https://clecomarketplace.com/water-heater-replacement-rebate/",
+      },
+      {
+        label: "Cleco \u2014 Geothermal rebate",
+        url: "https://clecomarketplace.com/geothermal-heat-pump-rebate/",
+      },
+      {
+        label: "Claiborne Electric \u2014 Water heater programs",
+        url: "https://our.coop/programs/electric-water-heater-programs/",
+      },
+      {
+        label: "Atmos Energy \u2014 Louisiana rebates",
+        url: "https://atmosenergy.com/ways-save/louisiana-smartchoice-rebates",
+      },
+      {
+        label: "SWEPCO \u2014 Louisiana New Homes Program",
+        url: "https://www.swepcosolutions.com/programs/residential-programs/louisiana-new-homes-program/",
+      },
+      {
+        label: "HHS \u2014 2026 federal poverty guidelines",
+        url: "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      },
+      {
+        label: "Louisiana Housing Corporation \u2014 2025 weatherization plan (PDF)",
+        url: "https://www.lhc.la.gov/hubfs/PY%202025%20WAP%20State%20Plan-FINAL.pdf",
+      },
+      {
+        label: "Louisiana Public Service Commission \u2014 Co-op participation order (PDF)",
+        url: "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=b6cLPt7S7qs%3D",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (May 29, 2026 HEAR rules)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HOMES rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
+      },
+      {
+        label: "U.S. Code \u2014 HOMES rebates",
+        url: "https://www.law.cornell.edu/uscode/text/42/18795",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
       },
       {
-        label: "DOE Building America \u2014 Climate zones by county",
-        url: "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
-      },
-      {
         label: "Louisiana Administrative Code 17:I.117 \u2014 Energy code climate zones",
         url: "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-17-SS-I-117",
+      },
+      {
+        label: "Louisiana Uniform Construction Code Council \u2014 2027 code notice (PDF)",
+        url: "https://luccc.louisiana.gov/wp-content/uploads/Louisiana-Register_August-2026-publication.pdf",
+      },
+      {
+        label: "ENERGY STAR \u2014 Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "EIA \u2014 Main heating fuel by state, 2020 (PDF)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
+      },
+      {
+        label: "EIA \u2014 Home electric customers by utility, 2024 (PDF)",
+        url: "https://www.eia.gov/electricity/sales_revenue_price/pdf/table_6.pdf",
+      },
+      {
+        label: "Federal minimum efficiency for heat pumps (10 CFR 430.32)",
+        url: "https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-430/subpart-C/section-430.32",
+      },
+      {
+        label: "New York State Clean Heat \u2014 How heat pumps remove humidity (PDF)",
+        url: "https://cleanheatconnect.ny.gov/assets/pdf/Dehumidification%20in%20Heating%20Climates_09_2025.pdf",
       },
     ],
   },
