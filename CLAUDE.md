@@ -39,7 +39,8 @@ initiative.
 
 During `/check-state`, the operator reads the diff after the build and
 before committing, instead of before each edit. Typing the command is the
-go-ahead to edit that one state's page and its data entry, and nothing else.
+go-ahead to edit that one state's page, its rebate sheet file and its data
+entry, and nothing else.
 
 **1.3 — Never `git add .`** — not even if the request sounds casual, not
 even to "clean up." Explicit paths only. This is the single most common
@@ -70,12 +71,14 @@ without being re-verified, so `lastUpdated` may be later than
 Outside that command, don't open program-administrator, utility or IRS pages
 to verify a claim. Name the URL and what needs checking, and stop.
 
-Inside it, a claim counts only when all three are true:
+Inside it, a claim counts only when all four are true:
 
 - `scripts/source-proof.mjs` downloaded the page. Its saved text is the
   evidence, not your description of it.
 - The exact words are quoted in `_sources/<STATE>/facts.json`, and
   `source-proof.mjs check` finds them in that saved text.
+- They sit under that same rebate on the source, or in a section about all of
+  the company's rebates. A rule for one rebate is never evidence for another.
 - The operator can read the quote and open the link in the report.
 
 A WebFetch or WebSearch answer is a lead, never proof. WebFetch usually
@@ -192,6 +195,8 @@ is still **coherent**. Both are required before the word "clean."
       cards, not assumed unchanged
 - [ ] Short Version cards vs body: no card headline contradicted by the
       section it summarizes
+- [ ] On a rebate sheet page: the amount in the list, the sheet, the questions
+      at the bottom and the "what will I pay" table all agree
 
 **Layer 3 — Verdict**
 - [ ] Report states both what was checked and what was not
@@ -257,6 +262,9 @@ src/app/heat-pumps/states/<xx>/page.tsx   state pages (51)
 src/app/heat-pumps/utilities/             utility hub
 src/components/                           shared components (StatusCard.tsx, SourceList.tsx)
 src/data/incentives.ts                    canonical state data
+src/data/states/<xx>.ts                   rebate sheet for each state that has one
+src/data/states/types.ts                  what the sheet's fields mean
+src/components/state/                     the rebate sheet layout, shared by all states
 src/data/utilities.ts                     canonical utility data
 scripts/check-sources.mjs                 scraper
 scripts/source-baseline.json              scraper baseline

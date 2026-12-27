@@ -364,6 +364,11 @@ export function startSheets(root: HTMLElement): () => void {
     if (watch) out.push(words(watch))
     const unsure = lines.filter((line) => now.given[line.key] === UNKNOWN)
     if (!now.own && unsure.length) out.push('', 'Come back with:', ...unsure.map((line) => `[ ] ${line.label}`))
+    const who = one('[data-who]', sheet)
+    if (who && !now.own) {
+      out.push('', words(who))
+      for (const link of all<HTMLAnchorElement>('[data-away]', sheet)) out.push(`${words(link)}: ${link.href}`)
+    }
     const steps = all('li', (now.own ? now.result : one('[data-steps]', sheet)) ?? make('div'))
     if (steps.length) out.push('', 'Do this next:', ...steps.map((step) => `- ${words(step)}`))
     out.push('', words(one('[data-checked-line]', root)))

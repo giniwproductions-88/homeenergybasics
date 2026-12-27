@@ -17,6 +17,16 @@ import type { ISODate, StateCode } from "@/data/incentives";
  */
 export type Status = "open" | "call" | "full" | "closed" | "soon" | "none" | "find";
 
+/**
+ * Who sends in the application, going by the company's own words.
+ *
+ * you         the homeowner does
+ * contractor  the installer does
+ * either      it takes the form from both
+ * ask         its page and form don't say
+ */
+export type Applies = "you" | "contractor" | "either" | "ask";
+
 /** A label and its value, such as ["Geothermal", "$750 a ton"]. */
 export type Row = readonly [label: string, value: string];
 
@@ -95,6 +105,18 @@ export interface Program {
   /** What the tiers are, if they aren't SEER2 ratings, and where to find it. */
   tl?: string;
   tf?: string;
+  /** Every sheet that's "open" or "call" needs this. A group's own sheet doesn't. */
+  applies?: Applies;
+  /** One more sentence after it, such as "The rebate comes off your bill." */
+  appliesNote?: string;
+  /**
+   * The application for the main heat pump rebate: its address, then the words
+   * to show, such as "Open the application (PDF)" or "Apply online". Needed
+   * unless the contractor applies. "none" means the company doesn't post one.
+   */
+  form?: readonly [url: string, text: string] | "none";
+  /** The program's own list of contractors: the address, then the words to show. */
+  contractors?: readonly [url: string, text: string];
   next?: readonly Item[];
   /** Link to another sheet: its id, then the words to show. */
   hop?: readonly [id: string, text: string];

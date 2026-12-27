@@ -100,6 +100,34 @@ export function norm(s) {
     .replace(/[^a-z0-9$%.]+/g, " ").replace(/\s+/g, " ").trim();
 }
 
+/**
+ * Says what's wrong if a quote doesn't sit below the heading it's filed under.
+ * Returns "" when it does. Headings are matched to the start of a line, and the
+ * longest one wins, so "Heat pump" is never mistaken for "Heat pump water heater".
+ * A quote that shows up more than once passes if any one of them is in place.
+ */
+function misplaced(text, quote, under, listed) {
+  if (!under) return "this page has more than one rebate, so say which heading the quote is under";
+  const known = [...new Set([...listed, under].map(norm))].sort((a, b) => b.length - a.length);
+  const want = norm(under);
+  const marks = [];
+  let body = "";
+  for (const line of text.split(LINKS_MARK)[0].split("\n").map(norm)) {
+    if (!line) continue;
+    const head = known.find((h) => line === h || line.startsWith(`${h} `));
+    if (head) marks.push({ head, at: body.length });
+    body += `${line} `;
+  }
+  const missing = known.find((h) => !marks.some((m) => m.head === h));
+  if (missing) return `the heading "${missing}" isn't at the start of any line on the saved page`;
+  let found = null;
+  for (let at = ` ${body}`.indexOf(` ${quote} `); at >= 0; at = ` ${body}`.indexOf(` ${quote} `, at + 1)) {
+    found = marks.filter((m) => m.at <= at).pop()?.head ?? "no heading";
+    if (found === want) return "";
+  }
+  return found ? `the quote is under "${found}", not "${want}"` : "couldn't tell which heading the quote is under";
+}
+
 const UNIT = { million: 1e6, m: 1e6, billion: 1e9, b: 1e9 };
 const toNum = (n, unit) => Math.round(parseFloat(n.replace(/,/g, "")) * (UNIT[(unit || "").toLowerCase()] || 1) * 100) / 100;
 
@@ -134,19 +162,28 @@ const one = (fig) => {
  * facts.json:
  * {
  *   "facts": [
- *     { "claim": "...", "figures": ["$400"], "quote": "exact words", "url": "https://..." },
+ *     { "claim": "...", "figures": ["$400"], "quote": "exact words", "url": "https://...",
+ *       "under": "Heat Pump Water Heaters" },
  *     { "claim": "lists no water heater rebate", "absent": ["water heater"], "url": "https://..." }
  *   ],
+ *   "headings": { "https://...": ["Dual Fuel Heat Pumps", "Heat Pump Water Heaters", "EV Chargers"] },
  *   "math": [ { "figure": "$4,650", "from": ["$3,500", "$1,150"], "why": "..." } ],
  *   "assumptions": [ { "figure": "$8,000", "why": "typical price, no official source" } ]
  * }
+ *
+ * "under" and "headings" catch a rule that belongs to a different rebate on the
+ * same page. For a page with more than one rebate, list EVERY section heading in
+ * "headings", even the ones we don't use, word for word as the saved page has
+ * them. Every quote from that page then has to name the heading it sits below,
+ * and it fails if another heading comes between the two.
  */
 export function evaluate({ doc, pages, siteText, now = Date.now() }) {
+  const headings = doc.headings || {};
   const rows = [];
   const known = new Set();
   for (const f of doc.facts || []) {
     const figs = f.figures || [];
-    const row = { claim: f.claim || "(no claim)", figs, url: f.url, quote: f.quote || "", status: "FAIL", why: "", context: "" };
+    const row = { claim: f.claim || "(no claim)", figs, url: f.url, quote: f.quote || "", under: f.under || "", status: "FAIL", why: "", context: "" };
     rows.push(row);
     const p = pages[f.url];
     if (!p) { row.why = "this page was never saved"; continue; }
@@ -171,6 +208,8 @@ export function evaluate({ doc, pages, siteText, now = Date.now() }) {
     else {
       const at = ` ${body} `.indexOf(` ${q} `);
       if (at < 0) { row.why = "the quote isn't on the saved page"; continue; }
+      const wrong = headings[f.url] || f.under ? misplaced(p.text, q, f.under, headings[f.url] || []) : "";
+      if (wrong) { row.why = wrong; continue; }
       row.context = body.slice(Math.max(0, at - 120), at + q.length + 120);
       row.status = byEye ? "EYE" : "PROVEN";
       if (byEye) row.why = "read in a browser, not downloaded by the script";
@@ -223,6 +262,13 @@ function stateBlock(st) {
 export function siteTextFor(st, block, read = (f) => readFileSync(f, "utf8"), has = existsSync) {
   const files = [pagePath(st), sheetPath(st)].filter((f, i) => i === 0 || has(f));
   return [...files.map((f) => read(f)), block].join("\n");
+}
+
+// Web addresses on the rebate sheet that were never saved, or didn't load. A
+// dead application link looks fine in the code, so it has to be listed.
+export function unopened(sheetText, pages) {
+  const urls = [...new Set([...sheetText.matchAll(/["'`](https?:\/\/[^"'`\s]+)["'`]/g)].map((m) => decode(m[1])))];
+  return urls.filter((u) => !pages[u] || pages[u].error).map((u) => ({ url: u, why: pages[u]?.error || "never saved" }));
 }
 
 async function download(url) {
@@ -295,9 +341,12 @@ function cmdCheck(st) {
   for (const p of Object.values(pages)) p.text = p.file && existsSync(path.join(ROOT, p.file)) ? readFileSync(path.join(ROOT, p.file), "utf8") : null;
   const R = evaluate({ doc: loadJson(factsFile, {}), pages, siteText: siteTextFor(st, stateBlock(st)) });
   const by = (s) => R.rows.filter((r) => r.status === s);
-  const show = (r) => `- **${r.claim}** ${r.figs.join(", ")}\n  - ${r.url}${r.why ? `\n  - ${r.why}` : ""}${r.quote ? `\n  - Quote: "${r.quote}"` : ""}${r.context ? `\n  - Around it: …${r.context}…` : ""}`;
+  const show = (r) => `- **${r.claim}** ${r.figs.join(", ")}\n  - ${r.url}${r.under ? `\n  - Under: ${r.under}` : ""}${r.why ? `\n  - ${r.why}` : ""}${r.quote ? `\n  - Quote: "${r.quote}"` : ""}${r.context ? `\n  - Around it: …${r.context}…` : ""}`;
   const sec = (t, list) => (list.length ? `## ${t} (${list.length})\n\n${list.join("\n")}\n\n` : "");
   const loads = Object.entries(pages);
+  const headed = loadJson(factsFile, {}).headings || {};
+  const dead = existsSync(sheetPath(st)) ? unopened(readFileSync(sheetPath(st), "utf8"), pages) : [];
+  const plain = [...new Set(R.rows.filter((r) => r.quote && !headed[r.url]).map((r) => r.url))];
   const md = `# Proof report: ${st}\n\nWritten ${new Date().toISOString().slice(0, 16).replace("T", " ")} UTC by scripts/source-proof.mjs\n\n` +
     `**${R.ok ? "PASS" : "NOT READY"}**: ${by("PROVEN").length} proven, ${by("EYE").length} need your eye, ${by("FAIL").length} failed, ${R.unproven.length} amounts on our page with no proof.\n\n` +
     `A pass doesn't show that a document is the newest version or that no program was missed. Amounts are matched by number only, so $400 proven for one program also covers a $400 listed under another. Check that each one sits under the right program.\n\n` +
@@ -306,6 +355,8 @@ function cmdCheck(st) {
     sec("Math that doesn't work", R.math.filter((m) => !m.ok).map((m) => `- ${m.figure} from ${(m.from || []).join(", ")}: ${m.why}`)) +
     sec("Needs your eye: open the link and look", by("EYE").map(show)) +
     sec("Assumptions, not from a source", R.assumed.map((a) => `- ${a.figure}: ${a.why || "no reason given"}`)) +
+    sec("Links on the sheet to open by hand", dead.map((d) => `- ${d.url}: ${d.why}`)) +
+    sec("Pages with no headings listed: right only if the page is about one rebate", plain.map((u) => `- ${u}`)) +
     sec("Pages that didn't load", loads.filter(([, p]) => p.error).map(([u, p]) => `- ${u}: ${p.error}`)) +
     sec("Math checked", R.math.filter((m) => m.ok).map((m) => `- ${m.figure} = ${m.from.join(" + ")}`)) +
     sec("Proven", by("PROVEN").map(show));
@@ -314,6 +365,7 @@ function cmdCheck(st) {
   for (const r of by("FAIL")) console.log(`FAIL      ${r.claim}: ${r.why}`);
   for (const m of R.math.filter((x) => !x.ok)) console.log(`MATH      ${m.figure}: ${m.why}`);
   for (const g of R.unproven) console.log(`NO PROOF  ${g[0].text} (${g.length}x) …${g[0].near}…`);
+  for (const d of dead) console.log(`OPEN IT   ${d.url}: ${d.why}`);
   console.log(`Report: ${rel}`);
   if (!R.ok) process.exitCode = 1;
 }
@@ -358,11 +410,32 @@ function selftest() {
     ["math on an unproven part fails", !run({ facts: [F()], math: [{ figure: "$700", from: ["$400", "$300"] }] }).ok],
     ["subtraction works", run({ facts: [F()], assumptions: [{ figure: "$8,000", why: "typical" }], math: [{ figure: "$7,600", from: ["$8,000", "-$400"] }] }, P(), "$7,600 after").ok],
     ["$0 on our page needs no proof", run({ facts: [F()] }, P(), "Federal credit: $0, rebate $400").ok],
+    ...(() => {
+      const co = "Dual Fuel Heat Pump\n$300 a ton with existing backup\nMust be installed by a certified dealer\nHeat Pump\nMust be installed by a certified dealer\nHeat Pump Water Heater\n50% of cost up to $750 for each home\nEV Chargers\nMember must use 6,000 kWh a year to get this";
+      const all = ["Dual Fuel Heat Pump", "Heat Pump", "Heat Pump Water Heater", "EV Chargers"];
+      const at = (f, heads = all) => run({ facts: [F({ figures: [], ...f })], headings: { "https://u.example": heads } }, P({ text: co, sha: sha(co) })).rows[0];
+      const usage = "Member must use 6,000 kWh a year";
+      return [
+        ["a quote under its own heading passes", at({ under: "EV Chargers", quote: usage }).status === "PROVEN"],
+        ["a rule that belongs to another rebate fails", /ev chargers/.test(at({ under: "Dual Fuel Heat Pump", quote: usage }).why)],
+        ["a longer heading isn't mistaken for a shorter one", at({ under: "Heat Pump", quote: "50% of cost up to $750 for each home" }).status === "FAIL"],
+        ["a rule repeated under two headings passes for both", ["Dual Fuel Heat Pump", "Heat Pump"].every((under) => at({ under, quote: "Must be installed by a certified dealer" }).status === "PROVEN")],
+        ["a page with headings needs one for every quote", at({ quote: usage }).status === "FAIL"],
+        ["a heading that isn't on the page fails", at({ under: "EV Chargers", quote: usage }, [...all, "Solar Panels"]).status === "FAIL"],
+        ["a quote that starts with its own heading passes", at({ under: "EV Chargers", quote: `EV Chargers ${usage}` }).status === "PROVEN"],
+        ["a page with no headings works as before", run({ facts: [F({ figures: [], quote: usage })] }, P({ text: co, sha: sha(co) })).rows[0].status === "PROVEN"],
+      ];
+    })(),
     ["an empty fact list is not a pass", !run({ facts: [] }).ok],
     ["an amount in the state's data file is checked too", (() => {
       const files = { [pagePath("ZZ")]: "<p>pays $400</p>", [sheetPath("ZZ")]: 'big: "$650 a ton"' };
       const t = siteTextFor("ZZ", "summary: pays $400", (f) => files[f], (f) => f in files);
       return run({ facts: [F()] }, P(), t).unproven.map((g) => g[0].text).join() === "$650";
+    })()],
+    ["links on the sheet that weren't opened are listed", (() => {
+      const text = 'url: "https://a.example/ok", form: ["https://a.example/form.pdf", "Apply online"], contractors: ["https://a.example/gone", "List"]';
+      const got = unopened(text, { "https://a.example/ok": {}, "https://a.example/gone": { error: "HTTP 404" } });
+      return got.map((d) => d.url).join() === "https://a.example/form.pdf,https://a.example/gone";
     })()],
     ["a state with no data file still works", siteTextFor("ZZ", "b", () => "a", () => false) === "a\nb"],
     ["closed accordions are kept, scripts are dropped", (() => { const t = htmlToText("<details><summary>More</summary><p>Pays $250&nbsp;back</p></details><script>$999</script>"); return t.includes("Pays $250 back") && !t.includes("999"); })()],

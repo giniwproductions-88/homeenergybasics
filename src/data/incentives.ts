@@ -3511,6 +3511,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://booneelectric.coop/energy-solutions/take-control-saver/",
       },
       {
+        label: "Boone Electric \u2014 Dual fuel heat pump rebates",
+        url: "https://booneelectric.coop/energy-solutions/dual-fuel/",
+      },
+      {
         label: "Cuivre River Electric \u2014 Rebates",
         url: "https://www.cuivre.com/rebates",
       },
@@ -3585,6 +3589,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Central Missouri Electric \u2014 Rebates",
         url: "https://www.cmecinc.com/rebates",
+      },
+      {
+        label: "Citizens Electric \u2014 Heat pump amounts and application",
+        url: "https://directefficiency.com/cecmo-ducted-air-source-heat-pump-rebate/",
       },
       {
         label: "Consolidated Electric \u2014 Rebates",

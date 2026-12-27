@@ -24,13 +24,14 @@ const HEAT: Question = {
 const NO_GAS = "Don’t want gas or propane? Open “Everything it pays for.”";
 const MINI_SPLIT_BACKUP = "Ask whether a mini-split can have electric backup heat. Most of these co-ops say no.";
 const DEADLINE = "Ask for the deadline. It’s often 90 days from purchase.";
+// For co-ops that give the deadline only on one rebate's form.
+const FORM_90_DAYS = "Apply within 90 days of buying a ducted heat pump. For anything else, ask for the deadline.";
 const WITHIN_90_DAYS = "Apply within 90 days of purchase.";
 const NEXT_YEAR = "Ask whether the amount still applies in 2027.";
 const APPROVAL = "ask if you need approval before the work starts";
 const OIL = "If you heat with oil, ask whether it can be the backup.";
 const RECEIPT = "You may have to show a receipt for the new gas or propane.";
 const SE_MA_NO = "It lists $300 for “existing” and $500 for “new,” so ask which one you’d get.";
-const CALLAWAY = "Callaway’s page says gas backup. If yours would be propane, ask first.";
 
 // Rules that more than one co-op has. Each one is used only where that co-op's
 // own saved words say it. See _sources/MO/facts.json.
@@ -40,6 +41,13 @@ const LAND = "Your home has to be on a permanent foundation on land you own.";
 const USAGE = "You have to use at least 6,000 kWh a year.";
 const MORE_USAGE = "You have to use more than 6,000 kWh a year.";
 const DEALER = "A certified dealer has to install a ducted heat pump.";
+// These come from the heat pump application, so they're only about that rebate.
+const HOME_AND_USAGE = "For a ducted heat pump, your home has to be on a permanent foundation on land you own, and use more than 6,000 kWh a year.";
+const DUCTED_HOME = "For a ducted heat pump, your home has to be on a permanent foundation on land you own.";
+const DUCTED_USAGE = "For a ducted heat pump, you have to use more than 6,000 kWh a year.";
+const CONTROL = "Its application says you agree to let the co-op control your heating and cooling equipment, now or later. Ask how often it does that.";
+const ONE_A_YEAR = "For a ducted heat pump, its online application allows one rebate per home a year. Putting in more than one? Ask first.";
+const FORM_REPLACES_MORE = "Its page lists new homes, and replacing electric heat, central air or an air-source heat pump. Its application also allows replacing gas, propane or oil heat, so ask first if that’s you.";
 const HALF_COST = "No rebate can be more than half the total cost.";
 const NO_ELECTRIC_TWO = "Its mini-splits can’t have electric backup heat. It pays for up to two outdoor units.";
 const ALL_THREE = "Ducted heat pumps, mini-splits and geothermal can all replace gas, propane, oil or electric heat, or an older heat pump.";
@@ -50,7 +58,7 @@ const REPLACES_GAS = "A heat pump water heater can replace a gas one.";
 const OLD_TANK = "If a heat pump water heater replaces an old one, gas or electric, the old one’s efficiency rating has to be below 0.90.";
 const WATER_HEATER = "The water heater rebate is for new homes, and for replacing a gas water heater or an electric one with an efficiency rating below 0.90.";
 
-type CoopInput = Omit<Program, "amount" | "link"> & { any: Result; deadline?: string };
+type CoopInput = Omit<Program, "amount"> & { any: Result; deadline?: string };
 
 /** Fills in what every co-op's sheet has in common. */
 function coop({ deadline = DEADLINE, ...input }: CoopInput): Program {
@@ -149,8 +157,11 @@ const coops: Program[] = [
   coop({
     id: "atchison-holt",
     name: "Atchison-Holt Electric",
+    deadline: "Apply within 90 days of buying a ducted heat pump or a mini-split. For anything else, ask for the deadline.",
     status: "open",
     url: "https://ahec.coop/index.php/products-services/rebate-information/",
+    applies: "you",
+    form: ["https://ahec.coop/index.php/products-services/rebate-information/", "Open the rebate forms"],
     ask: HEAT,
     any: {
       big: "$150 a ton",
@@ -175,10 +186,12 @@ const coops: Program[] = [
       },
     },
     rules: [
-      "The $150 a ton is the same for a dual fuel heat pump and an air-source heat pump. The air-source one is for new homes, and for replacing electric heat, central air or an older air-source heat pump.",
+      "The $150 a ton is the same for a dual fuel heat pump and an air-source heat pump. Its page lists the air-source one for new homes, and for replacing electric heat, central air or an air-source heat pump. The application also allows replacing gas, propane or oil heat, so ask first if that’s you.",
       "A dual fuel heat pump can replace gas, propane, oil or electric heat, or an older heat pump.",
       "Ducted heat pumps and mini-splits both need at least 17.2 SEER2.",
-      "A certified dealer has to install a dual fuel heat pump.",
+      DEALER,
+      HOME_AND_USAGE,
+      CONTROL,
     ],
     also: rates("$150 a ton", "$150 per ton", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $500"),
     alsoNote: [
@@ -192,8 +205,11 @@ const coops: Program[] = [
   coop({
     id: "black-river",
     name: "Black River Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.brec.coop/rebate-programs",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=db2df26f-923e-43a4-ae40-98f507286516&accountId=V005161&pageId=789&programFormId=2022", "Apply online"],
     ask: HEAT,
     any: {
       big: "$300 or $500 a ton",
@@ -203,22 +219,25 @@ const coops: Program[] = [
     v: {
       g: {
         big: "$300 or $500 a ton",
-        what: "with gas, propane or oil backup heat.",
-        watch: "Its page describes both amounts as needing new backup heat. Ask which one you’d get, and whether the furnace you already have counts.",
+        what: "with gas or propane backup heat.",
+        watch: `Its page describes both amounts as needing new backup heat, but its application has a choice for homes that already have a furnace. Ask which amount you’d get. ${OIL}`,
       },
       e: {
         big: "$300 or $500 a ton",
-        what: "but only if you add gas, propane or oil backup heat.",
+        what: "but only if you add gas or propane backup heat.",
         watch: `Electric backup heat doesn’t count. Ask which amount you’d get. ${NO_GAS}`,
       },
       h: {
         big: "$300 or $500 a ton",
-        what: "with new gas, propane or oil backup heat.",
+        what: "with gas or propane backup heat.",
         watch: `Electric backup heat doesn’t count. Ask which amount you’d get. ${NO_GAS}`,
       },
     },
     rules: [
       COLD_CLIMATE,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 or $500 a ton", "$150 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "$750"),
     alsoNote: [
@@ -231,44 +250,33 @@ const coops: Program[] = [
     name: "Boone Electric",
     status: "open",
     endsOn: "2027-12-31",
-    url: "https://booneelectric.coop/energy-solutions/take-control-saver/",
-    ask: HEAT,
-    any: {
-      big: "$300 per system, new install",
-      what: "for a heat pump that works with a gas, propane or oil furnace.",
-      watch: "It’s listed for a new install, so ask whether a replacement counts. This is per system, not per ton.",
-    },
-    v: {
-      g: {
-        big: "$300 per system",
-        what: "if the heat pump works with your gas, propane or oil furnace.",
-        watch: "It’s listed for a new install, so ask whether a replacement counts. This is per system, not per ton.",
-      },
-      e: {
-        big: "$300 per system",
-        what: "but only if the new heat pump works with a gas, propane or oil furnace.",
-        watch: "It’s listed for a new install, so ask whether a replacement counts. This is per system, not per ton.",
-      },
-      h: {
-        big: "$300 per system",
-        what: "if the new heat pump works with a gas, propane or oil furnace.",
-        watch: "It’s listed for a new install, so ask whether a replacement counts. This is per system, not per ton.",
-      },
-    },
+    url: "https://booneelectric.coop/energy-solutions/dual-fuel/",
+    link: "Open Boone Electric’s dual fuel page",
+    applies: "ask",
+    form: "none",
+    ...dualFuel("$300", "$500", {
+      receipt: "",
+      higher: "systems with new gas or propane backup heat",
+    }),
     next: [
-      `Call Boone Electric before you buy. Ask whether a replacement counts, and ${APPROVAL}.`,
+      `Call Boone Electric at 573-449-4181 before you buy, and ${APPROVAL}.`,
+      "Ask if you can also get its own rebate, $300 per system for a new install.",
       DEADLINE,
       "Its rebates run through December 31, 2027.",
     ],
+    phone: "573-449-4181",
     rules: [
-      "The heat pump needs at least 7.5 HSPF2.",
-      "It pays for up to two systems.",
+      "The $300 or $500 a ton comes from AECI, the co-op’s power supplier. It’s for a new install or a replacement, and needs at least 8.1 HSPF2.",
+      "Boone Electric’s own $300 per system is for a new install, and needs at least 7.5 HSPF2.",
+      "Each one pays for up to two systems.",
       LAND,
       USAGE,
+      "In its dual fuel program, the co-op puts a switch on the heat pump so it can turn it off and on at busy times. In return, you pay a lower rate to run the heat pump in the colder months. Ask if you have to join to get the rebate.",
       "Its thermostat rebate says you need the co-op’s written consent for backup heat, or you have to repay all your rebates. Ask about that before you claim both.",
     ],
-    also: rates("$300 per system, new install", "None listed", "$750 a ton", "Half the cost, up to $750"),
+    also: rates("$300 a ton with the gas or propane you have, $500 with new gas or propane backup", "None listed", "$750 a ton", "Half the cost, up to $750"),
     alsoNote: [
+      "The rules for these other rebates are on its website under Take Control & Save.",
       "Geothermal has to meet Boone Electric’s installation requirements.",
       "The water heater rebate is for new homes, and for replacing a gas or electric water heater with an efficiency rating below 0.90. It has to be ENERGY STAR certified.",
     ],
@@ -276,36 +284,42 @@ const coops: Program[] = [
   coop({
     id: "callaway",
     name: "Callaway Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://callawayelectric.com/rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=c50588a3-f54f-4afc-9907-f6e7680654e8&accountId=V005029&pageId=1781&programFormId=2022", "Apply online"],
     ask: HEAT,
     any: {
       big: "$300 or $500 a ton",
       what: "for a dual fuel heat pump, which works with a furnace as backup heat. $300 is for replacing a dual fuel heat pump. $500 is for a new installation.",
-      watch: CALLAWAY,
+      watch: `The backup can be gas or propane. ${OIL}`,
     },
     v: {
       g: {
         big: "$500 a ton",
         what: "for a new dual fuel installation, with a furnace as the backup heat.",
-        watch: CALLAWAY,
+        watch: `The backup can be gas or propane. ${OIL}`,
       },
       e: {
         big: "$500 a ton",
         what: "for a new dual fuel installation, but only if you add a furnace as the backup heat.",
-        watch: `Electric backup heat doesn’t count. ${CALLAWAY} Don’t want a furnace? Geothermal is under “Everything it pays for.”`,
+        watch: `The backup has to be gas or propane. Electric backup heat doesn’t count. Don’t want a furnace? Geothermal is under “Everything it pays for.”`,
       },
       h: {
         big: "$300 a ton",
         what: "to replace a dual fuel heat pump.",
         note: "The $500 a ton in the list is for a new dual fuel installation.",
-        watch: `${CALLAWAY} If yours has electric backup heat, ask what you’d get.`,
+        watch: "The backup can be gas or propane. If yours has electric backup heat, ask what you’d get.",
       },
     },
     rules: [
-      "It’s listed for new homes, and for replacing electric heat, central air or a dual fuel heat pump. Ask first if yours is different.",
+      "Its page lists new homes, and replacing electric heat, central air or a dual fuel heat pump. Its application also allows replacing gas, propane or oil heat, so ask first if that’s you.",
       COLD_CLIMATE,
       DEALER,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton to replace dual fuel, $500 a ton for a new installation", "Not eligible", "$850 a ton new, $150 a ton for the indoor unit only", "Not eligible"),
   }),
@@ -315,13 +329,18 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://www.cmecinc.com/rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=0947d06f-18ec-49ae-b341-cf41160dd7d4&accountId=V005027&pageId=1767", "Apply online"],
     ...dualFuel("$300", "$500"),
     rules: [
-      "The ducted rebate is for new homes, and for replacing electric heat, central air or an air-source heat pump. Ask first if yours is different.",
+      FORM_REPLACES_MORE,
       COLD_CLIMATE,
       "A certified dealer has to install it.",
       HALF_COST,
       USAGE,
+      DUCTED_HOME,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -333,21 +352,50 @@ const coops: Program[] = [
   coop({
     id: "citizens",
     name: "Citizens Electric",
-    status: "call",
+    deadline: "Apply within 60 days after the work is finished.",
+    status: "open",
     phone: "877-876-3511",
     url: "https://www.cecmo.com/residential-rebates",
-    any: { big: "Call for the amount", what: "It has rebates for air-source heat pumps, geothermal and heat pump water heaters, but you have to call for the amounts." },
-    next: [
-      "Call Citizens Electric at 877-876-3511 before you buy.",
-      DEADLINE,
-      "Ask: Is there money left? Does it matter how you heat now? Do you need approval before work starts?",
+    applies: "either",
+    form: ["https://directefficiency.com/cecmo-ducted-air-source-heat-pump-rebate/", "Apply online"],
+    tl: "Which kind of heat pump?",
+    tf: "Ask your contractor which one the quote is for.",
+    any: {
+      big: "$500 to $1,500",
+      what: "per home, for a ducted heat pump. The kind you buy decides the amount.",
+      tiers: [
+        ["Cold climate model", "$1,500"],
+        ["Dual fuel, with a new furnace", "$1,000"],
+        ["At least 15.2 SEER2 and 8.1 HSPF2", "$750"],
+        ["At least 16 SEER2, but under 8.1 HSPF2", "$500"],
+      ],
+      watch: "Adding to a heat pump you already have is listed only at $500. In a new home, only the $1,500 and $1,000 ones count.",
+    },
+    rules: [
+      "The $1,500, $1,000 and $750 ones can replace gas, propane, oil or electric heat, or an older air-source heat pump.",
+      "The $500 one is for a home with a furnace and central air, or for adding to a heat pump you already have. It has no HSPF2 minimum.",
+      "It has to be a ducted split system that can heat the whole home. Packaged units don’t count, and neither does replacing geothermal.",
+      "The cold climate model needs at least 15.2 SEER2 and 8.1 HSPF2, a COP of at least 1.75 at 5°F, and a place on the NEEP list of cold climate heat pumps (ashp.neep.org).",
+      "The dual fuel one needs at least 15.2 SEER2 and 7.5 HSPF2, and a 90% AFUE furnace. Its page says the furnace has to be new, but also lists adding a heat pump to a furnace you have. If you’d keep yours, ask first.",
+      "You need the paid invoice, a heat loss calculation such as a Manual J, and the system’s AHRI certificate, which your contractor should give you.",
+      "It pays no more than 75% of the installed cost, and no more than $4,000 a year in total.",
+      "The money is approved one calendar year at a time, and it’s first come, first served.",
+      "Questions about the application? Call 833-801-3626.",
+    ],
+    also: rates("$500 to $1,500 per home", "None listed", "$750 a ton, up to $4,000 a year", "$800"),
+    alsoNote: [
+      "Geothermal needs at least 17.1 EER and 3.6 COP. A water-to-water system needs at least 16.1 EER and 3.1 COP.",
+      "The water heater rebate is for replacing an electric tank, natural gas or propane water heater. The new one has to be ENERGY STAR certified, hold 40 to 80 gallons and have a UEF rating of at least 3.3.",
     ],
   }),
   coop({
     id: "consolidated",
     name: "Consolidated Electric",
+    deadline: "Apply within 90 days of buying a mini-split. For geothermal, ask for the deadline.",
     status: "open",
     url: "https://consolidatedelectric.com/rebates",
+    applies: "you",
+    form: ["https://consolidatedelectric.com//downloads/rebate-ductless-mini-split", "Open the mini-split application (PDF)"],
     ask: HEAT,
     any: {
       big: "Mini-splits and geothermal only",
@@ -362,32 +410,38 @@ const coops: Program[] = [
       e: {
         big: "$150 per outdoor unit",
         what: "for a ductless mini-split. It pays for up to two outdoor units.",
-        watch: "Most co-ops won’t pay for one that has electric backup heat, so ask first. It lists no rebate for a ducted heat pump. Geothermal pays more: see “Everything it pays for.”",
+        watch: "The mini-split can’t have electric backup heat, so ask first if you’d keep your electric heat. It lists no rebate for a ducted heat pump. Geothermal pays more: see “Everything it pays for.”",
       },
       h: {
         big: "$150 per outdoor unit",
         what: "for a ductless mini-split. It pays for up to two outdoor units.",
-        watch: "Most co-ops won’t pay for one that has electric backup heat, so ask first. It lists no rebate for a ducted heat pump. Geothermal pays more: see “Everything it pays for.”",
+        watch: "The mini-split can’t have electric backup heat. It lists no rebate for a ducted heat pump. Geothermal pays more: see “Everything it pays for.”",
       },
     },
     rules: [
       USAGE,
-      "Its mini-splits need at least 15.2 SEER2 and ENERGY STAR certification, and a certified dealer has to install them.",
+      "Its mini-splits need at least 15.2 SEER2 and ENERGY STAR certification, and can’t have electric backup heat. A certified dealer has to install them.",
+      CONTROL,
     ],
     also: rates("None listed", "$150 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "None listed"),
     alsoNote: [
       "Geothermal systems have to be rated ENERGY STAR Plus 2. For a new one, your home has to be on a permanent foundation on land you own.",
-      MINI_SPLIT_BACKUP,
     ],
   }),
   coop({
     id: "crawford",
     name: "Crawford Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://crawfordelec.com/Rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=1c26e052-77b2-47de-b450-cc93b67c342e&accountId=V003988&pageId=1625&programFormId=2022", "Apply online"],
     ...dualFuel("$500", "$700"),
     rules: [
       COLD_CLIMATE,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$500 a ton with the gas or propane you have, $700 if you add it", "$150 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [NO_ELECTRIC_TWO, "The water heater has to hold at least 40 gallons."],
@@ -395,14 +449,20 @@ const coops: Program[] = [
   coop({
     id: "cuivre-river",
     name: "Cuivre River Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.cuivre.com/rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=ba03bcb8-9815-40f6-b3f7-cb0ac1cbb66c&accountId=V010610&pageId=1819", "Apply online"],
     ...dualFuel("$300", "$500", {
       topRate: "For $500 a ton, you have to prove the gas or propane is new.",
       receipt: "You have to prove the gas or propane is new.",
     }),
     rules: [
       HSPF2,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -414,14 +474,19 @@ const coops: Program[] = [
   coop({
     id: "farmers",
     name: "Farmers’ Electric",
-    deadline: "Apply within 90 days of installation.",
+    deadline: "Apply within 90 days of purchase. Its page counts from installation, but its form counts from purchase.",
     status: "open",
     url: "https://fec-co.com/rebate-program",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=9ff01bf6-c0b4-4b9a-b0b5-d4a2cd5a02c8&accountId=V000339&pageId=1108&programFormId=2022", "Apply online"],
     ...dualFuel("$300", "$500"),
     rules: [
-      "The ducted rebate is for new homes, and for replacing electric heat, central air or an air-source heat pump. Ask first if yours is different.",
+      FORM_REPLACES_MORE,
       "Ducted heat pumps need at least 17.2 SEER2, and a cold climate rating of at least 8.1 HSPF2.",
       MORE_USAGE,
+      DUCTED_HOME,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton in a new home or building, $150 a ton to replace other heating", "Half the cost, up to $750"),
     alsoNote: [
@@ -436,6 +501,8 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://gascosage.coop/rebates",
+    applies: "you",
+    form: ["https://gascosage.coop/sites/default/files/documents/2025-ducted-dual-fuel-air-source-heat-pump-and-mini-split-july.pdf", "Open the application (PDF)"],
     ...dualFuel("$300", "$500"),
     rules: [
       "Ducted heat pumps and geothermal can both replace gas, propane, oil or electric heat, or an older heat pump.",
@@ -443,6 +510,7 @@ const coops: Program[] = [
       DEALER,
       LAND,
       MORE_USAGE,
+      CONTROL,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "Up to $500 a ton", "Up to $750"),
     alsoNote: [
@@ -456,6 +524,8 @@ const coops: Program[] = [
     name: "Grundy Electric",
     status: "call",
     url: "https://grundyec.com/rebates",
+    applies: "you",
+    form: ["https://grundyec.com/sites/default/files/2025_Ducted%20Dual%20Fuel%20Air%20Source%20Heat%20Pump%20and%20Mini-Split%20July%20%281%29.pdf", "Open the application (PDF)"],
     any: {
       big: "Call for the amount",
       what: "It has a heat pump rebate, but it requires an energy audit.",
@@ -473,6 +543,8 @@ const coops: Program[] = [
       ALL_THREE,
       NO_ELECTRIC_TWO,
       USAGE,
+      DUCTED_HOME,
+      CONTROL,
     ],
     also: [["Heat pump water heater", "Half the cost, up to $500"]],
     alsoNote: [
@@ -485,10 +557,15 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://howardelectric.com/rebates-0",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=6d4d0f90-68d4-46cc-b02d-aa1ca9e9be91&accountId=V005022&pageId=1755&programFormId=2022", "Apply online"],
     ...dualFuel("$300", "$500"),
     rules: [
       COLD_CLIMATE,
       DEALER,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit, plus $100 per ton (3-ton minimum)", "$800 a ton new, $450 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -499,11 +576,17 @@ const coops: Program[] = [
   coop({
     id: "howell-oregon",
     name: "Howell-Oregon Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.hoecoop.org/rebates",
+    applies: "you",
+    form: ["https://www.hoecoop.org/sites/default/files/2025%20Air%20Source%20Heat%20Pump%20and%20Mini-Split.pdf", "Open the application (PDF)"],
     ...replaceOrNew("$300", "$500", "gas or propane"),
     rules: [
       COLD_CLIMATE,
+      DEALER,
+      HOME_AND_USAGE,
+      CONTROL,
     ],
     also: rates("$300 a ton to replace, $500 for a new system", "$150 per outdoor unit", "$350 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: ["Its mini-splits need at least 15.2 SEER2 and can’t have electric backup heat. It pays for up to two outdoor units."],
@@ -513,12 +596,20 @@ const coops: Program[] = [
     name: "Intercounty Electric",
     status: "open",
     url: "https://ieca.coop/rebate-program",
+    applies: "you",
+    form: ["https://ieca.coop/sites/default/files/2025%20-%20Ducted%20Dual%20Fuel%20Air%20Source%20Heat%20Pump%20and%20Mini-Split%20July%20Fillable_0.pdf", "Open the application (PDF)"],
     ...dualFuel("$300", "$500", {
       topRate: "For $500 a ton, you need a receipt from your gas provider. Without one, you get $300 a ton.",
       receipt: "Without a receipt from your gas provider, you get $300 a ton.",
     }),
-    next: [`Call Intercounty Electric before you buy, and ${APPROVAL}.`, "Apply within 60 days of installation.", NEXT_YEAR],
-    rules: [COLD_CLIMATE, MORE_USAGE],
+    next: [`Call Intercounty Electric before you buy, and ${APPROVAL}.`, "Apply within 60 days of installation or 90 days of purchase, whichever comes first. Its page gives one and its form gives the other.", NEXT_YEAR],
+    rules: [
+      COLD_CLIMATE,
+      MORE_USAGE,
+      DEALER,
+      DUCTED_HOME,
+      CONTROL,
+    ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
       "Its mini-splits need at least 15.2 SEER2 or 8.1 HSPF2, and can’t have electric backup heat. It pays for up to two outdoor units.",
@@ -528,11 +619,18 @@ const coops: Program[] = [
   coop({
     id: "laclede",
     name: "Laclede Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://lacledeelectric.com/rebate/",
-    ...dualFuel("$300", "$500", {
-      electric: "It lists these amounts only with gas or propane backup, so ask about electric backup heat.",
-    }),
+    applies: "you",
+    form: ["https://lacledeelectric.com/wp-content/uploads/2025/07/2025_Ducted-Dual-Fuel-Air-Source-Heat-Pump-and-Mini-Split-July.pdf", "Open the application (PDF)"],
+    ...dualFuel("$300", "$500"),
+    rules: [
+      COLD_CLIMATE,
+      DEALER,
+      HOME_AND_USAGE,
+      CONTROL,
+    ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$300 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: ["It pays for up to two outdoor mini-split units.", MINI_SPLIT_BACKUP],
   }),
@@ -542,6 +640,8 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://lewiscountyrec.org/program-rebates",
+    applies: "you",
+    form: ["https://lewiscountyrec.org/sites/default/files/2025%20Air%20Source%20Heat%20Pump.pdf", "Open the application (PDF)"],
     ask: HEAT,
     any: {
       big: "$200 a ton",
@@ -569,6 +669,8 @@ const coops: Program[] = [
       "Its air-source heat pump and geothermal rebates both cover replacing gas, propane, oil or electric heat, or an older heat pump.",
       "Its air-source form asks for a rating of 17 SEER and a certified dealer.",
       MORE_USAGE,
+      DUCTED_HOME,
+      CONTROL,
     ],
     also: rates("$200 a ton", "Ask", "$200 a ton", "Not eligible"),
     alsoNote: ["Geothermal needs at least 20 EER.", "The form’s title includes mini-splits, so ask what you’d get for one."],
@@ -579,6 +681,8 @@ const coops: Program[] = [
     deadline: "For a ducted or geothermal heat pump, apply within 90 days of purchase. For anything else, ask for the deadline.",
     status: "open",
     url: "https://maconelectric.com/rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=86ce47da-d98d-4d62-a620-f70b19363871&accountId=V007040&pageId=827", "Apply online"],
     ask: HEAT,
     any: {
       big: "$300 or $500 a ton",
@@ -607,6 +711,9 @@ const coops: Program[] = [
     },
     rules: [
       COLD_CLIMATE,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton to replace, $500 in a new home", "$250 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "$1,050"),
     alsoNote: [
@@ -618,12 +725,18 @@ const coops: Program[] = [
   coop({
     id: "missouri-rural",
     name: "Missouri Rural Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.morec.org/rebates-products/",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=c9fabce4-7683-4c5c-bd5d-51b5cb2cd4d9&accountId=V023249&pageId=840", "Apply online"],
     ...dualFuel("$300", "$500"),
     rules: [
       HSPF2,
       "A mobile home needs a concrete or block foundation on land you own.",
+      DUCTED_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$250 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "Half the cost, up to $1,050"),
     alsoNote: [
@@ -639,11 +752,16 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://newmac.com/rebates",
+    applies: "you",
+    appliesNote: "The rebate comes as a credit on a later bill.",
+    form: ["https://newmac.com/sites/default/files/2025_Ducted%20Dual%20Fuel%20Air%20Source%20Heat%20Pump%20and%20Mini-Split%20July%20(1).pdf", "Open the application (PDF)"],
     ...replaceOrNew("$150", "up to $500", "gas, propane or oil"),
     rules: [
       "A ducted heat pump can replace gas, propane, oil or electric heat, or an older heat pump.",
       `${HSPF2} Its form also asks for a cold climate rating and a certified dealer.`,
       "For a ducted heat pump or a water heater, you have to use more than 6,000 kWh a year.",
+      DUCTED_HOME,
+      CONTROL,
     ],
     also: rates("$150 a ton to replace, up to $500 for a new system", "$150 per ton", "Up to $300 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -658,6 +776,8 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://www.osagevalley.com/energy-center/rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=d15aa44e-0d34-4f69-9339-be1a5be5a6e0&accountId=V021912&pageId=1411&programFormId=2022", "Apply online"],
     ...dualFuel("$300", "$500", {
       oil: "Oil can’t be the backup. It has to be propane or natural gas.",
       topRate: "For $500 a ton, it requires an extra invoice showing the gas is new.",
@@ -669,6 +789,9 @@ const coops: Program[] = [
       "A new home with gas or propane backup gets $500 a ton.",
       HSPF2,
       USAGE,
+      DUCTED_HOME,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -682,6 +805,8 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://www.ozarkborder.org/rebate-info.php",
+    applies: "you",
+    form: ["https://www.ozarkborder.org/cmsAdmin/uploads/2/rebate-2025_ducted-dual-fuel-air-source-heat-pump-and-mini-split-july.pdf", "Open the application (PDF)"],
     ...replaceOrNew("$300", "$500", "gas, propane or oil"),
     rules: [
       COLD_CLIMATE,
@@ -689,6 +814,7 @@ const coops: Program[] = [
       "Its ducted, geothermal and water heater rebates can’t be more than half the total cost.",
       LAND,
       USAGE,
+      CONTROL,
     ],
     also: rates("$300 a ton to replace, $500 for a new system", "$150 per outdoor unit", "$750 a ton new, $300 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -700,8 +826,11 @@ const coops: Program[] = [
   coop({
     id: "ozark",
     name: "Ozark Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.ozarkelectric.com/rebates",
+    applies: "you",
+    form: ["https://www.ozarkelectric.com/rebate-forms", "Open the rebate forms"],
     ...dualFuel("$300", "$500"),
     rules: [
       ALL_THREE,
@@ -709,6 +838,7 @@ const coops: Program[] = [
       DEALER,
       LAND,
       "For a ducted heat pump, a mini-split or geothermal, you have to use more than 6,000 kWh a year.",
+      CONTROL,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Up to $750"),
     alsoNote: [
@@ -723,12 +853,16 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://rallscountyelectric.com/sites/default/files/files/documents/Rebate%20update-member%20version%206.2025%20PDF.pdf",
+    applies: "you",
+    form: ["https://rallscountyelectric.com/rebate-forms", "Open the rebate forms"],
     ...dualFuel("$300", "$500", { first: "These amounts come from its July 2025 list." }),
     rules: [
       ALL_THREE,
       COLD_CLIMATE,
       DEALER,
       MORE_USAGE,
+      DUCTED_HOME,
+      CONTROL,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "Up to $200 per outdoor unit", "$750 a ton new, $400 a ton for the indoor unit only", "Half the cost, up to $1,050"),
     alsoNote: [
@@ -745,10 +879,12 @@ const coops: Program[] = [
     status: "call",
     phone: "417-876-2721",
     url: "https://sacosage.com/heat-pump-rebate-program",
+    applies: "you",
+    form: ["https://sacosage.com/forms", "Open the rebate forms"],
     any: { big: "Call for the amount", what: "It has rebates for ducted heat pumps, mini-splits, geothermal and heat pump water heaters, but you have to call for the amounts." },
     next: [
       "Call Sac Osage Electric at 417-876-2721 before you buy.",
-      DEADLINE,
+      FORM_90_DAYS,
       "Ask: Is there money left? Does it matter how you heat now? Do you need approval before work starts?",
     ],
     rules: [
@@ -759,13 +895,18 @@ const coops: Program[] = [
       NO_ELECTRIC_TWO,
       OLD_TANK,
       MORE_USAGE,
+      DUCTED_HOME,
+      CONTROL,
     ],
   }),
   coop({
     id: "se-ma-no",
     name: "Se-Ma-No Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://semano.com/rebates",
+    applies: "you",
+    form: ["https://semano.com/sites/default/files/2025_Ducted%20Dual%20Fuel%20Air%20Source%20Heat%20Pump%20and%20Mini-Split%20July.pdf", "Open the application (PDF)"],
     ask: HEAT,
     any: {
       big: "$300 or $500 a ton",
@@ -794,6 +935,8 @@ const coops: Program[] = [
       HSPF2,
       DEALER,
       "Your home has to be a permanent structure on a foundation, on land you own.",
+      DUCTED_USAGE,
+      CONTROL,
     ],
     also: rates("$300 or $500 a ton", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "$750"),
     alsoNote: [
@@ -805,8 +948,11 @@ const coops: Program[] = [
   coop({
     id: "southwest",
     name: "Southwest Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.swec.org/rebates-audits",
+    applies: "you",
+    form: ["https://irp.cdn-website.com/d1d32409/files/uploaded/2025+-+Ducted+Dual-Fuel+or+Mini-Split+HP.pdf", "Open the application (PDF)"],
     ...dualFuel("$300", "$500", {
       oil: "Oil can’t be the backup. It has to be a propane or natural gas furnace.",
       topRate: "For $500 a ton, you have to prove you switched from an electric furnace to gas or propane.",
@@ -817,6 +963,9 @@ const coops: Program[] = [
       HSPF2,
       "Unless it says otherwise, a rebate can’t be more than half the total cost.",
       MORE_USAGE,
+      DEALER,
+      DUCTED_HOME,
+      CONTROL,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $200 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -830,11 +979,19 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://threeriverselectric.com/other-rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=0cdd8ee4-b373-4026-b80a-c3fb8fa57510&accountId=V009984&pageId=1793", "Apply online"],
     ...dualFuel("$300", "$500", {
       topRate: "For $500 a ton, you need a receipt from your gas provider. Without one, you get $300 a ton.",
       receipt: "Without a receipt from your gas provider, you get $300 a ton.",
     }),
-    rules: [COLD_CLIMATE],
+    rules: [
+      COLD_CLIMATE,
+      "Its 2024 paper form asks for a certified dealer. Its online application doesn’t say, so ask before you hire anyone.",
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
+    ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
       "Its mini-splits need at least 17.2 SEER2 and can’t have electric backup heat. It pays for up to two outdoor units.",
@@ -847,6 +1004,8 @@ const coops: Program[] = [
     status: "call",
     phone: "660-457-3733",
     url: "https://www.tricountyelectric.org/rebates-efficiency",
+    applies: "you",
+    form: ["https://www.tricountyelectric.org/sites/default/files/2026-07/2025_ducted-dual-fuel-air-source-heat-pump-and-mini-split-july_0.pdf", "Open the application (PDF)"],
     any: { big: "Call for the amount", what: "It has rebates for ducted heat pumps, mini-splits, geothermal and heat pump water heaters, but you have to call for the amounts." },
     next: [
       "Call Tri-County Electric at 660-457-3733 before you buy.",
@@ -861,6 +1020,8 @@ const coops: Program[] = [
       NO_ELECTRIC_TWO,
       OLD_TANK,
       MORE_USAGE,
+      DUCTED_HOME,
+      CONTROL,
     ],
   }),
   coop({
@@ -868,6 +1029,8 @@ const coops: Program[] = [
     name: "United Electric",
     status: "open",
     url: "https://ueci.coop/rebate-program",
+    applies: "ask",
+    form: "none",
     ...dualFuel("$300", "$500"),
     rules: [
       COLD_CLIMATE,
@@ -881,8 +1044,11 @@ const coops: Program[] = [
   coop({
     id: "webster",
     name: "Webster Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.websterec.com/member-services/rebates/",
+    applies: "you",
+    form: ["https://www.websterec.com/wp-content/uploads/2025_Ducted-Dual-Fuel-Air-Source-Heat-Pump-and-Mini-Split-July-UPDATED-WITH-WEC-LOGO.pdf", "Open the application (PDF)"],
     ...dualFuel("$450", "$650", {
       topRate: "For $650 a ton, you have to prove the gas or propane is new.",
       receipt: "You have to prove the gas or propane is new.",
@@ -890,7 +1056,9 @@ const coops: Program[] = [
     rules: [
       COLD_CLIMATE,
       "A certified dealer has to install a ducted heat pump, a mini-split or a geothermal system.",
-      "The $450 a ton also covers ducted mini-splits. Ask what backup heat those can have.",
+      "The $450 a ton also covers ducted mini-splits. They need gas, propane or oil backup heat too.",
+      HOME_AND_USAGE,
+      CONTROL,
     ],
     also: rates("$450 a ton with the gas or propane you have, $650 if you add it", "$300 per outdoor unit", "$750 a ton new, $300 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -906,6 +1074,8 @@ const coops: Program[] = [
     deadline: WITHIN_90_DAYS,
     status: "open",
     url: "https://westcentralelectric.coop/energy-saving-rebates",
+    applies: "you",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=bd73700a-7b82-4273-875a-48b67af464be&accountId=V006709&pageId=1173&programFormId=2022", "Apply online"],
     ...dualFuel("$300", "$500", {
       topRate: "It lists $500 a ton for a new system. If you’re replacing one, ask which amount you’d get.",
       receipt: `This rate is listed for a new system. If you’re replacing one, ask which amount you’d get. ${RECEIPT}`,
@@ -918,6 +1088,8 @@ const coops: Program[] = [
       "Your home has to be a permanent structure on a solid foundation, on property you own.",
       HALF_COST,
       USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -929,11 +1101,18 @@ const coops: Program[] = [
   coop({
     id: "white-river",
     name: "White River Valley Electric",
+    deadline: FORM_90_DAYS,
     status: "open",
     url: "https://www.whiteriver.org/member-center/rebates-audits/",
+    applies: "you",
+    appliesNote: "The rebate comes as a credit on your bill.",
+    form: ["https://claims.incentit.com/Site/PageOpen?uniqueIdentifier=AECI&siteIdentifier=aa80fb05-9e31-4eec-8158-6f32581f95c4&accountId=V007092&pageId=1541&programFormId=2022", "Apply online"],
     ...dualFuel("$300", "$500"),
     rules: [
       COLD_CLIMATE,
+      HOME_AND_USAGE,
+      CONTROL,
+      ONE_A_YEAR,
     ],
     also: rates("$300 a ton with the gas or propane you have, $500 if you add it", "$150 per outdoor unit", "$750 a ton new, $150 a ton for the indoor unit only", "Half the cost, up to $750"),
     alsoNote: [
@@ -962,12 +1141,13 @@ const coopGroup: Group = {
   shared: {
     t: "Rules many co-ops share",
     list: [
-      ["Deadline:", "often 90 days from purchase."],
+      ["Deadline:", "most heat pump applications give you 90 days from purchase."],
       ["Backup heat:", "most pay $300 a ton for a ducted heat pump if you already have gas or propane backup heat, or $500 a ton if you add it. In this setup, called dual fuel, the heat pump works with a gas or propane furnace that takes over in the coldest weather."],
       ["Proof for the higher amount:", "several want an invoice or receipt showing the gas or propane is new."],
       ["Heat with electricity now?", "Several co-ops changed their rules in July 2025 and stopped paying for ducted heat pumps with electric backup heat. If you have an electric furnace or an older heat pump, ask what backup you’d need. A geothermal system or a ductless mini-split may be easier to get a rebate for, but most of these co-ops won’t pay for a mini-split that has electric backup heat."],
       ["Limits:", "some pay no more than half the cost of a heat pump, and many require you to use at least 6,000 kWh a year."],
       ["Your home:", "many pay only if it’s on a permanent foundation on land you own. If you have a mobile home or don’t own the land, ask first."],
+      ["Control of your system:", "most heat pump applications say you agree to let the co-op control your heating and cooling equipment, now or later. Ask how often it does that before you sign."],
       ["Ducted heat pumps:", "most require at least 8.1 HSPF2."],
       ["Mini-splits:", "most pay for no more than two outdoor units. Many require at least 15.2 SEER2."],
       ["Geothermal:", "most of these co-ops pay $750 a ton for a new system. Many look for at least R-38 insulation in the ceiling and R-13 in the walls, and many require a Manual J load calculation. If you’re replacing only the indoor unit, some require a more efficient one."],
@@ -1054,7 +1234,16 @@ export const missouri: StateSheet = {
           status: "open",
           amount: "$800–$2,400",
           sub: "Most if you replace an air conditioner and gas furnace",
-          ask: HEAT,
+          ask: {
+            q: "What are you replacing?",
+            o: [
+              ["g", "Air conditioner and gas furnace"],
+              ["p", "Air conditioner, with propane or oil heat"],
+              ["e", "Heat pump or electric furnace"],
+              ["n", "Heat only, no air conditioner"],
+            ],
+            hint: "old",
+          },
           any: {
             big: "$800 to $2,400",
             what: "for an existing home. It depends on what you’re replacing and how efficient the new system is.",
@@ -1062,12 +1251,21 @@ export const missouri: StateSheet = {
           v: {
             g: {
               big: "$2,000 or $2,400",
-              what: "if you replace an air conditioner and a gas furnace with a qualifying heat pump. The new system can use gas or electric backup heat.",
+              what: "if you replace both with a qualifying heat pump. The new system can use gas or electric backup heat.",
               tiers: [
                 ["SEER2 15.2 to 18.1", "$2,000"],
                 ["SEER2 18.2 or higher", "$2,400"],
               ],
-              watch: "$1,200 of this is for replacing an air conditioner. You won’t get that part if you don’t have one to replace, or if the old system had a heat pump or electric furnace. Heat with propane or oil? Ask the city what you’d get.",
+              watch: "$1,200 of this is for replacing the air conditioner. You won’t get that part if the old system has a heat pump or an electric furnace in it.",
+            },
+            p: {
+              big: "$800 or $1,200",
+              what: "to replace a system in an existing home with a heat pump.",
+              tiers: [
+                ["SEER2 15.2 to 18.1", "$800"],
+                ["SEER2 18.2 or higher", "$1,200"],
+              ],
+              note: "You may get $1,200 more for replacing the air conditioner. The city’s pages don’t mention propane or oil, so ask before you buy.",
             },
             e: {
               big: "$800 or $1,200",
@@ -1078,9 +1276,8 @@ export const missouri: StateSheet = {
               ],
               most: "This is the most Columbia pays for a home like yours.",
               note: "The $2,400 in the list is for homes replacing an air conditioner and a gas furnace.",
-              watch: "If you only have baseboards, ask which rebates you can get.",
             },
-            h: {
+            n: {
               big: "$800 or $1,200",
               what: "to replace a system in an existing home with a heat pump.",
               tiers: [
@@ -1089,6 +1286,7 @@ export const missouri: StateSheet = {
               ],
               most: "This is the most Columbia pays for a home like yours.",
               note: "The $2,400 in the list is for homes replacing an air conditioner and a gas furnace.",
+              watch: "If you only have baseboards, ask which rebates you can get.",
             },
           },
           next: [
@@ -1097,6 +1295,8 @@ export const missouri: StateSheet = {
           ],
           phone: "573-441-5528",
           url: "https://www.como.gov/utilities/columbia-power-partners/residential-programs-and-tools/air-conditioner-and-heat-pump-rebates/",
+          applies: "you",
+          form: ["https://webdocs.como.gov/utilities/electric-distribution/ac-heatpump-program-form/", "Open the application"],
           link: "Open Columbia’s rebate page",
           rules: [
             "The city can turn down a system that’s too big for the home.",
@@ -1142,6 +1342,9 @@ export const missouri: StateSheet = {
           ],
           phone: "417-874-8200",
           url: "https://www.cityutilities.net/DocumentCenter/View/251",
+          applies: "you",
+          appliesNote: "Your contractor has to fill in part of the form.",
+          form: ["https://www.cityutilities.net/DocumentCenter/View/251", "Open the rebate form (PDF)"],
           link: "Open the rebate form (PDF)",
           rules: [
             "It also needs at least 11.7 EER2 and 7.8 HSPF2.",
@@ -1162,7 +1365,7 @@ export const missouri: StateSheet = {
           name: "Independence Power & Light",
           status: "call",
           amount: "$259–$701",
-          sub: "From a 2010 document",
+          sub: "Unconfirmed, from a 2010 document",
           any: {
             big: "$259 to $701",
             what: "for a heat pump, depending on its size and efficiency.",
@@ -1174,6 +1377,9 @@ export const missouri: StateSheet = {
           ],
           phone: "816-325-7485",
           url: "https://www.independencemo.gov/government/city-departments/power-and-light/customers/residential-programs",
+          applies: "you",
+          appliesNote: "Your dealer can fill in the equipment part.",
+          form: ["https://www.independencemo.gov/sites/default/files/2023-08/Residential%20Heat%20Pump%20rebate.pdf", "Open the application (PDF)"],
           link: "Open Independence’s rebate page",
           rules: [
             "Heat pumps with electric backup and with gas, propane or oil backup can both qualify, in existing and new homes.",
@@ -1209,6 +1415,9 @@ export const missouri: StateSheet = {
             "Ask whether the free upgrades are still running, what the income limits are, whether there’s any other heat pump rebate for your home, and whether you need approval before the work starts.",
           ],
           url: "https://efis.psc.mo.gov/Document/Display/821743",
+          applies: "ask",
+          appliesNote: "Liberty planned to run this mainly through local income assistance agencies, so ask which one covers your area.",
+          form: "none",
           link: "Open Liberty’s filing",
           rules: [
             "Owners and renters can both qualify.",
@@ -1326,6 +1535,13 @@ export const missouri: StateSheet = {
       ["Propane or oil:", "a tank in the yard or basement feeds the furnace or boiler."],
       ["Heat pump:", "the outdoor unit runs in winter too. Choose this even if a furnace takes over on the coldest days. A geothermal system is a heat pump too."],
       ["Electric furnace or baseboard:", "nothing burns fuel to heat the home, and your electric bill jumps in winter."],
+      "Still not sure? Ask the contractor who quotes your job.",
+    ],
+    old: [
+      ["Air conditioner:", "an outdoor unit that only runs in warm weather."],
+      ["Heat pump:", "an outdoor unit that runs in winter too. Choose this even if a furnace takes over on the coldest days."],
+      ["Gas furnace:", "the furnace itself burns gas. With propane or oil, a tank in the yard or basement feeds it."],
+      ["Electric furnace:", "it blows warm air through ducts, but nothing burns fuel."],
       "Still not sure? Ask the contractor who quotes your job.",
     ],
   },

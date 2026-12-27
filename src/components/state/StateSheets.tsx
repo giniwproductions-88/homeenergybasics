@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { formatDate, type StateIncentive } from '@/data/incentives'
 import {
   isGroup,
+  type Applies,
   type Drop,
   type Item,
   type Program,
@@ -13,6 +14,7 @@ import {
   type Status,
 } from '@/data/states/types'
 import { isMoney } from './amounts'
+import { checkSheet } from './check'
 import SheetScript from './SheetScript'
 import css from './state.module.css'
 
@@ -28,6 +30,13 @@ const STATUS: Record<Status, string> = {
   soon: 'Not open yet',
   none: 'None listed',
   find: '',
+}
+
+const APPLIES: Record<Applies, string> = {
+  you: 'You do.',
+  contractor: 'Your contractor does. Before you hire one, ask if they handle this rebate.',
+  either: 'You or your contractor can.',
+  ask: 'Ask the company. It could be you or your contractor.',
 }
 
 const isOff = (status: Status) => ['full', 'closed', 'soon', 'none'].includes(status)
@@ -136,6 +145,30 @@ function ResultText({ result, id, ask, label }: {
   )
 }
 
+function WhoApplies({ program, applies }: { program: Program; applies: Applies }) {
+  const { form, appliesNote, contractors, url } = program
+  const answer = [APPLIES[applies]]
+  if (form === 'none' && applies !== 'ask') answer.push('Ask the company for the form.')
+  if (appliesNote) answer.push(appliesNote)
+
+  return (
+    <div className={css.who}>
+      <p data-who=""><b>Who applies?</b> {answer.join(' ')}</p>
+      {/* If the form is what the main button opens, one link is enough. */}
+      {form && form !== 'none' && form[0] !== url && <Away to={form} name="form" />}
+      {contractors && <Away to={contractors} name="contractors" />}
+    </div>
+  )
+}
+
+function Away({ to: [url, text], name }: { to: readonly [url: string, text: string]; name: string }) {
+  return (
+    <p>
+      <a className={css.hop} href={url} target="_blank" rel="noopener noreferrer" data-away={name}>{text}</a>
+    </p>
+  )
+}
+
 function Sheet({ program, prefix, parent }: { program: Program; prefix: string; parent?: string }) {
   const { any, ask, v = {}, phone, url } = program
   const id = `${prefix}-${program.id}`
@@ -191,6 +224,7 @@ function Sheet({ program, prefix, parent }: { program: Program; prefix: string; 
       <div className={css.steps}>
         {program.next && (
           <div className={css.usual} data-steps="">
+            {program.applies && <WhoApplies program={program} applies={program.applies} />}
             <h4>Do this next</h4>
             <ol><Items items={program.next} /></ol>
           </div>
@@ -274,6 +308,7 @@ export default function StateSheets({ sheet, incentive, title, more, children }:
   /** What stays visible at the bottom: the disclaimer and the links. */
   children: ReactNode
 }) {
+  checkSheet(sheet)
   const prefix = sheet.code.toLowerCase()
   const name = incentive.stateName
   const checked = formatDate(incentive.lastVerified)

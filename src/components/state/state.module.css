@@ -118,6 +118,7 @@
 .needs li li { margin-top: 3px; }
 
 .steps { display: grid; gap: 14px; padding: 14px 16px; }
+.who { margin-bottom: 14px; }
 .hop { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 650; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .actions a { flex: 1 1 200px; display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 6px 14px; border: 2px solid var(--green); color: var(--green); font-weight: 700; text-align: center; }
@@ -202,7 +203,7 @@
   .sizes { grid-template-columns: repeat(3, 1fr); }
 }
 @media print {
-  .top, .list, .more, .bottom, .change, .options, .drop, .tools, .actions .main { display: none !important; }
+  .top, .list, .more, .bottom, .change, .options, .drop, .tools, .actions a[target], .who a { display: none !important; }
   .finder { display: block; }
   .side { position: static; }
   .needs, .yellow, .head, .state mark { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
