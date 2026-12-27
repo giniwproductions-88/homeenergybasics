@@ -1,13 +1,18 @@
 #!/usr/bin/env node
 /**
  * check-internal.mjs — homeenergybasics.com internal consistency checker
- * Zero dependencies. Node 18+. RULE 1 ONLY: stale date anchors.
+ * Zero dependencies. Node 18+. Two rules: stale date anchors, and programs
+ * still marked open after their own end date.
  *
  * check-sources.mjs asks "did the source change". This asks "do our own pages
  * agree with themselves and with src/data/". Same shape, pointed inward.
  *
  * RULE 1: a date anchor in page prose ("as of <Month> <Year>") that is older
  * than the owning data entry's lastVerified. Compared at month granularity.
+ *
+ * RULE 2: a program in src/data/states/*.ts whose status is "open" and whose
+ * endsOn date has passed. Always an error (exit 1), with or without --strict.
+ * Only the status "open" counts. "call" already tells the reader to confirm.
  *
  * USAGE (from repo root):
  *   node scripts/check-internal.mjs                    # report, everything in scope
@@ -295,6 +300,13 @@ function walkTsx(dir, out = []) {
   return out;
 }
 
+/** The per-state data files: mo.ts and types.ts, never a test or a note. */
+const stateDataNames = (names) => names.filter((n) => /^[a-z-]+\.ts$/.test(n)).sort();
+
+function stateDataFiles(dir) {
+  return existsSync(dir) ? stateDataNames(readdirSync(dir)).map((n) => join(dir, n)) : [];
+}
+
 const repoPath = (abs) => relative(ROOT, abs).split(sep).join("/");
 
 /**
@@ -307,9 +319,48 @@ function ownerFor(path) {
   if (path.startsWith("src/components/")) return { kind: "shared" };
   let m = /^src\/app\/heat-pumps\/states\/([a-z]{2})\//.exec(path);
   if (m) return { kind: "state", code: m[1].toUpperCase() };
+  // mo.ts belongs to MO, the same as MO's page.tsx. types.ts isn't two letters,
+  // so it falls through and belongs to nobody.
+  m = /^src\/data\/states\/([a-z]{2})\.ts$/.exec(path);
+  if (m) return { kind: "state", code: m[1].toUpperCase() };
   m = /^src\/app\/heat-pumps\/utilities\/([a-z0-9-]+)\//.exec(path);
   if (m) return { kind: "utility", slug: m[1] };
   return { kind: "none" };
+}
+
+// ─────────────────────────────────────────────────────────────────────────
+// RULE 2: OPEN PROGRAMS PAST THEIR END DATE
+// ─────────────────────────────────────────────────────────────────────────
+
+/**
+ * Finds every object that has an endsOn and reads the name and status written
+ * in that same object. Follows braces, strings and comments, so a program that
+ * sits inside another one is never mixed up with it.
+ *
+ * An endsOn that can't be read, or that has no plain status next to it, is
+ * reported too. A program this can't judge must not look like a pass.
+ */
+function endedPrograms(text, today) {
+  const out = [];
+  const stack = [];
+  const lineStarts = buildLineIndex(text);
+  const TOKEN = /\/\/[^\n]*|\/\*[\s\S]*?\*\/|(?<![\w$.])(name|status|endsOn)\s*:\s*(?:"((?:[^"\\\n]|\\.)*)"|'((?:[^'\\\n]|\\.)*)')?|"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'|`(?:[^`\\]|\\.)*`|[{}]/g;
+  for (const m of text.matchAll(TOKEN)) {
+    if (m[0] === "{") stack.push({});
+    else if (m[0] === "}") {
+      const o = stack.pop();
+      if (!o || !("endsOn" in o)) continue;
+      const row = { name: o.name || "(no name)", status: o.status || "", endsOn: o.endsOn, line: o.line };
+      if (!ISO_RE.test(o.endsOn)) out.push({ ...row, why: "endsOn isn't a plain YYYY-MM-DD date" });
+      else if (!o.status) out.push({ ...row, why: "has an endsOn but no plain status next to it" });
+      else if (o.status === "open" && o.endsOn < today) out.push({ ...row, why: `still "open", but it ended ${o.endsOn}` });
+    } else if (m[1] && stack.length) {
+      const top = stack[stack.length - 1];
+      top[m[1]] = m[2] ?? m[3] ?? "";
+      if (m[1] === "endsOn") top.line = lineOf(lineStarts, m.index);
+    }
+  }
+  return out;
 }
 
 // ─────────────────────────────────────────────────────────────────────────
@@ -368,15 +419,21 @@ function run(opts) {
   const files = [
     ...walkTsx(join(ROOT, "src/app")),
     ...walkTsx(join(ROOT, "src/components")),
+    ...stateDataFiles(join(ROOT, "src/data/states")),
   ];
+  const ended = []; // rule 2
 
   for (const abs of files) {
     const path = repoPath(abs);
     const text = readFileSync(abs, "utf8").replace(/^﻿/, "");
     filesScanned++;
     const anchors = findAnchors(text);
-    if (!anchors.length) continue;
     const owner = ownerFor(path);
+    // types.ts only describes the shape, so an endsOn in it isn't a program.
+    if (path.startsWith("src/data/states/") && owner.kind === "state" && scoped(owner.code)) {
+      for (const p of endedPrograms(text, today)) ended.push({ ...p, path });
+    }
+    if (!anchors.length) continue;
 
     for (const a of anchors) {
       anchorsSeen++;
@@ -490,8 +547,14 @@ function run(opts) {
   const liveFuture = live.filter((f) => f.cls === "FUTURE" && !f.ownerLabel.includes("::"));
   const liveData = live.filter((f) => f.ownerLabel.includes("::"));
 
-  say("check-internal.mjs — RULE 1: stale date anchors");
+  say("check-internal.mjs — RULE 1: stale date anchors · RULE 2: open programs past their end date");
   say(`run ${today}${opts.states ? `  ·  scoped to states: ${opts.states.join(" ")}` : ""}${opts.strict ? "  ·  --strict" : ""}`);
+  say();
+
+  say(`ENDED BUT STILL OPEN — ${ended.length}  (always an error)`);
+  say("─".repeat(74));
+  if (!ended.length) say("  none");
+  for (const p of ended) say(`ERROR  ${p.path}:${p.line}  ${p.name}: ${p.why}`);
   say();
 
   emitFindings(say, "STALE", liveStale);
@@ -562,7 +625,7 @@ function run(opts) {
 
   // ── Footer ──
   say("═".repeat(74));
-  say(`STALE ${liveStale.length}  ·  FUTURE ${liveFuture.length}  ·  DATA-FILE ${liveData.length}  ·  ACCEPTED ${accepted.length}  ·  EXPIRED ${expired.length}  ·  MALFORMED ${malformed.length}  ·  ORPHAN ${orphans.length}  ·  NO-OWNER ${noOwner.length}  ·  SHARED ${shared.length}`);
+  say(`ENDED ${ended.length}  ·  STALE ${liveStale.length}  ·  FUTURE ${liveFuture.length}  ·  DATA-FILE ${liveData.length}  ·  ACCEPTED ${accepted.length}  ·  EXPIRED ${expired.length}  ·  MALFORMED ${malformed.length}  ·  ORPHAN ${orphans.length}  ·  NO-OWNER ${noOwner.length}  ·  SHARED ${shared.length}`);
   say(`files scanned ${filesScanned}  ·  anchors matched ${anchorsSeen}  ·  incentives.ts entries ${inc.entries.length}  ·  utilities.ts entries ${util.entries.length}`);
   if (!acc.present) say(`acceptance file: scripts/internal-accepted.json not present — nothing suppressed`);
   say();
@@ -572,6 +635,7 @@ function run(opts) {
   console.log(out.join("\n"));
 
   if (malformed.length) return 2;
+  if (ended.length) return 1;
   if (opts.strict && (liveStale.length || liveFuture.length || liveData.length)) return 1;
   return 0;
 }
@@ -687,11 +751,31 @@ function selftest() {
     ownerFor("src/app/heat-pumps/tracker/TrackerContent.tsx").kind === "none"
   ))());
 
+  // ── State data files (the rebate sheet layout) ──
+  check(23, "src/data/states/mo.ts is owned by MO, types.ts by nobody", (() => (
+    ownerFor("src/data/states/mo.ts").code === "MO" &&
+    ownerFor("src/data/states/types.ts").kind === "none"
+  ))());
+  check(24, "state data files are picked up, other files aren't",
+    stateDataNames(["types.ts", "mo.ts", "notes.md", "mo.test.ts"]).join() === "mo.ts,types.ts");
+
+  // ── Rule 2 ──
+  const prog = (status, endsOn) => `items: [{ id: "a", name: "A Co-op", status: "${status}", endsOn: "${endsOn}", any: { big: "$300" } }]`;
+  const ended = (s) => endedPrograms(s, "2027-01-01");
+  check(25, "open, ended yesterday → error", ended(prog("open", "2026-12-31")).length === 1);
+  check(26, "open, ends today → still fine", ended(prog("open", "2027-01-01")).length === 0);
+  check(27, "closed, ended yesterday → fine", ended(prog("closed", "2026-12-31")).length === 0);
+  check(28, "the status has to come from the same object, not the one around it",
+    ended('{ name: "Group", status: "closed", items: [{ name: "Inner", status: "open", endsOn: "2026-12-31" }] }').map((p) => p.name).join() === "Inner");
+  check(29, "endsOn with no plain status is reported, not passed", ended('{ name: "X", status: pick(a), endsOn: "2099-01-01" }').length === 1);
+  check(30, "an endsOn in a comment or inside text doesn't count",
+    ended('{ name: "X", status: "open", what: "endsOn: \'2026-12-31\' {", /* endsOn: "2020-01-01" */ }').length === 0);
+
   console.log("check-internal.mjs selftest");
   console.log("─".repeat(74));
   console.log(log.join("\n"));
   console.log("─".repeat(74));
-  console.log(`${pass} passed, ${fail} failed  ·  22 numbered fixtures (§9 1–20, amendment 6 adds 21–22) + 3 supporting checks (A–C)`);
+  console.log(`${pass} passed, ${fail} failed  ·  30 numbered fixtures (§9 1–20, amendment 6 adds 21–22, state data files and rule 2 add 23–30) + 3 supporting checks (A–C)`);
   return fail ? 2 : 0;
 }
 

@@ -3478,7 +3478,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Missouri",
     status: "limited",
     lastVerified: "2026-12-26",
-    lastUpdated: "2026-12-26",
+    lastUpdated: "2026-12-27",
     summary:
       "It depends on your electric company. Ameren and Evergy are closed, but some city utilities and many co-ops are open. Columbia pays $800 to $2,400 for an existing home, Springfield pays $400 to $500, and many co-ops pay $300 or $500 a ton with gas or propane backup. HEAR and HOMES haven\u2019t opened, and federal tax credits have ended.",
     sources: [
@@ -3491,7 +3491,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.ameren.com/efficiency/programs/PAYS",
       },
       {
-        label: "Evergy \u2014 FastTrack HVAC PAYS ends December 31, 2026",
+        label: "Evergy \u2014 FastTrack HVAC PAYS, no new sign-ups",
         url: "https://www.evergy.com/ways-to-save/programs-link/research-and-pilot-program/fasttrack-hvac-pays",
       },
       {
@@ -3741,14 +3741,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "ENERGY STAR \u2014 Design temperatures by county (PDF)",
         url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
-      },
-      {
-        label: "EIA \u2014 Missouri home heating fuels, 2020 (PDF)",
-        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
-      },
-      {
-        label: "EIA \u2014 Electricity prices by state",
-        url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_b",
       },
     ],
   },

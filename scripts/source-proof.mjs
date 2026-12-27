@@ -49,6 +49,8 @@ const WALL =
 
 const sha = (x) => createHash("sha256").update(x).digest("hex");
 const pagePath = (st) => path.join(ROOT, "src", "app", "heat-pumps", "states", st.toLowerCase(), "page.tsx");
+// States on the rebate sheet layout keep their amounts here instead of in page.tsx.
+const sheetPath = (st) => path.join(ROOT, "src", "data", "states", `${st.toLowerCase()}.ts`);
 
 /* ---------------- text helpers ---------------- */
 
@@ -216,6 +218,13 @@ function stateBlock(st) {
   return block.slice(0, (block.search(/\n  \},?\r?\n/) + 1 || block.length) + 5);
 }
 
+// Everything of ours that can print an amount for this state. "read" and "has"
+// are passed in only by the tests.
+export function siteTextFor(st, block, read = (f) => readFileSync(f, "utf8"), has = existsSync) {
+  const files = [pagePath(st), sheetPath(st)].filter((f, i) => i === 0 || has(f));
+  return [...files.map((f) => read(f)), block].join("\n");
+}
+
 async function download(url) {
   for (let n = 0; ; n++) {
     try {
@@ -284,7 +293,7 @@ function cmdCheck(st) {
   if (!existsSync(factsFile)) throw new Error(`no _sources/${st}/facts.json yet`);
   const pages = loadJson(path.join(dir, "index.json"), {});
   for (const p of Object.values(pages)) p.text = p.file && existsSync(path.join(ROOT, p.file)) ? readFileSync(path.join(ROOT, p.file), "utf8") : null;
-  const R = evaluate({ doc: loadJson(factsFile, {}), pages, siteText: readFileSync(pagePath(st), "utf8") + "\n" + stateBlock(st) });
+  const R = evaluate({ doc: loadJson(factsFile, {}), pages, siteText: siteTextFor(st, stateBlock(st)) });
   const by = (s) => R.rows.filter((r) => r.status === s);
   const show = (r) => `- **${r.claim}** ${r.figs.join(", ")}\n  - ${r.url}${r.why ? `\n  - ${r.why}` : ""}${r.quote ? `\n  - Quote: "${r.quote}"` : ""}${r.context ? `\n  - Around it: …${r.context}…` : ""}`;
   const sec = (t, list) => (list.length ? `## ${t} (${list.length})\n\n${list.join("\n")}\n\n` : "");
@@ -350,6 +359,12 @@ function selftest() {
     ["subtraction works", run({ facts: [F()], assumptions: [{ figure: "$8,000", why: "typical" }], math: [{ figure: "$7,600", from: ["$8,000", "-$400"] }] }, P(), "$7,600 after").ok],
     ["$0 on our page needs no proof", run({ facts: [F()] }, P(), "Federal credit: $0, rebate $400").ok],
     ["an empty fact list is not a pass", !run({ facts: [] }).ok],
+    ["an amount in the state's data file is checked too", (() => {
+      const files = { [pagePath("ZZ")]: "<p>pays $400</p>", [sheetPath("ZZ")]: 'big: "$650 a ton"' };
+      const t = siteTextFor("ZZ", "summary: pays $400", (f) => files[f], (f) => f in files);
+      return run({ facts: [F()] }, P(), t).unproven.map((g) => g[0].text).join() === "$650";
+    })()],
+    ["a state with no data file still works", siteTextFor("ZZ", "b", () => "a", () => false) === "a\nb"],
     ["closed accordions are kept, scripts are dropped", (() => { const t = htmlToText("<details><summary>More</summary><p>Pays $250&nbsp;back</p></details><script>$999</script>"); return t.includes("Pays $250 back") && !t.includes("999"); })()],
   ];
   let bad = 0;
