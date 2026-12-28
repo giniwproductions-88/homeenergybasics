@@ -1,0 +1,1731 @@
+// Minnesota's rebate sheet. The fields are explained in types.ts.
+//
+// This came from the source check on December 27, 2026. Each rule is worded
+// from its quote in _sources/MN/facts.json.
+// Every amount has to be proven: node scripts/source-proof.mjs check MN
+//
+// The questions people ask, the rebate table, the low-income help and the
+// winter temperatures are in src/app/heat-pumps/states/mn/page.tsx.
+//
+// Xcel, CenterPoint, Minnesota Power, Bright Energy and several co-ops have
+// amounts that end December 31, 2026. Their status is "call" until they post 2027 amounts.
+
+import type { Group, Program, Question, Result, StateSheet } from "./types";
+
+const NEXT_YEAR = "Buying in 2027? Ask what it will pay then. This sheet has 2026 amounts.";
+const HALF_COST = "The rebate can’t be more than half the equipment cost.";
+const TIER_1 = "CEE Tier 1 is a list of the most efficient models. Your contractor can check whether yours is on it.";
+
+const KIND = {
+  tl: "Which kind of heat pump?",
+  tf: "Ask your contractor which kind the quote is for.",
+};
+
+/** The public list several of these co-ops link to from their own pages. */
+const INSTALLERS = ["https://hvacree.net/gre/public_search.cfm", "Find a certified contractor"] as const;
+
+const NOT_OPEN: Pick<Program, "hop"> = {
+  hop: ["hear", "See the state’s rebates, expected in early 2027"],
+};
+
+/* ------------------- the co-ops and smaller city utilities ------------------- */
+
+type CoopInput = Omit<Program, "amount"> & {
+  any: Result;
+  amount?: string;
+  deadline?: string;
+  /** Its own form lists homes that heat with electricity, gas and propane. */
+  anyHeat?: boolean;
+};
+
+/** "Austin Utilities’ page", but "Beltrami Electric’s page". */
+const whose = (name: string) => (name.endsWith("s") ? `${name}’` : `${name}’s`);
+
+/** Fills in what every small company's sheet has in common. */
+function coop({ deadline = "Ask for the deadline to apply.", anyHeat, ...input }: CoopInput): Program {
+  return {
+    amount: input.any.big,
+    link: `Open ${whose(input.name)} page`,
+    next: [
+      anyHeat
+        ? `Call ${input.name} at ${input.phone} before you buy, and ask if you need approval first.`
+        : `Call ${input.name} at ${input.phone} before you buy. Ask if you need approval first, and whether it matters how you heat now.`,
+      deadline,
+      NEXT_YEAR,
+    ],
+    rt: "Rules at this co-op",
+    ...input,
+  };
+}
+
+const coops: Program[] = [
+  coop({
+    id: "anoka",
+    name: "Anoka Municipal Utility",
+    status: "none",
+    amount: "None found",
+    phone: "763-576-2903",
+    url: "https://anokamn.gov/384/Residential-Rebates",
+    any: {
+      big: "No heat pump rebate found",
+      what: "Its home rebate page lists one for air conditioning, but not for heat pumps.",
+    },
+    next: ["Call 763-576-2903 and ask what it offers for a heat pump."],
+    ...NOT_OPEN,
+  }),
+  coop({
+    id: "beltrami",
+    name: "Beltrami Electric",
+    status: "open",
+    phone: "218-444-2540",
+    url: "https://www.beltramielectric.com/rebates",
+    deadline: "Apply within 12 months of purchase.",
+    applies: "you",
+    form: ["https://www.beltramielectric.com/sites/default/files/PDFs/Rebates/2026_ResidentialRebateForm_Web.pdf", "Open the application (PDF)"],
+    tl: "Efficiency rating",
+    tf: "It’s on your contractor’s quote or the AHRI certificate.",
+    any: {
+      big: "$450 or $750 a ton",
+      what: "for an air-source heat pump, ducted or mini-split. A more efficient model gets the higher amount.",
+      tiers: [
+        ["At least 14.3 SEER2 and 7.5 HSPF2", "$450 a ton"],
+        ["At least 16 SEER2 and 8 HSPF2", "$750 a ton"],
+        ["No AHRI certificate", "$150 a ton"],
+      ],
+      watch: "Get the AHRI certificate from your contractor. Without it, you get only $150 a ton.",
+    },
+    rules: [
+      "If a licensed contractor doesn’t install it, a technician from the co-op has to inspect it before you apply.",
+      "The co-op doesn’t have to control your air-source heat pump.",
+      "It doesn’t pay for heat pump water heaters.",
+      "For geothermal with electric backup heat, the home has to be on load control.",
+    ],
+    also: [
+      ["Electric furnace or plenum heater that backs up the heat pump", "$500"],
+      ["Geothermal, closed loop", "$400 a ton, up to $5,000"],
+      ["Geothermal, open loop", "$200 a ton, up to $2,500"],
+      ["Geothermal on its off-peak program", "$250 a ton more"],
+    ],
+    alsoNote: ["Replacing an old geothermal system pays half as much, and only if the old one has failed and is out of warranty."],
+  }),
+  coop({
+    id: "benco",
+    name: "BENCO Electric",
+    status: "open",
+    phone: "507-387-7963",
+    url: "https://www.benco.org/heating-and-cooling",
+    deadline: "Apply within 12 months of the date on the invoice.",
+    applies: "ask",
+    form: ["https://www.benco.org/heating-cooling-rebate-submission", "Open the application page"],
+    contractors: INSTALLERS,
+    ...KIND,
+    any: {
+      big: "$1,000",
+      what: "for a ducted heat pump.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted", "$1,000"],
+        ["Mini-split, for each outdoor unit", "$500"],
+      ],
+      watch: "A ducted heat pump has to be put in by a contractor who’s certified for quality installation.",
+    },
+    rules: ["The co-op asks for proof of purchase and proof of recycling. Ask what has to be recycled."],
+    also: [
+      ["Geothermal, on its dual fuel program", "$400 a ton"],
+      ["Geothermal, not on it", "$200 a ton"],
+    ],
+    alsoNote: ["Its water heater page doesn’t list a rebate for heat pump water heaters."],
+  }),
+  coop({
+    id: "chaska",
+    name: "Chaska (city utility)",
+    status: "closed",
+    amount: "Closed for 2026",
+    phone: "952-448-4335",
+    url: "https://www.chaskamn.gov/280/Energy-Rebates",
+    link: "Open Chaska’s rebate page",
+    any: {
+      big: "Closed for 2026",
+      what: "The deadline for 2026 rebates has passed. The city says its 2027 forms will be ready in mid-January.",
+    },
+    next: ["Check the city’s page in mid-January, or call 952-448-4335 and ask if heat pumps are on the 2027 list."],
+    ...NOT_OPEN,
+  }),
+  coop({
+    id: "connexus",
+    name: "Connexus Energy",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "763-323-2650",
+    url: "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling",
+    applies: "contractor",
+    appliesNote: "A mini-split may be different. Its web page has a form for you to fill in, but its flyer says a qualified installer has to apply. Ask.",
+    form: ["https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling/ductless-ashp-rebate", "Open the mini-split form"],
+    ...KIND,
+    tf: "The SEER2 rating is on your contractor’s quote.",
+    any: {
+      big: "$630 to $1,000",
+      what: "for a ducted heat pump, if the application is in by December 31, 2026. A cold-climate model gets $1,000.",
+      picked: "for the kind you picked, if the application is in by December 31, 2026.",
+      tiers: [
+        ["Ducted, 15.2 SEER2", "$630"],
+        ["Ducted, 17.2 SEER2", "$700"],
+        ["Ducted, 19 SEER2", "$850"],
+        ["Ducted, cold-climate", "$1,000"],
+        ["Mini-split, 17.2 SEER2", "$500"],
+      ],
+      watch: "Every 2026 application has to be in by December 31, 2026.",
+    },
+    next: [
+      "Installed in 2026? Call your installer now and ask if the application is in.",
+      "Installing in 2027? Call Connexus at 763-323-2650 before you buy, and ask what it will pay. Ask if it matters how you heat now.",
+    ],
+    rules: [
+      ["Cold-climate:", "the switch to backup heat has to be set at 20°F or lower."],
+      "Ducted models also need at least 10.6 EER2 and 7.8 HSPF2.",
+      "The outdoor unit and the coil both have to be replaced.",
+      "The rebate can’t be more than half the installed cost.",
+      "You can’t get it for equipment financed through the Center for Energy and Environment.",
+      "You get one rebate per account, as a credit on your bill.",
+      "Rebates are first come, first served.",
+    ],
+    also: [
+      ["Geothermal, new", "$400 a ton"],
+      ["Geothermal, new, from a certified Master Installer", "$600 a ton"],
+      ["Geothermal, replacing one", "$50 a ton"],
+      ["Geothermal, replacing one, from a Master Installer", "$100 a ton"],
+      ["Heat pump water heater", "$100"],
+    ],
+  }),
+  coop({
+    id: "crow-wing",
+    name: "Crow Wing Power",
+    status: "open",
+    phone: "800-648-9401",
+    url: "https://www.cwpower.com/rebates",
+    deadline: "Apply within 90 days of purchase.",
+    anyHeat: true,
+    applies: "you",
+    form: ["https://cwpower.com/form/2026-ashp-residential-air-source", "Apply online"],
+    any: {
+      big: "$600",
+      what: "for a ducted heat pump.",
+      note: "A mini-split gets $350, plus $50 for each extra indoor unit, up to 3 in total.",
+      watch: "For the $600, the home has to have forced-air ducts throughout.",
+    },
+    rules: [
+      "A mini-split has to be ENERGY STAR certified, and its rebate can’t be more than half the price of the equipment.",
+      "You get one rebate per member account.",
+      "Its forms list homes with electric, gas and propane heat.",
+    ],
+    also: [
+      ["Geothermal", "$1,500"],
+      ["Heat pump water heater", "$300"],
+    ],
+  }),
+  coop({
+    id: "dakota",
+    name: "Dakota Electric",
+    status: "call",
+    phone: "651-463-6243",
+    url: "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/",
+    applies: "contractor",
+    appliesNote: "For a mini-split, you fill in the form yourself.",
+    form: ["https://www.dakotaelectric.com/wp-content/uploads/2023/12/Ductless-ASHP-Rebate-Form_0226.pdf", "Open the mini-split form (PDF)"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a registered contractor"],
+    ...KIND,
+    any: {
+      big: "$600 or $800",
+      what: "for a ducted heat pump. A model on the CEE Tier 1 list gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, standard", "$600"],
+        ["Ducted, on the CEE Tier 1 list", "$800"],
+        ["Mini-split over 1 ton, standard", "$400"],
+        ["Mini-split over 1 ton, on the CEE Tier 1 list", "$600"],
+      ],
+      note: "These amounts are on its web page. A flyer from February 2026 says $750 to $1,000 for a ducted one, so ask which is right.",
+      watch: "A ducted heat pump has to be installed by a registered contractor. Only they have the application.",
+    },
+    rules: [
+      TIER_1,
+      "For a mini-split or geothermal, allow 8 to 12 weeks.",
+    ],
+    also: [
+      ["Joining its dual fuel program for the first time, with a ducted heat pump", "$300 more"],
+      ["Geothermal", "$400 a ton"],
+      ["Geothermal, from a certified Master Installer", "$100 a ton more"],
+      ["Heat pump water heater", "$500"],
+    ],
+    alsoNote: ["For the water heater, apply within one year of buying it. You get one per member account."],
+  }),
+  coop({
+    id: "east-central",
+    name: "East Central Energy",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "800-254-7944",
+    url: "https://www.eastcentralenergy.com/programs-rebates",
+    deadline: "Buy it, install it and apply in the same year.",
+    anyHeat: true,
+    applies: "you",
+    form: ["https://www.eastcentralenergy.com/sites/default/files/documents/Energy%20Services/2026%20programs%20%26%20rebates/Residential%20ASHP%20Rebate%202026.pdf", "Open the application (PDF)"],
+    ...KIND,
+    any: {
+      big: "$750 or $1,000",
+      what: "for a ducted heat pump that’s bought and installed in 2026. A model on the 2026 CEE Tier 1 list gets the higher amount.",
+      picked: "for the kind you picked, if it’s bought and installed in 2026.",
+      tiers: [
+        ["Ducted, standard", "$750"],
+        ["Ducted, on the CEE Tier 1 list", "$1,000"],
+        ["Mini-split, up to 1 ton", "$200"],
+        ["Mini-split, over 1 ton", "$500"],
+      ],
+      watch: "Rebates end when the money runs out, so call before you buy.",
+    },
+    rules: [
+      TIER_1,
+      "Standard means at least 14.3 SEER2 and 7.5 HSPF2.",
+      "This form is for a contractor who isn’t certified for quality installation. If yours is, ask which form to use.",
+      "Someone from the co-op will contact you to check that it’s installed.",
+      "Its form lists electric, gas, propane and oil backup heat.",
+      "You get one rebate for each type of equipment.",
+    ],
+    also: [
+      ["Ducted heat pump put in by a contractor who’s certified for quality installation", "$40 a ton more"],
+      ["Geothermal", "$400 a ton"],
+    ],
+    alsoNote: ["Your contractor has to sign the geothermal form too.", "Its rules mention heat pump water heaters, but the pages don’t give an amount. Ask."],
+  }),
+  coop({
+    id: "elk-river",
+    name: "Elk River Municipal Utilities",
+    status: "open",
+    phone: "763-441-2020",
+    url: "https://www.ermumn.com/programs-rebates/residential-rebates/heat-pumps",
+    deadline: "Apply within one year of installation.",
+    applies: "you",
+    form: ["https://irp.cdn-website.com/65ee6007/files/uploaded/Heat+Pump+Rebate+Application+2026_update_fillable.pdf", "Open the application (PDF)"],
+    tl: "What kind of heat pump is it?",
+    tf: "Ask your contractor whether it has the ENERGY STAR cold-climate rating.",
+    any: {
+      big: "$400 or $1,000",
+      what: "for an air-source heat pump, ducted or ductless. A cold-climate model gets the higher amount.",
+      tiers: [
+        ["Not a cold-climate model", "$400"],
+        ["Cold-climate model", "$1,000"],
+      ],
+      watch: "It has to be ENERGY STAR certified, and you need the AHRI certificate.",
+    },
+    rt: "Rules at this utility",
+    rules: [
+      "The $400 needs at least 15.2 SEER2 and 7.8 HSPF2.",
+      ["Cold-climate:", "at least 15.2 SEER2 and 8.1 HSPF2, with a COP of 1.75 at 5°F. It also has to meet the cold-climate specifications from the Northeast Energy Efficiency Partnerships (NEEP)."],
+      "The rebate comes as a credit on your bill.",
+    ],
+    also: [
+      ["Geothermal, closed loop", "$600 a ton"],
+      ["Heat pump water heater, 50 to 79 gallons", "$400"],
+      ["Heat pump water heater, 80 gallons or more", "$450"],
+    ],
+  }),
+  coop({
+    id: "freeborn-mower",
+    name: "Freeborn-Mower Electric",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "507-373-6421",
+    url: "https://fmec.coop/heating-and-cooling-rebate",
+    deadline: "Send the form within 3 months of purchase.",
+    applies: "you",
+    form: ["https://fmec.coop/sites/default/files/2026-10/fmec-hvac-rebate-2026-1.pdf", "Open the application (PDF)"],
+    any: {
+      big: "$300 a ton",
+      what: "for an air-source heat pump, ducted or mini-split, through December 31, 2026 or until the money runs out.",
+      watch: "A form sent after December 31, 2026 won’t be paid if the rebate isn’t offered in 2027.",
+    },
+    rules: [
+      "It needs at least 14.3 SEER2 and 7.5 HSPF2. Send the AHRI certificate with the form.",
+      "The rebate can’t be more than the equipment cost.",
+      "Heating and cooling rebates stop at $20,000 a year for each member.",
+    ],
+    also: [
+      ["Geothermal", "$500 a ton"],
+      ["Heat pump water heater", "$500"],
+    ],
+    alsoNote: ["The co-op doesn’t have to control the water heater."],
+  }),
+  coop({
+    id: "itasca-mantrap",
+    name: "Itasca-Mantrap Electric",
+    status: "open",
+    phone: "888-713-3377",
+    url: "https://www.itasca-mantrap.com/rebates",
+    deadline: "For a mini-split, geothermal or a water heater, apply within 90 days of purchase. For a ducted heat pump, ask your contractor to send the form.",
+    applies: "contractor",
+    appliesNote: "For a mini-split, you fill in the form yourself.",
+    form: ["https://www.itasca-mantrap.com/sites/default/files/Rebates/2026/Address%20update/2026%20Heating%20and%20Cooling-FILLABLE-Non-QI%20Version%20Updated%20FOR%20WEB%20SRV%20ADDRESS.pdf", "Open the mini-split form (PDF)"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a participating contractor"],
+    ...KIND,
+    any: {
+      big: "$750 or $1,000",
+      what: "for a ducted heat pump. A more efficient model gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, 14.3 SEER2 and 7.5 HSPF2", "$750"],
+        ["Ducted, 16 SEER2 and 8 HSPF2", "$1,000"],
+        ["Mini-split under 1 ton", "$300"],
+        ["Mini-split over 1 ton, 14.3 SEER2", "$750"],
+        ["Mini-split over 1 ton, 16 SEER2", "$1,000"],
+      ],
+      watch: "A ducted heat pump has to be on its load management program, with its own meter and controls, and put in by a participating contractor.",
+    },
+    rules: [
+      "For the $1,000 mini-split rebate, its form also names the CEE Tier 1 list. Ask your contractor if your model is on it.",
+      "For a mini-split or geothermal, you get one rebate per account each year.",
+    ],
+    also: [
+      ["Geothermal", "$400 a ton, up to 5 tons"],
+      ["Heat pump water heater", "$500"],
+    ],
+  }),
+  coop({
+    id: "lake-country",
+    name: "Lake Country Power",
+    status: "open",
+    phone: "800-421-9959",
+    url: "https://lakecountrypower.coop/rates-and-rebates",
+    deadline: "Apply within 90 days of purchase.",
+    applies: "you",
+    form: ["https://lakecountrypower.coop/sites/default/files/2026-02/2026-central-ducted-ashp-rebate-complete.pdf", "Open the application (PDF)"],
+    ...KIND,
+    any: {
+      big: "$750 or $1,000",
+      what: "for a ducted heat pump. A model on the CEE Tier 1 list gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, 14.3 SEER2 and 7.5 HSPF2", "$750"],
+        ["Ducted, on the CEE Tier 1 list", "$1,000"],
+        ["Mini-split", "$500"],
+      ],
+      watch: "A ducted heat pump has to be on its dual fuel or cycled air program for at least a year, and put in by a certified installer. If you leave the program sooner, you’re charged for the rebate.",
+    },
+    rules: [
+      TIER_1,
+      "Is electricity your main heat? A mini-split gets the $500 only if you’re already on its dual fuel or off-peak rate.",
+      ["What to send:", "the installer’s quality installation sheet for a ducted heat pump, or the AHRI certificate for a mini-split."],
+      "It has to be bought on or after February 1, 2026.",
+      "On its 2026 rate list, electricity for an air-source heat pump costs 7.64 cents per kWh.",
+    ],
+    also: [
+      ["Geothermal", "$400 a ton"],
+      ["Heat pump water heater", "$500"],
+    ],
+    alsoNote: ["A licensed contractor has to install geothermal, and the co-op sends a technician."],
+  }),
+  coop({
+    id: "lake-region",
+    name: "Lake Region Electric",
+    status: "call",
+    endsOn: "2026-12-01",
+    amount: "Ask about 2027",
+    phone: "800-552-7658",
+    url: "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/",
+    applies: "ask",
+    form: ["https://lrec.coop/wp-content/uploads/2026/10/2026-LREC-Rebate-Form1.pdf", "Open the 2026 form (PDF)"],
+    contractors: INSTALLERS,
+    any: {
+      big: "Ask about 2027",
+      what: "The deadline for 2026 rebates was December 1. In 2026 it paid $750 or $1,000 for a heat pump over 1 ton.",
+    },
+    next: [
+      "Call 800-552-7658 before you buy, and ask what it will pay in 2027.",
+      "Ask whether it matters how you heat now.",
+      "Did you install one in 2026 and miss the deadline? Ask if it can still count. The form gives you until July 31 if it was too cold to test the system.",
+    ],
+    at: "What it paid in 2026",
+    also: [
+      ["Heat pump over 1 ton", "$750 or $1,000"],
+      ["Mini-split, up to 1 ton", "$150 or $250"],
+      ["Geothermal, new", "$400 a ton"],
+      ["Heat pump water heater", "$400"],
+    ],
+    alsoNote: ["A sheet from April 2026 gave December 15 as the deadline. Its web page says December 1."],
+  }),
+  coop({
+    id: "marshall",
+    name: "Marshall Municipal Utilities",
+    status: "none",
+    amount: "None found",
+    phone: "507-537-7005",
+    url: "https://www.brightenergysolutions.com/members/marshall-municipal-utilities?rebates=residential",
+    any: {
+      big: "No heat pump rebate found",
+      what: "Its Bright Energy Solutions page doesn’t list one. It sends you to the utility’s own rebate forms.",
+    },
+    next: ["Call 507-537-7005 and ask what it offers for a heat pump."],
+    ...NOT_OPEN,
+  }),
+  coop({
+    id: "mienergy",
+    name: "MiEnergy Cooperative",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "800-432-2285",
+    url: "https://www.mienergy.coop/rebates",
+    deadline: "Send the paperwork within 3 months of installation.",
+    applies: "you",
+    form: ["https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_IncentiveForm-HVAC_V2.pdf", "Open the application (PDF)"],
+    any: {
+      big: "$200 a ton",
+      what: "for an air-source heat pump, ducted or mini-split, through December 31, 2026.",
+      watch: "It can change or end the rebate without notice, so call before you buy.",
+    },
+    rules: ["It needs at least 14.3 SEER2 and 7.5 HSPF2.", "The rebate can’t be more than the equipment cost."],
+    also: [
+      ["Geothermal", "$400 a ton"],
+      ["Heat pump water heater", "$500"],
+    ],
+    alsoNote: ["The $500 is on its 2026 water heater form. Its web page has no date and says $300, so ask which one you’d get."],
+  }),
+  coop({
+    id: "mille-lacs",
+    name: "Mille Lacs Energy",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "218-429-0432",
+    url: "https://www.mlecmn.net/energy-efficiency/rebates-incentives/",
+    link: "Open its rebate page and form",
+    deadline: "Apply within 90 days of purchase.",
+    applies: "you",
+    appliesNote: "Its page about the $750 says the installer sends that one in.",
+    form: ["https://www.mlecmn.net/energy-efficiency/rebates-incentives/", "Open the online form"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a registered contractor"],
+    any: {
+      big: "$200 a ton",
+      what: "for an air-source heat pump over 1 ton, bought by December 31, 2026.",
+      note: "This is on its 2026 rebate page. Another page on its site has no date and says $750, so ask which one you’d get.",
+      watch: "It has to be installed by a registered contractor.",
+    },
+    rules: [
+      "It has to be ENERGY STAR certified, with at least 14.3 SEER2.",
+      "The rebate can’t be more than half of what you paid.",
+      "You can also call 888-433-4279.",
+    ],
+    also: [
+      ["Geothermal", "$400 a ton"],
+      ["Heat pump water heater", "$500"],
+    ],
+  }),
+  coop({
+    id: "minnesota-valley",
+    name: "Minnesota Valley Electric",
+    status: "open",
+    phone: "952-492-2313",
+    url: "https://www.mvec.net/savings/rebates/",
+    deadline: "For a ducted heat pump, apply within 6 months of installation. For a mini-split, apply within 90 days of purchase, and install it within 6 months.",
+    applies: "contractor",
+    appliesNote: "For a mini-split, you apply online yourself.",
+    form: ["https://smarthub.tfaforms.net/1159", "Open the mini-split form"],
+    contractors: INSTALLERS,
+    ...KIND,
+    any: {
+      big: "$500",
+      what: "for a ducted heat pump that’s on one of its metered off-peak programs. A mini-split has to be on one too.",
+      picked: "for the kind you picked, if it’s on one of its metered off-peak programs.",
+      tiers: [
+        ["Ducted", "$500"],
+        ["Mini-split", "$300"],
+      ],
+      watch: "Stay on the off-peak program for at least a year. If you leave sooner, you have to pay the rebate back.",
+    },
+    rules: [
+      "A contractor who’s certified for quality installation has to put in a ducted heat pump.",
+      ["Ducted rating:", "go by 14.3 SEER2 and 7.5 HSPF2, which is on its form. Its web page says 13.4 SEER2 is enough."],
+      ["For a mini-split:", "send the yellow ENERGY STAR card or the original tag, with the dated receipt."],
+      "If the heat pump heats the whole home, it needs backup heat that turns on by itself.",
+      "Is it replacing something other than a heat pump that’s already on the program? Call to book a check of the installation.",
+    ],
+    also: [
+      ["Geothermal", "$200 a ton, up to 5 tons"],
+      ["Heat pump water heater", "$600"],
+    ],
+    alsoNote: ["The water heater doesn’t have to be on an off-peak program. Geothermal does."],
+  }),
+  coop({
+    id: "peoples",
+    name: "People’s Energy Cooperative",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "800-214-2694",
+    url: "https://peoplesenergy.coop/rebates",
+    deadline: "Installed in 2026? Send the paperwork now. Its web page wants it within 3 months and before December 31, 2026. Its form says only 3 months.",
+    applies: "you",
+    form: ["https://peoplesenergy.coop/sites/default/files/2026-01/2026-hvac-rebate-form.pdf", "Open the application (PDF)"],
+    any: {
+      big: "$200 a ton",
+      what: "for an air-source heat pump, ducted or mini-split, through December 31, 2026 or until the money runs out.",
+      watch: "It has to be installed in 2026 to get this amount.",
+    },
+    rules: ["It needs at least 14.3 SEER2 and 7.5 HSPF2. Send the AHRI certificate with the form.", "The rebate can’t be more than the equipment cost."],
+    also: [
+      ["Geothermal", "$400 a ton"],
+      ["Heat pump water heater", "$500"],
+    ],
+    alsoNote: ["A licensed electrician or plumber has to install the water heater."],
+  }),
+  coop({
+    id: "runestone",
+    name: "Runestone Electric",
+    status: "open",
+    phone: "800-473-1722",
+    url: "https://www.runestoneelectric.com/energy-wise-programs/residential-rebates/",
+    deadline: "Apply within 90 days of purchase.",
+    anyHeat: true,
+    applies: "you",
+    appliesNote: "For the $900, your registered contractor applies for you.",
+    form: ["https://www.runestoneelectric.com/wp-content/uploads/2026/11/2026-Heating-and-Cooling-FILLABLE-NON-QI.pdf", "Open the application (PDF)"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a registered contractor"],
+    ...KIND,
+    any: {
+      big: "$500 or $900",
+      what: "for a ducted heat pump. A model on the CEE Tier 1 list gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, 14.3 SEER2 and 7.5 HSPF2", "$500"],
+        ["Ducted, on the CEE Tier 1 list", "$900"],
+        ["Mini-split", "$200"],
+      ],
+      watch: "For the $900, a registered contractor has to do a quality installation.",
+    },
+    rules: [TIER_1, "A mini-split has to be ENERGY STAR certified.", "Its form lists electric, propane and gas backup heat."],
+    also: [
+      ["Heat pump paired with a plenum heater or an electric boiler", "$100 more"],
+      ["Geothermal", "$400"],
+    ],
+  }),
+  coop({
+    id: "shakopee",
+    name: "Shakopee Public Utilities",
+    status: "open",
+    phone: "952-445-1988",
+    url: "https://shakopeeutilities.com/2026-residential-rebates/",
+    link: "Open Shakopee’s rebate page",
+    applies: "you",
+    appliesNote: "You apply online, after you set up an account.",
+    form: ["https://shakopeeutilities.com/2026-residential-rebates/", "Open the rebate page"],
+    any: {
+      big: "$500",
+      what: "for a ducted, mini-split or geothermal heat pump.",
+      watch: "It needs at least 15.2 SEER2.",
+    },
+    also: [["Heat pump water heater", "$400"]],
+  }),
+  coop({
+    id: "stearns",
+    name: "Stearns Electric",
+    status: "open",
+    phone: "800-962-0655",
+    url: "https://www.stearnselectric.org/save-money-and-energy/energywise-rebates/heating-and-cooling-rebates/",
+    deadline: "For a mini-split or geothermal, apply within 90 days of purchase. For a ducted heat pump, ask your contractor to send the form right away.",
+    applies: "contractor",
+    appliesNote: "For a mini-split, you fill in the form yourself.",
+    form: ["https://www.stearnselectric.org/wp-content/uploads/2026/02/2026DASHPrebateform_FILLABLE.pdf", "Open the mini-split form (PDF)"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a registered contractor"],
+    ...KIND,
+    any: {
+      big: "$500 or $800",
+      what: "for a ducted heat pump. A model on the CEE Tier 1 list gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, standard", "$500"],
+        ["Ducted, on the CEE Tier 1 list", "$800"],
+        ["Mini-split", "$300"],
+        ["Mini-split over 1 ton, on the CEE Tier 1 list and on metered dual fuel", "$1,000"],
+      ],
+      watch: "For a ducted heat pump, you have to join its Dual Fuel and Cycled AC programs and use a certified contractor.",
+    },
+    rules: [
+      TIER_1,
+      "A mini-split has to be ENERGY STAR certified on the day you buy it.",
+      "The co-op inspects a ducted system before it pays.",
+      "Allow four to six weeks.",
+    ],
+    also: [
+      ["Geothermal", "$150 a ton, up to 10 tons"],
+      ["Heat pump water heater", "$100"],
+    ],
+    alsoNote: ["You apply for the geothermal rebate on paper."],
+  }),
+  coop({
+    id: "steele-waseca",
+    name: "Steele-Waseca Electric",
+    status: "open",
+    phone: "507-451-7340",
+    url: "https://swce.coop/rebates",
+    deadline: "For a mini-split or geothermal, apply within 90 days of purchase, with a photo. For a ducted one, ask your installer to send the form.",
+    applies: "contractor",
+    appliesNote: "For a mini-split, you fill in the form yourself.",
+    form: ["https://swce.coop/sites/default/files/2026-12/heating-and-cooling-26.pdf", "Open the mini-split and geothermal form (PDF)"],
+    contractors: ["https://hvacree.net/gre/public_search.cfm", "Find a Qualified Installer"],
+    ...KIND,
+    any: {
+      big: "$500 or $800",
+      what: "for a ducted heat pump. A more efficient model gets the higher amount.",
+      picked: "for the kind you picked.",
+      tiers: [
+        ["Ducted, 14.3 SEER2 and 7.5 HSPF2", "$500"],
+        ["Ducted, 16 SEER2 and 8 HSPF2", "$800"],
+        ["Mini-split under 1 ton", "$100 or $200"],
+        ["Mini-split over 1 ton", "$500 or $800"],
+      ],
+      watch: "A ducted heat pump has to be put in by one of its Qualified Installers.",
+    },
+    rules: [
+      ["Higher mini-split amounts:", "at least 16 SEER2, 8.5 HSPF2 and 9.8 EER2, and on the CEE Tier 1 list."],
+      HALF_COST,
+      "A mini-split gets less if it isn’t in your main home.",
+      "Its mini-split form lists electric, propane and gas backup heat.",
+      "Rebates are first come, first served, and come as a credit on your bill.",
+    ],
+    also: [
+      ["Geothermal", "$100 a ton"],
+      ["Heat pump water heater", "$100"],
+    ],
+  }),
+  coop({
+    id: "wild-rice",
+    name: "Wild Rice Electric",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "800-244-5709",
+    url: "https://www.wildriceelectric.com/money-saving-programs/rebates",
+    deadline: "The signed form has to arrive within 60 days of installation.",
+    anyHeat: true,
+    applies: "you",
+    form: ["https://cdn.prod.website-files.com/60ca27a96dea7767cea8bba6/695ea10daafbec002776a6b5_PowerSavers%20Residential%20Form-2026-Fillable.pdf", "Open the application (PDF)"],
+    tl: "Efficiency rating",
+    tf: "It’s on your contractor’s quote or the AHRI certificate.",
+    any: {
+      big: "$300 or $600 a ton",
+      what: "for an air-source heat pump, ducted or mini-split, if the work is finished by December 31, 2026. A more efficient model gets the higher amount.",
+      tiers: [
+        ["At least 14.3 SEER2 and 7.5 HSPF2", "$300 a ton"],
+        ["At least 16 SEER2 and 8 HSPF2", "$600 a ton"],
+      ],
+      watch: "The heat pump has to be your main source of heat.",
+    },
+    rules: [
+      "A qualified, insured contractor has to install it, and the model has to be on a list of approved units. Ask before you buy.",
+      "The rebate can’t be more than half the project cost.",
+      ["Old equipment:", "the form says it has to be removed or disconnected for good. Ask what that means if you want to keep a furnace as backup."],
+      ["A second form:", "the co-op also links a Minnkota Power form. It pays $150 a ton for a heat pump or mini-split and $250 a ton for geothermal, up to $1,500 in all. Ask if you can get both."],
+      "A rebate over $5,000 needs approval before you buy.",
+      "Its form asks how you heat now, and lists electricity, gas and propane.",
+    ],
+    also: [
+      ["Electric backup heat that adjusts to work with the heat pump, on load control", "$500"],
+      ["Geothermal, closed loop", "$400 a ton"],
+      ["Geothermal, open loop", "$200 a ton"],
+    ],
+    alsoNote: [
+      "Replacing an old geothermal system pays half as much, and only if the old one has failed and is out of warranty.",
+      "The Minnkota Power form doesn’t pay for heat pump water heaters.",
+    ],
+  }),
+  coop({
+    id: "wright-hennepin",
+    name: "Wright-Hennepin Electric",
+    status: "call",
+    endsOn: "2026-12-31",
+    phone: "763-477-3000",
+    url: "https://www.whe.org/rebates",
+    deadline: "For Quick Cash, the $400 rebate or geothermal, buy by December 31, 2026 and apply within 90 days of purchase. For the $580 or $630, ask your contractor for the deadline, and check that the co-op got the form.",
+    applies: "ask",
+    appliesNote: "Your contractor gives you the form for the $580 or $630. You sign and send in the Quick Cash form yourself.",
+    form: ["https://www.whe.org/sites/default/files/2026-01/quick-cash-ashp-2026.pdf", "Open the Quick Cash form (PDF)"],
+    contractors: INSTALLERS,
+    any: {
+      big: "$580 or $630",
+      what: "for a ducted heat pump. A more efficient model gets the higher amount.",
+      tiers: [
+        ["14.3 SEER2 and 7.5 HSPF2", "$580"],
+        ["16 SEER2 and 8 HSPF2, on the CEE Tier 1 list", "$630"],
+      ],
+      note: "Its Quick Cash rebate can add $150 per ton, up to $675. For that, the heat pump needs at least 14.5 SEER2 and you let the co-op control it.",
+      watch: "It has to be installed by a contractor who’s certified for quality installation.",
+    },
+    rules: [
+      ["Quick Cash:", "it’s only for a ducted heat pump over 1 ton with backup heat. Ask your contractor to confirm that the model works with the co-op’s controls before you buy. You have to stay on the program for five years, or part of the rebate goes back on your bill. You also get $5 a month off, from June to November."],
+      ["Without control:", "a ducted heat pump or mini-split gets $400 if the co-op has no way to control that model, and you heat mainly with gas, propane or oil. It needs 14.3 SEER2 and 7.5 HSPF2. You can’t add this one to Quick Cash."],
+      ["Too cold to test it?", "for the $580 or $630, the contractor has to test the system first. If it’s too cold, you have until July 31 of the next year."],
+      TIER_1,
+    ],
+    also: [["Geothermal", "$325 a ton, up to 6 tons ($1,950)"]],
+    alsoNote: ["Geothermal has to be your main heat, with a closed loop and special metering that you pay for. You have to stay on its program for five years, or part of the rebate goes back on your bill."],
+  }),
+];
+
+const coopGroup: Group = {
+  id: "coop",
+  name: "An electric co-op or another city utility",
+  status: "open",
+  amount: "Often $500 to $1,000",
+  sub: `${coops.length} inside, such as Connexus and Dakota Electric`,
+  pick: "Which one is yours?",
+  opt: "Choose your co-op or city utility",
+  items: coops,
+  any: {
+    big: "Often $500 to $1,000",
+    what: "for a ducted heat pump. Some pay by the ton instead. Choose yours to see its amount and rules.",
+  },
+  next: [
+    "Not in the list? Call the number on your electric bill and ask what it pays.",
+    "Is it Alvarado, Baudette, Fosston, Hawley, North Star Electric, Roseau, Roseau Electric, Thief River Falls or Warren? It’s on the same 2026 form as Wild Rice Electric, but amounts can differ. Open that sheet to see what to ask.",
+  ],
+  shared: {
+    t: "Rules many of them share",
+    list: [
+      ["Contractor:", "many pay for a ducted heat pump only if a certified contractor puts it in. Ask before you hire one."],
+      ["Control:", "some let the co-op switch the heat pump off for short times when demand is high. Ask what happens to your heat then."],
+      ["Deadline:", "it’s often 90 days from the day you buy, but some give you more time and some less."],
+      ["Before you buy:", "ask whether your model qualifies, whether it matters how you heat now, and what it will pay in 2027."],
+    ],
+  },
+};
+
+/* ------------------ Rochester, Austin and Owatonna ------------------ */
+
+const HEAT_NOW: Question = {
+  q: "What heats your home now?",
+  o: [
+    ["e", "Electric heat that works"],
+    ["h", "A heat pump that works"],
+    ["g", "Gas, propane or oil heat that works"],
+    ["n", "It’s a new home, or the old heat has failed"],
+  ],
+  hint: "heat",
+};
+
+const MAIN_SYSTEM = "A ducted heat pump has to be your main system, or switch to backup heat when it’s 30°F or colder. A mini-split rebate can’t be more than half the equipment cost.";
+const BETTER_MODEL = "The higher mini-split amounts are for models that still heat well at 5°F.";
+const SMALL = "Mini-split, under 20,000 Btu";
+const LARGE = "Mini-split, 20,000 to 65,000 Btu";
+
+type SoutheastInput = Pick<Program, "id" | "name" | "phone" | "url" | "form" | "alsoNote"> & {
+  also: NonNullable<Program["also"]>;
+  credit: string;
+};
+
+/** These three city utilities pay the same amounts for heat pumps. */
+function southeast({ credit, also, alsoNote = [], ...input }: SoutheastInput): Program {
+  return {
+    status: "open",
+    amount: "$1,500 ducted",
+    sub: "Mini-splits get $100 to $2,200",
+    ...KIND,
+    ask: HEAT_NOW,
+    any: {
+      big: "$1,500",
+      what: "for a ducted heat pump. A mini-split gets $100 to $2,200, depending on its size, its rating and how you heat now.",
+      watch: MAIN_SYSTEM,
+    },
+    v: {
+      e: {
+        big: "$900 to $2,200",
+        what: "for an air-source heat pump. A ducted one gets $1,500. The size and rating decide the amount for a mini-split.",
+        picked: "for the kind you picked.",
+        tiers: [
+          ["Ducted", "$1,500"],
+          [SMALL, "$900 or $1,100"],
+          [LARGE, "$1,800 or $2,200"],
+        ],
+        note: BETTER_MODEL,
+        watch: MAIN_SYSTEM,
+      },
+      h: {
+        big: "$1,500",
+        what: "for a ducted heat pump. A mini-split gets $125 to $500.",
+        picked: "for the kind you picked.",
+        tiers: [
+          ["Ducted", "$1,500"],
+          [SMALL, "$125 or $250"],
+          [LARGE, "$250 or $500"],
+        ],
+        note: `${BETTER_MODEL} Is your heat pump a through-the-wall one? Then a mini-split gets $200 to $700.`,
+        watch: MAIN_SYSTEM,
+      },
+      g: {
+        big: "$1,500",
+        what: "for a ducted heat pump. A mini-split gets $100 or $200.",
+        picked: "for the kind you picked.",
+        tiers: [
+          ["Ducted", "$1,500"],
+          [SMALL, "$100"],
+          [LARGE, "$200"],
+        ],
+        watch: MAIN_SYSTEM,
+      },
+      n: {
+        big: "$800 to $2,000",
+        what: "for an air-source heat pump. A ducted one gets $1,500. The size and rating decide the amount for a mini-split.",
+        picked: "for the kind you picked.",
+        tiers: [
+          ["Ducted", "$1,500"],
+          [SMALL, "$800 or $1,000"],
+          [LARGE, "$1,600 or $2,000"],
+        ],
+        note: BETTER_MODEL,
+        watch: MAIN_SYSTEM,
+      },
+    },
+    applies: "you",
+    appliesNote: "The rebate is for customers, not for contractors or builders.",
+    link: `Open ${whose(input.name)} rebate page`,
+    next: [
+      `Call ${input.phone} before you buy, and check that your model qualifies.`,
+      "Ask your contractor for the invoice and the AHRI certificate.",
+      "Bought it in 2026? The application has to arrive by March 31, 2027.",
+      NEXT_YEAR,
+    ],
+    rules: [
+      "A ducted heat pump needs at least 16.2 SEER2 and 7.8 HSPF2.",
+      ["Mini-split size:", "it’s the cooling size in Btu. If the indoor units add up to a different number than the outdoor unit, use the smaller one."],
+      "A mini-split needs at least 16.2 SEER2 and 7.8 HSPF2, or 7.5 HSPF2 in a home with gas or other fuel heat.",
+      ["Higher mini-split amounts:", "a ductless one needs at least 8.5 HSPF2 and a COP of 1.75 at 5°F."],
+      ["Bonus for mini-splits:", "you get $10 more for each SEER2 point above 16.2, or $20 more in a home with gas or other fuel heat."],
+      credit,
+    ],
+    also: [["Geothermal", "$200 a ton, plus up to $200 a ton for higher efficiency"], ...also],
+    alsoNote: ["The geothermal rebate can’t be more than half the equipment cost.", ...alsoNote],
+    ...input,
+  };
+}
+
+const TWO_FORMS: Pick<SoutheastInput, "also" | "alsoNote"> = {
+  also: [
+    ["Heat pump water heater, 20 to 55 gallons, home with electric heat", "$270"],
+    ["Larger than 55 gallons, home with electric heat", "$60"],
+    ["Heat pump water heater, 20 to 55 gallons, home with gas heat", "$400"],
+    ["Larger than 55 gallons, home with gas heat", "$90"],
+  ],
+  alsoNote: [
+    "Its 2026 water heater form is different. It says $400, not $270, and the new one has to replace an electric water heater or go in a new home. Ask which form to use before you buy.",
+    "Water heater rebates can’t be more than half the cost.",
+  ],
+};
+
+/* ------------------------------- Minnesota ------------------------------- */
+
+const XCEL_2026 = "if it’s installed and invoiced by December 31, 2026. Xcel hasn’t posted its 2027 amounts.";
+const XCEL_CONTRACTOR = "A ducted or geothermal heat pump has to be put in by an Xcel participating contractor. A mini-split doesn’t.";
+
+const INCOME: Question = {
+  q: "Where does your household income fall?",
+  o: [
+    ["a", "Below 80% of the area median"],
+    ["b", "From 80% to 150%"],
+    ["c", "Above 150%"],
+  ],
+  hint: "income",
+};
+
+const TOO_HIGH: Result = {
+  big: "Not at this income",
+  what: "This money is for households with incomes up to 150% of the area median.",
+  own: {
+    h: "Do this instead",
+    next: [
+      "Use your electric company’s rebate. Pick your company from the list.",
+      "Check whether your city adds a rebate of its own.",
+    ],
+  },
+};
+
+const DONT_BUY = "Don’t buy before you’re approved. It won’t pay for work that’s already done.";
+
+export const minnesota: StateSheet = {
+  code: "MN",
+  lead: "Pick your electric company and your rebate sheet fills in. Anything left in yellow is what to find out before you come back.",
+  start: [
+    ["Open now", "Otter Tail Power, Rochester, Austin, Owatonna and many co-ops"],
+    ["2026 amounts end December 31", "Xcel, CenterPoint, Minnesota Power, the Bright Energy cities and some co-ops"],
+    ["Expected in early 2027", "HEAR, the state’s $4,000 heat pump rebate and its electrical panel grant"],
+    ["Ended", "Federal tax credits"],
+  ],
+  groups: [
+    {
+      h: "Who sends your electric bill?",
+      items: [
+        {
+          id: "xcel",
+          name: "Xcel Energy",
+          status: "call",
+          endsOn: "2026-12-31",
+          amount: "$500 to $2,000",
+          sub: "2026 amounts. 2027 isn’t posted yet",
+          ...KIND,
+          ask: {
+            q: "Does Xcel supply your natural gas too?",
+            o: [
+              ["y", "Yes"],
+              ["n", "No"],
+            ],
+            hint: "gas",
+          },
+          any: {
+            big: "$500 to $2,000",
+            what: `for an air-source heat pump, ${XCEL_2026}`,
+            note: "A ducted heat pump gets more if Xcel supplies your gas too. A mini-split gets the same either way.",
+            watch: XCEL_CONTRACTOR,
+          },
+          v: {
+            y: {
+              big: "$1,600 or $2,000",
+              what: `for an air-source heat pump, ${XCEL_2026} A cold-climate model gets the higher amount.`,
+              picked: `for the kind you picked, ${XCEL_2026}`,
+              tiers: [
+                ["Cold-climate, ducted", "$2,000"],
+                ["Cold-climate mini-split", "$2,000"],
+                ["Standard, ducted", "$1,600"],
+                ["Standard mini-split", "$1,600"],
+                ["Geothermal", "$500 a ton"],
+              ],
+              watch: XCEL_CONTRACTOR,
+            },
+            n: {
+              big: "$500 to $2,000",
+              what: `for an air-source heat pump, ${XCEL_2026} A ducted one gets $500 or $900. A mini-split gets $1,600 or $2,000.`,
+              picked: `for the kind you picked, ${XCEL_2026}`,
+              tiers: [
+                ["Cold-climate, ducted", "$900"],
+                ["Cold-climate mini-split", "$2,000"],
+                ["Standard, ducted", "$500"],
+                ["Standard mini-split", "$1,600"],
+                ["Geothermal", "$500 a ton"],
+              ],
+              watch: XCEL_CONTRACTOR,
+            },
+          },
+          applies: "either",
+          appliesNote: "Your contractor sends it in, unless you install a mini-split yourself. Then you apply online.",
+          form: ["https://www.xcelenergy.com/digital_application", "Apply online"],
+          contractors: ["https://hvacree.net/xcel/public_search.cfm", "Find an Xcel contractor"],
+          next: [
+            "Will the work be finished or invoiced after December 31, 2026? Call 800-895-4999 and ask what you’d get before you sign.",
+            "Ask your contractor whether the model is cold-climate, and to write the rebate on the quote.",
+            "For work done in 2026, apply by September 30, 2027.",
+          ],
+          hop: ["centerpoint", "CenterPoint sends your gas bill? See its rebate too"],
+          phone: "800-895-4999",
+          url: "https://mn.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
+          link: "Open Xcel’s heat pump page",
+          rules: [
+            ["Xcel for gas only:", "does another company send your electric bill? Call 800-895-4999 first. Xcel’s web page and rebate sheet include homes that only get gas from Xcel, but its June 2025 application asks for Xcel electric service."],
+            ["CenterPoint gas:", "you may be able to get both rebates. The City of Minneapolis’ 2026 form lists both for a ducted cold-climate heat pump, $1,100 from the gas company and $900 from the electric company. It doesn’t say outright that you get both, so ask each company first."],
+            ["Cold-climate:", "the heat pump has to keep at least 70% of its heating power at 5°F, with a COP of at least 1.75."],
+            ["Mini-splits:", "you’re paid for each outdoor unit, not for each indoor one. You need backup heat, such as a gas furnace, a boiler or electric heat. A cold-climate one has to be on the list at ashp.neep.org."],
+            ["Geothermal:", "it’s paid by the heating ton, so ask your contractor for that number."],
+            ["Kind of home:", "single-family homes, duplexes and fourplexes."],
+            "A rebate can’t be more than the installation costs.",
+            "Rebates are first come, first served.",
+          ],
+          also: [
+            ["Insulation and air sealing that qualify for Xcel’s rebates, done before the heat pump", "$600 more"],
+            ["Heat pump water heater", "$400"],
+            ["Heat pump water heater that can join Demand Management", "$500"],
+            ["Electrical panel upgrade", "Up to $1,500"],
+          ],
+          alsoNote: [
+            "For the $600, put in the heat pump within two years after the insulation and air sealing. Xcel pays it when you apply for the heat pump rebate.",
+            "The panel rebate is for Xcel electric customers. The new panel has to add amps, and a certified electrician has to install it.",
+            "If Xcel supplies both your gas and your electricity, its Whole Home Efficiency program may pay more for three or more upgrades.",
+          ],
+          drops: [
+            {
+              t: "A lower electric rate in winter",
+              rows: [
+                ["Regular price", "$0.11 per kWh"],
+                ["With the electric heat discount", "$0.065 per kWh"],
+              ],
+              notes: ["It runs from October 1 to May 31, for homes that heat mainly with electricity. If a furnace is your backup, the Minnesota Air Source Heat Pump Collaborative says the switch has to be set at 35°F or lower. Call Xcel to ask for it."],
+            },
+            {
+              t: "Efficiency ratings it needs",
+              rows: [
+                ["Cold-climate, ducted", "15.2 SEER2, 10 EER2, 8.1 HSPF2"],
+                ["Cold-climate mini-split", "16 SEER2, 9 EER2, 9.5 HSPF2"],
+                ["Standard, ducted", "15.2 SEER2, 9.6 EER2, 7.8 HSPF2"],
+                ["Standard mini-split", "15.2 SEER2, 9.3 EER2, 8.5 HSPF2"],
+                ["Geothermal", "16 EER2, 3.3 COP"],
+              ],
+            },
+          ],
+        },
+        {
+          id: "minnesota-power",
+          name: "Minnesota Power",
+          status: "call",
+          endsOn: "2026-12-31",
+          amount: "$400 or $1,000",
+          sub: "2026 amounts. Ask about 2027",
+          ...KIND,
+          any: {
+            big: "$400 or $1,000",
+            what: "for an air-source heat pump, if it’s bought and installed by December 31, 2026. A cold-climate model gets the higher amount.",
+            picked: "for the kind you picked, if it’s bought and installed by December 31, 2026.",
+            tiers: [
+              ["Cold-climate, ducted or ductless", "$1,000"],
+              ["Standard, ducted or ductless", "$400"],
+              ["Air-to-water", "$400 a ton"],
+              ["Geothermal", "$800 or $1,000 a ton"],
+            ],
+            watch: "You have to use a contractor from Minnesota Power’s list.",
+          },
+          applies: "contractor",
+          appliesNote: "You only apply yourself for the water heater rebate.",
+          form: ["https://www.mnpower.com/ProgramsRebates/ApplianceRebateForm", "Open the water heater form"],
+          contractors: ["https://www.mnpower.com/ProgramsRebates/FindContractor", "Find a participating contractor"],
+          next: [
+            "Installed in 2026? Ask your contractor now if the form is in. It has to be postmarked within 30 days of installation.",
+            "Installing it after December 31, 2026? Call 218-355-2843 and ask what you’d get before you sign.",
+            "Allow 8 to 10 weeks for the check. To ask where it is, call 855-669-8196.",
+          ],
+          phone: "218-355-2843",
+          url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
+          link: "Open Minnesota Power’s heat pump page",
+          rules: [
+            "The rebate can’t be more than 75% of the project cost, counting the equipment and the labor.",
+            ["Cold-climate:", "at least 15.2 SEER2 and a COP of 1.75 at 5°F, plus 8.1 HSPF2 for a ducted one or 8.5 HSPF2 for a ductless one."],
+            ["Building a home with electric heat?", "a separate program pays more: $1,500 for a cold-climate heat pump, $500 for a standard one, $1,000 or $1,200 a ton for geothermal and $600 for a heat pump water heater. It takes the place of these amounts. Call before you build."],
+            ["Geothermal:", "the $1,000 a ton is for a contractor who’s certified as a Master Installer by the Minnesota Geothermal Heat Pump Association."],
+            ["Heating with gas, propane or oil:", "geothermal or air-to-water added to that system counts if it was installed on or after April 1, 2026."],
+            ["Gilbert and Mt. Iron:", "customers of those city utilities can get rebates too. The program may differ there, so call your utility."],
+          ],
+          also: [
+            ["Heat pump water heater", "$300"],
+            ["Geothermal that also heats your water", "$400"],
+          ],
+          alsoNote: ["The $400 is for a new home, or if it takes the place of an electric water heater.", "For the water heater, the form has to be postmarked by January 15, 2027. The rebate can’t be more than 75% of its price."],
+        },
+        {
+          id: "otter-tail",
+          name: "Otter Tail Power",
+          status: "open",
+          amount: "$300 to $800 a ton",
+          sub: "Extra with a certified installer",
+          ...KIND,
+          any: {
+            big: "$300 to $800 a ton",
+            what: "for an air-source heat pump. The kind and its rating decide the amount.",
+            picked: "for the kind you picked.",
+            tiers: [
+              ["Cold-climate, ducted", "$800 a ton"],
+              ["Cold-climate, ductless", "$600 a ton"],
+              ["Standard, ducted or ductless", "$300 a ton"],
+              ["Air-to-water", "$800 a ton"],
+              ["Geothermal", "$1,200 a ton"],
+            ],
+            note: "A certified installer adds $200 per ton.",
+            watch: "The rebate can’t be more than 75% of the project cost, or 50% for geothermal.",
+          },
+          applies: "either",
+          form: ["https://www.otpco.com/media/otpco-rebates/982ebc9d-a7e1-4b87-b51a-a52936a4a23e/mn-customer-rebate-application-form-3053_2026-fillable-022026-update.pdf", "Open the application (PDF)"],
+          contractors: ["https://www.otpco.com/find-a-contractor/", "Find a certified installer"],
+          next: [
+            "Call 800-257-4044 before you buy, and check that your model qualifies.",
+            "Ask each contractor if they’re a certified installer. It’s worth $200 a ton.",
+            "For work done in 2026, your application has to arrive by March 31, 2027.",
+            NEXT_YEAR,
+          ],
+          phone: "800-257-4044",
+          url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
+          link: "Open Otter Tail’s heat pump page",
+          rules: [
+            "On its website, choose Minnesota to see these amounts.",
+            ["Cold-climate:", "at least 16 SEER2 and 8 HSPF2."],
+            ["Standard:", "at least 14.3 SEER2 and 7.5 HSPF2."],
+            "Its form asks how you heat now, and lists electricity, gas, propane and oil.",
+          ],
+          also: [
+            ["Certified installer", "$200 a ton more"],
+            ["Letting Otter Tail control the heat pump (not for a standard one)", "$40 a ton more"],
+            ["Air-to-water with a tank that preheats your hot water", "$200 a ton more"],
+            ["Geothermal with every extra", "$1,640 a ton in total"],
+            ["Heat pump water heater", "$200"],
+            ["Electrical panel upgrade", "Up to $1,000 or $2,000"],
+          ],
+          alsoNote: ["The panel needs at least 200 amps, and has to run equipment that Otter Tail can control. The higher amount is for its off-peak service."],
+        },
+        southeast({
+          id: "rochester",
+          name: "Rochester Public Utilities",
+          phone: "507-280-1537",
+          url: "https://www.rpu.org/rebates-programs/conserve-save-rebates/residential-rebates/",
+          form: ["https://www.rpu.org/media/qr3nsdea/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf", "Open the application (PDF)"],
+          credit: "A rebate of $500 or less comes as a credit on your bill. For more than that, you can ask for a check. Allow six to eight weeks.",
+          also: [
+            ["Heat pump water heater, 20 to 55 gallons", "$400"],
+            ["Heat pump water heater, larger than 55 gallons", "$90"],
+          ],
+          alsoNote: ["The $400 can’t be more than half the cost. The new water heater can replace an electric, gas or propane one."],
+        }),
+        southeast({
+          id: "austin",
+          name: "Austin Utilities",
+          phone: "507-433-8886",
+          url: "https://www.austinutilities.com/pages/rebates-programs/",
+          form: ["https://www.austinutilities.com/assetmanager/downloads/documents/pdf/Rebates/Residential/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable20260717072034.pdf", "Open the application (PDF)"],
+          credit: "A rebate of $75 or less comes as a credit on your bill.",
+          ...TWO_FORMS,
+        }),
+        southeast({
+          id: "owatonna",
+          name: "Owatonna Public Utilities",
+          phone: "507-451-2480",
+          url: "https://www.owatonnautilities.com/residential-customers/residential-rebates/",
+          form: ["https://www.owatonnautilities.com/?file=CS-Electric-HVAC-and-Water-Heating-Equipment-Rebate-App-2026_fillable.pdf", "Open the application (PDF)"],
+          credit: "A rebate of $75 or less comes as a credit on your bill.",
+          ...TWO_FORMS,
+        }),
+        {
+          id: "bright-energy",
+          name: "Bright Energy Solutions cities",
+          status: "call",
+          endsOn: "2026-12-31",
+          amount: "$150 to $1,050",
+          sub: "24 city utilities, from Adrian to Worthington",
+          ...KIND,
+          ask: {
+            q: "Will a gas, propane or oil furnace stay as backup heat?",
+            o: [
+              ["y", "Yes"],
+              ["n", "No"],
+            ],
+            hint: "backup",
+          },
+          any: {
+            big: "$150 to $1,050",
+            what: "for a ducted heat pump, if it’s installed by December 31, 2026. It pays more if a gas, propane or oil furnace stays as backup heat.",
+            note: "A mini-split gets $250 to $400 for each outdoor unit.",
+          },
+          v: {
+            y: {
+              big: "$600 to $1,050",
+              what: "for a ducted heat pump, if it’s installed by December 31, 2026. The rating decides the amount, and a cold-climate model gets the most.",
+              picked: "for the kind you picked, if it’s installed by December 31, 2026.",
+              tiers: [
+                ["Ducted, cold-climate", "$1,050"],
+                ["Ducted, 11 EER2 or better", "$750"],
+                ["Ducted, standard", "$600"],
+                ["Mini-split, for each outdoor unit", "$250 to $400"],
+              ],
+              watch: "The heat pump has to be the main heat, with the furnace as backup.",
+            },
+            n: {
+              big: "$150 to $400",
+              what: "for an air-source heat pump, if it’s installed by December 31, 2026. A ducted one gets $150 to $350. A mini-split gets $250 to $400 for each outdoor unit.",
+              picked: "for the kind you picked, if it’s installed by December 31, 2026.",
+              tiers: [
+                ["Ducted, cold-climate", "$350"],
+                ["Ducted, 11 EER2 or better", "$300"],
+                ["Ducted, standard", "$150"],
+                ["Mini-split, cold-climate", "$400"],
+                ["Mini-split, 11 EER2 or better", "$300"],
+                ["Mini-split, standard", "$250"],
+              ],
+              note: "The $1,050 in the list is for homes that keep a gas, propane or oil furnace as backup.",
+              watch: "Your utility keeps the right to cycle the heat pump on and off.",
+            },
+          },
+          applies: "you",
+          form: ["https://www.brightenergysolutions.com/general-uploads/rebate-forms/2026_RES_HVAC_V5.0_2026-0101.pdf", "Open the application (PDF)"],
+          next: [
+            "Find your city in the list of 24 below. Then open its Bright Energy page and confirm the amount.",
+            "Call the number on your electric bill before you buy, and check that your model qualifies.",
+            "Send everything in within 180 days of installation.",
+            "Installing it after December 31, 2026? Ask what it will pay. The 2026 form is for work finished by then, unless your utility approved it ahead of time.",
+          ],
+          url: "https://www.brightenergysolutions.com/members",
+          link: "Find your city’s page",
+          rules: [
+            "The rebate can’t be more than 75% of the project cost. If you install it yourself, it can cover up to all of the materials.",
+            "All your rebates together stop at $10,000 a year.",
+            "Your utility keeps the right to cycle the heat pump on and off.",
+            "It needs at least 15.2 SEER2 and 7.8 HSPF2. A standard ducted one also needs 9.6 EER2, and a standard mini-split 9.3 EER2.",
+            "The equipment has to be new, and the indoor and outdoor coils both have to be replaced.",
+          ],
+          also: [
+            ["Quality Install contractor, ducted heat pumps only", "$100 more"],
+            ["Geothermal, closed loop", "$200 a ton"],
+            ["Geothermal that also heats your water", "$250 more"],
+            ["Heat pump water heater", "$200"],
+          ],
+          alsoNote: ["The Spanish list on Moorhead’s page says $25 for the water heater. The English list and the form say $200, so ask."],
+          drops: [
+            {
+              t: "The 24 cities",
+              list: [
+                "Adrian, Alexandria (ALP Utilities), Barnesville, Benson, Breckenridge, Detroit Lakes",
+                "Elbow Lake, Henning, Hutchinson, Jackson, Lake Park, Lakefield",
+                "Luverne, Madison, Melrose, Moorhead, Ortonville, Sauk Centre",
+                "St. James, Staples, Wadena, Westbrook, Willmar, Worthington",
+              ],
+              notes: ["Marshall is a Bright Energy member too, but its page doesn’t list a heat pump rebate. Its sheet is under “An electric co-op or another city utility.”"],
+            },
+          ],
+        },
+        coopGroup,
+        {
+          id: "unsure",
+          name: "Not sure, or not listed",
+          status: "find",
+          amount: "",
+          sub: "What to find first",
+          any: {
+            big: "Check your electric bill",
+            what: "The company’s name is on it. Most of these rebates come from your electric company, even if a different one supplies your gas.",
+          },
+          next: [
+            "Find a recent electric bill, or ask your landlord if you rent.",
+            "See your company here? Tap its name. Smaller ones are under “An electric co-op or another city utility.”",
+            "Not here? Call the number on the bill and ask if it pays for heat pumps.",
+          ],
+          hop: ["centerpoint", "Heat with CenterPoint gas? See its rebate"],
+          rt: "What to ask when you call",
+          rules: [
+            "Is there a heat pump rebate, how much is it, and is there money left?",
+            "Does it matter how I heat my home now?",
+            "Do I have to use a certain contractor?",
+            "What will it pay in 2027, and what’s the deadline to apply?",
+            "Do I need approval before the work starts?",
+          ],
+        },
+      ],
+    },
+    {
+      h: "Who sends your gas bill?",
+      items: [
+        {
+          id: "centerpoint",
+          name: "CenterPoint Energy",
+          status: "call",
+          endsOn: "2026-12-31",
+          amount: "$1,100",
+          sub: "You keep a gas furnace. 2026 forms are due December 31",
+          any: {
+            big: "$1,100",
+            what: "for a ducted heat pump that works with your gas furnace. The application is due December 31 of the year it’s installed.",
+            note: "In a new home, it’s $400.",
+            watch: "The gas furnace stays, and it has to be rated 92% AFUE or better. This rebate isn’t for replacing gas heat.",
+          },
+          applies: "either",
+          appliesNote: "Your dealer sends it in, or gives you a paper form to sign and mail.",
+          form: "none",
+          next: [
+            "Installed in 2026? Call your dealer now. The application is due December 31, 2026, and a paper form has to be postmarked by then.",
+            "Installing in 2027? Call 612-399-1545 and ask what it will pay.",
+            "Have your dealer set the heat pump to switch to the furnace at 40°F or lower.",
+          ],
+          hop: ["xcel", "Xcel sends your electric bill? See its rebate too"],
+          phone: "612-399-1545",
+          url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump",
+          link: "Open CenterPoint’s heat pump page",
+          rules: [
+            "It’s for Minnesota homes that heat with gas from CenterPoint.",
+            "The heat pump needs at least 7.8 HSPF2, and has to be in the AHRI directory.",
+            ["The invoice has to show:", "the AHRI number, the brand, the full model numbers and the temperature where the furnace takes over."],
+            "A new home needs a new gas furnace rated 92% AFUE or better.",
+            ["With an Xcel rebate:", "you may be able to get both. The City of Minneapolis’ 2026 form lists both for a ducted cold-climate heat pump, $1,100 from the gas company and $900 from the electric company. It doesn’t say outright that you get both, so ask each company first."],
+            "Allow up to 10 weeks.",
+          ],
+        },
+        {
+          id: "xcel-gas",
+          name: "Xcel Energy gas",
+          status: "find",
+          amount: "",
+          sub: "It’s on the Xcel sheet",
+          any: {
+            big: "See the Xcel sheet",
+            what: "If Xcel sends your electric bill too, a ducted heat pump gets the higher amount.",
+          },
+          next: [
+            "Does Xcel send both bills? Open its sheet and answer “Yes” to the gas question.",
+            "Does Xcel supply only your gas? Call 800-895-4999 before you buy. Its web page and rebate sheet include gas-only customers, but its June 2025 application asks for Xcel electric service.",
+          ],
+          hop: ["xcel", "Open the Xcel sheet"],
+          phone: "800-895-4999",
+        },
+      ],
+    },
+    {
+      h: "From your city",
+      items: [
+        {
+          id: "minneapolis",
+          name: "Minneapolis",
+          status: "call",
+          endsOn: "2026-12-15",
+          amount: "$1,000 to $5,000",
+          sub: "Most in a Green Zone. Ask if it’s still open",
+          ...KIND,
+          ask: {
+            q: "Is your home in a Green Zone?",
+            o: [
+              ["y", "Yes"],
+              ["n", "No"],
+            ],
+            hint: "zone",
+          },
+          any: {
+            big: "$1,000 to $5,000",
+            what: "for an air-source heat pump, if the city is still taking applications.",
+            watch: "The 2026 form was due December 15, 2026. The city’s page, updated December 21, still says you can apply. Call before you count on it.",
+          },
+          v: {
+            y: {
+              big: "$4,000 or $5,000",
+              what: "for an air-source heat pump, if the city is still taking applications. A cold-climate model gets the higher amount.",
+              tiers: [
+                ["Cold-climate model", "$5,000"],
+                ["Standard model", "$4,000"],
+              ],
+              watch: "The 2026 form was due December 15, 2026. The city’s page, updated December 21, still says you can apply. Call before you count on it.",
+            },
+            n: {
+              big: "$1,000",
+              what: "for an air-source heat pump, standard or cold-climate, if the city is still taking applications.",
+              note: "The $5,000 in the list is for homes in a Green Zone.",
+              watch: "The 2026 form was due December 15, 2026. The city’s page, updated December 21, still says you can apply. Call before you count on it.",
+            },
+          },
+          applies: "you",
+          form: ["https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf", "Open the 2026 application (PDF)"],
+          next: [
+            "Call the Center for Energy and Environment at 612-335-5858. It runs this rebate for the city. Ask if it’s still open, and about 2027.",
+            "Apply within 60 days of finishing the work or buying the equipment.",
+            "Have a paid invoice and a copy of your ID ready.",
+          ],
+          hop: ["xcel", "Xcel sends your electric bill? See its rebate too"],
+          phone: "612-335-5858",
+          url: "https://www.minneapolismn.gov/government/programs-initiatives/environmental-programs/green-cost-share/energy-efficiency/energy-rebates/",
+          link: "Open the city’s rebate page",
+          rules: [
+            ["Who qualifies:", "owners of single-family homes, and of buildings with two to four units."],
+            ["With a utility rebate:", "the Minnesota Air Source Heat Pump Collaborative says the city and utility rebates together can’t be more than the cost of installing the heat pump."],
+            ["Which models:", "the same group says it has to meet Xcel’s efficiency rules."],
+            ["All your projects together:", "up to $20,000 in a Green Zone, or $6,000 elsewhere."],
+            "The city also offers loans at 0% interest.",
+            "You can call the city at 612-673-2301.",
+          ],
+          also: [
+            ["Heat pump water heater", "$1,500 in a Green Zone, $400 elsewhere"],
+            ["Electrical panel", "$3,000 in a Green Zone, $800 elsewhere"],
+          ],
+          alsoNote: ["The new panel has to add amps, and go in with a qualifying heat pump or heat pump water heater."],
+        },
+        {
+          id: "coon-rapids",
+          name: "Coon Rapids",
+          status: "call",
+          endsOn: "2026-12-31",
+          amount: "Up to $250",
+          sub: "Half of your utility rebate. Due December 31",
+          any: {
+            big: "Up to $250",
+            what: "for an air-source heat pump. It’s half of what Xcel, Connexus or CenterPoint pays you, and the city adds it to that rebate.",
+            watch: "You need your utility’s rebate first, and the city has to get your application by December 31, 2026.",
+          },
+          applies: "you",
+          form: ["https://www.coonrapidsmn.gov/FormCenter/Community-Development-29/Green-Homes-Rebate-Form-149", "Apply online"],
+          next: [
+            "Already have your utility’s check? Apply now, with a copy of it and a W-9 tax form.",
+            "Not yet? Call the city at 763-755-2880 and ask about 2027.",
+            "Get a city permit for the work, and pass the city’s inspection.",
+          ],
+          phone: "763-755-2880",
+          url: "https://www.coonrapidsmn.gov/1407/Green-Homes-Program",
+          link: "Open the city’s page",
+          rules: [
+            "It lasts until the money runs out.",
+            "The city doesn’t match a rebate from the installer or the manufacturer.",
+          ],
+          also: [["Heat pump water heater", "Up to $250"]],
+        },
+        {
+          id: "hopkins",
+          name: "Hopkins",
+          status: "call",
+          endsOn: "2026-12-01",
+          amount: "Up to $1,500 or $2,500",
+          sub: "Applications start again January 1",
+          ask: {
+            q: "Is your household income 80% of the area median or less?",
+            o: [
+              ["y", "Yes"],
+              ["n", "No"],
+            ],
+            hint: "income",
+          },
+          any: {
+            big: "Up to $1,500 or $2,500",
+            what: "for a cold-climate heat pump. Lower incomes get the higher amount.",
+            watch: "The city takes applications from January 1 to December 1, or until the money is used. Ask about 2027 before you buy.",
+          },
+          v: {
+            y: {
+              big: "Up to $2,500",
+              what: "for a cold-climate heat pump, after your utility rebate.",
+              note: "The city’s page lists limits of $84,200 for two people and $105,200 for four.",
+              watch: "The city takes applications from January 1 to December 1, or until the money is used. Ask about 2027 before you buy.",
+            },
+            n: {
+              big: "Up to $1,500",
+              what: "for a cold-climate heat pump, after your utility rebate.",
+              note: "The $2,500 in the list is for lower incomes.",
+              watch: "The city takes applications from January 1 to December 1, or until the money is used. Ask about 2027 before you buy.",
+            },
+          },
+          applies: "you",
+          form: ["https://www.hopkinsmn.com/1181/Grant-and-Loan-Opportunities", "Open the application page"],
+          next: [
+            "Call 952-548-6368 and ask if there’s money for 2027.",
+            "Apply for your utility’s rebate too. The city says you can use both.",
+          ],
+          phone: "952-548-6368",
+          url: "https://www.hopkinsmn.com/1152/HCSF-EligibilityRebate-Amounts",
+          link: "Open the city’s page",
+          rules: [
+            ["Who qualifies:", "Xcel or CenterPoint customers in homes with one to four units. Renters need the owner’s permission."],
+            "It has to be an ENERGY STAR cold-climate heat pump.",
+          ],
+          also: [
+            ["Heat pump water heater", "Up to $750, or $1,500 for lower incomes"],
+            ["Electrical panel", "Up to $750, or $2,500 for lower incomes"],
+          ],
+        },
+        {
+          id: "northfield",
+          name: "Northfield",
+          status: "full",
+          amount: "Reopens in January",
+          sub: "Half of your Xcel rebate, up to $2,500",
+          any: {
+            big: "Reopens in January 2027",
+            what: "The 2026 money is gone. The city adds half of what Xcel pays you, up to $2,500.",
+          },
+          next: [
+            "Call 507-645-3069 and ask when applications open.",
+            "Apply early. It’s first come, first served.",
+          ],
+          hop: ["xcel", "See the Xcel sheet"],
+          phone: "507-645-3069",
+          url: "https://www.northfieldmn.gov/1531/Energy-Efficiency-Rebate",
+          link: "Open the city’s page",
+          rules: ["Each household can apply once a year.", "It’s for residents, not contractors or builders."],
+        },
+        {
+          id: "st-louis-park",
+          name: "St. Louis Park",
+          status: "full",
+          amount: "Waitlist only",
+          sub: "Half or all of your utility rebate",
+          any: {
+            big: "Waitlist only",
+            what: "The city’s 2026 money is gone. It adds half of what your utility pays you, or all of it for some homes.",
+          },
+          next: [
+            "Call 952-924-2131 and ask about 2027 money.",
+            "Book a Home Energy Squad planner visit. You need one from the last 36 months, before the work starts.",
+            "Don’t start the work until the city says it has money for you. If you finish while you’re on the waitlist, the city won’t pay for it later.",
+          ],
+          phone: "952-924-2131",
+          url: "https://www.stlouisparkmn.gov/government/departments-divisions/sustainability/cost-share-programs/climate-champions/residential-homes",
+          link: "Open the city’s page",
+          rules: [
+            ["To apply:", "send the planner visit report and a W-9 tax form."],
+            ["Already finished?", "the city’s page also says work from the last six months may count. Ask."],
+            ["Which heat pumps:", "a cold-climate or geothermal one that got an Xcel rebate."],
+            ["Who gets the full match:", "homes where someone is 65 or older, has a disability or is a veteran, and homes with lower incomes or help such as SNAP."],
+            ["Which homes:", "one to four units, or a condo with its own Xcel and CenterPoint accounts."],
+          ],
+          also: [["Heat pump water heater", "100% or 150% of your utility rebate"]],
+        },
+        {
+          id: "edina",
+          name: "Edina",
+          status: "call",
+          amount: "Half of your utility rebate",
+          sub: "All of it for some homes",
+          any: {
+            big: "Half or all of your utility rebate",
+            what: "for a cold-climate heat pump. The city matches half of what your utility pays you, or all of it if you qualify for its environmental justice bonus.",
+            watch: "Apply before the work is finished, and have a Home Energy Squad planner visit first.",
+          },
+          applies: "ask",
+          form: "none",
+          next: [
+            "Ask the city about its Community Climate Action Fund, and whether there’s money left.",
+            "Book the Home Energy Squad visit early. It has to be within the 36 months before the installation.",
+            "Get your utility’s rebate. The city’s share is based on it.",
+          ],
+          url: "https://www.mnashp.org/incentives-rates-financing",
+          link: "Open the Heat Pump Collaborative’s page",
+          rules: ["These rules come from the Minnesota Air Source Heat Pump Collaborative, which lists city rebates. Confirm them with the city."],
+        },
+      ],
+    },
+    {
+      h: "From the state",
+      items: [
+        {
+          id: "hear",
+          name: "HEAR, for lower and middle incomes",
+          status: "soon",
+          amount: "Up to $8,000",
+          sub: "Expected in early 2027. Also called HEEHR",
+          ask: INCOME,
+          any: {
+            big: "Up to $8,000",
+            what: "for a heat pump, once the state opens the program. Your income decides the amount, and lower incomes go first.",
+            watch: DONT_BUY,
+          },
+          v: {
+            a: {
+              big: "Up to $8,000",
+              what: "for a heat pump, once the state opens the program. It expects to do that in early 2027 for single-family homes at this income.",
+              watch: DONT_BUY,
+            },
+            b: {
+              big: "Up to $4,000",
+              what: "for a heat pump, once the state opens the program. At this income, it covers up to half the project cost.",
+              note: "The state hasn’t given an opening date for this income. The $8,000 in the list is for incomes below 80% of the area median.",
+              watch: DONT_BUY,
+            },
+            c: TOO_HIGH,
+          },
+          next: [
+            "Wait until the state opens it and approves you. Don’t sign or buy before then.",
+            "Check the state’s page for news.",
+            "Get a home energy audit now. Your home has to have enough insulation and air sealing before HEAR pays for a heat pump. Don’t pay for that work yet, because HEAR can help with it, but not after it’s done.",
+          ],
+          hop: ["state-rebate", "See the state’s $4,000 heat pump rebate, which needs HEAR first"],
+          url: "https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp",
+          link: "Open the state’s rebate page",
+          rules: [
+            ["Where it stands:", "it was approved in November 2026. The state is testing it with a few homes in Crow Wing, Morrison and Todd counties, and you can’t apply for that. It expects to open applications in every county in early 2027, for single-family homes below 80% of the area median income."],
+            ["Which heat pumps:", "ENERGY STAR cold-climate models, put in by an approved contractor."],
+            ["Heating with gas, propane or oil:", "HEAR won’t pay to replace that heat. You can keep it and add a heat pump."],
+            ["Most a household can get:", "$14,000 in HEAR money below 80% of the area median, or $7,000 up to 150%. That covers every HEAR upgrade together, not only the heat pump."],
+            ["Other rebates:", "the Center for Energy and Environment says you’ll be able to add utility rebates."],
+            ["What else it covers:", "heat pump water heaters, insulation and air sealing."],
+            ["How long it lasts:", "through 2031, or until the money is used."],
+            ["HOMES:", "this is the other federal home energy rebate. The state says it will open later."],
+          ],
+        },
+        {
+          id: "state-rebate",
+          name: "Minnesota’s heat pump rebate",
+          status: "soon",
+          amount: "Up to $4,000",
+          sub: "You need HEAR approval first",
+          any: {
+            big: "Up to $4,000",
+            what: "for a cold-climate air-source heat pump, once the state opens it. You have to be approved for HEAR first, so its income limits count here too.",
+            watch: DONT_BUY,
+          },
+          next: [
+            "Wait until the state approves you for HEAR and for this rebate. Don’t sign or buy before then.",
+            "Get a home energy audit. It has to be from the last 18 months, by someone certified as a Building Analyst Technician or the equivalent.",
+            "You’ll need the insulation and air sealing the auditor recommends. Ask the state before you pay for it, because HEAR can help with that work, but not after it’s done.",
+          ],
+          hop: ["hear", "See HEAR, which comes first"],
+          url: "https://mn.gov/commerce/energy/consumer/energy-programs/heat-pump.jsp",
+          link: "Open the state’s heat pump page",
+          rules: [
+            ["When:", "the state expects to open it with HEAR in early 2027, for incomes below 80% of the area median."],
+            ["How much:", "$4,000, or what’s left of the cost after HEAR and your other rebates, whichever is less."],
+            ["Who qualifies:", "you have to own the home and live in it."],
+            ["Which heat pumps:", "ENERGY STAR cold-climate air-source models. Geothermal and air-to-water don’t count."],
+            ["Contractor:", "it has to be one on the state’s list. The list isn’t out yet."],
+            ["Size:", "state law says it has to be the size the auditor or contractor recommends."],
+            ["Insulation:", "state law says a certified contractor has to do it."],
+          ],
+        },
+        {
+          id: "panel-grant",
+          name: "Minnesota’s electrical panel grant",
+          status: "soon",
+          amount: "Up to $3,000",
+          sub: "For a panel, not for the heat pump",
+          ask: INCOME,
+          any: {
+            big: "Up to $3,000",
+            what: "for a bigger electrical panel, once the state opens it. Your income decides the amount.",
+            watch: DONT_BUY,
+          },
+          v: {
+            a: {
+              big: "Up to $3,000",
+              what: "for a bigger electrical panel, once the state opens it.",
+              watch: DONT_BUY,
+            },
+            b: {
+              big: "Up to $2,000",
+              what: "for a bigger electrical panel, once the state opens it.",
+              note: "The $3,000 in the list is for incomes below 80% of the area median.",
+              watch: DONT_BUY,
+            },
+            c: TOO_HIGH,
+          },
+          next: [
+            "Ask your contractor if a heat pump would need a bigger panel in your home.",
+            "Wait until the state opens the grant and approves you.",
+          ],
+          hop: ["hear", "See HEAR"],
+          url: "https://mn.gov/commerce/energy/consumer/energy-programs/residential-electrical-panel-upgrades.jsp",
+          link: "Open the state’s panel page",
+          rules: [
+            ["When:", "the state expects to open it with HEAR in early 2027, for incomes below 80% of the area median."],
+            ["Which panels:", "200 amps or more, or a smart panel."],
+            ["Who qualifies:", "owners of single-family homes."],
+            ["Contractor:", "it has to be one on the state’s list."],
+            "The state has about $5.8 million for it.",
+          ],
+        },
+      ],
+    },
+  ],
+  hints: {
+    gas: [
+      ["Yes:", "Xcel’s name is on your gas bill, or one Xcel bill has both gas and electric charges."],
+      ["No:", "another company, such as CenterPoint, sends the gas bill, or you have no natural gas."],
+    ],
+    heat: [
+      ["Gas:", "the furnace or boiler itself burns gas. A gas bill alone doesn’t prove it, because the gas could be for a water heater or stove."],
+      ["Propane or oil:", "a tank in the yard or basement feeds the furnace or boiler."],
+      ["Electric heat:", "an electric furnace, an electric boiler or baseboards."],
+      ["Heat pump:", "an outdoor unit that runs in winter too. If it works with a gas or propane furnace, ask the utility which answer fits your home."],
+    ],
+    backup: [
+      "Look at the contractor’s quote. A system that uses a heat pump first and a furnace on the coldest days is often called dual fuel or hybrid.",
+      "Backup heat that runs on electricity counts as “No.”",
+    ],
+    zone: [
+      "Green Zones are areas the city has chosen in Minneapolis. The city has a map where you can look up your address.",
+      "Or ask the Center for Energy and Environment at 612-335-5858.",
+    ],
+    income: [
+      "The limit depends on your county and how many people live in your home.",
+      "Ask the program for this year’s limit, and which income it counts.",
+    ],
+  },
+  ready: [
+    "Your company’s name, from your electric bill",
+    "What heats your home now, and about how old it is",
+    "Your contractor’s quote, with the model, the size in tons, and the SEER2 and HSPF2 ratings",
+    "Whether you’ll keep gas, propane or oil as backup heat",
+    "To apply, you’ll usually need the invoice and the equipment’s AHRI certificate, which shows its efficiency",
+  ],
+};

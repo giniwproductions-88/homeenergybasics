@@ -148,7 +148,7 @@ export default function NorthDakotaPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ Xcel Energy: No Heat Pump Rebate in North Dakota</p>
-              <p className="text-sm text-amber-900">The $1,600–$2,000 Xcel rebates you may see quoted are for Minnesota customers. In North Dakota, ask about its discounted rate for homes that heat mainly with electricity.</p>
+              <p className="text-sm text-amber-900">The $500 to $2,000 Xcel rebates you may see quoted are for Minnesota customers. In North Dakota, ask about its discounted rate for homes that heat mainly with electricity.</p>
             </div>
             <div className="md:col-span-2 bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ City Utilities: Rebates in Five Cities</p>
@@ -296,7 +296,7 @@ export default function NorthDakotaPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Xcel Energy (Fargo Area)</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Xcel Energy serves the Fargo metropolitan area with gas and electric service, but it has
-            no heat pump purchase rebate in North Dakota. The $1,600–$2,000 rebates you may see quoted
+            no heat pump purchase rebate in North Dakota. The $500 to $2,000 rebates you may see quoted
             are for its Minnesota customers. North Dakota customers who heat mainly with electricity
             can ask Xcel about its discounted heating rate.
           </p>

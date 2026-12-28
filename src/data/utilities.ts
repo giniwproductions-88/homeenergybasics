@@ -92,7 +92,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // program states by rebate size, then non-program territories.
     territories: [
       { state: "CO", hasHeatPumpProgram: true, note: "$750–$1,500/heating ton by tier, or $4,000 or $7,500 in Mountain Energy Project towns; most payments paused until 2027; income-qualified support up to full cost" },
-      { state: "MN", hasHeatPumpProgram: true, note: "$500–$2,000 per system by equipment and customer type" },
+      { state: "MN", hasHeatPumpProgram: true, note: "$500–$2,000 for an air-source heat pump, by equipment and customer type; ground source $500 per heating ton" },
       { state: "NM", hasHeatPumpProgram: true, note: "Installer-quoted amounts; electric customers only" },
       { state: "WI", hasHeatPumpProgram: false, rebateLabel: "Via Focus on Energy", note: "No standalone Xcel rebate; statewide program applies" },
       { state: "ND", hasHeatPumpProgram: false, note: "Reduced electric heating rate covers heat pumps; no purchase rebate" },
@@ -103,7 +103,7 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     status: "open",
     lastVerified: "2026-07-14",
     lastUpdated: "2026-12-27",
-    summary: "Xcel offers heat pump rebates in 3 of its 8 states: up to $2,000 in Minnesota, $1,500 per heating ton in most of Colorado (with fuel-burning-system bonus; most payments paused until 2027), and unpublished installer-quoted amounts in New Mexico. Federal 25C/25D credits ended Dec 31, 2025.",
+    summary: "Xcel offers heat pump rebates in 3 of its 8 states: $500 to $2,000 for an air-source heat pump in Minnesota, $1,500 per heating ton in most of Colorado (with fuel-burning-system bonus; most payments paused until 2027), and unpublished installer-quoted amounts in New Mexico. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "Xcel Energy — MN 2025–2026 Rebate Summary", url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000A6W2f/n3Pt0UyBVKUXs_OoLdTt0myfgOCAQ_NV3f0MMGXy5To" },
       { label: "Xcel Energy — Colorado Heat Pumps", url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps" },

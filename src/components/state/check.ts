@@ -4,7 +4,7 @@
 
 import { isGroup, type StateSheet } from '@/data/states/types'
 
-const KINDS = /^(geothermal|air-to-water|ductless)/i
+const KINDS = /^(geothermal|air-to-water|ductless|mini-split)/i
 
 export function checkSheet(sheet: StateSheet): void {
   const programs = sheet.groups.flatMap((group) =>

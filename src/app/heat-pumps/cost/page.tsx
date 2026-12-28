@@ -464,8 +464,7 @@ export default function HeatPumpCostPage() {
                     <Link href="/heat-pumps/states/me" className="text-brand-600 hover:underline">ME</Link>,{" "}
                     <Link href="/heat-pumps/states/ma" className="text-brand-600 hover:underline">MA</Link>,{" "}
                     <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">RI</Link>,{" "}
-                    <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">NJ</Link>,{" "}
-                    <Link href="/heat-pumps/states/co" className="text-brand-600 hover:underline">CO</Link>
+                    <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">NJ</Link>
                   </td>
                 </tr>
                 <tr className="border-b">

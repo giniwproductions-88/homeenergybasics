@@ -354,61 +354,153 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "MN",
     stateName: "Minnesota",
     status: "open",
-    lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-27",
+    lastUpdated: "2026-12-27",
     summary:
-      "Xcel Energy pays up to $2,000 for cold-climate heat pumps, or $900 for ducted systems when another utility supplies the gas, plus a $600 insulation bonus. CenterPoint adds $1,100 for dual-fuel systems. Minnesota Power pays $1,000 and Otter Tail Power up to $800/ton for cold-climate heat pumps. City utilities in Rochester, Austin and Owatonna pay $1,500 for ducted systems, and some electric co-ops pay up to $1,000. Save Energy Minnesota (HEAR + $4,000 state rebate) won federal approval in November 2026, with applications expected in early 2027 for households below 80% AMI. Federal 25C/25D expired Dec 31, 2025.",
+      "It depends on your electric company. Xcel pays $1,600 or $2,000 for a ducted heat pump if it supplies your gas too, or $500 or $900 if it only supplies your electricity, for work installed and invoiced by December 31, 2026. Minnesota Power, Otter Tail, Rochester, Austin, Owatonna and many co-ops pay their own rebates, and CenterPoint pays $1,100 if a gas furnace stays. The state expects to open HEAR and its own $4,000 heat pump rebate in early 2027. The federal tax credits ended December 31, 2025.",
     sources: [
       {
-        label: "Xcel Energy — MN 2025–2026 Rebate Summary",
+        label: "Minnesota Department of Commerce — Save Energy Minnesota",
+        url: "https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp",
+      },
+      {
+        label: "Xcel Energy — Minnesota 2025–2026 rebate summary",
         url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000A6W2f/n3Pt0UyBVKUXs_OoLdTt0myfgOCAQ_NV3f0MMGXy5To",
       },
       {
-        label: "Xcel Energy — Minnesota Heat Pumps",
-        url: "https://mn.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
-      },
-      {
-        label: "CenterPoint Energy — MN Ducted ASHP Rebate",
+        label: "CenterPoint Energy — Ducted heat pump rebate",
         url: "https://www.centerpointenergy.com/en-us/savings-solutions/energy-efficiency/ducted-air-source-heat-pump",
       },
       {
-        label: "Minnesota Power — ASHP Rebates",
+        label: "Minnesota Power — Air-source heat pump rebates",
         url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
       },
       {
-        label: "Otter Tail Power — Heat Pump Rebates (choose your state)",
+        label: "Otter Tail Power — Heat pump rebates (choose your state)",
         url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/heat-pump/",
       },
       {
-        label: "Otter Tail Power — Appliance Rebates (heat pump water heater)",
-        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
+        label: "Rochester Public Utilities — 2026 heat pump and water heater application (PDF)",
+        url: "https://www.rpu.org/media/qr3nsdea/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf",
       },
       {
-        label: "Rochester Public Utilities — 2026 Heat Pump Rebates (PDF)",
-        url: "https://www.rpu.org/media/ak4jv05a/2026-electric-hvac-water-heating-equipment-rebate-application-fillable-form-final-uae.pdf",
-      },
-      {
-        label: "Austin and Owatonna Utilities — 2026 Heat Pump Rebates (PDF)",
-        url: "https://www.austinutilities.com/assetmanager/downloads/Rebate%20Forms/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf",
-      },
-      {
-        label: "Bright Energy Solutions — Find Your City Utility",
+        label: "Bright Energy Solutions — Find your city’s page",
         url: "https://www.brightenergysolutions.com/members",
       },
       {
-        label: "Bright Energy Solutions — Moorhead Home Rebates",
-        url: "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential",
-      },
-      {
-        label: "Connexus Energy — Heating and Cooling Rebates",
+        label: "Connexus Energy — Heating and cooling rebates",
         url: "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling",
       },
       {
-        label: "Dakota Electric — Energy Wise Rebates",
+        label: "Dakota Electric — Energy Wise rebates",
         url: "https://www.dakotaelectric.com/member-services/programs-rebates/for-your-home/energy-wise-rebates/",
       },
       {
-        label: "Dakota Electric — Air-Source Heat Pump Flyer, February 2026 (PDF)",
+        label: "Minnesota Department of Commerce — HEEHR (HEAR) amounts and rules",
+        url: "https://mn.gov/commerce/energy/consumer/energy-programs/heehr.jsp",
+      },
+      {
+        label: "Minnesota Department of Commerce — Residential heat pump rebate",
+        url: "https://mn.gov/commerce/energy/consumer/energy-programs/heat-pump.jsp",
+      },
+      {
+        label: "Minnesota Department of Commerce — Residential electrical panel upgrades",
+        url: "https://mn.gov/commerce/energy/consumer/energy-programs/residential-electrical-panel-upgrades.jsp",
+      },
+      {
+        label: "Minnesota Statutes — 216C.46, residential heat pump rebate program",
+        url: "https://www.revisor.mn.gov/statutes/cite/216C.46",
+      },
+      {
+        label: "Center for Energy and Environment — Inflation Reduction Act FAQ",
+        url: "https://www.mncee.org/inflation-reduction-act-faqs",
+      },
+      {
+        label: "U.S. Department of Energy — Program Notice 26-2 (May 29, 2026)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Xcel Energy — Minnesota heat pumps",
+        url: "https://mn.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
+      },
+      {
+        label: "Xcel Energy — Rebate applications",
+        url: "https://www.xcelenergy.com/digital_application",
+      },
+      {
+        label: "CenterPoint Energy — Ducted heat pump terms and conditions (PDF)",
+        url: "https://assets.centerpointenergy.com/api/public/content/mn-ducted-air-source-heat-pump-terms-and-conditions.pdf?v=565b2b8d",
+      },
+      {
+        label: "Minnesota Power — Rebate rules for contractors",
+        url: "https://www.mnpower.com/HvacPortal",
+      },
+      {
+        label: "Minnesota Power — Geothermal rebates",
+        url: "https://www.mnpower.com/ProgramsRebates/GSHPIncentivePackage",
+      },
+      {
+        label: "Minnesota Power — Air-to-water heat pump rebate",
+        url: "https://www.mnpower.com/ProgramsRebates/AirtoWaterHeatPumpRebate",
+      },
+      {
+        label: "Minnesota Power — Water heater rebate",
+        url: "https://www.mnpower.com/ProgramsRebates/WaterHeaterRebate",
+      },
+      {
+        label: "Minnesota Power — Heating and cooling rebate form (PDF)",
+        url: "https://minnesotapower.blob.core.windows.net/content/Content/Documents/HvacPortal/heating-and-cooling-system-rebate.pdf",
+      },
+      {
+        label: "Minnesota Power — New home rebates",
+        url: "https://mnpower.com/rnc",
+      },
+      {
+        label: "Otter Tail Power — 2026 Minnesota application (PDF)",
+        url: "https://www.otpco.com/media/otpco-rebates/982ebc9d-a7e1-4b87-b51a-a52936a4a23e/mn-customer-rebate-application-form-3053_2026-fillable-022026-update.pdf",
+      },
+      {
+        label: "Otter Tail Power — Appliance rebates (heat pump water heater)",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/energy-star/",
+      },
+      {
+        label: "Otter Tail Power — Electrical panel rebates",
+        url: "https://www.otpco.com/rebates-and-efficiency-programs/programs/electrical-panel-rebates/",
+      },
+      {
+        label: "Rochester Public Utilities — Home rebates",
+        url: "https://www.rpu.org/rebates-programs/conserve-save-rebates/residential-rebates/",
+      },
+      {
+        label: "Austin Utilities — 2026 heat pump and water heater application (PDF)",
+        url: "https://www.austinutilities.com/assetmanager/downloads/documents/pdf/Rebates/Residential/CS%20Electric%20HVAC%20and%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable20260717072034.pdf",
+      },
+      {
+        label: "Austin Utilities — 2026 water heater application (PDF)",
+        url: "https://www.austinutilities.com/assetmanager/downloads/documents/pdf/Rebates/Residential/CS%20Water%20Heating%20Equipment%20Rebate%20App%202026_fillable.pdf",
+      },
+      {
+        label: "Owatonna Public Utilities — 2026 heat pump and water heater application (PDF)",
+        url: "https://www.owatonnautilities.com/?file=CS-Electric-HVAC-and-Water-Heating-Equipment-Rebate-App-2026_fillable.pdf",
+      },
+      {
+        label: "Owatonna Public Utilities — 2026 water heater application (PDF)",
+        url: "https://www.owatonnautilities.com/?file=CS-Water-Heating-Equipment-Rebate-App-2026_fillable.pdf",
+      },
+      {
+        label: "Bright Energy Solutions — 2026 heating and cooling application (PDF)",
+        url: "https://www.brightenergysolutions.com/general-uploads/rebate-forms/2026_RES_HVAC_V5.0_2026-0101.pdf",
+      },
+      {
+        label: "Bright Energy Solutions — Moorhead home rebates",
+        url: "https://www.brightenergysolutions.com/members/moorhead-public-service-2?rebates=residential",
+      },
+      {
+        label: "Connexus Energy — Mini-split rebate",
+        url: "https://www.connexusenergy.com/residential/save-money-and-energy/rebates-and-programs/heating-and-cooling/ductless-ashp-rebate",
+      },
+      {
+        label: "Dakota Electric — Air-source heat pump flyer, February 2026 (PDF)",
         url: "https://www.dakotaelectric.com/wp-content/uploads/2023/12/Air-Source-Heat-Pump_0226.pdf",
       },
       {
@@ -416,47 +508,135 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.mvec.net/savings/rebates/",
       },
       {
-        label: "Wright-Hennepin — 2026 Rebates",
+        label: "Wright-Hennepin Electric — 2026 rebates",
         url: "https://www.whe.org/rebates",
       },
       {
-        label: "East Central Energy — Heating and Cooling Options",
-        url: "https://www.eastcentralenergy.com/heating-cooling-options",
+        label: "Stearns Electric — Heating and cooling rebates",
+        url: "https://www.stearnselectric.org/save-money-and-energy/energywise-rebates/heating-and-cooling-rebates/",
       },
       {
-        label: "Lake Country Power — Rates and Rebates",
+        label: "East Central Energy — Programs and rebates",
+        url: "https://www.eastcentralenergy.com/programs-rebates",
+      },
+      {
+        label: "East Central Energy — 2026 heat pump application (PDF)",
+        url: "https://www.eastcentralenergy.com/sites/default/files/documents/Energy%20Services/2026%20programs%20%26%20rebates/Residential%20ASHP%20Rebate%202026.pdf",
+      },
+      {
+        label: "Lake Country Power — Rates and rebates",
         url: "https://lakecountrypower.coop/rates-and-rebates",
       },
       {
-        label: "MiEnergy — 2026 HVAC Incentives (PDF)",
-        url: "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_HVAC.pdf",
+        label: "Crow Wing Power — Rebates",
+        url: "https://www.cwpower.com/rebates",
       },
       {
         label: "Lake Region Electric — Rebates",
         url: "https://lrec.coop/energy-services/rebates-loans-and-tax-credits/",
       },
       {
-        label: "MN Commerce — Save Energy Minnesota",
-        url: "https://mn.gov/commerce/energy/consumer/energy-programs/save-energy-mn.jsp",
+        label: "Shakopee Public Utilities — 2026 home rebates",
+        url: "https://shakopeeutilities.com/2026-residential-rebates/",
       },
       {
-        label: "MN Commerce — HEEHR (HEAR) amounts and rules",
-        url: "https://mn.gov/commerce/energy/consumer/energy-programs/heehr.jsp",
+        label: "Beltrami Electric — Rebates",
+        url: "https://www.beltramielectric.com/rebates",
       },
       {
-        label: "MN Commerce — Residential Heat Pump Rebate",
-        url: "https://mn.gov/commerce/energy/consumer/energy-programs/heat-pump.jsp",
+        label: "BENCO Electric — Heating and cooling",
+        url: "https://www.benco.org/heating-and-cooling",
       },
       {
-        label: "Minneapolis — Green Cost Share / Energy Rebates",
+        label: "Elk River Municipal Utilities — Heat pump rebates",
+        url: "https://www.ermumn.com/programs-rebates/residential-rebates/heat-pumps",
+      },
+      {
+        label: "Freeborn-Mower Electric — Heating and cooling rebate",
+        url: "https://fmec.coop/heating-and-cooling-rebate",
+      },
+      {
+        label: "Itasca-Mantrap Electric — Rebates",
+        url: "https://www.itasca-mantrap.com/rebates",
+      },
+      {
+        label: "MiEnergy Cooperative — 2026 heating and cooling application (PDF)",
+        url: "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_IncentiveForm-HVAC_V2.pdf",
+      },
+      {
+        label: "MiEnergy Cooperative — 2026 water heater application (PDF)",
+        url: "https://www.mienergy.coop/sites/default/files/pdf/Rebates/2026_WaterHeaters.pdf",
+      },
+      {
+        label: "Mille Lacs Energy — Rebates",
+        url: "https://www.mlecmn.net/energy-efficiency/rebates-incentives/",
+      },
+      {
+        label: "People’s Energy Cooperative — Rebates",
+        url: "https://peoplesenergy.coop/rebates",
+      },
+      {
+        label: "Runestone Electric — Home rebates",
+        url: "https://www.runestoneelectric.com/energy-wise-programs/residential-rebates/",
+      },
+      {
+        label: "Steele-Waseca Electric — Rebates",
+        url: "https://swce.coop/rebates",
+      },
+      {
+        label: "Wild Rice Electric — Rebates",
+        url: "https://www.wildriceelectric.com/money-saving-programs/rebates",
+      },
+      {
+        label: "Minnkota Power — 2026 electric rebate application (PDF)",
+        url: "https://cdn.prod.website-files.com/60ca27a96dea7767cea8bba6/6a6a15a797064aa45082ea29_Electric%20Rebates%20Application-2026-Fillable-REV.pdf",
+      },
+      {
+        label: "Chaska — Energy rebates",
+        url: "https://www.chaskamn.gov/280/Energy-Rebates",
+      },
+      {
+        label: "Minneapolis — Energy rebates",
         url: "https://www.minneapolismn.gov/government/programs-initiatives/environmental-programs/green-cost-share/energy-efficiency/energy-rebates/",
       },
       {
-        label: "CEE — Minneapolis 2026 Bonus Rebate Amounts (PDF)",
+        label: "Minneapolis — 2026 bonus rebate application (PDF)",
         url: "https://www.mncee.org/sites/default/files/2026-05/City%20of%20Minneapolis%20Supplemental%20Application_2026_Fillable%20Updated%205-7-2026.pdf",
       },
       {
-        label: "IRS 25C (expired)",
+        label: "Coon Rapids — Green Homes Program",
+        url: "https://www.coonrapidsmn.gov/1407/Green-Homes-Program",
+      },
+      {
+        label: "Hopkins — Rebate amounts and who qualifies",
+        url: "https://www.hopkinsmn.com/1152/HCSF-EligibilityRebate-Amounts",
+      },
+      {
+        label: "Hopkins — Grants and loans",
+        url: "https://www.hopkinsmn.com/1181/Grant-and-Loan-Opportunities",
+      },
+      {
+        label: "Northfield — Energy efficiency rebate",
+        url: "https://www.northfieldmn.gov/1531/Energy-Efficiency-Rebate",
+      },
+      {
+        label: "St. Louis Park — Climate Champions for homes",
+        url: "https://www.stlouisparkmn.gov/government/departments-divisions/sustainability/cost-share-programs/climate-champions/residential-homes",
+      },
+      {
+        label: "Minnesota Air Source Heat Pump Collaborative — City and utility rebates",
+        url: "https://www.mnashp.org/incentives-rates-financing",
+      },
+      {
+        label: "U.S. Department of Energy — How to apply for weatherization",
+        url: "https://www.energy.gov/cmei/scep/wap/how-apply-weatherization-assistance",
+      },
+      {
+        label: "ENERGY STAR — Design temperatures by county, 2019 edition (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit (ended)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
       },
     ],
@@ -3106,7 +3286,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "North Dakota",
     status: "limited",
     lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-27",
     summary:
       "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
     sources: [

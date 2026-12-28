@@ -575,7 +575,8 @@ export default function WisconsinPage() {
             <p className="text-sm text-blue-900">
               Wisconsin Xcel customers receive significantly lower incentives
               than Minnesota customers under the same utility. In Minnesota,
-              Xcel offers up to $2,000 for cold-climate heat pumps; in most of
+              Xcel offers up to $2,000 for cold-climate heat pumps, or $900 for a
+              ducted one if it supplies only the electricity; in most of
               Colorado, up to $1,500 per heating ton for homes with gas, propane
               or oil heat. Wisconsin
               Xcel customers receive only the standard Focus on Energy amounts
