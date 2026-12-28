@@ -1130,86 +1130,174 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "WA",
     stateName: "Washington",
     status: "open",
-    lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-28",
+    lastUpdated: "2026-12-28",
     summary:
-      "Washington has a state program, a federal program on the way, and utility rebates. The state HEAR program (Climate Commitment Act, ~$103.6M) is open for households at or below 150% AMI, with amounts set by local administrators. The federal HARP/HOMES rebates (up to $8,000) were approved on December 2, 2026, and applications are expected in February 2027. PSE pays $1,500, or up to $4,000 income-qualified, through a PSE Trade Ally or REP contractor. Pacific Power, several PUDs, and Inland Power & Light also pay rebates, including up to $3,300 at Chelan PUD, or $4,300 if income-qualified. Seattle's Clean Heat program pays $2,000 for oil-to-heat-pump conversions at any income, up to $6,000 with the moderate-income bonus (installations completed by May 30, 2027). Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Most Washington rebates come from the company that sends your electric or gas bill. PSE pays $1,500 for a heat pump, and up to $4,000 to replace gas heat if your income qualifies. Seattle City Light pays $1,250 or $1,500, Snohomish County PUD $1,800 or $2,500, Tacoma Power $1,000 or $2,000, Clark $500 to $1,250, and Pacific Power up to $2,500. Avista gives your contractor a discount of $300, $400 or $600. Many PUDs pay $600 to $1,560, and Chelan PUD pays up to $3,300. The state's HEAR money is open through local groups for incomes up to 150% of the area median. The federal HARP rebate, up to $8,000, is expected in February 2027. Federal tax credits ended December 31, 2025.",
     sources: [
-      {
-        label: "Puget Sound Energy — Home Heating Rebates",
-        url: "https://www.pse.com/en/rebates/heating",
-      },
-      {
-        label: "PSE — Heat pump upgrade rebate ($1,500 / $2,400)",
-        url: "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate",
-      },
-      {
-        label: "PSE — Gas to heat pump rebate ($4,000, income-qualified)",
-        url: "https://www.pse.com/en/rebates/heating/mi-heatpump",
-      },
-      {
-        label: "Seattle Clean Heat Program (oil-to-heat-pump rebates)",
-        url: "https://www.seattle.gov/environment/climate-change/buildings-and-energy/seattles-clean-heat-program",
-      },
-      {
-        label: "PSE — Doubled rebates for City of Lacey residents (closed)",
-        url: "https://www.pse.com/en/rebates/doubled-rebates-for-city-of-lacey-residents",
-      },
       {
         label: "WA Commerce — State HEAR Program (open)",
         url: "https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/hear/",
       },
       {
-        label: "WA Commerce — IRA Home Energy Rebates (HARP/HOMES)",
+        label: "WA Commerce — Federal HARP and HOMES rebates",
         url: "https://www.commerce.wa.gov/energy/clean-buildings/energy-incentives/ira-home-energy-rebates/",
       },
       {
-        label: "Spokane County — HEAR rebates",
-        url: "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H",
+        label: "Puget Sound Energy — Home heating rebates",
+        url: "https://www.pse.com/en/rebates/heating",
       },
       {
-        label: "Energy Smart Eastside — Boost Program (closed)",
-        url: "https://www.energysmarteastside.org/boost",
+        label: "Seattle City Light — Heat pump rebates",
+        url: "https://citylight.seattle.gov/heat-pump",
       },
       {
-        label: "Northwest Native Chamber — Vancouver HEAR",
-        url: "https://nwnc.org/hear/",
-      },
-      {
-        label: "Seattle HomeWise — Weatherization Program",
-        url: "https://www.seattle.gov/housing/homeowners/weatherization",
-      },
-      {
-        label: "WA Commerce — Weatherization",
-        url: "https://www.commerce.wa.gov/weatherization/",
+        label: "Snohomish County PUD — Heating rebates",
+        url: "https://www.snopud.com/save-energy/residential/rebates/heating/",
       },
       {
         label: "Avista — Heat pump discounts through contractors",
         url: "https://www.myavista.com/energy-savings/rebates-washington/hvac-and-water-heating-discounts",
       },
       {
+        label: "Avista — New manufactured home rebate",
+        url: "https://www.myavista.com/energy-savings/rebates-washington/single-family-energy-rebates-washington/washington-manufactured-home-rebate",
+      },
+      {
         label: "Clark Public Utilities — Heat pump program",
         url: "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-program/",
       },
       {
-        label: "Pacific Power — Washington Heat Pump Rebates",
+        label: "Tacoma Power — Heat pump rebates and loans",
+        url: "https://www.mytpu.org/ways-to-save/for-my-home/heating-cooling/heat-pump/",
+      },
+      {
+        label: "Pacific Power — Washington heat pump rebates",
         url: "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/heat-pumps-wa/",
       },
       {
-        label: "Pacific Power — Washington Heating and Cooling Rebates",
-        url: "https://wattsmartsavings.net/washington-residential/find-savings-heating-and-cooling/",
+        label: "PSE — Replacing electric heat with a heat pump",
+        url: "https://www.pse.com/en/rebates/heating/electric-resistance-to-air-source-heat-pump-conversion-rebate",
       },
       {
-        label: "Pacific Power — Washington Home Rebates",
-        url: "https://wattsmartsavings.net/washington-residential/",
+        label: "PSE — Replacing an old heat pump",
+        url: "https://www.pse.com/en/rebates/heating/heat-pump-to-heat-pump-upgrade-rebate",
+      },
+      {
+        label: "PSE — Heat pump with a gas furnace",
+        url: "https://www.pse.com/en/rebates/heating/hybrid-heat-pump",
+      },
+      {
+        label: "PSE — Replacing gas heat, income-qualified",
+        url: "https://www.pse.com/en/rebates/heating/mi-heatpump",
+      },
+      {
+        label: "PSE — Income-qualified gas replacement form (PDF)",
+        url: "https://www.pse.com/-/media/PDFs/REBATES/8614_IncomeQualifiedFuelSwitchingHeatPumpRebate.pdf",
+      },
+      {
+        label: "PSE — Manufactured home rebates",
+        url: "https://www.pse.com/en/rebates/manufactured-homes",
+      },
+      {
+        label: "PSE — Contractor discounts",
+        url: "https://www.pse.com/en/rebates/heating/midstream-customer",
+      },
+      {
+        label: "PSE — Heat pump water heaters",
+        url: "https://www.pse.com/en/rebates/water-heating/heat-pump-water-heater-rebate",
+      },
+      {
+        label: "PSE — Efficiency Boost",
+        url: "https://www.pse.com/en/rebates/efficiency-boost",
+      },
+      {
+        label: "Seattle City Light — Heat pump rebate requirements (PDF)",
+        url: "https://www.seattle.gov/documents/Departments/CityLight/iEnergy/HeatPumpRebate_ProgramRequirements.pdf",
+      },
+      {
+        label: "Seattle City Light — Contractor discounts and water heaters",
+        url: "https://www.seattle.gov/city-light/residential-services/home-energy-solutions/heating-and-cooling-your-home",
+      },
+      {
+        label: "Seattle City Light — Water heater rebate form",
+        url: "https://formstack.io/A152A",
+      },
+      {
+        label: "Seattle Clean Heat Program (oil-to-heat-pump rebates)",
+        url: "https://www.seattle.gov/environment/climate-change/buildings-and-energy/seattles-clean-heat-program",
+      },
+      {
+        label: "Seattle Clean Heat — Homeowner form (PDF)",
+        url: "https://www.seattle.gov/documents/Departments/OSE/Building%20Energy/Clean%20Heat/Homeowner%20Participation%20Form_2026.pdf",
+      },
+      {
+        label: "Seattle HomeWise — Weatherization Program",
+        url: "https://www.seattle.gov/housing/homeowners/weatherization",
+      },
+      {
+        label: "Energy Smart Eastside — Rebates",
+        url: "https://www.energysmarteastside.org/rebates",
+      },
+      {
+        label: "Energy Smart Eastside — Boost Program (closed)",
+        url: "https://www.energysmarteastside.org/boost",
+      },
+      {
+        label: "Energy Smart Eastside — Rental property rebates",
+        url: "https://www.energysmarteastside.org/rebates-rental",
+      },
+      {
+        label: "City of Shoreline — Energize Shoreline",
+        url: "https://www.shorelinewa.gov/goelectric",
+      },
+      {
+        label: "Northwest Native Chamber — Vancouver HEAR",
+        url: "https://nwnc.org/hear/",
+      },
+      {
+        label: "Snohomish County PUD — Installation standards 2026 (PDF)",
+        url: "https://www.snopud.com/wp-content/uploads/2021/08/HP-Specs_2026.pdf",
+      },
+      {
+        label: "Snohomish County PUD — Heat pump water heaters",
+        url: "https://www.snopud.com/save-energy/residential/rebates/heat-pump-water-heaters/",
+      },
+      {
+        label: "Snohomish County PUD — Installed water heater savings",
+        url: "https://www.snopud.com/save-energy/residential/rebates/installed-water-heater-savings/",
+      },
+      {
+        label: "Clark Public Utilities — Ductless heat pumps",
+        url: "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/ductless-heat-pump-program/",
+      },
+      {
+        label: "Clark Public Utilities — Heat pump water heaters",
+        url: "https://www.clarkpublicutilities.com/residential-customers/reduce-energy-waste-and-lower-your-bill/all-rebates-incentives/heat-pump-water-heater-program/",
+      },
+      {
+        label: "Tacoma Power — Program requirements, April 2026 (PDF)",
+        url: "https://www.mytpu.org/wp-content/uploads/5060-Requirements-Up-to-4.pdf",
+      },
+      {
+        label: "Tacoma Power — Heat pump water heaters",
+        url: "https://www.mytpu.org/ways-to-save/for-my-home/hybrid-water-heater/",
+      },
+      {
+        label: "Tacoma Power — Rental property loans",
+        url: "https://www.mytpu.org/ways-to-save/for-rental-property-owners/income-qualified-rental-property-incentives/",
+      },
+      {
+        label: "Pacific Power — Heat pump application (PDF)",
+        url: "https://wattsmartsavings.net/wp-content/uploads/PP26-18_WA-HES_HEAT_PUMP_App.pdf",
+      },
+      {
+        label: "Pacific Power — Heat pump water heaters",
+        url: "https://wattsmartsavings.net/washington-residential/find-savings-plumbing-and-water-heating/heat-pump-water-heaters/",
       },
       {
         label: "Pacific Power — Planned Changes for January 1, 2027 (PDF)",
         url: "https://wattsmartsavings.net/wp-content/uploads/Staff-Comments_WA-WSH-planned-modifications-for-01012027-eblast.pdf",
-      },
-      {
-        label: "Chelan PUD — Heat Pump Rebates",
-        url: "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates",
       },
       {
         label: "Benton PUD — Residential Rebates",
@@ -1224,12 +1312,52 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.clallampud.net/ways-to-save/rebates-incentives/residential/",
       },
       {
+        label: "Chelan PUD — Heat pump rebates",
+        url: "https://www.chelanpud.org/conservationhome/residential/heat-pump-rebates",
+      },
+      {
+        label: "Chelan PUD — Income-qualified rebates",
+        url: "https://www.chelanpud.org/conservationhome/residential/income-qualified-rebate-program",
+      },
+      {
+        label: "Chelan PUD — Heat pump water heaters",
+        url: "https://www.chelanpud.org/conservationhome/residential/heat-pump-water-heater-rebates",
+      },
+      {
         label: "Cowlitz PUD — Residential Efficiency Programs",
         url: "https://www.cowlitzpud.org/efficiency/residential-programs/residential-efficiency-programs/",
       },
       {
+        label: "Cowlitz PUD — Heat pump application (PDF)",
+        url: "https://www.cowlitzpud.org/wp-content/uploads/HVAC-Rebate-Application_Eff20260801.pdf",
+      },
+      {
+        label: "Cowlitz PUD — State HEAR program",
+        url: "http://www.cowlitzpud.org/hear-grant",
+      },
+      {
         label: "Grant PUD — Rebates",
         url: "https://www.grantpud.org/rebates",
+      },
+      {
+        label: "Franklin PUD — Rebates",
+        url: "https://www.franklinpud.com/programs-services/energy-efficiency/rebates-incentive-programs/",
+      },
+      {
+        label: "Grays Harbor PUD — Heating and cooling",
+        url: "https://www.ghpud.org/energy-efficiency/residential-programs/heating-cooling/",
+      },
+      {
+        label: "Inland Power & Light — Heat Pumps",
+        url: "https://www.inlandpower.com/heat-pumps",
+      },
+      {
+        label: "Inland Power & Light — State HEAR program",
+        url: "https://www.inlandpower.com/hear-program",
+      },
+      {
+        label: "Inland Power & Light — Hybrid Water Heaters",
+        url: "https://www.inlandpower.com/hybrid-water-heaters",
       },
       {
         label: "Lewis County PUD — Ducted Heat Pumps",
@@ -1244,24 +1372,72 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.lcpud.org/energy-efficiency/rebates/residential/heat-pump-water-heaters/",
       },
       {
+        label: "Lewis County PUD — Lower-income program (waitlist)",
+        url: "https://www.lcpud.org/energy-efficiency/income-qualified/",
+      },
+      {
+        label: "Mason County PUD 3 — Heat pumps",
+        url: "https://www.pud3.org/heat-pump-incentives/",
+      },
+      {
+        label: "Mason County PUD 3 — Ductless heat pumps",
+        url: "https://www.pud3.org/ductless-heat-pump-incentives/",
+      },
+      {
+        label: "Modern Electric Water Company — Rebates",
+        url: "https://directefficiency.com/modern-rebates/",
+      },
+      {
+        label: "Peninsula Light — Heat pumps",
+        url: "https://www.penlight.org/energy-efficiency/incentives/heat-pump-incentives/",
+      },
+      {
         label: "Pend Oreille PUD — Rebates and Incentives",
         url: "https://popud.org/your-account/save-energy-2/rebates-and-incentives",
       },
       {
-        label: "Inland Power & Light — Heat Pumps",
-        url: "https://www.inlandpower.com/heat-pumps",
+        label: "City of Richland — Rebates and programs",
+        url: "https://www.richlandwa.gov/departments/energy-services/energy-efficiency/residential-programs-and-rebates",
       },
       {
-        label: "Inland Power & Light — Hybrid Water Heaters",
-        url: "https://www.inlandpower.com/hybrid-water-heaters",
+        label: "City of Richland — Rebate checklist (PDF)",
+        url: "https://www.richlandwa.gov/home/showpublisheddocument/4026/639100481455170000",
+      },
+      {
+        label: "Cascade Natural Gas — Home rebates",
+        url: "https://www.cngc.com/energy-efficiency/residential-rebate-offerings/",
+      },
+      {
+        label: "NW Natural — Rebates and offers",
+        url: "https://www.nwnatural.com/ways-to-save/rebates-offers",
+      },
+      {
+        label: "Energy Trust of Oregon — Washington home incentives",
+        url: "https://energytrust.org/fact-sheets/washington-cash-incentives-single-family-homes",
+      },
+      {
+        label: "Spokane County — HEAR rebates",
+        url: "https://www.spokanecounty.gov/5727/Home-Electrification-Appliance-Rebates-H",
+      },
+      {
+        label: "WA Commerce — Weatherization",
+        url: "https://www.commerce.wa.gov/weatherization/",
+      },
+      {
+        label: "DOE Program Notice 26-2",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "ENERGY STAR — Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
       },
       {
         label: "IRS 25C (expired)",
         url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
       },
       {
-        label: "DOE Program Notice 26-2",
-        url: "https://www.energy.gov/documents/program-notice-26-2",
+        label: "IRS 25D (expired)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
       {
         label: "Ballotpedia News — Initiative 2066 ruling (September 2026)",
