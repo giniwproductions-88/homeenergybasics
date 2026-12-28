@@ -5506,18 +5506,22 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "KS",
     stateName: "Kansas",
     status: "limited",
-    lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-28",
+    lastUpdated: "2026-12-28",
     summary:
-      "Evergy offers $500\u2013$1,000 for air-source heat pumps under KEEIA. KEPCo co-ops add $300\u2013$600. Midwest Energy offers on-bill financing. No state tax credits or state rebates. Federal 25C/25D expired Dec 2025. Kansas\u2019s $105.6M IRA-funded HEAR/HOMES program has not launched.",
+      "Evergy pays $500\u2013$1,000 for a ducted heat pump in 2026, only to replace a heat pump, or a central air conditioner in a home with electric heat. Wheatland pays $50 per half ton. KEPCo lists $50\u2013$125 per half ton for its 17 member co-ops to pass on, so confirm with yours. Midwest Energy offers on-bill financing. Kansas\u2019s HEAR and HOMES rebates aren\u2019t open yet. Federal 25C/25D expired Dec 2025.",
     sources: [
       {
         label: "KCC \u2014 Kansas Home Rebates (HEAR/HOMES Status)",
         url: "https://www.kcc.ks.gov/kansas-energy-office/kansas-home-rebates",
       },
       {
-        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
-        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+        label: "Kansas Home Rebates \u2014 FAQ",
+        url: "https://kshomerebates.gov/faq/",
+      },
+      {
+        label: "Evergy \u2014 Heating and Cooling Rebates",
+        url: "https://www.evergy.com/ways-to-save/discounts-link/heating-and-cooling",
       },
       {
         label: "Evergy \u2014 Kansas Rebate Incentive Chart (PDF)",
@@ -5528,16 +5532,68 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.evergy.com/ways-to-save/discounts-link/heating-and-cooling/heat-pump",
       },
       {
-        label: "KEPCo \u2014 Energy Efficiency Rebate Program",
-        url: "https://www.kepco.org/energy-efficiency-rebate-program/",
+        label: "Evergy \u2014 Kansas Rebate Terms and Conditions (PDF)",
+        url: "https://www.evergy.com/-/media/documents/ways-to-save/discounts/kansas-hvac-terms-and-conditions.pdf",
+      },
+      {
+        label: "Evergy \u2014 Home Efficiency Financing",
+        url: "https://www.evergy.com/ways-to-save/discounts-link/heating-and-cooling/home-efficiency-financing",
+      },
+      {
+        label: "Kansas City BPU \u2014 2026 Budget Book (PDF)",
+        url: "https://bpu.com/wp-content/uploads/2026/08/2026-Budget-Book-Web.pdf",
       },
       {
         label: "Midwest Energy \u2014 How$mart Financing",
         url: "https://www.mwenergy.com/environmental/energy-efficiency/howsmart",
       },
       {
+        label: "Midwest Energy \u2014 How$mart Questions (PDF)",
+        url: "https://www.mwenergy.com/assets/uploads/pages/Howsmart_FAQs.pdf",
+      },
+      {
+        label: "Wheatland Electric \u2014 Rebates",
+        url: "https://www.weci.net/rebates",
+      },
+      {
+        label: "FreeState Electric \u2014 Rebates",
+        url: "https://freestate.coop/rebates",
+      },
+      {
+        label: "FreeState Electric \u2014 Time of Use Rate",
+        url: "https://freestate.coop/time-use",
+      },
+      {
+        label: "Caney Valley Electric \u2014 Rebates",
+        url: "https://caneyvalley.com/rebates",
+      },
+      {
+        label: "KEPCo \u2014 Energy Efficiency Rebate Program",
+        url: "https://www.kepco.org/energy-efficiency-rebate-program/",
+      },
+      {
+        label: "KEPCo \u2014 Member Co-ops",
+        url: "https://kepco.org/members",
+      },
+      {
         label: "KHRC \u2014 Weatherization Assistance Program",
         url: "https://kshousingcorp.org/weatherization-assistance/",
+      },
+      {
+        label: "KHRC \u2014 Weatherization Application (PDF)",
+        url: "https://kshousingcorp.org/wp-content/uploads/2024/06/Standardized-Weatherization-Application-2.23.26.pdf",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HEAR rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
+        label: "ENERGY STAR \u2014 Federal HOMES rebate limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (HEAR rule changes)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
