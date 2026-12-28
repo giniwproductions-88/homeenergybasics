@@ -429,7 +429,6 @@ export default function WhenNotToPage() {
               <p className="text-sm text-green-900">
                 In states like{" "}
                 <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">New York</Link>,{" "}
-                <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">Wisconsin</Link>,{" "}
                 <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">Maryland</Link>, and{" "}
                 <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">Rhode Island</Link>,{" "}
                 rebates cover $5,000–$15,000 of the installation cost. At those levels,

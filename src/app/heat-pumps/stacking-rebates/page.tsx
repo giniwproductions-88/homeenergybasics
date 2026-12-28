@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "What is the maximum amount of rebates you can stack?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The practical maximum varies by state, and by which programs a household can hold at once. New York, Wisconsin and Maryland run the deepest programs, but the combined figure depends on rules that differ by state \u2014 in New York, for example, the utility Clean Heat program and the income-qualified EmPower+ program cannot both pay for the same installed measure, so their caps do not add. Check the state guide for what actually combines. The general rule is that total incentives cannot exceed 100% of project cost. Most homeowners above 150% AMI can realistically stack $2,000\u2013$5,000.",
+        text: "The practical maximum varies by state, and by which programs a household can hold at once. New York and Maryland run the deepest programs, but the combined figure depends on rules that differ by state \u2014 in New York, for example, the utility Clean Heat program and the income-qualified EmPower+ program cannot both pay for the same installed measure, so their caps do not add. Check the state guide for what actually combines. The general rule is that total incentives cannot exceed 100% of project cost. Most homeowners above 150% AMI can realistically stack $2,000\u2013$5,000.",
       },
     },
     {
@@ -242,7 +242,7 @@ export default function StackingRebatesPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Some cities and counties add their own incentives on top. Ann Arbor&apos;s
-            A2ZERO adds <strong>$4,000–$5,500</strong>, Montgomery County&apos;s Electrify
+            A2ZERO paid <strong>$4,000–$5,500</strong> in a program year that ended June 30, 2026, Montgomery County&apos;s Electrify
             MC adds <strong>$2,500</strong>, and Minneapolis Green Cost Share paid up to{" "}
             <strong>$5,000</strong> toward a heat pump in its Green Zones in 2026. These are
             the most commonly overlooked layer.
@@ -305,22 +305,21 @@ export default function StackingRebatesPage() {
             <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">
               Wisconsin
             </Link>{" "}
-            — Below 80% AMI (Replacing Electric Heat)
+            — Below 80% AMI (Whole-Home HOMES Project)
           </h3>
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>HEAR heat pump rebate (100% coverage): <strong>up to $8,000</strong></li>
-              <li>HEAR for a water heater, panel and wiring: <strong>up to $6,000 more</strong> ($14,000 household cap)</li>
-              <li>Focus on Energy instant discount: <strong>$400–$900</strong></li>
+              <li>HOMES rebate for 35%+ energy savings (100% coverage): <strong>up to $10,000</strong></li>
+              <li>Focus on Energy instant discount (income-qualified): <strong>$600–$900</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$8,900 for the heat pump alone, up to ~$14,900 for full electrification
+              Total stacked: up to ~$10,900
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Out of pocket: potentially $0 (100% rule caps total at project cost)
+              Out of pocket on a $15,000 project: ~$4,100
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Wisconsin&apos;s HEAR page says HEAR and HOMES can&apos;t both pay for the same type of upgrade.
+              Note: Wisconsin&apos;s HEAR money is fully reserved. Ask an IRA Registered Contractor whether HOMES can take your project before you count on it.
             </p>
           </div>
 
@@ -381,16 +380,16 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>MiHER (HEAR) point-of-sale rebate: <strong>$8,000</strong></li>
-              <li>DTE Energy utility rebate: <strong>$150–$1,200</strong></li>
-              <li>Ann Arbor A2ZERO: <strong>$4,000–$5,500</strong></li>
+              <li>MiHER (HEAR): <strong>$0 for now</strong>. It stopped taking new home applications December 22, 2026, and expects to reopen in spring or early summer 2027</li>
+              <li>DTE Energy utility rebate: <strong>$150–$1,200</strong>, only when replacing electric heat</li>
+              <li>Ann Arbor A2ZERO: <strong>$0 for now</strong>. Its $4,000–$5,500 rebates were for a program year that ended June 30, 2026</li>
             </ul>
-            <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$12,200–$14,700
+            <p className="font-semibold text-gray-900 mt-2">
+              Total stacked today: $0–$1,200
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Ann Arbor is one of the best cities in the country for heat pump stacking
-              because the municipal program layers on top of state and utility.
+              If MiHER already approved your project, it&apos;s still supported during the pause. See the
+              Michigan guide for the December 31 and January 6 deadlines.
             </p>
           </div>
 
@@ -572,7 +571,7 @@ export default function StackingRebatesPage() {
               </p>
               <p className="text-sm text-amber-900">
                 City and county rebates are the most overlooked stacking layer. Programs
-                like Ann Arbor A2ZERO ($4,000–$5,500), Montgomery County Electrify MC
+                like Ann Arbor A2ZERO ($4,000–$5,500 in the year that ended June 30, 2026), Montgomery County Electrify MC
                 ($2,500), and Minneapolis Green Cost Share (up to $5,000 for a Green Zone
                 heat pump in 2026) can dramatically change the math. These are not listed in state or federal databases —
                 check with your city directly.
@@ -610,8 +609,8 @@ export default function StackingRebatesPage() {
                 ✓ Best candidates for deep stacking
               </p>
               <p className="text-sm text-green-900">
-                Households below 80% AMI in states with active HEAR programs (Michigan,
-                North Carolina, Arizona, and Indiana). These households
+                Households below 80% AMI in states with active HEAR programs (North
+                Carolina, Arizona, and Indiana). These households
                 can stack HEAR (100% coverage up to $8,000) + utility rebates + HOMES for
                 insulation work. Many can get a full system for $0–$2,000 out of pocket.
               </p>
@@ -821,8 +820,8 @@ export default function StackingRebatesPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR launches in more states</p>
               <p className="text-sm text-gray-600 mt-1">
-                As of June 2026, about a dozen states have launched HEAR. Many others
-                have federal funding but no open program yet. Each new launch adds an $8,000 stacking layer for
+                As of June 2026, about a dozen states have launched HEAR. Some of
+                those have since closed or paused, and many others have federal funding but no open program yet. Each new launch adds an $8,000 stacking layer for
                 income-qualifying households. Check your state guide for the latest status.
               </p>
             </div>
@@ -832,8 +831,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-gray-600 mt-1">
                 HEAR and HOMES are funded by the Inflation Reduction Act. The total
                 allocation is fixed — when a state&apos;s funds run out, the program
-                closes. States with high demand, such as Michigan, could exhaust funds
-                in 2026 or 2027. Colorado closed single-family HEAR in August 2026. The political environment around IRA funding continues
+                closes. Wisconsin&apos;s HEAR money is already fully reserved. Programs can also pause for other reasons. Michigan
+                stopped taking new home applications in December 2026 while it reviews and updates its program, and expects to reopen in spring or early summer 2027. Colorado closed single-family HEAR in August 2026. The political environment around IRA funding continues
                 to shift.
               </p>
             </div>

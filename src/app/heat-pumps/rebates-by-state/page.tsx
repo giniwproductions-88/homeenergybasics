@@ -40,8 +40,7 @@ const strongStates: StateTier[] = [
   { code: "MD", name: "Maryland", headlineAmount: "Up to $15,000", primaryProgram: "EmPOWER Maryland", note: "75% of electrification costs covered, to $15,000 — $10,000 at Potomac Edison, which adds $4,000 per unit via Switch-to-Electric." },
   { code: "RI", name: "Rhode Island", headlineAmount: "Up to $11,500", primaryProgram: "Clean Heat RI", note: "Covers up to 60% of heat pump costs. Strong per-capita program." },
   { code: "CO", name: "Colorado", headlineAmount: "$750–$7,500/ton", primaryProgram: "Xcel + state credit + DRCOG", note: "Xcel pays $1,500/ton for a cold-climate system in a home with gas, propane or oil heat, or $750/ton with electric heat. Its Mountain Energy Project pays $4,000 or $7,500/ton to replace gas equipment in seven mountain towns. Most Xcel payments are paused until 2027. The state tax credit takes at least $333 off, and Power Ahead pays $1,500 in the Denver area. HEAR is closed for single-family homes." },
-  { code: "WI", name: "Wisconsin", headlineAmount: "Up to $14,900", primaryProgram: "HEAR or HOMES + Focus on Energy", note: "First state to launch HOMES. HEAR and Focus on Energy stack." },
-  { code: "MI", name: "Michigan", headlineAmount: "Up to $8,000", primaryProgram: "MiHER (HEAR)", note: "Point-of-sale rebates for ≤150% AMI. Traverse City Light & Power pays up to $3,000 through December 31, 2026." },
+  { code: "WI", name: "Wisconsin", headlineAmount: "Up to $11,250", primaryProgram: "HOMES + Focus on Energy", note: "HEAR money is fully reserved. The top amount is for a home below 80% AMI that replaces propane heat and cuts energy use by 35% or more. Ask a registered contractor whether HOMES can take your project." },
   { code: "ME", name: "Maine", headlineAmount: "$1,000–$9,000", primaryProgram: "Efficiency Maine", note: "Well-funded through Triennial Plan VI ($529M). Income-tiered rebates." },
   { code: "MA", name: "Massachusetts", headlineAmount: "Up to $8,500", primaryProgram: "Mass Save", note: "Restructured rebates. R-410A excluded. $500 weatherization bonus." },
   { code: "NJ", name: "New Jersey", headlineAmount: "Up to $7,500+", primaryProgram: "Whole Home + utility rebates", note: "Cash-back plus 0% financing. Four utilities stack on top." },
@@ -56,6 +55,7 @@ const strongStates: StateTier[] = [
 ];
 
 const moderateStates: StateTier[] = [
+  { code: "MI", name: "Michigan", headlineAmount: "$150–$1,200", primaryProgram: "DTE, Consumers Energy", note: "MiHER stopped taking new home applications December 22, 2026, and expects to reopen in spring or early summer 2027. Traverse City Light & Power pays up to $3,000 through December 31, 2026." },
   { code: "OR", name: "Oregon", headlineAmount: "$800–$3,000", primaryProgram: "Energy Trust + ODOE HP3", note: "Energy Trust $800–$3,000; ODOE HP3 adds up to $2,000. No state tax credit (RETC expired 2017). HEAR/HOMES not yet launched." },
   { code: "CT", name: "Connecticut", headlineAmount: "$250–$1,000/ton", primaryProgram: "Energize CT", note: "Smart-E Loan at 1.99% APR on 5-year terms, August 1–December 31, 2026. HEAR funded but not available." },
   { code: "MN", name: "Minnesota", headlineAmount: "Up to $3,000", primaryProgram: "Xcel, Otter Tail", note: "Xcel up to $2,600 with its insulation bonus if it supplies your gas too, for work invoiced by December 31, 2026. Otter Tail up to $3,000 on a 3-ton system. HEAR and a $4,000 state rebate are expected in early 2027 for incomes below 80% of the area median." },
@@ -104,7 +104,7 @@ const faqJsonLd = {
       name: "Which states have the best heat pump rebates in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "New York, Maryland, Wisconsin, North Carolina, and Rhode Island offer the strongest heat pump rebates in 2026, with programs reaching $10,000 or more for qualifying households. The programs differ by state: Wisconsin stacks HEAR or HOMES with Focus on Energy, and North Carolina runs HEAR and HOMES through Energy Saver NC, while New York reaches those amounts through NYS Clean Heat and EmPower+, Maryland through EmPOWER Maryland, and Rhode Island through Clean Heat RI. Maryland has not launched HEAR or HOMES, and Rhode Island's HEAR does not cover heat pump HVAC.",
+        text: "New York, Maryland, Wisconsin, North Carolina, and Rhode Island offer the strongest heat pump rebates in 2026, with programs reaching $10,000 or more for qualifying households. The programs differ by state: Wisconsin can combine HOMES with Focus on Energy if a registered contractor confirms HOMES can take the project (its HEAR money is fully reserved), and North Carolina runs HEAR and HOMES through Energy Saver NC, while New York reaches those amounts through NYS Clean Heat and EmPower+, Maryland through EmPOWER Maryland, and Rhode Island through Clean Heat RI. Maryland has not launched HEAR or HOMES, and Rhode Island's HEAR does not cover heat pump HVAC.",
       },
     },
     {
@@ -120,7 +120,7 @@ const faqJsonLd = {
       name: "What is the HEAR program and which states have it?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and New Hampshire. Washington runs a separate, state-funded HEAR program. Two early launchers have since cut back: Colorado closed single-family HEAR statewide in August 2026, and Georgia's HEAR now covers only electrical wiring and panel upgrades. Many other states have received funding but have not launched consumer-facing programs.",
+        text: "HEAR (Home Electrification and Appliance Rebates) is a federally funded, state-administered rebate program offering up to $8,000 per heat pump for income-qualifying households (below 150% of Area Median Income). About a dozen states have launched HEAR programs, including Wisconsin, Michigan, North Carolina, Indiana, Arizona, and New Hampshire. Washington runs a separate, state-funded HEAR program. Four have since cut back: Wisconsin's HEAR money is fully reserved, Michigan stopped taking new home applications in December 2026 and expects to reopen in spring or early summer 2027, Colorado closed single-family HEAR statewide in August 2026, and Georgia's HEAR now covers only electrical wiring and panel upgrades. Many other states have received funding but have not launched consumer-facing programs.",
       },
     },
     {
@@ -252,7 +252,7 @@ export default function RebatesByStatePage() {
 
           <div className="bg-white border border-gray-200 rounded-lg p-5">
             <p className="text-gray-700 leading-relaxed">
-              <strong>Highest rebates:</strong> New York, Maryland, Wisconsin,
+              <strong>Highest rebates:</strong> New York, Maryland,
               New Hampshire, Rhode Island, and North Carolina — all offer $10,000+ for
               income-qualifying households through stacked programs.{" "}
               <strong>Lowest incentives:</strong> Ohio, Idaho, South Dakota, and states
@@ -281,10 +281,10 @@ export default function RebatesByStatePage() {
               { rank: 1, code: "nc", name: "North Carolina", amount: "Up to $16,000", detail: "Energy Saver NC (HEAR + HOMES) + Duke Energy" },
               { rank: 2, code: "ga", name: "Georgia", amount: "Up to $16,000", detail: "HER whole-home + Georgia Power" },
               { rank: 3, code: "md", name: "Maryland", amount: "Up to $15,000", detail: "EmPOWER whole-home at BGE, Pepco, Delmarva and SMECO (75% of costs)" },
-              { rank: 4, code: "wi", name: "Wisconsin", amount: "Up to $14,900", detail: "HEAR or HOMES + Focus on Energy (first state to launch HOMES)" },
-              { rank: 5, code: "ny", name: "New York", amount: "Up to $14,000", detail: "Clean Heat + EmPower+ + HEAR + geothermal credit" },
-              { rank: 6, code: "nh", name: "New Hampshire", amount: "Up to $14,000", detail: "Energy Saver NH (HEAR) + NHSaves" },
-              { rank: 7, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
+              { rank: 4, code: "ny", name: "New York", amount: "Up to $14,000", detail: "Clean Heat + EmPower+ + HEAR + geothermal credit" },
+              { rank: 5, code: "nh", name: "New Hampshire", amount: "Up to $14,000", detail: "Energy Saver NH (HEAR) + NHSaves" },
+              { rank: 6, code: "ri", name: "Rhode Island", amount: "Up to $11,500", detail: "Clean Heat RI (60% of costs) + RI Energy rebates" },
+              { rank: 7, code: "wi", name: "Wisconsin", amount: "Up to $11,250", detail: "HOMES + Focus on Energy (HEAR is fully reserved; ask a contractor whether HOMES can take your project)" },
               { rank: 8, code: "dc", name: "Washington DC", amount: "Up to $9,800", detail: "DCSEU electrification + AHEP for low-income" },
               { rank: 9, code: "me", name: "Maine", amount: "$1,000–$9,000", detail: "Efficiency Maine (Triennial Plan VI, $529M funded)" },
               { rank: 10, code: "ma", name: "Massachusetts", amount: "Up to $8,500", detail: "Mass Save whole-home rebate + 0% HEAT Loan" },
@@ -312,10 +312,10 @@ export default function RebatesByStatePage() {
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Close runners-up</p>
             <p className="text-sm text-blue-900">
-              <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">New Jersey</Link>,{" "}
-              <Link href="/heat-pumps/states/mi" className="text-brand-600 hover:underline">Michigan</Link>, and{" "}
+              <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">New Jersey</Link>{" "}
+              and{" "}
               <Link href="/heat-pumps/states/vt" className="text-brand-600 hover:underline">Vermont</Link>{" "}
-              all offer $7,000–$8,500 in realistic rebates and could move higher as
+              both offer $7,000–$8,500 in realistic rebates and could move higher as
               programs expand.
             </p>
           </div>
@@ -369,7 +369,8 @@ export default function RebatesByStatePage() {
             cover <strong>$5,000 or more</strong> of a heat pump installation for qualifying
             homeowners. Most have launched IRA-funded HEAR or HOMES rebates, have strong
             state-administered programs, or both. Income-qualified households (below 80%
-            AMI) often qualify for the highest amounts.
+            AMI) often qualify for the highest amounts. In Wisconsin, ask a registered
+            contractor whether HOMES can take your project before you count on its amount.
           </p>
 
           <TierTable states={strongStates} id="strong-states" />
@@ -377,7 +378,7 @@ export default function RebatesByStatePage() {
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best overall programs</p>
             <p className="text-sm text-green-900">
-              New York, Maryland, and Wisconsin stand out for having the deepest
+              New York and Maryland stand out for having the deepest
               stacking — multiple program layers that combine to cover a large share of
               project costs. Income-qualified households in these states can often get a
               heat pump system for <strong>$2,000–$5,000 out of pocket</strong> on a
@@ -469,7 +470,8 @@ export default function RebatesByStatePage() {
                 This is the single biggest factor. States that have launched IRA-funded HEAR
                 programs offer up to <strong>$8,000 per heat pump</strong> for households below
                 150% AMI. HOMES adds up to <strong>$4,000–$10,000</strong> for whole-home
-                projects. About a dozen states have active programs. The rest have
+                projects. About a dozen states have launched programs, though Wisconsin&apos;s HEAR
+                money is fully reserved and Michigan is paused for new home applications. The rest have
                 funding that hasn&apos;t reached homeowners yet — some by choice, some waiting for federal approval.
               </p>
             </div>

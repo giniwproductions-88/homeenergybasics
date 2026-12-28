@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Michigan Heat Pump Rebates 2026: Up to $8,000 MiHER + Utility Programs | Home Energy Basics",
+    "Michigan Heat Pump Rebates 2026: MiHER Paused, Utility Rebates | Home Energy Basics",
   description:
-    "MiHER offers up to $8,000 for heat pumps (income-qualified; Detroit & Warren District intake paused). DTE and Consumers Energy add $150\u2013$1,200. Federal credits ended.",
+    "MiHER stopped taking new home applications on December 22, 2026, and expects to reopen in spring or early summer 2027. DTE and Consumers Energy add $150\u2013$1,200. Federal credits ended.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/mi",
   },
   openGraph: {
     title: "Michigan Heat Pump Rebates 2026",
     description:
-      "MiHER HEAR rebates up to $8,000 + utility rebates from DTE, Consumers Energy, TCLP, and more \u2014 the complete guide to Michigan heat pump incentives after federal credits expired.",
+      "MiHER is paused for new home applications. See utility rebates from DTE, Consumers Energy, TCLP, and more, and what to do if you already applied.",
     url: "https://homeenergybasics.com/heat-pumps/states/mi",
     type: "article",
     publishedTime: "2026-03-22T22:05:30-05:00",
@@ -48,7 +48,7 @@ export default function MichiganPage() {
         name: "What heat pump rebates are available in Michigan in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Michigan\u2019s main heat pump rebate is the MiHER HEAR program, which offers up to $8,000 for a heat pump at point of sale for households at or below 150% of Area Median Income. Utility rebates add $150\u2013$1,200 from the major utilities: DTE Energy offers $150\u2013$1,200, Consumers Energy offers $300\u2013$350, and Lansing BWL offers $200\u2013$600. Traverse City Light & Power pays up to $3,000 per heat pump system through December 31, 2026. The federal Section 25C tax credit expired December 31, 2025.",
+          text: "Right now, utility rebates. DTE Energy offers $150\u2013$1,200, Consumers Energy offers $300\u2013$350, and Lansing BWL offers $200\u2013$600. Traverse City Light & Power pays up to $3,000 per heat pump system through December 31, 2026. The state\u2019s MiHER program, which offered up to $8,000 for a heat pump, stopped taking new home applications at 5 PM on December 22, 2026. The state expects to reopen it in spring or early summer 2027. The federal Section 25C tax credit expired December 31, 2025.",
         },
       },
       {
@@ -56,7 +56,7 @@ export default function MichiganPage() {
         name: "Is the Michigan MiHER program still open?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, with two important restrictions as of August 2026. EGLE states that applications are currently open to low- to moderate-income households only (at or below 150% of Area Median Income), and new income-qualified applications for properties in the EGLE Detroit and Warren Districts are temporarily suspended while the program reviews current applications and funding capacity. Elsewhere in Michigan, income-qualified households can apply. MiHER includes both HEAR (appliance-specific rebates) and HOMES (whole-home performance rebates), with $210 million in total funding.",
+          text: "No, not for new home applications. MiHER stopped taking them at 5 PM on December 22, 2026, and the state expects to reopen in spring or early summer 2027. If you already applied, send all your income papers by December 31, 2026. The program\u2019s help center says applications not approved by then will be closed, and you can reapply after it reopens. The state\u2019s own questions page says they\u2019ll be held instead, so call 855-510-7080 to ask. If your income is already approved, your contractor can send in a project proposal through January 6, 2027, but don\u2019t start work until the program approves it. Approved projects are still supported.",
         },
       },
       {
@@ -64,7 +64,7 @@ export default function MichiganPage() {
         name: "Can I get a heat pump rebate if I heat with natural gas in Michigan?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Not from the big utilities. DTE Energy restricts heat pump rebates to electric customers replacing existing electric heating. Consumers Energy is stricter still: its ducted air-source and ground-source rebates require replacement of an existing heat pump, and only its mini-split rebate allows replacing any primary electric heat system. Neither covers gas-to-electric conversions. MiHER HEAR does not fill that gap either: DOE Program Notice 26-2, effective May 29, 2026, removed fuel-switching upgrades from HEAR, which now covers only upgrades from existing electric equipment. Gas- and propane-heated households should look to HOMES, which remains fuel-neutral. Ann Arbor\u2019s A2ZERO program also covered gas-to-electric conversions in its 2025\u20132026 year, which closed June 30, 2026, with renewal planned.",
+          text: "Not from the big utilities. DTE Energy restricts heat pump rebates to electric customers replacing existing electric heating. Consumers Energy is stricter still: its ducted air-source and ground-source rebates require replacement of an existing heat pump, and only its mini-split rebate allows replacing any primary electric heat system. Neither covers gas-to-electric conversions. MiHER HEAR does not fill that gap either: DOE Program Notice 26-2, effective May 29, 2026, removed fuel-switching upgrades from HEAR, which now covers only upgrades from existing electric equipment. MiHER\u2019s HOMES rebates don\u2019t have that limit, but MiHER isn\u2019t taking new home applications until it reopens, expected in spring or early summer 2027. Ann Arbor\u2019s A2ZERO program also covered gas-to-electric conversions in its 2025\u20132026 year, which closed June 30, 2026, with renewal planned.",
         },
       },
       {
@@ -80,7 +80,7 @@ export default function MichiganPage() {
         name: "Can I stack Michigan heat pump rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Utility rebates, MiHER (HEAR or HOMES), and local programs like Ann Arbor\u2019s A2ZERO draw from different funding sources and can stack. The key constraint is that HOMES and HEAR cannot cover the same individual measure. When A2ZERO\u2019s 2025\u20132026 year was open, a low-income Ann Arbor household could combine HEAR ($8,000) + A2ZERO ($5,500) + DTE ($1,200) for over $14,000 toward a cold-climate system; with A2ZERO between program years as of July 2026, the live stack is HEAR plus a utility rebate where eligible.",
+          text: "Yes. Utility rebates, MiHER (HEAR or HOMES), and local programs like Ann Arbor\u2019s A2ZERO draw from different funding sources and can stack. The key constraint is that HOMES and HEAR cannot cover the same individual measure. When A2ZERO\u2019s 2025\u20132026 year was open, a low-income Ann Arbor household could combine HEAR ($8,000) + A2ZERO ($5,500) + DTE ($1,200) for over $14,000 toward a cold-climate system; with A2ZERO between program years as of July 2026 and MiHER closed to new home applications since December 22, 2026, a new project can count only on a utility rebate where eligible.",
         },
       },
       {
@@ -112,11 +112,11 @@ export default function MichiganPage() {
             Michigan Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal tax credits are gone, but Michigan&apos;s <strong>$210 million</strong> MiHER
-            program offers up to <strong>$8,000</strong> per heat pump for income-qualified
-            households — with applications currently limited to low- to moderate-income
-            households, and new income-qualified applications paused in the EGLE Detroit
-            and Warren Districts. Utility rebates add <strong>$150–$1,200</strong> from DTE and Consumers
+            Federal tax credits are gone, and Michigan&apos;s MiHER program stopped taking
+            new home applications on <strong>December 22, 2026</strong>. The state expects to
+            reopen it in spring or early summer 2027. If you already applied, you have
+            deadlines coming up, starting December 31.
+            Utility rebates pay <strong>$150–$1,200</strong> from DTE and Consumers
             Energy. This guide covers all major Michigan heat pump incentives available
             in 2026, including MiHER HEAR and HOMES, utility rebates from DTE, Consumers
             Energy, TCLP, and BWL, plus Ann Arbor&apos;s A2ZERO program. Here&apos;s
@@ -147,22 +147,22 @@ export default function MichiganPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The Short Version</h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ MiHER HEAR Rebates</p>
-              <p className="text-sm text-green-900">
-                Up to <strong>$8,000</strong> per heat pump at point of sale for households
-                ≤150% AMI. Enhanced rebates (100% of costs) for ≤80% AMI. Since 26-2,
-                covers upgrades from existing electric equipment only. <strong>$14,000</strong> total household cap.
-                As of August 2026, applications are open to low- to moderate-income households
-                only, and new income-qualified applications are paused in the EGLE Detroit
-                and Warren Districts.
+            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
+              <p className="font-semibold text-red-800 mb-1">✗ MiHER: Paused for New Home Applications</p>
+              <p className="text-sm text-red-900">
+                No new home applications since 5 PM on <strong>December 22, 2026</strong>. The
+                state expects to reopen in spring or early summer 2027. Already applied? Send
+                all income papers by <strong>December 31, 2026</strong>. If your income
+                is already approved, your contractor can send a project proposal through{" "}
+                <strong>January 6, 2027</strong>. Don&apos;t start
+                work before you&apos;re approved.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates</p>
               <p className="text-sm text-green-900">
                 DTE Energy up to <strong>$1,200</strong>. Consumers Energy <strong>$300–$350</strong>.
-                BWL up to <strong>$600</strong>. All stack with MiHER. TCLP in Traverse City pays up
+                BWL up to <strong>$600</strong>. TCLP in Traverse City pays up
                 to <strong>$3,000</strong> per system through December 31, 2026. Ann Arbor
                 A2ZERO&apos;s <strong>$4,000–$5,500</strong> belongs to a 2025–26 program year that
                 ended June 30, 2026 — a new schedule was pending as of July 2026.
@@ -171,11 +171,10 @@ export default function MichiganPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
               <p className="text-sm text-green-900">
-                Up to ~$9,200 today for income-qualified households (HEAR $8,000 + DTE
-                $1,200 where eligible). Households above 150% AMI are currently limited
-                to utility rebates ($150–$1,200, and only when replacing existing electric
-                heat). If A2ZERO renews at prior levels, low-income Ann Arbor stacks can
-                again reach ~$14,700.
+                For a new project today, utility rebates only: <strong>$150–$1,200</strong> from
+                DTE or Consumers Energy, and only when replacing existing electric heat. TCLP
+                pays up to $3,000 through December 31, 2026. If MiHER already approved your
+                project, HEAR (up to $8,000) plus DTE ($1,200) could reach ~$9,200.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -196,7 +195,8 @@ export default function MichiganPage() {
                 Since most Michigan homes heat with gas, that leaves those households
                 without a utility route &mdash; and HEAR is no longer an alternative,
                 because 26-2 removed fuel-switching upgrades. MiHER&apos;s HOMES
-                component remains fuel-neutral.
+                rebates don&apos;t have that limit, but MiHER is paused for new home
+                applications.
               </p>
             </div>
           </div>
@@ -243,29 +243,50 @@ export default function MichiganPage() {
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">⚠ Current Application Status (August 2026)</p>
-            <p className="text-sm text-amber-900">
-              EGLE states that applications are currently open to <strong>low- to
-              moderate-income households only</strong> — households above 150% AMI cannot
-              currently apply. In addition, new income-qualified applications for
-              properties in the <strong>EGLE Detroit and Warren Districts</strong> are
-              temporarily suspended while the program reviews current applications and
-              funding capacity; the program says the pauses keep MiHER funds balanced
-              across Michigan and within each district&apos;s funding limits. Applications already submitted
-              continue to be processed, and applicants whose applications expire during
-              the suspension will be permitted to reapply once intake reopens.
-            </p>
+            <p className="font-semibold text-amber-800 mb-1">⚠ MiHER Is Paused for New Home Applications</p>
+            <ul className="text-sm text-amber-900 space-y-2">
+              <li>
+                <strong>Haven&apos;t applied:</strong> MiHER stopped taking new home applications
+                at 5 PM on December 22, 2026. You can apply once it reopens. The state expects
+                that in spring or early summer 2027.
+              </li>
+              <li>
+                <strong>Already applied:</strong> send all required income papers by December 31,
+                2026. The program&apos;s help center says applications not approved by then will be
+                closed, and you can reapply after it reopens. The state&apos;s own questions
+                page says they&apos;ll be held until the program reopens instead. Call 855-510-7080
+                to ask which applies to you.
+              </li>
+              <li>
+                <strong>Income approved, but no contractor yet:</strong> your approval stays valid
+                until its expiration date. You may need to send new income papers when MiHER
+                reopens.
+              </li>
+              <li>
+                <strong>Have a contractor, but no project proposal sent:</strong> your contractor
+                can send new proposals through January 6, 2027. Your income approval has to be
+                valid. Don&apos;t start work until the program approves the project. The state
+                expects to finish these reviews by the end of February 2027.
+              </li>
+              <li>
+                <strong>Approved or underway:</strong> your project is still supported during the
+                pause. Stay in touch with your contractor. They have to send payment papers by March 5,
+                2027, to be paid during the pause.
+              </li>
+            </ul>
           </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
             HEAR (Home Electrification and Appliance Rebates)
           </h3>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Point-of-sale rebates applied as a discount at installation
+            These are the amounts and rules from before the pause. They could change
+            when MiHER reopens. HEAR rebates are applied as a discount at installation
             through approved MiHER contractors. Under DOE Program Notice 26-2,
             effective May 29, 2026, HEAR supports upgrades from existing electric
-            equipment to more efficient electric equipment, plus new construction
-            &mdash; not fuel-switching from gas or propane. Rebate income
+            equipment to more efficient electric equipment, not fuel-switching from
+            gas or propane. The state says new construction isn&apos;t eligible for
+            MiHER. Rebate income
             is not taxable per IRS Announcement 2024-19.
           </p>
 
@@ -336,23 +357,24 @@ export default function MichiganPage() {
                 <tr className="border-b">
                   <td className="p-3">&gt;150% AMI</td>
                   <td className="p-3 text-gray-500">Not eligible for HEAR</td>
-                  <td className="p-3 text-gray-500">No — and cannot currently apply to MiHER at all (as of August 2026)</td>
+                  <td className="p-3 text-gray-500">No</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-6">
             All work must be pre-approved and performed by an approved MiHER
-            contractor. Retroactive claims are not accepted.
+            contractor. HEAR can&apos;t pay for work that&apos;s already done.
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ Common Mistake: Pre-Approval Is Required</p>
             <p className="text-sm text-amber-900">
-              MiHER does not accept retroactive claims. Your project must be
-              pre-approved before installation starts. If you install a heat pump
-              before getting MiHER approval, you cannot receive the rebate after the
-              fact — even if you would have qualified.
+              If you install a heat pump before MiHER approves the project, you can&apos;t
+              get the HEAR rebate afterward, even if you would have qualified. HOMES is
+              different: the state says it can apply to projects that began on or after
+              August 16, 2022, if they meet every program rule. Don&apos;t count on that.
+              Get approval before work starts.
             </p>
           </div>
 
@@ -361,9 +383,9 @@ export default function MichiganPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             Whole-home performance approach. Rebates scale with modeled energy savings.
-            HOMES was designed to serve all income levels, but as of August 2026 EGLE is
-            accepting MiHER applications from low- to moderate-income households only —
-            so households above 150% AMI cannot currently access HOMES either.
+            HOMES was designed to serve all income levels, but before the pause MiHER was
+            taking applications from low- to moderate-income households only. No one can send
+            in a new home application until MiHER reopens.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -413,7 +435,8 @@ export default function MichiganPage() {
             (only its mini-split rebate allows replacing any primary electric heat
             system). Since most Michigan homes heat with natural gas, those households
             have no utility route &mdash; and since 26-2, no HEAR route either;
-            MiHER&apos;s HOMES component is the fuel-neutral option.
+            MiHER&apos;s HOMES rebates don&apos;t have that limit, but MiHER is paused for new
+            home applications.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
@@ -656,15 +679,15 @@ export default function MichiganPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebates, MiHER (HOMES/HEAR), and A2ZERO draw from different funding sources and can stack. The key constraint: HOMES and HEAR cannot cover the same measure. Two program-status caveats shape every scenario as of August 2026: MiHER applications are open to low- to moderate-income households only (with new income-qualified applications paused in the EGLE Detroit and Warren Districts), and A2ZERO is between program years. Scenario: <strong>$17,500</strong> whole-home ducted cold-climate ASHP installation.
+            Utility rebates, MiHER (HOMES/HEAR), and A2ZERO draw from different funding sources and can stack. The key constraint: HOMES and HEAR cannot cover the same measure. Two things limit every example right now: MiHER isn&apos;t taking new home applications until it reopens, expected in spring or early summer 2027, and A2ZERO was between program years as of July 2026. Scenario: <strong>$17,500</strong> whole-home ducted cold-climate ASHP installation.
           </p>
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Utility Only (for now)</p>
+              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Utility Only</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>HEAR: not eligible</li>
-                <li>HOMES: not currently available — MiHER applications are limited to ≤150% AMI households as of August 2026</li>
+                <li>HOMES: not available while MiHER is paused</li>
                 <li>Utility rebate: $150–$1,200 (DTE, only when replacing existing electric heating; Consumers only when replacing an existing heat pump or, for mini-splits, electric heat)</li>
                 <li>Federal 25C/25D: $0 (expired)</li>
               </ul>
@@ -682,37 +705,37 @@ export default function MichiganPage() {
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">80–150% AMI — HEAR + Utility (the live stack)</p>
+              <p className="font-semibold text-green-800 mb-2">80–150% AMI — Utility Only While MiHER Is Paused</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>HEAR heat pump rebate: up to $8,000 (new applications paused in the EGLE Detroit and Warren Districts)</li>
+                <li>HEAR: no new home applications. Up to $8,000 only if MiHER approves your project before it reopens</li>
                 <li>DTE or Consumers rebate: $150–$1,200 where the replacement rules above are met</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,000–$9,200</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum at DTE or Consumers Energy: $0–$1,200 for a new project; ~$9,200 with an approved HEAR project</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Below 80% AMI in Ann Arbor — Best Case (when A2ZERO reopens)</p>
+              <p className="font-semibold text-gray-900 mb-2">Below 80% AMI in Ann Arbor — If MiHER and A2ZERO Both Reopen</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>HEAR heat pump rebate: up to $8,000 (up to 100% of approved costs at this income tier)</li>
+                <li>HEAR: no new home applications. It paid up to $8,000 before the pause (up to 100% of approved costs at this income tier)</li>
                 <li>A2ZERO (income-qualified, $5,500 in 2025–26): between program years</li>
                 <li>DTE rebate: up to $1,200 (electric-heat replacements only)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum today: ~$9,200; ~$14,700 if A2ZERO renews at prior levels</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum today: $0–$1,200; ~$14,700 if both reopen at their old amounts</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
             <p className="text-sm text-gray-700">
-              On a <strong>$17,500</strong> project as of August 2026: <strong>roughly $8,300 (income-qualified with HEAR $8,000 + DTE $1,200) up to the full $17,500 (above 150% AMI in a gas-heated home, where no rebate currently applies)</strong>. Qualifying households (≤150% AMI, outside the paused Detroit and Warren Districts) upgrading existing electric equipment will see up to $8,000 in MiHER HEAR incentives on the heat pump itself — and households ≤80% AMI can have up to 100% of approved costs covered within HEAR&apos;s caps. If A2ZERO reopens at prior levels, low-income Ann Arbor out-of-pocket can fall to ~$2,800. The loss of the $2,000 Section 25C credit is most acutely felt by households above 150% AMI, who currently have no MiHER path at all. No state tax credit exists for air-source heat pumps in Michigan.
+              On a <strong>$17,500</strong> project started today: <strong>about $16,300 (a DTE customer replacing electric heat, with the $1,200 rebate) up to the full $17,500 (a gas-heated home, where neither DTE nor Consumers Energy pays)</strong>. If MiHER approves your project during the pause, HEAR&apos;s $8,000 plus DTE&apos;s $1,200 would bring it to about $8,300. If MiHER and A2ZERO both reopen at their old amounts, a low-income Ann Arbor home could pay about $2,800. The loss of the $2,000 Section 25C credit is most acutely felt by households above 150% AMI, who can&apos;t get HEAR even when MiHER is open. No state tax credit exists for air-source heat pumps in Michigan.
             </p>
           </div>
 
           <p className="text-sm text-gray-500">
             The 25C loss adds ~$2,000 to out-of-pocket for above-150% AMI households.
             HOMES was designed to partially offset this for whole-home projects achieving
-            35%+ energy savings, but is not currently open to that income group while
-            MiHER intake is limited to low- to moderate-income households.
+            35%+ energy savings, but MiHER wasn&apos;t taking applications from that income
+            group before the pause, and it isn&apos;t taking new home applications now.
           </p>
         </div>
       </section>
@@ -735,7 +758,7 @@ export default function MichiganPage() {
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Heat Pumps in Michigan</p>
             <p className="text-sm text-green-900">
-              Households ≤150% AMI who qualify for MiHER HEAR (up to $8,000), outside the paused EGLE Detroit and Warren Districts. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens, who can stack A2ZERO + MiHER + DTE. TCLP customers in Traverse City, who can get up to $3,000 per system through December 31, 2026. Low-income households who may qualify for both WAP and HEAR.
+              DTE electric customers replacing electric heat, who can get up to $1,200. Households whose MiHER project is already approved. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens. TCLP customers in Traverse City, who can get up to $3,000 per system through December 31, 2026. Low-income households who may qualify for WAP. If you can wait, MiHER is expected to reopen in spring or early summer 2027.
             </p>
           </div>
         </div>
@@ -803,22 +826,22 @@ export default function MichiganPage() {
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
-                <p className="font-semibold text-gray-900">Check your income eligibility</p>
-                <p className="text-sm text-gray-700">HEAR requires ≤150% AMI. Enhanced rebates at ≤80% AMI. Use your household size and county to determine your AMI level. As of August 2026, MiHER applications are open to low- to moderate-income households only, and new income-qualified applications are paused for properties in the EGLE Detroit and Warren Districts.</p>
+                <p className="font-semibold text-gray-900">Check where you stand with MiHER</p>
+                <p className="text-sm text-gray-700">MiHER isn&apos;t taking new home applications. The state expects to reopen in spring or early summer 2027. If you applied before 5 PM on December 22, 2026, send all your income papers by December 31, 2026. HEAR requires ≤150% AMI, with enhanced rebates at ≤80% AMI.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
-                <p className="font-semibold text-gray-900">Find an approved MiHER contractor</p>
-                <p className="text-sm text-gray-700">HEAR rebates must go through an approved contractor who applies the discount at point of sale. Call 855-510-7080 for the contractor list.</p>
+                <p className="font-semibold text-gray-900">If your MiHER income papers are approved, call your contractor</p>
+                <p className="text-sm text-gray-700">Your contractor has to send in the project proposal by January 6, 2027, for it to be reviewed during the pause. It needs a finished home energy audit. HEAR rebates must go through an approved MiHER contractor. Call 855-510-7080 for the contractor list or with questions.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
                 <p className="font-semibold text-gray-900">Get pre-approval before work begins</p>
-                <p className="text-sm text-gray-700">MiHER does not accept retroactive claims. Your project must be pre-approved before installation starts.</p>
+                <p className="text-sm text-gray-700">Don&apos;t let work start until MiHER approves the project. HEAR can&apos;t pay for work that&apos;s already done.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -838,12 +861,12 @@ export default function MichiganPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">What to Watch</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">MiHER Intake Restrictions</p>
-              <p className="text-sm text-gray-600 mt-1">As of August 2026, MiHER applications are open to low- to moderate-income households only, and new income-qualified applications are paused in the EGLE Detroit and Warren Districts while the program reviews current applications and funding capacity. The program says each paused district will reopen once EGLE confirms sufficient capacity is available, and that applicants whose applications expire during a pause can reapply once that district reopens. Either restriction lifting — or the pause widening — changes this page&apos;s numbers.</p>
+              <p className="font-semibold text-gray-900">When MiHER Reopens</p>
+              <p className="text-sm text-gray-600 mt-1">The state expects to reopen MiHER in spring or early summer 2027, with updated options that include a do-it-yourself path for certain appliances. The amounts and rules on this page could change then. Check the state&apos;s MiHER page before you plan around it.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA Funding Runway</p>
-              <p className="text-sm text-gray-600 mt-1">MiHER&apos;s $210 million in IRA funding is expected to last until September 2031 or until depleted — and the Detroit and Warren District pauses show regional allocations can bind much sooner. Federal policy changes could affect the timeline. Monitor fund levels at michigan.gov/egle or call 855-510-7080.</p>
+              <p className="text-sm text-gray-600 mt-1">The state says MiHER isn&apos;t ending and its timeline now runs through 2031. Federal policy changes could affect the timeline. Monitor fund levels at michigan.gov/egle or call 855-510-7080.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">DTE Funding Availability</p>

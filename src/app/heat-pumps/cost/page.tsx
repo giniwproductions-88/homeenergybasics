@@ -36,7 +36,7 @@ const faqJsonLd = {
       name: "How much does a heat pump cost after rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on your state and income. In states with strong rebate programs (New York, Wisconsin, Maryland), homeowners can receive $5,000–$15,000+ in combined rebates, bringing the out-of-pocket cost to $3,000–$8,000. Income-qualified households (below 80% AMI) in states with active HEAR programs can sometimes pay $0–$3,000. In states with minimal rebates, expect to pay $12,000–$16,000.",
+        text: "It depends on your state and income. In states with strong rebate programs (New York and Maryland), homeowners can receive $5,000–$15,000+ in combined rebates, bringing the out-of-pocket cost to $3,000–$8,000. Income-qualified households (below 80% AMI) in states with active HEAR programs can sometimes pay $0–$3,000. In states with minimal rebates, expect to pay $12,000–$16,000.",
       },
     },
     {
@@ -451,7 +451,6 @@ export default function HeatPumpCostPage() {
                   <td className="p-3 font-semibold">$10,000–$15,000</td>
                   <td className="p-3 font-semibold text-green-700">$0–$5,000</td>
                   <td className="p-3 text-sm">
-                    <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">WI</Link>,{" "}
                     <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">NY</Link>,{" "}
                     <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">MD</Link>
                   </td>

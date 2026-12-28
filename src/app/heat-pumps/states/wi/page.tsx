@@ -9,16 +9,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Wisconsin Heat Pump Rebates 2026: Up to $8,000 + Focus on Energy Discounts | Home Energy Basics",
+    "Wisconsin Heat Pump Rebates 2026: Focus on Energy Discounts + HOMES | Home Energy Basics",
   description:
-    "Focus on Energy offers $400–$900 instant discounts. HEAR covers up to $8,000 for income-qualifying households. Federal tax credits ended. Here's every Wisconsin heat pump incentive in 2026.",
+    "Focus on Energy offers $400–$900 instant discounts. HEAR money is fully reserved, so ask a registered contractor about HOMES. Federal tax credits ended.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/wi",
   },
   openGraph: {
     title: "Wisconsin Heat Pump Rebates 2026",
     description:
-      "Focus on Energy instant discounts, HEAR up to $8,000, HOMES up to $10,000 — the complete guide to Wisconsin heat pump incentives after federal credits expired.",
+      "Focus on Energy instant discounts and HOMES whole-home rebates. HEAR money is fully reserved, and federal credits have ended.",
     url: "https://homeenergybasics.com/heat-pumps/states/wi",
     type: "article",
     publishedTime: "2026-03-22T22:48:47-05:00",
@@ -50,15 +50,15 @@ export default function WisconsinPage() {
         name: "What heat pump rebates are available in Wisconsin in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Wisconsin heat pump rebates in 2026 come from three sources: Focus on Energy instant discounts of $400–$900 for air-source heat pumps (available statewide to all income levels), HEAR rebates up to $8,000 for income-qualifying households (below 150% AMI), and HOMES rebates up to $10,000 for whole-home energy reduction projects. Starting September 1, 2026, HEAR applies only to electric-to-electric equipment upgrades and new construction under DOE Program Notice 26-2 — fossil-fuel replacements route to HOMES instead. Federal tax credits under Sections 25C and 25D expired December 31, 2025.",
+          text: "The main one is the Focus on Energy instant discount of $400–$900 for air-source heat pumps, available statewide at all income levels. HEAR money is fully reserved, so don't count on its heat pump rebate for a new project. Focus on Energy tells people to ask their IRA Registered Contractor whether the project qualifies for HOMES, which pays up to $10,000 for whole-home projects, depending on income and energy savings. Federal tax credits under Sections 25C and 25D expired December 31, 2025.",
         },
       },
       {
         "@type": "Question",
-        name: "Can I stack Focus on Energy rebates with HEAR or HOMES in Wisconsin?",
+        name: "Can I stack Focus on Energy rebates with HOMES in Wisconsin?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Focus on Energy rebates can be combined with either HEAR or HOMES rebates. Focus on Energy states the HEAR/HOMES limit two ways: its HEAR page says you cannot receive both for the same upgrade type at one street address, while its IRA overview says only one program at a time. Confirm with Focus on Energy before planning a project that draws on both. A low-income homeowner replacing electric resistance heat could receive ~$8,900 by combining Focus on Energy with HEAR; a low-income propane household can reach ~$11,250 by combining Focus on Energy bonuses with a 35%+ HOMES project.",
+          text: "Projects that get a HOMES rebate may also be eligible for Focus on Energy rebates. A household below 80% AMI could receive about $10,900 by combining the $900 Focus on Energy discount with a HOMES project that saves 35% or more, or about $11,250 when replacing propane heat. Ask an IRA Registered Contractor whether HOMES can take your project before you count on it. HEAR money is fully reserved, so it can't be part of a new heat pump project.",
         },
       },
       {
@@ -111,13 +111,11 @@ export default function WisconsinPage() {
             Wisconsin Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal tax credits are gone, but Wisconsin&apos;s incentive picture
-            is stronger than most states. Focus on Energy provides $400–$900 in
-            instant discounts statewide, and the IRA-funded HEAR program covers
-            up to $8,000 for income-qualifying households. Wisconsin was the
-            first state to launch the HOMES program and has $149 million in
-            federal funding still flowing. New federal rules narrowed HEAR
-            eligibility starting September 1, 2026 — details below. This guide covers all major Wisconsin
+            Federal tax credits are gone, and Wisconsin&apos;s HEAR rebate money is
+            now fully reserved. Focus on Energy still provides $400–$900 in
+            instant discounts statewide. HOMES may help with a whole-home
+            project, so ask an IRA Registered Contractor whether yours
+            qualifies. This guide covers the major Wisconsin
             heat pump incentives available in 2026, including Focus on Energy,
             HEAR, and HOMES programs. Here&apos;s what&apos;s actually
             available.
@@ -149,14 +147,14 @@ export default function WisconsinPage() {
             The short version
           </h2>
           <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">
-                ✓ HEAR rebates (income-qualified)
+            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
+              <p className="font-semibold text-red-800 mb-1">
+                ✗ HEAR: money fully reserved
               </p>
-              <p className="text-sm text-green-900">
-                Up to $8,000 for heat pumps. Below 80% AMI = 100% of costs
-                covered. 80–150% AMI = 50% of costs. Max $14,000 total per
-                household.
+              <p className="text-sm text-red-900">
+                Focus on Energy says HEAR rebate dollars are fully reserved, so
+                don&apos;t count on HEAR for a new heat pump. Ask your IRA
+                Registered Contractor whether your project qualifies for HOMES.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -166,7 +164,7 @@ export default function WisconsinPage() {
               <p className="text-sm text-green-900">
                 $400–$900 instant discounts for air-source heat pumps. No
                 application required when using a participating Trade Ally
-                contractor. Stacks with HEAR/HOMES.
+                contractor. Can be combined with HOMES.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -174,9 +172,11 @@ export default function WisconsinPage() {
                 ✓ Total potential savings
               </p>
               <p className="text-sm text-green-900">
-                $3,700 (above 150% AMI) to $8,900+ (below 80% AMI). Full
-                electrification packages can reach ~$14,900 total incentives.
-                Propane households have their own paths — see stacking below.
+                About $3,700 (above 150% AMI) to $10,900 (below 80% AMI), or
+                $11,250 when replacing propane. These totals need a HOMES
+                project that saves 35% or more, and a contractor who confirms
+                HOMES can take it. Without HOMES, expect $400–$900,
+                or up to $1,250 when replacing propane.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -190,16 +190,16 @@ export default function WisconsinPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
               <p className="font-semibold text-amber-800 mb-1">
-                ⚠ HEAR eligibility narrowed September 1, 2026
+                ⚠ Bought equipment yourself? Claims are due February 28, 2027
               </p>
               <p className="text-sm text-amber-900">
-                Under new U.S. Department of Energy rules (Program Notice 26-2),
-                HEAR rebates after that date apply only when replacing existing
-                electric equipment with more efficient electric equipment, or in
-                new construction. Replacing a gas, propane, or oil system with a
-                heat pump no longer qualifies for HEAR — those homes should look
-                to HOMES instead. Retail applications for fossil-fuel
-                replacements closed August 31, 2026, at 5:30 p.m. CT.
+                Focus on Energy still accepts HEAR claims for self-installed
+                equipment through that date. This covers kitchen and laundry
+                equipment and self-installed heat pump water heaters, and only
+                when they replace an electric appliance. It doesn&apos;t cover a
+                heat pump that heats your home. Household income must be below
+                150% AMI. Ask at 800-762-7077 whether money is left before you
+                buy anything.
               </p>
             </div>
           </div>
@@ -247,12 +247,12 @@ export default function WisconsinPage() {
       <section className="py-12">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            HEAR: up to $8,000 for heat pumps (income-qualified)
+            HEAR: the money is fully reserved
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             The Home Electrification and Appliance Rebates program launched in
-            Wisconsin in December 2024 and provides point-of-sale rebates for
-            efficient electric equipment. Focus on Energy administers the
+            Wisconsin in December 2024 to help low- and moderate-income
+            households pay for efficient electric equipment. Focus on Energy administers the
             program on behalf of the Public Service Commission. (Federally, DOE
             renamed the program High-Efficiency Electric Home Rebates, or HEEHR,
             in May 2026 — Focus on Energy still calls it HEAR, and so does this
@@ -260,25 +260,61 @@ export default function WisconsinPage() {
           </p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">
-              ⚠ Eligibility changed September 1, 2026
+              ⚠ Don&apos;t count on HEAR for a new heat pump
             </p>
             <p className="text-sm text-amber-900">
-              DOE Program Notice 26-2 (May 2026) removed fuel-switching from
-              HEAR nationwide: rebates now apply only when upgrading existing
-              electric equipment to more efficient electric equipment, plus new
-              construction. Homes may keep an existing gas furnace while
-              installing a qualifying heat pump — so replacing an electric
-              central AC with a heat pump in a dual-fuel setup can still
-              qualify. Replacing the gas, propane, or oil heating system itself
-              no longer does. Focus on Energy applies the new requirements
-              starting September 1, 2026, and has not yet published full
-              contractor-path details — confirm your project&apos;s eligibility
-              with an IRA Registered Contractor before committing.
+              As of December 28, 2026, Focus on Energy says HEAR rebate dollars
+              have been fully reserved. It tells people to work with their IRA
+              Registered Contractor to see if the project qualifies for HOMES. If
+              your contractor already reserved a HEAR rebate for you, ask them to
+              confirm it before work starts.
             </p>
           </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Income eligibility
+            Equipment you buy and install yourself
+          </h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Claims for self-installed equipment can be submitted through{" "}
+            <strong>February 28, 2027</strong>. These rules apply:
+          </p>
+          <ul className="list-disc pl-6 text-gray-700 space-y-1 mb-6">
+            <li>
+              It has to be qualifying kitchen or laundry equipment, or an ENERGY
+              STAR electric heat pump water heater you install yourself. A heat
+              pump for heating and cooling needs an IRA Registered Contractor.
+            </li>
+            <li>
+              It has to replace an electric appliance. Since September 1, 2026,
+              Focus on Energy can&apos;t accept these requests for equipment that
+              replaces a fossil fuel appliance.
+            </li>
+            <li>
+              HEAR and HOMES can&apos;t both pay for the same type of upgrade at one
+              address. Another Focus on Energy page says you can only take part in
+              one of the two programs at a time, so ask before you use both.
+            </li>
+            <li>
+              Household income has to be less than 150% of the area median, and
+              you have to show proof of income.
+            </li>
+            <li>
+              You need photos of the old equipment, so take them before it&apos;s
+              hauled away. Keep your proof of purchase too.
+            </li>
+            <li>
+              February 28, 2027 is also the last day to use Lowe&apos;s instant
+              discount coupons.
+            </li>
+          </ul>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            The same page says the money is fully reserved, so call
+            800-762-7077 before you buy and ask whether your claim can still be
+            paid.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">
+            HEAR income limits
           </h3>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -316,8 +352,12 @@ export default function WisconsinPage() {
           </div>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            HEAR equipment caps
+            HEAR rebate limits
           </h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            These are the program&apos;s published limits. They don&apos;t mean
+            money is available for a new project.
+          </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
@@ -334,7 +374,7 @@ export default function WisconsinPage() {
                   <td className="p-3 font-semibold">$8,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
+                  <td className="p-3">Heat pump water heater*</td>
                   <td className="p-3 font-semibold">$1,750</td>
                 </tr>
                 <tr className="border-b">
@@ -350,7 +390,7 @@ export default function WisconsinPage() {
                   <td className="p-3 font-semibold">$1,600</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump clothes dryer</td>
+                  <td className="p-3">Heat pump clothes dryer*</td>
                   <td className="p-3 font-semibold">$840</td>
                 </tr>
                 <tr className="border-b">
@@ -361,23 +401,13 @@ export default function WisconsinPage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mb-4">
-            * Stove, cooktop, or range: available only when replacing existing
-            electric equipment, per Focus on Energy&apos;s footnote to this
-            category.
+            * Water heaters, clothes dryers, stoves, cooktops, and ranges:
+            only when upgrading from an existing electric appliance, per Focus on
+            Energy&apos;s footnote.
           </p>
           <p className="text-gray-700 leading-relaxed">
             The maximum combined HEAR rebate per household is{" "}
-            <strong>$14,000</strong>. Heat pump installations must use an IRA
-            Registered Contractor; qualifying kitchen and laundry appliances and
-            self-installed heat pump water heaters can be purchased at retail.
-            Focus on Energy stopped accepting retail applications and coupons for
-            appliances replacing fossil-fuel equipment after{" "}
-            <strong>August 31, 2026, at 5:30 p.m. CT</strong>, and the retail
-            application reopened under the new eligibility requirements on
-            September 1, 2026. Contractor-installed projects are subject to the
-            same new DOE requirements from that date. Lowe&apos;s
-            instant-discount coupons received before September 1, 2026 may be
-            used until the expiration date printed on the coupon.
+            <strong>$14,000</strong>.
           </p>
         </div>
       </section>
@@ -386,7 +416,7 @@ export default function WisconsinPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            HOMES: whole-home approach, open to all incomes
+            HOMES: whole-home projects, all income levels
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
             The Home Owner Managing Energy Savings program launched in Wisconsin
@@ -424,18 +454,15 @@ export default function WisconsinPage() {
           </div>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">
-              ⚠ Common mistake
+              ⚠ Ask whether HOMES can take your project
             </p>
             <p className="text-sm text-amber-900">
-              Many homeowners default to HOMES when HEAR would cover more of the
-              project cost. If your household income is below 150% AMI and
-              you&apos;re replacing electric heating or cooling equipment with a
-              heat pump, HEAR is usually the better option — it offers up to
-              $8,000 for the heat pump alone without requiring a whole-home
-              energy assessment. Under the September 2026 rules, homes heating
-              with gas, propane, or oil should compare HOMES instead. Reserve
-              HOMES for those conversions and for comprehensive projects
-              targeting 35%+ energy reduction.
+              Focus on Energy sends people to HOMES now that HEAR is fully
+              reserved, but its pages don&apos;t say outright that HOMES is still
+              taking new projects. Its December 17, 2026 report showed about $42.8
+              million left to reserve. Ask an IRA Registered Contractor, or call
+              800-762-7077, before you pay for an energy assessment. The
+              assessment has to be done before any work starts.
             </p>
           </div>
         </div>
@@ -622,8 +649,7 @@ export default function WisconsinPage() {
                 Union. Available to single-family and owner-occupied rental
                 properties (up to 3 units) within city limits. 80% of the loan
                 must fund primary efficiency projects including heat pump
-                installations. Me2 can be combined with Focus on Energy rebates
-                and HEAR.
+                installations. Me2 can be combined with Focus on Energy rebates.
               </p>
             </div>
             <div>
@@ -649,14 +675,11 @@ export default function WisconsinPage() {
             How programs stack: maximum realistic incentives
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Focus on Energy rebates stack with HEAR or with HOMES. Whether HEAR
-            and HOMES can be combined on one project is something Focus on
-            Energy states two ways: its HEAR page says not both for the same
-            upgrade type at one street address, and its IRA overview says only
-            one program at a time. Starting September 1, 2026, HEAR applies only to
-            electric-to-electric equipment upgrades (and new construction) under
-            DOE Program Notice 26-2. The scenarios below reflect the rules in
-            effect from that date.
+            Projects that get a HOMES rebate may also be eligible for Focus on
+            Energy rebates. HEAR money is fully reserved, so it isn&apos;t in
+            these examples. The HOMES amounts are the most the program pays for a
+            project that saves 35% or more. Ask an IRA Registered Contractor
+            whether HOMES can take yours.
           </p>
 
           <div className="space-y-4 mb-8">
@@ -666,8 +689,7 @@ export default function WisconsinPage() {
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Focus on Energy instant discount: $700</li>
-                <li>HOMES rebate (≥35% savings): up to $3,000</li>
-                <li>HEAR: not eligible</li>
+                <li>HOMES rebate (≥35% savings, 50% of costs): up to $3,000</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
                 Realistic maximum: ~$3,700
@@ -675,51 +697,41 @@ export default function WisconsinPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">
-                80–150% AMI — Tier 4 ducted ASHP replacing electric heat or AC
+                80–150% AMI — Tier 4 ducted ASHP
               </p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Focus on Energy instant discount: $700</li>
                 <li>
-                  HEAR heat pump rebate (50% of costs): up to $8,000
+                  HOMES rebate (≥35% savings, 50% of costs): up to $4,000
                 </li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$8,700
+                Realistic maximum: ~$4,700
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">
-                Below 80% AMI — Tier 4 ducted ASHP replacing electric resistance
-                heat
+                Below 80% AMI — Tier 4 ducted ASHP
               </p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>Focus on Energy income-qualified Tier 4: $900</li>
                 <li>
-                  HEAR heat pump rebate (100% of costs): up to $8,000
+                  HOMES rebate (≥35% savings, 100% of costs): up to $10,000
                 </li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum (heat pump alone): ~$8,900
-              </p>
-              <p className="text-sm text-green-800 mt-1">
-                Full electrification (+ HPWH, panel, wiring): up to ~$14,900
-                (HEAR capped at $14,000 per household, plus Focus on Energy)
+                Realistic maximum: ~$10,900
               </p>
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-2">
-                Heating with propane or oil? Your path changed September 1, 2026
+                Below 80% AMI and replacing propane heat
               </p>
               <p className="text-sm text-amber-900">
-                Through August 31, 2026, an income-qualified propane household
-                could combine HEAR with Focus on Energy for ~$9,250 on a heat
-                pump. From September 1, replacing a propane or oil system is no
-                longer HEAR-eligible — but it is still a strong HOMES project.
-                A below-80%-AMI propane household achieving 35%+ modeled savings
-                can combine the Focus on Energy income-qualified Tier 4 discount
-                ($900), the propane replacement bonus ($350), and a HOMES rebate
-                (up to $10,000) for roughly <strong>$11,250</strong> in combined
-                incentives.
+                A project with 35%+ modeled savings can combine the Focus on
+                Energy income-qualified Tier 4 discount ($900), the propane
+                replacement bonus ($350), and a HOMES rebate (up to $10,000) for
+                roughly <strong>$11,250</strong>.
               </p>
             </div>
           </div>
@@ -729,12 +741,14 @@ export default function WisconsinPage() {
               What you&apos;ll actually pay
             </p>
             <p className="text-sm text-gray-700">
-              In most cases, a Wisconsin homeowner installing a cold-climate heat
-              pump will pay{" "}
-              <strong>$6,000 to $14,000 out of pocket</strong>, depending on
-              system size, home type, and income qualification. Income-qualifying
-              households replacing propane heat may pay significantly less — in
-              some cases under $5,000 after all incentives.
+              If HOMES takes your project, you may pay{" "}
+              <strong>$6,000 to $14,000 out of pocket</strong> for a cold-climate
+              heat pump, depending on system size, home type, and income. Without
+              HOMES, the Focus on Energy discount takes off only $400–$900, or up
+              to $1,250 when replacing propane, so get a full price before you
+              sign. Income-qualifying
+              households replacing propane heat may pay less with HOMES — in some
+              cases under $5,000 after all incentives.
             </p>
           </div>
 
@@ -760,8 +774,8 @@ export default function WisconsinPage() {
             or below 60% of State Median Income. WAP primarily covers
             insulation, air sealing, and furnace or boiler repair — it does not
             typically install heat pumps directly. However, WAP-eligible
-            households can combine weatherization services with HEAR or HOMES
-            heat pump rebates for a comprehensive upgrade at little to no cost.
+            households can also ask an IRA Registered Contractor about a HOMES
+            rebate.
             Applications are through the Home Energy Plus program at
             homeenergyplus.wi.gov.
           </p>
@@ -846,11 +860,10 @@ export default function WisconsinPage() {
               Best candidates in Wisconsin
             </p>
             <ul className="text-sm text-green-900 space-y-1 mt-2">
-              <li>• Homes with electric resistance heat — the strongest HEAR case under the September 2026 rules</li>
-              <li>• Propane and oil households — best economics via Focus on Energy bonuses plus HOMES</li>
+              <li>• Homes with electric resistance heat, since a heat pump uses much less electricity</li>
+              <li>• Propane and oil households — ask about HOMES, and propane homes also get a Focus on Energy bonus</li>
               <li>• Rural households without natural gas access</li>
-              <li>• Homes planning electrical upgrades anyway (panel + wiring = $6,500 HEAR eligible)</li>
-              <li>• Anyone below 150% AMI — HEAR or HOMES covers a large share of costs</li>
+              <li>• Households below 80% AMI — HOMES can pay up to 100% of project costs, to $10,000, if it takes the project</li>
             </ul>
           </div>
           <p className="text-sm text-gray-500 mt-4">
@@ -881,9 +894,9 @@ export default function WisconsinPage() {
                   Check your income eligibility
                 </p>
                 <p className="text-sm text-gray-700">
-                  Visit focusonenergy.com/home-energy-rebates to determine
-                  whether you qualify for HEAR (below 150% AMI) or HOMES (all
-                  incomes).
+                  Visit focusonenergy.com/ira-homes to see which HOMES
+                  amount fits your income. All incomes can take part. HEAR money
+                  is fully reserved.
                 </p>
               </div>
             </div>
@@ -897,7 +910,8 @@ export default function WisconsinPage() {
                 </p>
                 <p className="text-sm text-gray-700">
                   Use Focus on Energy&apos;s Trade Ally directory to find an
-                  approved installer. HEAR requires an IRA Registered Contractor.
+                  approved installer. HOMES requires an IRA Registered Contractor, so
+                  ask whether it can take your project.
                   Focus on Energy instant discounts are applied automatically
                   through the distributor when your Trade Ally orders equipment.
                 </p>
@@ -924,7 +938,8 @@ export default function WisconsinPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">
-                  Get income confirmation before installation (HEAR only)
+                  Get income confirmation before installation (income-based
+                  Focus on Energy discounts)
                 </p>
                 <p className="text-sm text-gray-700">
                   Income-qualified applicants must receive confirmation before
@@ -946,22 +961,19 @@ export default function WisconsinPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">
-                HEAR rules finalizing after September 1
+                Whether HEAR gets more money
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Focus on Energy has announced the September 1, 2026 eligibility
-                change but has not yet published full details for
-                contractor-installed projects under the new DOE requirements.
-                Expect updated program guides; confirm eligibility with your IRA
-                Registered Contractor before signing a contract.
+                HEAR is fully reserved. Focus on Energy hasn&apos;t posted a date
+                for new HEAR money on its program page.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">IRA funding runway</p>
               <p className="text-sm text-gray-600 mt-1">
-                Wisconsin&apos;s $149 million IRA allocation is a fixed pool —
-                once exhausted, HEAR and HOMES rebates end. No replenishment
-                mechanism exists. Act while funding remains available.
+                Wisconsin&apos;s $149 million covers both HEAR and HOMES. HEAR is
+                already fully reserved. Focus on Energy&apos;s December 17, 2026 report
+                showed about $42.8 million of HOMES money left to reserve.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">

@@ -439,7 +439,6 @@ export default function VsFurnacePage() {
             <p className="text-sm text-green-900">
               States like{" "}
               <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">New York</Link>,{" "}
-              <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">Wisconsin</Link>,{" "}
               <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">Maryland</Link>, and{" "}
               <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">Rhode Island</Link>{" "}
               offer enough in combined rebates that a heat pump costs less to install

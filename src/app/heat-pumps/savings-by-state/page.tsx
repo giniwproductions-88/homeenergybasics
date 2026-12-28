@@ -235,7 +235,7 @@ export default function SavingsByStatePage() {
             2,000 square foot home using current EIA energy prices.
           </p>
           <p className="text-sm text-gray-500">
-            Last updated: December 24, 2026
+            Last updated: December 28, 2026
           </p>
           <p className="text-xs text-gray-400 mt-1">
             Energy prices and savings estimates may change after this date.
@@ -679,21 +679,14 @@ export default function SavingsByStatePage() {
             become the deciding factor. A $4,000–$8,000 rebate can offset years
             of higher operating costs. States with strong rebate programs often
             correspond to states where the operating cost gap is small — which
-            is not a coincidence. Programs like Wisconsin&apos;s{" "}
-            <Link
-              href="/heat-pumps/states/wi"
-              className="text-brand-600 hover:underline"
-            >
-              Focus on Energy HEAR
-            </Link>
-            , and{" "}
+            is not a coincidence. Income-based programs like{" "}
             <Link
               href="/heat-pumps/states/mn"
               className="text-brand-600 hover:underline"
             >
-              Minnesota&apos;s version
-            </Link>{" "}
-            expected in early 2027, are designed to bridge exactly this gap.
+              Minnesota&apos;s HEAR rebates
+            </Link>
+            , expected in early 2027, are designed to bridge exactly this gap.
           </p>
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">

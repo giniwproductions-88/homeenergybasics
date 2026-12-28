@@ -2310,9 +2310,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Michigan",
     status: "limited",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-28",
     summary:
-      "Michigan's $210 million MiHER program offers up to $8,000 for heat pumps at point of sale — but as of August 2026, applications are open to low- to moderate-income households (≤150% AMI) only, and new income-qualified applications are paused in the EGLE Detroit and Warren Districts. Under DOE Program Notice 26-2, MiHER's HEAR rebates reach only upgrades from existing electric equipment; its HOMES rebates remain fuel-neutral. DTE Energy rebates run $150–$1,200 (electric-heat replacements only). Consumers Energy offers $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP in Traverse City pays up to $3,000 per heat pump system through December 31, 2026. Ann Arbor A2ZERO's $4,000–$5,500 belongs to a 2025–26 program year that ended June 30, 2026; a new schedule was pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Michigan's MiHER program stopped taking new home applications on December 22, 2026, and expects to reopen in spring or early summer 2027. If you already applied, send all income papers by December 31, 2026. If your income is already approved, your contractor can send a project proposal through January 6, 2027. Approved projects are still supported. Utility rebates: DTE Energy pays $150–$1,200 (electric-heat replacements only). Consumers Energy offers $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP in Traverse City pays up to $3,000 per heat pump system through December 31, 2026. Ann Arbor A2ZERO's $4,000–$5,500 belongs to a 2025–26 program year that ended June 30, 2026; a new schedule was pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
     sources: [
       {
         label: "MiHER Home Energy Rebates (EGLE)",
@@ -2325,6 +2325,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "MiHER Program Status Notice (CLEAResult Help Center)",
         url: "https://mienergyrebates.clearesult.com/help-center",
+      },
+      {
+        label: "MiHER Pause: Questions and Answers (EGLE)",
+        url: "https://www.michigan.gov/egle/faqs/climate-and-energy/home-energy-rebates-program",
       },
       {
         label: "DTE Energy Heat Pump Rebates",
@@ -2824,11 +2828,11 @@ export const incentives: Record<StateCode, StateIncentive> = {
   WI: {
     stateCode: "WI",
     stateName: "Wisconsin",
-    status: "open",
+    status: "limited",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-12-27",
+    lastUpdated: "2026-12-28",
     summary:
-      "Focus on Energy offers $400–$900 instant discounts for air-source heat pumps statewide. IRA-funded HEAR rebates cover up to $8,000 for income-qualifying households (below 150% AMI); from September 1, 2026, HEAR is limited to electric-to-electric upgrades under new DOE rules. HOMES rebates up to $10,000 are available at all income levels for whole-home projects. Federal tax credits expired December 31, 2025.",
+      "Focus on Energy offers $400–$900 instant discounts for air-source heat pumps statewide. HEAR money is fully reserved, so don't count on it for a new heat pump. HOMES pays up to $10,000 for whole-home projects, depending on income and energy savings; ask an IRA Registered Contractor whether it can take yours. HEAR claims for self-installed equipment, such as a heat pump water heater, are accepted through February 28, 2027. Federal tax credits expired December 31, 2025.",
     sources: [
       {
         label: "Focus on Energy — Heating & Cooling",
@@ -2841,6 +2845,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Focus on Energy — Home Energy Rebates (HOMES)",
         url: "https://focusonenergy.com/home-energy-rebates",
+      },
+      {
+        label: "Focus on Energy — HOMES Amounts and Steps",
+        url: "https://focusonenergy.com/ira-homes",
+      },
+      {
+        label: "Focus on Energy — IRA Money Left (monthly report)",
+        url: "https://focusonenergy.com/ira-resources",
       },
       {
         label: "Wisconsin PSC — Federal Funding",
