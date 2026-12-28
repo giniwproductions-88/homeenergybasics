@@ -1,7 +1,7 @@
 ---
 name: check-state
 description: Fully re-check one state's heat pump page against its official sources, with proof for every amount
-argument-hint: "[state code] [layout only] [notes]"
+argument-hint: "[state code] [layout only | fixes] [notes]"
 disable-model-invocation: true
 ---
 
@@ -14,45 +14,111 @@ Below, `<xx>` is the state code in small letters.
 CLAUDE.md applies in full, 1.4 and 1.5 above all. One state per run. No git writes.
 Every step below is here because skipping it caused a mistake.
 
+## Who does what
+
+You run the agents. They do the work, and their files in `.claude/agents/` set the model and effort.
+
+| Step | Who | Does | Leaves in `_sources/$0/` |
+|---|---|---|---|
+| 1 | You | `git status`, then the size list | `companies.md`, an empty `blocked.md` |
+| 2 | `check-state-collect` | Sections 1 and 2 | `pages/`, `quotes/` |
+| 3 | `check-state-page` | Sections 0, 3, 4 and 5 | `facts.json`, `finder.md`, `handoff.md` |
+| 4 | `check-state-read` | Section 6 | `second-read.md` |
+| 5 | You | Section 7 | the two files for chat |
+
+- Run them one at a time. If an agent runs in the background, end your message and wait until it's back.
+- Give each one only the state code and the operator's note, word for word. Give the second reader only the state code.
+- A login or human check never stops the run. The agent adds the link and what to look for to `_sources/$0/blocked.md`,
+  leaves that site alone and keeps going. The operator gets that list once, in the report.
+- If an agent stops partway, start it again. Tell it the work on disk, and any edits in `src/`, are from the first try.
+
+**Fix list.** If the note starts with `fixes`, or the operator sends fixes after the report, skip everything else and
+start `check-state-fix` with the operator's message, word for word. It works the same in this chat or a new one. Then
+report only its results and the exact `git add` command.
+
 Every state ends up on the rebate sheet, the layout Missouri has. If `src/data/states/<xx>.ts` doesn't exist yet, this
 run also moves the state to it. Section 4 says how.
 
 **If the note says `layout only`:** the state was checked in the last few days, so don't research it again.
-`_sources/$0/facts.json` and the saved pages are what you work from. If they aren't there, stop and say so. Skip section
-2. In section 1, save again only the pages that are more than 7 days old. In section 3, add what's missing: the headings,
-who applies, and `finder.md`. You may open and save each rebate's own page, its application and the contractor page. If you
-notice a rebate the old page left out, put it in the report.
+`_sources/$0/facts.json` and the saved pages are what you work from. If they aren't there, stop and say so. Skip
+section 2 and the size list, and don't turn a company that was already checked into "call and ask". In section 1, save
+again only the pages that are more than 7 days old. In section 3, add what's missing: the headings, who applies, and
+`finder.md`. You may open and save each rebate's own page, its application and the contractor page. If you notice a
+rebate the old page left out, put it in the report.
 
 ## 0. Start clean
 
-- `git status --short` must print nothing. If it doesn't, stop and show it.
+- `git status --short` must print nothing before the first agent starts. If it doesn't, stop and show it.
 - Read the state's `page.tsx` top to bottom, its entry in `src/data/incentives.ts`, and `src/data/states/<xx>.ts` if
   there is one. List every amount, deadline, open or closed claim, phone number and utility named.
 - Read `src/data/states/types.ts`, `src/data/states/mo.ts` and `src/app/heat-pumps/states/mo/page.tsx`. They're the model.
 
+## Which companies to check
+
+Minnesota took 32 minutes because its smallest co-ops got the same check as Xcel. Size decides now, and it's decided
+before you open any company's site.
+
+1. Run `node scripts/source-proof.mjs fetch $0 https://www.eia.gov/electricity/sales_revenue_price/pdf/table_6.pdf`.
+   It's the federal list of electric companies and how many home customers each had in 2024. Don't read the file. Search
+   it for the lines with $0 in the state column.
+2. If one company is split into several lines, such as Evergy in Kansas, add them up. In a state where homes can pick
+   their supplier, the list counts only homes that buy from that company, so its number can be far too low. There, go by
+   the count on the site of the company that runs the wires.
+3. Sort them:
+
+| Home customers | What it gets |
+|---|---|
+| 100,000 or more | Full check: everything below |
+| 25,000 to 99,999 | Short check |
+| Under 25,000 | "Call and ask" |
+
+- State programs, HEAR and HOMES always get the full check. Gas companies go by the same sizes.
+- At least 5 electric companies and at most 15, biggest first. If fewer than 5 have 25,000 customers, give the next
+  biggest ones a short check.
+- One form that covers many small utilities, such as Bright Energy Solutions, counts as one company and gets a short
+  check.
+- City rebates: check the ones our page already has. Don't search for others.
+- A company under 25,000 that our old page gives an amount for gets one look at its own rebate page. If the heat pump
+  amount is there, give it a short check. If not, it's "call and ask".
+- Two tries, then move on. If a short-check company's page is blocked, or you can't find it, it's "call and ask". For
+  a full-check company, put it under NEEDS YOUR EYE.
+
+**Short check:** open two things, the company's heat pump rebate page and its application. Get the amount for each kind of
+heat pump, the deadline, the phone number, the application link, who applies, and any rule about what it has to replace. If
+the two don't give one of these, the sheet says to ask. Don't open its other rebates, contractor page or old forms.
+
+**"Call and ask":** no research and no sheet of its own. All of them share one entry at the end of the small company
+menu, named "A smaller company", with `status: "find"`. It lists their names and says to call the number on the electric bill
+and what to ask. Never write that they have no rebate, or that they do. Take their links off the
+`sources` list.
+
+Show the operator the sorted list in one short message, then keep going. Don't wait for an answer.
+
 ## 1. Save the sources
 
 - Run `node scripts/source-proof.mjs fetch $0`.
-- Read the saved text of every page, all of it. Closed sections are included. So is hidden leftover text: if a page
-  shows two amounts for the same thing, open it in Chrome to see which one readers see.
+- Skip the size list and the pages of "call and ask" companies. Read the saved text of every other page, all of it.
+  Closed sections are included. So is hidden leftover text: if a page shows two amounts for the same thing, open it in
+  Chrome to see which one readers see.
 - Page didn't load, or nearly empty? Try it in the operator's Chrome if the browser tools are connected. Save the words
   you see to a file and run `node scripts/source-proof.mjs hand $0 <url> <file>`.
-- At a login or a human check, stop using that site. Collect these and ask the operator ONCE, in one list.
+- At a login or a human check, stop using that site and add it to `blocked.md`.
 
 ## 2. Find what our page is missing
 
 This is where we have failed most. A page can match all its own links and still leave out half the state's rebates.
 
-- Open each utility's FULL rebate menu, not only the link we have. Use the LINKS list at the end of each saved page.
-- A list of rebates isn't enough. Open and save the page behind each heat pump rebate ("Find out more", "Apply"), and its
-  application. Boone Electric's list shows $300. The page behind it adds $300 or $500 a ton.
+- For each full-check company, open its FULL rebate menu, not only the link we have. Use the LINKS list at the end of
+  each saved page.
+- For those companies, a list of rebates isn't enough. Open and save the page behind each heat pump rebate ("Find out
+  more", "Apply"), and its application. Boone Electric's list shows $300. The page behind it adds $300 or $500 a ton.
 - If a page names a rebate but gives no amount, the amount may be on a site that blocks the script. Don't write "call for
   the amount" yet. Put the address under NEEDS YOUR EYE so it gets opened in a browser. That's how we found that Citizens
   Electric pays $500 to $1,500.
-- Look at its contractor page too. It often says who sends in the application, and some programs pay only if you use a
-  contractor on their list. Save the link to that list.
-- Search for electric co-ops and city utilities our page doesn't name. Check each one's own site.
-- For every form, chart, manual or PDF, find the current one from the utility's own page and check the year on it.
+- Look at a full-check company's contractor page too. It often says who sends in the application, and some programs
+  pay only if you use a contractor on their list. Save the link to that list.
+- The size list shows companies our page doesn't name. Add the ones big enough for a check. Don't search for more.
+- For every form, chart, manual or PDF you use, find the current one from the utility's own page and check the year on it.
 - On sites that serve several states, confirm the page is showing this state.
 - HEAR and HOMES: read this state's own rules. Is it open? Who qualifies? Can a home keep its gas system? What do
   middle incomes get? Never carry an answer over from another state.
@@ -83,17 +149,18 @@ Write `_sources/$0/facts.json`. The format is in the comment above `evaluate` in
      the main heat pump amount, the sheet's `status` is `call`.
   4. The company's own page or form beats anyone else's: the state, a contractor, another website.
   5. Put both quotes in `facts.json`, and list it in the report under "Sources that disagree".
-- For every rebate, look for six things: who qualifies, what it has to replace, the deadline to apply, when the
-  program ends, who sends in the application, and the date on the source. Application forms often have rules the
-  web page leaves out: the deadline, yearly electricity use, the foundation and land, who has to install it, how many
-  rebates a year, and whether the company may control the equipment. Those go on the sheet too.
+- For every rebate that gets a full check, look for six things: who qualifies, what it has to replace, the deadline to
+  apply, when the program ends, who sends in the application, and the date on the source. Application forms often have
+  rules the web page leaves out: the deadline, yearly electricity use, the foundation and land, who has to install it,
+  how many rebates a year, and whether the company may control the equipment. Those go on the sheet too.
 - Who applies is `you`, `contractor`, `either` or `ask`. A form the customer or member fills in or signs as the applicant
   means `you`. A form the installer has to send in means `contractor`. If the words don't settle it, it's `ask`. A
   contractor's signature somewhere on the form doesn't make it `contractor`.
-- Include each program's heat pump water heater rebate, listed separately from the heat pump amounts.
-- Write `_sources/$0/finder.md`, a table with one row for each heat pump and heat pump water heater rebate. Columns:
-  company or program (name every co-op or city it covers), rebate, amount, old heat pump, electric furnace or baseboard,
-  gas/propane/oil, who applies, the source's exact words, link.
+- Include the heat pump water heater rebate of each full-check company and state program, listed separately from the
+  heat pump amounts.
+- Write `_sources/$0/finder.md`, a table with one row for each heat pump and heat pump water heater rebate you
+  checked. Columns: company or program (name every co-op or city it covers), rebate, amount, old heat pump, electric
+  furnace or baseboard, gas/propane/oil, who applies, the source's exact words, link.
   - The three heat columns answer: can a home that heats this way now get this rebate? Write `yes`, `no`,
     `only if it keeps that system`, or `not stated`.
   - `not stated` is a good answer. Never guess, and never carry an answer over from another utility or state.
@@ -119,10 +186,11 @@ in the report and use the closest thing that's true.
 
 **Moving a state to the sheet**
 
-- Nothing true gets lost. Every amount, rule, deadline, phone number and link on the old page goes on a sheet, into the
-  questions at the bottom, or on a list in the report of what you left out and why.
-- Keep the address and `publishedTime`. Keep the page title and main heading unless something in them is wrong. Use 4 to 6 questions, and show the same text
-  on the page and in the search data, the way Missouri does.
+- Nothing true gets lost, except the details of a small company that is now "call and ask". Every other amount, rule,
+  deadline, phone number and link on the old page goes on a sheet, into the questions at the bottom, or on a list in
+  the report of what you left out and why.
+- Keep the address and `publishedTime`. Keep the page title and main heading unless something in them is wrong. Use 4
+  to 6 questions, and show the same text on the page and in the search data, the way Missouri does.
 - Biggest companies first. State programs, open or not, get their own part of the list. Many small companies go in one
   group with a menu.
 - Always include "Not sure, or not listed".
@@ -175,22 +243,9 @@ Run these, and fix problems together, not one at a time:
 
 ## 6. Get a second reader
 
-Start one subagent that hasn't seen your work. Give it only `_sources/$0/built-page.txt`, `report.md`, `finder.md`,
-the saved pages, and the old page from `git show HEAD:src/app/heat-pumps/states/<xx>/page.tsx`, not your conclusions.
-Ask it for:
-
-- any two lines on the page that disagree
-- any amount sitting under the wrong program, utility, state or year
-- any rule on a sheet that the source gives only for a different rebate
-- anything on the old page that's still true and isn't on the new one
-- any sentence the saved pages don't support
-- any rebate in the saved pages that our page leaves out
-- any answer in `finder.md` that its quote doesn't support
-
-Wait for it. Run it in the foreground if you can. If it has to run in the background, don't write a report or anything
-that looks like one until it's back.
-
-Check each finding against the saved text yourself. Fix the real ones in one pass, then run section 5 again.
+`check-state-read` looks at the page without seeing anyone's conclusions. When it's back, continue the `check-state-page`
+agent that did the work and point it to `second-read.md`. If you can't continue it, start a new one with the same
+message. Don't write a report, or anything that looks like one, until it's back.
 
 ## 7. Report and stop
 
@@ -200,23 +255,26 @@ First save the two files the operator sends to chat. Save them again after any l
   `git diff --no-index -- /dev/null <file>` to the end of `$0-changes.txt`. It exits with 1, which is normal here
 - copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`, then add `finder.md` to the end of that copy
 
-Then report. Short and plain, most important first:
+Then report from `handoff.md`. Short and plain, most important first:
 
 1. What was wrong or missing on our page, and what it says now. If the state moved to the sheet, what you left out and why
-2. NEEDS YOUR EYE: each link, what to look for, and the amount. Include every OPEN IT line from the proof script
+2. NEEDS YOUR EYE: each link, what to look for, and the amount. Include every OPEN IT line from the proof script, and
+   everything in `blocked.md`
 3. Sources that disagree: what each one says, its date, and what our page says now
-4. What you couldn't confirm, which utilities you didn't check, and each company where who applies is `ask`
+4. What you couldn't confirm, each company where who applies is `ask`, and, in one line, the names of the "call and ask"
+   companies
 5. Lines on other pages that are now wrong
 6. The proof result, word for word: proven, need your eye, failed, no proof
 7. The files changed, and the exact `git add` command for them
 
-The operator can't tell from the chat whether you're finished. So the LAST line of every message, from section 1 on, is
-one of these three, in capitals:
+The operator can't tell from the chat whether you're finished. So the LAST line of every message is one of
+these:
 
 - `STILL WORKING. Don't send anything yet.`
 - `WAITING FOR YOU:` and the one thing you need
 - `DONE. Send $0-changes.txt and $0-report.md to chat. They're in _sources/$0.`
+- After a fix list: `DONE. Ready to commit.`
 
-The operator will usually come back with one fix list and the date. Make every fix at once, set `lastVerified` to the
-date given, and run steps 1, 3 and 4 of section 5. Save the two files again. Report only the results and the exact
-`git add` command, and end with `DONE. Ready to commit.` Never set `lastVerified` without a date from the operator.
+With all but the first, also send a notification to the operator's phone if you can.
+
+Never set `lastVerified` without a date from the operator.
