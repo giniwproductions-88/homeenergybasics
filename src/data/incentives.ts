@@ -3353,10 +3353,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "FL",
     stateName: "Florida",
     status: "limited",
-    lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-25",
+    lastVerified: "2026-12-27",
+    lastUpdated: "2026-12-27",
     summary:
-      "No state rebate or federal credit is open. Utility rebates run $40\u2013$1,750 for most homes: Duke Energy up to $1,000 to replace strip heat, OUC $45\u2013$1,150, Tampa Electric $40 or $550, Lakeland $450, FPL and JEA $200, and Panhandle co-ops about $350 a ton for dual-fuel and mini-split systems. Florida\u2019s $346M for HEAR and HOMES hasn\u2019t launched and has no date.",
+      "No state rebate or federal credit is open. Utility rebates run $40\u2013$1,750 for most homes: Duke Energy up to $1,000 to replace strip heat, OUC $45\u2013$1,150, Tampa Electric $40 or $550, Lakeland $450, Clay Electric $250, and FPL and JEA $200. Some Panhandle co-ops pay by size, mostly for dual-fuel and mini-split systems. LCEC, Withlacoochee River, and SECO list none. Florida\u2019s $346M for HEAR and HOMES hasn\u2019t launched and has no date.",
     sources: [
       {
         label: "FDACS \u2014 Florida Energy Saver Program",
@@ -3367,8 +3367,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://floridaenergysaverprogram.fdacs.gov/en-US/heehr-program/",
       },
       {
-        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
-        url: "https://www.energy.gov/documents/program-notice-26-2",
+        label: "FDACS \u2014 HOMES Program",
+        url: "https://floridaenergysaverprogram.fdacs.gov/en-US/homes-program/",
+      },
+      {
+        label: "FDACS \u2014 HEAR and HOMES webinar slides (PDF)",
+        url: "https://ccmedia.fdacs.gov/content/download/116313/file/webinar-powerpoint-presentation.pdf",
+      },
+      {
+        label: "FPL \u2014 A/C and Heat Pump Rebate",
+        url: "https://www.fpl.com/save/programs/ac-rebate.html",
       },
       {
         label: "FPL \u2014 Residential HVAC Program Standards",
@@ -3387,8 +3395,20 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://partner.fpl.com/content/dam/partner/us/en/images/contractor/pdfs/low-income-renter-pilot-program-standards.pdf",
       },
       {
+        label: "Florida PSC \u2014 FPL Pilot Program Status, May 2026 (PDF)",
+        url: "https://floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf",
+      },
+      {
         label: "Duke Energy Florida \u2014 HVAC Replacement Rebates",
         url: "https://www.duke-energy.com/Home/Products/Home-Energy-Improvement/HVAC-Replacement?jur=FL01",
+      },
+      {
+        label: "Duke Energy Florida \u2014 Rebate Requirements",
+        url: "https://www.duke-energy.com/home/products/home-energy-improvement/prerequisites?jur=FL01",
+      },
+      {
+        label: "Duke Energy Florida \u2014 Multifamily and Manufactured Home Rebates",
+        url: "https://www.duke-energy.com/home/products/multifamily-manufactured-homes/hvac-replacement?jur=FL01",
       },
       {
         label: "Duke Energy Florida \u2014 HPWH Rebates",
@@ -3407,44 +3427,96 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.jea.com/residential_customers/residential_rebates/heat_pump_water_heaters/",
       },
       {
-        label: "OUC \u2014 Residential Rebates",
-        url: "https://www.ouc.com/residential/save-energy-water-money/rebates",
-      },
-      {
         label: "OUC \u2014 Heat Pump Rebate",
         url: "https://www.ouc.com/solutions-programs/savings/rebates/heat-pump-ac/",
+      },
+      {
+        label: "OUC \u2014 Residential Rebates",
+        url: "https://www.ouc.com/residential/save-energy-water-money/rebates",
       },
       {
         label: "OUC \u2014 Efficiency Delivered",
         url: "https://www.ouc.com/solutions-programs/savings/efficiency-delivered/",
       },
       {
-        label: "Lakeland Electric \u2014 Energy Rebates",
-        url: "https://lakelandelectric.com/programs-and-services/energy",
+        label: "LCEC \u2014 Save Energy",
+        url: "https://www.lcec.net/my-services/save-energy/",
       },
       {
-        label: "Florida Public Utilities \u2014 Residential Electric Rebates",
-        url: "https://fpuc.com/residential-electric/residential-electric-rebates/",
+        label: "Withlacoochee River Electric \u2014 Energy Saving Tips",
+        url: "https://wrec.net/energy-saving-tips",
+      },
+      {
+        label: "SECO Energy \u2014 Energy Saving Tips",
+        url: "https://secoenergy.com/energy-saving-tips",
+      },
+      {
+        label: "SECO Energy \u2014 Smart Connect",
+        url: "https://secoenergy.com/smart-connect",
+      },
+      {
+        label: "Clay Electric \u2014 Energy Rebates",
+        url: "https://clayelectric.com/energy-rebates-loans",
+      },
+      {
+        label: "Lakeland Electric \u2014 Energy Rebates",
+        url: "https://lakelandelectric.com/programs-and-services/energy",
       },
       {
         label: "City of Tallahassee \u2014 AC and Heat Pump Rebates",
         url: "https://www.talgov.com/you/you-products-home-hvac-rebates",
       },
       {
-        label: "Fort Pierce Utilities Authority \u2014 Ways to Save",
-        url: "https://fpua.com/ways-to-save/",
+        label: "City of Tallahassee \u2014 Water Heater Rebates",
+        url: "https://www.talgov.com/you/water-heaters",
+      },
+      {
+        label: "City of Tallahassee \u2014 Ceiling Insulation Grant",
+        url: "https://www.talgov.com/you/you-products-home-ceiling-insulation.aspx",
+      },
+      {
+        label: "Gainesville Regional Utilities \u2014 Rebates for Homes",
+        url: "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes",
+      },
+      {
+        label: "Gainesville Regional Utilities \u2014 LEEP plus",
+        url: "https://www.gru.com/TabID/3656/Default.aspx",
       },
       {
         label: "Kissimmee Utility Authority \u2014 Rebates",
         url: "https://kua.com/energy-conservation/rebates",
       },
       {
-        label: "Ocala Electric Utility \u2014 Rebates",
-        url: "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates",
+        label: "CHELCO \u2014 Heat Pump Rebate Program",
+        url: "https://www.chelco.com/heat-pump-rebate-program",
+      },
+      {
+        label: "CHELCO \u2014 Existing Manufactured Home Rebate",
+        url: "https://www.chelco.com/existing-manufactured-home-rebate",
       },
       {
         label: "Beaches Energy \u2014 Energy Rebates",
         url: "https://www.beachesenergy.com/energy-savings/energy-rebates",
+      },
+      {
+        label: "Escambia River Electric \u2014 Heat Pump Program",
+        url: "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/",
+      },
+      {
+        label: "Escambia River Electric \u2014 Manufactured Home Program",
+        url: "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/manufactured-home-program/",
+      },
+      {
+        label: "Florida Public Utilities \u2014 Residential Electric Rebates",
+        url: "https://fpuc.com/residential-electric/residential-electric-rebates/",
+      },
+      {
+        label: "Florida Public Utilities \u2014 Rebate flyer (PDF)",
+        url: "https://fpuc.com/wp-content/uploads/FPU25-114-E_ECP_Rebate_Home_Biz-OnePager_Edits_PRINT_ADA.pdf",
+      },
+      {
+        label: "Fort Pierce Utilities Authority \u2014 Ways to Save",
+        url: "https://fpua.com/ways-to-save/",
       },
       {
         label: "Green Cove Springs \u2014 Energy Efficiency Rebates",
@@ -3459,16 +3531,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://leesburgflorida.gov/services/forms.php",
       },
       {
-        label: "Clay Electric \u2014 Energy Rebates",
-        url: "https://clayelectric.com/energy-rebates-loans",
-      },
-      {
-        label: "Escambia River Electric \u2014 Heat Pump Program",
-        url: "https://www.erec.com/energy-efficiency/rebates/efficiency-programs/heat-pump-program/",
-      },
-      {
-        label: "CHELCO \u2014 Heat Pump Rebate Program",
-        url: "https://www.chelco.com/heat-pump-rebate-program",
+        label: "Ocala Electric Utility \u2014 Rebates",
+        url: "https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Rebates",
       },
       {
         label: "West Florida Electric \u2014 Heat Pump Rebates",
@@ -3479,8 +3543,12 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.gcec.com/resources/residential-energy-savings/manufactured-home-rebate/",
       },
       {
-        label: "Gainesville Regional Utilities \u2014 Rebates for Homes",
-        url: "https://www.gru.com/My-Home/Content/Rebates-and-Incentives-for-Homes",
+        label: "Peoples Gas \u2014 Heating and Cooling Rebates",
+        url: "https://www.peoplesgas.com/residential/saveenergy/rebates/heatingandcooling/",
+      },
+      {
+        label: "DOE \u2014 Program Notice 26-2 (updated HEAR guidance)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
       },
       {
         label: "Florida Weatherization State Plan, 2025 (PDF)",
@@ -3493,10 +3561,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "ENERGY STAR \u2014 Design temperatures by county (PDF)",
         url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
-      },
-      {
-        label: "EIA \u2014 Florida energy profile",
-        url: "https://www.eia.gov/state/?sid=FL",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",

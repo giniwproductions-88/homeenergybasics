@@ -264,7 +264,7 @@ export default function WhenNotToPage() {
               <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> has
               no general rebate open, and in{" "}
               <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>{" "}
-              total available rebates may be <strong>$0–$1,500</strong>. If you also
+              utility rebates run from <strong>$40 to $1,750</strong>, and some companies list none. If you also
               earn above 150% AMI (making you ineligible for HEAR), you are paying
               essentially full price for the equipment.
             </p>
