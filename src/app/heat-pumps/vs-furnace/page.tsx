@@ -438,7 +438,6 @@ export default function VsFurnacePage() {
             </p>
             <p className="text-sm text-green-900">
               States like{" "}
-              <Link href="/heat-pumps/states/co" className="text-brand-600 hover:underline">Colorado</Link>,{" "}
               <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">New York</Link>,{" "}
               <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">Wisconsin</Link>,{" "}
               <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">Maryland</Link>, and{" "}

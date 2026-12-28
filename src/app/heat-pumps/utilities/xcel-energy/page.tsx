@@ -9,16 +9,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Xcel Energy Heat Pump Rebates 2026: Up to $1,500/Ton in CO, $2,000 in MN | Home Energy Basics",
+    "Xcel Energy Heat Pump Rebates 2026: $1,500/Ton in CO, Up to $2,000 in MN | Home Energy Basics",
   description:
-    "Xcel pays up to $1,500 per heating ton in Colorado, where payments are paused until 2027, and up to $2,000 per system in Minnesota.",
+    "Xcel pays up to $1,500 per heating ton in most of Colorado, where most payments are paused until 2027, and up to $2,000 per system in Minnesota.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/utilities/xcel-energy",
   },
   openGraph: {
     title: "Xcel Energy Heat Pump Rebates 2026",
     description:
-      "Up to $1,500/heating ton in Colorado and $2,000 per system in Minnesota — the complete territory-by-territory guide to Xcel Energy heat pump rebates after federal credits expired.",
+      "Up to $1,500/heating ton in most of Colorado and $2,000 per system in Minnesota — a territory-by-territory guide to Xcel Energy heat pump rebates after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/utilities/xcel-energy",
     type: "article",
   },
@@ -33,7 +33,7 @@ const faqJsonLd = {
       name: "What heat pump rebates does Xcel Energy offer in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Xcel Energy offers residential heat pump rebates in three of its eight states. Colorado pays $750 per heating ton standard, or $1,500 per heating ton with the bonus for homes with a fuel-burning system. Colorado payments are paused until 2027. Minnesota pays up to $2,000 per cold-climate system ($900 for electric-only customers), plus a $600 insulation bundle bonus. New Mexico offers rebates through participating installers, with amounts quoted by the installer rather than published. Xcel customers in Wisconsin use the statewide Focus on Energy program instead, and there is no Xcel heat pump purchase rebate in North Dakota, South Dakota, Texas, or Michigan.",
+        text: "Xcel Energy offers residential heat pump rebates in three of its eight states. Colorado pays $750 per heating ton standard, or $1,500 per heating ton with the bonus for homes with a fuel-burning system. In seven Colorado mountain towns, its Mountain Energy Project pays $4,000 or $7,500 per heating ton to replace gas equipment. Colorado payments are paused until 2027, except for income-qualified rebates and the Mountain Energy Project. Minnesota pays up to $2,000 per cold-climate system ($900 for electric-only customers), plus a $600 insulation bundle bonus. New Mexico offers rebates through participating installers, with amounts quoted by the installer rather than published. Xcel customers in Wisconsin use the statewide Focus on Energy program instead, and there is no Xcel heat pump purchase rebate in North Dakota, South Dakota, Texas, or Michigan.",
       },
     },
     {
@@ -65,7 +65,7 @@ const faqJsonLd = {
       name: "What counts as a cold-climate heat pump for Xcel rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In both Minnesota and Colorado, a cold-climate heat pump must have a heating COP of at least 1.75 at 5 degrees F, must retain at least 70 percent of its 47-degree rated heating capacity at 5 degrees F, and must appear on the NEEP cold-climate heat pump directory (ashp.neep.org). SEER2, EER2, and HSPF2 minimums also apply and differ slightly by state and by ducted versus non-ducted configuration.",
+        text: "In both Minnesota and Colorado, a cold-climate heat pump must have a heating COP of at least 1.75 at 5 degrees F and must retain at least 70 percent of its 47-degree rated heating capacity at 5 degrees F. In Minnesota, it must also appear on the NEEP cold-climate heat pump directory (ashp.neep.org). SEER2, EER2, and HSPF2 minimums also apply and differ slightly by state and by ducted versus non-ducted configuration.",
       },
     },
   ],
@@ -109,13 +109,14 @@ export default function XcelEnergyPage() {
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             Xcel Energy serves customers in eight states, but its heat pump
             rebates depend entirely on which one you&apos;re in. Colorado pays up
-            to <strong>$1,500 per heating ton</strong> for cold-climate systems,
+            to <strong>$1,500 per heating ton</strong> for cold-climate systems
+            (more in seven mountain towns),
             Minnesota pays up to <strong>$2,000 per system</strong> plus a{" "}
             <strong>$600</strong> insulation bundle bonus, New Mexico offers
             installer-quoted rebates, and the other five states have no
             standalone Xcel rebate — Wisconsin customers use the statewide
-            Focus on Energy program instead. Colorado payments are paused until
-            2027, though Xcel still accepts applications. This guide covers all
+            Focus on Energy program instead. Most Colorado payments are paused
+            until 2027, though Xcel still accepts applications. This guide covers all
             major Xcel Energy heat pump incentives available in 2026, including the
             Colorado and Minnesota rebate programs, the New Mexico installer
             program, and territory-by-territory availability. Here&apos;s
@@ -135,16 +136,17 @@ export default function XcelEnergyPage() {
         <div className="container-narrow">
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">
-              ✓ Open in 3 of 8 Xcel states, with Colorado payments paused until
-              2027
+              ✓ Open in 3 of 8 Xcel states, with most Colorado payments paused
+              until 2027
             </p>
             <p className="text-sm text-green-900">
               Heat pump rebates are open in Minnesota (program cycle through
               2026), Colorado (installations through Dec. 31, 2026,
               applications through Sept. 30, 2027), and New Mexico
-              (installer-administered). Xcel has paused paying Colorado rebates
-              until 2027 because its approved 2026 budget is spent, but it still
-              accepts applications.
+              (installer-administered). Xcel has paused paying most Colorado
+              rebates until 2027 to stay within its approved 2026 budget, but it
+              still accepts applications. Income-qualified rebates and the
+              Mountain Energy Project aren&apos;t paused.
             </p>
           </div>
         </div>
@@ -159,13 +161,15 @@ export default function XcelEnergyPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">
-                ✓ Colorado: up to $1,500 per heating ton
+                ✓ Colorado: up to $1,500 per heating ton in most areas
               </p>
               <p className="text-sm text-green-900">
                 Cold-climate heat pumps earn <strong>$1,500/heating ton</strong>{" "}
                 at 5°F with the bonus (fuel-burning system required) or
                 $750/ton standard. A typical 3-ton cold-climate system reaches
-                ~$4,500 at the bonus tier.
+                ~$4,500 at the bonus tier. In seven mountain towns, the Mountain
+                Energy Project pays $4,000 or $7,500/heating ton to replace gas
+                equipment.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -181,12 +185,13 @@ export default function XcelEnergyPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">
-                ✓ From Xcel alone: ~$2,600 in MN, ~$4,500 in CO
+                ✓ From Xcel alone: ~$2,600 in MN, ~$4,500 in most of CO
               </p>
               <p className="text-sm text-green-900">
                 Before stacking any state programs: Minnesota reaches ~$2,600
                 with the bundle bonus, and a Colorado 3-ton cold-climate system
-                reaches ~$4,500 at the bonus tier. State and HEAR programs
+                reaches ~$4,500 at the bonus tier, or more in the Mountain Energy
+                Project towns. State and HEAR programs
                 may stack on top, subject to each program&apos;s rules — see
                 the state guides.
               </p>
@@ -292,11 +297,13 @@ export default function XcelEnergyPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             Colorado rebates are paid per ton under the 2026 summary effective
             Oct. 1, 2026. Most heat pump measures have two tiers: a
-            standard rebate available to Xcel electric or gas customers, and a
-            bonus tier — double — for homes with a fuel-burning
-            heating system. Invoices and installations must be completed by
+            standard rebate, and a bonus tier — double — for homes with
+            a fuel-burning heating system. Xcel&apos;s web page asks for Xcel
+            electric service, but its application doesn&apos;t, so ask first if
+            Xcel only supplies your gas. It won&apos;t pay if another company supplies
+            your electric heat. Invoices and installations must be completed by
             Dec. 31, 2026, with applications accepted through Sept. 30, 2027.
-            Colorado amounts were checked December 23, 2026.
+            Colorado amounts were checked December 27, 2026.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -358,7 +365,8 @@ export default function XcelEnergyPage() {
             insulation-before-heat-pump bundle bonus, a 25% Whole Home
             Efficiency bonus on standard rebates when three or more qualifying
             measures are completed within two years, home energy audit rebates
-            of $100–$200, and income-qualified Home Energy Squad support that
+            of 60% of the cost (up to $100, $160 or $200, depending on the
+            audit), and income-qualified Home Energy Squad support that
             can cover 50–100% of upgrade costs for eligible households. Gas
             furnace and boiler rebates end January 1, 2027.
             Full state-level stacking is covered in the{" "}
@@ -461,8 +469,10 @@ export default function XcelEnergyPage() {
               ✓ Best positioned for Xcel rebates
             </p>
             <p className="text-sm text-green-900">
-              Gas-heated Colorado homes replacing a furnace or boiler capture
-              the full bonus tier, and Minnesota customers with both Xcel gas
+              Gas-heated Colorado homes can get the full bonus tier. Xcel asks
+              them to keep gas backup unless the heat pump is cold-climate or
+              geothermal, and its application is unclear about ductless models,
+              so ask before removing a furnace or boiler. Minnesota customers with both Xcel gas
               and electric service capture the top flat rebates. In both
               states, pairing insulation work with the heat pump adds the $600
               bundle bonus.
@@ -478,17 +488,18 @@ export default function XcelEnergyPage() {
             Equipment Requirements
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Both Minnesota and Colorado use the same cold-climate definition:
-            a heating COP of at least <strong>1.75 at 5°F</strong>, heating
+            Both Minnesota and Colorado ask a cold-climate heat pump for a
+            heating COP of at least <strong>1.75 at 5°F</strong> and heating
             capacity at 5°F of at least <strong>70%</strong> of the 47°F rated
-            capacity, and a listing on the NEEP cold-climate heat pump
-            directory (ashp.neep.org). SEER2, EER2, and HSPF2 minimums vary by
+            capacity. Minnesota also requires a listing on the NEEP cold-climate
+            heat pump directory (ashp.neep.org). SEER2, EER2, and HSPF2 minimums vary by
             state and by ducted versus non-ducted configuration — see the
             tables above. Equipment generally must appear in the AHRI
             directory, ducted systems in Minnesota require quality
             installation, and rebates are paid per outdoor unit, not per
             indoor head. Rebates cannot exceed installed cost, and eligibility
             is limited to single-family homes, duplexes, and four-plexes.
+            Colorado&apos;s application also lists townhomes and condos.
           </p>
         </div>
       </section>
@@ -550,10 +561,11 @@ export default function XcelEnergyPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Bonus-tier rebate: 3 heating tons × $1,500 = $4,500</li>
                 <li>Insulation bundle bonus (if paired): $600</li>
+                <li>Mountain Energy Project towns: $4,000 or $7,500 per heating ton instead, up to what the job costs</li>
                 <li>Income-qualified households: Home Energy Squad support can reach 50–100% of upgrade costs</li>
               </ul>
               <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum from Xcel: ~$5,100 (income-qualified: up to full cost)
+                Realistic maximum from Xcel: ~$5,100 in most areas (income-qualified: up to full cost)
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -577,7 +589,8 @@ export default function XcelEnergyPage() {
               Depending on your state, equipment, and tier, Xcel pays anywhere
               from a few hundred dollars for standard-tier equipment to{" "}
               <strong>~$5,100</strong> for a bonus-tier Colorado cold-climate
-              system with the insulation bundle — before counting any state or
+              system with the insulation bundle, and more in the Mountain Energy
+              Project towns — before counting any state or
               HEAR programs, which may stack subject to their own rules and
               caps. Your final out-of-pocket cost
               depends on that state-level stacking: see the{" "}
@@ -588,8 +601,11 @@ export default function XcelEnergyPage() {
             </p>
           </div>
           <p className="text-sm text-gray-500 mt-4">
-            Xcel does not offer a 0% heat pump loan program, and the federal
-            25C/25D credits ended Dec. 31, 2025.
+            Xcel does not offer a 0% heat pump loan program. In Colorado, it
+            offers ClearPath, which can cover up to $50,000 that you repay on
+            your bill, and points customers to the Colorado RENU Loan, with
+            rates starting at 6.99%. The federal 25C/25D credits ended Dec. 31,
+            2025.
           </p>
         </div>
       </section>
@@ -673,11 +689,12 @@ export default function XcelEnergyPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">
-                Colorado payments resume in 2027
+                Paused Colorado payments resume in 2027
               </p>
               <p className="text-sm text-gray-600 mt-1">
-                Xcel&apos;s approved 2026 budget is spent. It still accepts
-                applications and says eligible rebates will be paid at the
+                Xcel paused most Colorado payments to stay within its approved
+                2026 budget. Income-qualified rebates and the Mountain Energy
+                Project aren&apos;t paused. It still accepts applications and says eligible rebates will be paid at the
                 amount available when you submit. It has not posted 2027
                 amounts.
               </p>

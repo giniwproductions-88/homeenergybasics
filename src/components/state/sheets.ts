@@ -222,6 +222,11 @@ export function startSheets(root: HTMLElement): () => void {
       )
     )
     all('[data-result]', sheet).forEach((item) => item.toggleAttribute('data-on', item === now.result))
+    const what = one('[data-picked]', now.result)
+    if (what) {
+      what.dataset.what ??= what.textContent ?? ''
+      what.textContent = now.tier ? what.dataset.picked! : what.dataset.what
+    }
     const most = one('[data-most]', now.result)
     if (most) most.hidden = !!now.tier && now.tier !== now.tiers[now.tiers.length - 1]
     sheet.toggleAttribute('data-tier-picked', !!now.tier)
@@ -458,6 +463,10 @@ export function startSheets(root: HTMLElement): () => void {
     stop.abort()
     undo.forEach((step) => step())
     all('[data-most]', root).forEach((part) => { part.hidden = false })
+    all('[data-what]', root).forEach((part) => {
+      part.textContent = part.dataset.what!
+      delete part.dataset.what
+    })
     added.forEach((element) => element.remove())
     sheets.forEach((sheet) => delete sheet.dataset.built)
     answers.clear()

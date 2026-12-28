@@ -1261,106 +1261,266 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "CO",
     stateName: "Colorado",
     status: "limited",
-    lastVerified: "2026-12-23",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-27",
+    lastUpdated: "2026-12-27",
     summary:
-      "Xcel Energy pays up to $1,500 per heating ton for cold-climate heat pumps with its bonus ($750 standard), but has paused payments until 2027 because its 2026 budget is spent. It still accepts applications. Colorado's $1,000 state tax credit is open through a registered contractor, who must pass at least $333 to you. DRCOG's $1,500 Power Ahead rebate (Denver metro, no income limit) requires preapproval before work begins. HEAR is closed for single-family homes. Outside Xcel's area, Black Hills Energy, Colorado Springs Utilities, Efficiency Works, Holy Cross Energy and several rural co-ops pay their own rebates. Federal 25C/25D credits expired December 31, 2025.",
+      "It depends on your electric company. Xcel pays $1,500 a ton for a cold-climate heat pump if you heat with gas, propane or oil, or $750 a ton if you heat with electricity, but most payments are paused until 2027. Black Hills, Colorado Springs, Efficiency Works, Holy Cross and many co-ops pay their own rebates. The state tax credit takes at least $333 off, and Power Ahead pays $1,500 in the Denver area. HEAR is closed for single-family homes, and federal tax credits have ended.",
     sources: [
       {
-        label: "Colorado HEAR program — Colorado Energy Office",
-        url: "https://energyoffice.colorado.gov/home-energy-rebates",
-      },
-      {
-        label: "Colorado single-family and manufactured home rebates — Colorado Energy Office",
-        url: "https://energyoffice.colorado.gov/home-energy-rebates-single-family",
-      },
-      {
-        label: "Colorado HEAR FAQ — Colorado Energy Office",
-        url: "https://energyoffice.colorado.gov/ira-rebate-faq",
-      },
-      {
-        label: "HEAR Program Dashboard — Colorado Energy Office",
-        url: "https://energyoffice.colorado.gov/hear-dashboard",
-      },
-      {
-        label: "Colorado state heat pump tax credit — Colorado Energy Office",
+        label: "Colorado Energy Office — State heat pump tax credit",
         url: "https://energyoffice.colorado.gov/hptc",
       },
       {
-        label: "Power Ahead Colorado (DRCOG) — Rebate Program Overview",
-        url: "https://poweraheadcolorado.org/resources/rebate-program-overview",
-      },
-      {
-        label: "Xcel Energy — Income-Qualified Home Energy Squad",
-        url: "https://xcelenergycores.clearesult.com/income-qualified",
-      },
-      {
-        label: "Xcel Energy heat pumps — residential",
-        url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
-      },
-      {
-        label: "Xcel Energy — 2026 Colorado Rebate Summary (effective October 1, 2026)",
+        label: "Xcel Energy — 2026 Colorado rebate summary (effective October 1, 2026)",
         url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000VaKHh/LOhy1LXjBUFmC3Wtx5nXUMWKdLrID1qbswR8JUCuM8Q",
       },
       {
-        label: "Colorado Springs Utilities — rebates and incentives",
-        url: "https://www.csu.org/rebates-incentives/residential-hvac",
-      },
-      {
-        label: "Holy Cross Energy — residential rebates 2026",
-        url: "https://www.holycross.com/member-programs/energy-efficiency-and-rebates/residential-rebates-2026",
-      },
-      {
-        label: "Black Hills Energy — Colorado Electric Rebates",
+        label: "Black Hills Energy — Colorado electric rebates",
         url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/colorado-electric-residential-rebates",
       },
       {
-        label: "Black Hills Energy — 2026 Residential Rebate Form",
-        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-COE-EE-Residential-Precriptive-Rebate-App.pdf",
+        label: "Colorado Springs Utilities — Heating and cooling rebates",
+        url: "https://www.csu.org/rebates-incentives/residential-hvac",
       },
       {
-        label: "Black Hills Energy — Beneficial Electrification Catalog (January 2026)",
-        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/COE_Residential_Beneficial_Electification_Rebate_Application.pdf",
-      },
-      {
-        label: "Efficiency Works — Home Rebates",
+        label: "Efficiency Works — Home rebates and 2027 changes",
         url: "https://efficiencyworks.org/for-your-home-rebates-and-incentives/",
       },
       {
-        label: "Efficiency Works — HVAC Rebate Amounts",
+        label: "Holy Cross Energy — Residential rebates 2026",
+        url: "https://www.holycross.com/member-programs/energy-efficiency-and-rebates/residential-rebates-2026",
+      },
+      {
+        label: "United Power — Heat pump rebates",
+        url: "https://www.unitedpower.com/heat-pumps",
+      },
+      {
+        label: "Power Ahead Colorado — Rebate program overview",
+        url: "https://poweraheadcolorado.org/resources/rebate-program-overview",
+      },
+      {
+        label: "Power Ahead Colorado — Cost guide for heat pumps",
+        url: "https://poweraheadcolorado.org/resources/homes/cost-summary-guide",
+      },
+      {
+        label: "Colorado Energy Office — Home Energy Rebates (HEAR and HER)",
+        url: "https://energyoffice.colorado.gov/home-energy-rebates",
+      },
+      {
+        label: "Colorado Energy Office — Rebates for single-family and mobile homes",
+        url: "https://energyoffice.colorado.gov/home-energy-rebates-single-family",
+      },
+      {
+        label: "Colorado Energy Office — Home Energy Rebates FAQ",
+        url: "https://energyoffice.colorado.gov/ira-rebate-faq",
+      },
+      {
+        label: "Colorado Energy Office — HEAR dashboard",
+        url: "https://energyoffice.colorado.gov/hear-dashboard",
+      },
+      {
+        label: "Colorado Energy Office — Weatherization Assistance Program",
+        url: "https://energyoffice.colorado.gov/weatherization-assistance-program",
+      },
+      {
+        label: "U.S. Department of Energy — Program Notice 26-2 (May 29, 2026)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "Xcel Energy — Colorado heat pumps",
+        url: "https://co.my.xcelenergy.com/s/residential/heating-cooling/heat-pumps",
+      },
+      {
+        label: "Xcel Energy — Mountain Energy Project rebate sheet",
+        url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000KhHbZ/EfWQTuW7eTTtuMLBJ6Od9LCDCGeYeKipysIrYjtSeps",
+      },
+      {
+        label: "Xcel Energy — Colorado heating and cooling application and rules",
+        url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000AUDyC/0dmQWYtv_X1xTo.8xA3XPFWcAPxoV66sQ7JZm6TiVwU",
+      },
+      {
+        label: "Xcel Energy — Mountain Energy Project application and rules",
+        url: "https://xcelnew.my.salesforce.com/sfc/p/1U0000011ttV/a/R300000IlbjJ/w5Tj7e76UTpX3aYesccoDhdrT5g7c0Nx7.sk9Shfl0c",
+      },
+      {
+        label: "Xcel Energy — Mountain Energy Project",
+        url: "https://co.my.xcelenergy.com/s/residential/home-rebates/mep-rebates",
+      },
+      {
+        label: "Xcel Energy — Financing",
+        url: "https://co.my.xcelenergy.com/s/residential/home-rebates/energy-efficiency-financing",
+      },
+      {
+        label: "Xcel Energy — Home Energy Squad",
+        url: "https://co.my.xcelenergy.com/s/residential/home-services/home-energy-squad",
+      },
+      {
+        label: "Xcel Energy — Income-qualified Home Energy Squad",
+        url: "https://xcelenergycores.clearesult.com/income-qualified",
+      },
+      {
+        label: "Black Hills Energy — 2026 standard rebate form (PDF)",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-COE-EE-Residential-Precriptive-Rebate-App.pdf",
+      },
+      {
+        label: "Black Hills Energy — Electrification rebates (PDF, January 2026)",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/COE_Residential_Beneficial_Electification_Rebate_Application.pdf",
+      },
+      {
+        label: "Black Hills Energy — Moderate-income program (PDF)",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/moderate-income-residential-catalog-application-coe.pdf",
+      },
+      {
+        label: "Colorado Springs Utilities — 2026 rebate form (PDF)",
+        url: "https://www.csu.org/hubfs/Document%20Library/RESRebateApplication.pdf?hsLang=en",
+      },
+      {
+        label: "Colorado Springs Utilities — Rebate rules",
+        url: "https://www.csu.org/rebates-incentives/residential-rules?hsLang=en",
+      },
+      {
+        label: "Efficiency Works — Heating and cooling rebate amounts (PDF)",
         url: "https://efficiencyworks.org/wp-content/uploads/2025/02/EW_HVAC-Incentives.pdf",
       },
       {
-        label: "United Power — Rebates",
+        label: "Efficiency Works — 2026 program guide (PDF)",
+        url: "https://efficiencyworks.org/wp-content/uploads/2025/02/Efficiency-Works-Residential-Programs-Guide-2026.pdf",
+      },
+      {
+        label: "Holy Cross Energy — Rebate rules",
+        url: "https://www.holycross.com/rebate-rules",
+      },
+      {
+        label: "Holy Cross Energy — On-bill repayment",
+        url: "https://www.holycross.com/member-programs/on-bill-repayments",
+      },
+      {
+        label: "United Power — All rebates",
         url: "https://www.unitedpower.com/rebates",
       },
       {
-        label: "Mountain View Electric — Heat Pump Rebates",
+        label: "Mountain View Electric — Heat pump rebates",
         url: "https://mvea.coop/save-energy-money/rebates/electric-heat-pump-rebates/",
       },
       {
-        label: "Mountain View Electric — 2027 Rebate Guide",
+        label: "Mountain View Electric — 2027 rebate guide (PDF)",
         url: "https://mvea.coop/wp-content/uploads/2026/12/2027_MVEA_RebateProductGuide.pdf",
       },
       {
-        label: "Poudre Valley REA — Heating and Cooling Rebates",
+        label: "Poudre Valley REA — Heating and cooling rebates",
         url: "https://pvrea.coop/for-members/rebates/heating-cooling-rebates/",
       },
       {
-        label: "La Plata Electric — Heat Pump Rebates",
+        label: "La Plata Electric — Heat pump rebates",
         url: "https://lpea.coop/heat-pump-rebatesmini-split-system-rebates",
       },
       {
-        label: "Tri-State — On-Bill Repayment",
+        label: "La Plata Electric — Heat pump water heater rebates",
+        url: "https://lpea.coop/heat-pump-water-heater-rebates",
+      },
+      {
+        label: "La Plata Electric — Rebate limits",
+        url: "https://lpea.coop/rebates",
+      },
+      {
+        label: "CORE Electric Cooperative — Energy savings",
+        url: "https://core.coop/energy-savings/",
+      },
+      {
+        label: "DMEA — Energy efficiency",
+        url: "https://www.dmea.com/efficiency",
+      },
+      {
+        label: "Empire Electric — 2026 heat pump rebates",
+        url: "https://eea.coop/2026-heat-pump-rebate-program-information",
+      },
+      {
+        label: "Grand Valley Power — Energy efficiency",
+        url: "https://www.gvp.org/energy-efficiency",
+      },
+      {
+        label: "Gunnison County Electric — Rebates",
+        url: "https://www.gcea.coop/energy-efficiency/rebates/",
+      },
+      {
+        label: "Gunnison County Electric — Ducted heat pumps",
+        url: "https://www.gcea.coop/ducted-air-source-heat-pump/",
+      },
+      {
+        label: "Highline Electric — 2027 rebate guide (PDF)",
+        url: "https://www.hea.coop/sites/default/files/2026-11/2027rebateguide.pdf",
+      },
+      {
+        label: "Morgan County REA — Rebates",
+        url: "https://www.mcrea.org/energy-efficiency-rebates",
+      },
+      {
+        label: "Mountain Parks Electric — 2027 rebates",
+        url: "https://mpei.com/rebates",
+      },
+      {
+        label: "San Isabel Electric — Rebates",
+        url: "https://siea.com/rebates/",
+      },
+      {
+        label: "San Luis Valley REC — Rebate application (PDF)",
+        url: "https://www.slvrec.com/sites/default/files/downloads/programs/SLV-REC_Energy_Efficiency_Rebate-26.pdf",
+      },
+      {
+        label: "San Miguel Power — Rebates",
+        url: "https://www.smpa.com/energy",
+      },
+      {
+        label: "Sangre de Cristo Electric — Rebates",
+        url: "https://www.myelectric.coop/energy-efficiency/energy-efficiency-credit-programs/",
+      },
+      {
+        label: "Sangre de Cristo Electric — Heat pump rules (PDF, 2025)",
+        url: "https://www.myelectric.coop/wp-content/uploads/heat-pump-pages-4-1.pdf",
+      },
+      {
+        label: "Southeast Colorado Power — Rebates",
+        url: "https://secpa.com/rebates",
+      },
+      {
+        label: "Yampa Valley Electric — Rebates",
+        url: "https://www.yvea.com/energy-efficiency/rebates/",
+      },
+      {
+        label: "Fountain Utilities — City of Fountain",
+        url: "https://fountain.colorado.gov/residents/fountain-utilities",
+      },
+      {
+        label: "Tri-State — On-bill repayment",
         url: "https://tristate.coop/on-bill-repayment/",
       },
       {
-        label: "The Colorado Sun — Heat Pump Installations (February 2026)",
+        label: "The Colorado Sun — Heat pump rebates (February 2026)",
         url: "https://coloradosun.com/2026/02/19/heat-pump-colorado-rebates-contractors/",
       },
       {
-        label: "Weatherization Assistance Program — Colorado Energy Office",
-        url: "https://energyoffice.colorado.gov/weatherization-assistance-program",
+        label: "Energy Outreach Colorado — CARE program",
+        url: "https://www.energyoutreach.org/care/",
+      },
+      {
+        label: "Colorado Department of Human Services — LEAP",
+        url: "https://cdhs.colorado.gov/leap",
+      },
+      {
+        label: "IRS — End dates for the 25C and 25D credits",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit (25C, expired)",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "IRS — Residential Clean Energy Credit (25D, expired)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
+      },
+      {
+        label: "Empire Electric — 2026 heat pump rebate form",
+        url: "https://www.eea.coop/form/2026-heat-pump-rebate",
       },
     ],
   },
@@ -2242,7 +2402,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Wisconsin",
     status: "open",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-12-23",
+    lastUpdated: "2026-12-27",
     summary:
       "Focus on Energy offers $400–$900 instant discounts for air-source heat pumps statewide. IRA-funded HEAR rebates cover up to $8,000 for income-qualifying households (below 150% AMI); from September 1, 2026, HEAR is limited to electric-to-electric upgrades under new DOE rules. HOMES rebates up to $10,000 are available at all income levels for whole-home projects. Federal tax credits expired December 31, 2025.",
     sources: [

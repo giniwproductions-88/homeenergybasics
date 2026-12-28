@@ -40,6 +40,11 @@ export interface Result {
   /** Finishes the sentence the amount starts. */
   what: string;
   /**
+   * Replaces `what` once the visitor picks a tier. Needed when the tiers are
+   * different kinds of heat pump, because `what` names only one of them.
+   */
+  picked?: string;
+  /**
    * One more line, on its own, under that sentence. If the list shows more than
    * this answer pays, it says who gets the higher amount.
    */

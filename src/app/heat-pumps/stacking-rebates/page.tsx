@@ -60,7 +60,7 @@ const faqJsonLd = {
       name: "Do state tax credits stack with rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. State tax credits (available in Colorado, New Mexico, New York, South Carolina, and a few others) stack on top of rebate programs because they are a different type of incentive. A tax credit reduces your state income tax owed, while a rebate reduces your upfront cost. They do not count against each other.",
+        text: "Yes. State tax credits (available in Colorado, New Mexico, New York, South Carolina, and a few others) stack on top of rebate programs because they are a different type of incentive. A tax credit reduces your state income tax owed, while a rebate reduces your upfront cost. They do not count against each other. In Colorado, your contractor claims the credit and has to give you at least a third of it as a discount.",
       },
     },
     {
@@ -228,12 +228,13 @@ export default function StackingRebatesPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             A handful of states offer their own tax credits for heat pumps. Colorado
-            has a <strong>$1,000</strong> credit, New York covers{" "}
+            has a <strong>$1,000</strong> credit that your contractor claims, with at
+            least $333 taken off your price. New York covers{" "}
             <strong>25% up to $10,000</strong> for geothermal, South Carolina offers a
             <strong> 25% geothermal credit (up to $3,500)</strong>, and New Mexico has both a sustainable building
             credit and a geothermal credit. Tax credits always stack with rebates because
-            they are a different type of incentive — they reduce your state taxes, not
-            your upfront cost.
+            they are a different type of incentive — in most states they reduce your state
+            taxes, not your upfront cost.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
@@ -286,13 +287,13 @@ export default function StackingRebatesPage() {
             <ul className="text-sm text-gray-700 space-y-1">
               <li>Xcel Energy utility rebate: <strong>$1,500/ton (~$3,000 for 2-ton)</strong></li>
               <li>DRCOG Power Ahead rebate: <strong>$1,500</strong></li>
-              <li>Colorado state tax credit: <strong>$1,000</strong></li>
+              <li>Colorado state tax credit: <strong>$333</strong> is the sure part, and the total below counts only that. Your contractor claims the $1,000 credit and may pass on more</li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$5,500
+              Total stacked: ~$4,800
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Out of pocket on a $15,000 project: ~$9,500
+              Out of pocket on a $15,000 project: ~$10,200
             </p>
             <p className="text-sm text-gray-600 mt-1">
               Note: Xcel cut its bonus rate from $2,250 to $1,500 per ton on October 1, 2026 and has paused payments until 2027. HEAR is closed for single-family homes in Colorado. DRCOG&apos;s Power Ahead rebate covers the Denver metro and requires preapproval before work begins.
@@ -798,8 +799,8 @@ export default function StackingRebatesPage() {
                 <p className="text-sm text-gray-700">
                   If HEAR is a point-of-sale rebate in your state, it will be applied
                   by the contractor at purchase. Utility rebates are sometimes instant
-                  (midstream) and sometimes mailed after installation. State tax credits
-                  are claimed on your annual return. Confirm the sequence with your
+                  (midstream) and sometimes mailed after installation. In most states, state
+                  tax credits are claimed on your annual return. Confirm the sequence with your
                   program administrator.
                 </p>
               </div>

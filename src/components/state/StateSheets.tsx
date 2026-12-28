@@ -119,7 +119,7 @@ function ResultText({ result, id, ask, label }: {
       data-on={label ? undefined : ''}
     >
       {label && <p className={css.answer}>{ask!.q} {label}: {result.big}</p>}
-      <p className={css.what}>{result.what}</p>
+      <p className={css.what} data-picked={result.picked}>{result.what}</p>
       {(result.most || result.note) && (
         <p className={css.what} data-note="">
           {result.most && <span data-most="">{result.most} </span>}

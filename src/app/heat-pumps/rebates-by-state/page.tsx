@@ -39,7 +39,7 @@ const strongStates: StateTier[] = [
   { code: "NY", name: "New York", headlineAmount: "Up to $14,000", primaryProgram: "Clean Heat + EmPower+", note: "Six utilities, DAC bonuses, geothermal credit. Best overall program." },
   { code: "MD", name: "Maryland", headlineAmount: "Up to $15,000", primaryProgram: "EmPOWER Maryland", note: "75% of electrification costs covered, to $15,000 — $10,000 at Potomac Edison, which adds $4,000 per unit via Switch-to-Electric." },
   { code: "RI", name: "Rhode Island", headlineAmount: "Up to $11,500", primaryProgram: "Clean Heat RI", note: "Covers up to 60% of heat pump costs. Strong per-capita program." },
-  { code: "CO", name: "Colorado", headlineAmount: "Up to $7,000", primaryProgram: "Xcel + state credit + DRCOG", note: "HEAR single-family closed statewide August 2026 (Region 1 reserved in April; Region 2 applications after Aug 1 not reviewed). Still open with no income limit: Xcel $1,500/ton for cold-climate systems replacing gas heat (payments paused until 2027), $1,000 state tax credit, DRCOG Power Ahead $1,500 in Denver metro." },
+  { code: "CO", name: "Colorado", headlineAmount: "$750–$7,500/ton", primaryProgram: "Xcel + state credit + DRCOG", note: "Xcel pays $1,500/ton for a cold-climate system in a home with gas, propane or oil heat, or $750/ton with electric heat. Its Mountain Energy Project pays $4,000 or $7,500/ton to replace gas equipment in seven mountain towns. Most Xcel payments are paused until 2027. The state tax credit takes at least $333 off, and Power Ahead pays $1,500 in the Denver area. HEAR is closed for single-family homes." },
   { code: "WI", name: "Wisconsin", headlineAmount: "Up to $14,900", primaryProgram: "HEAR or HOMES + Focus on Energy", note: "First state to launch HOMES. HEAR and Focus on Energy stack." },
   { code: "MI", name: "Michigan", headlineAmount: "Up to $8,000", primaryProgram: "MiHER (HEAR)", note: "Point-of-sale rebates for ≤150% AMI. Traverse City Light & Power pays up to $3,000 through December 31, 2026." },
   { code: "ME", name: "Maine", headlineAmount: "$1,000–$9,000", primaryProgram: "Efficiency Maine", note: "Well-funded through Triennial Plan VI ($529M). Income-tiered rebates." },
@@ -312,7 +312,6 @@ export default function RebatesByStatePage() {
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Close runners-up</p>
             <p className="text-sm text-blue-900">
-              <Link href="/heat-pumps/states/co" className="text-brand-600 hover:underline">Colorado</Link>,{" "}
               <Link href="/heat-pumps/states/nj" className="text-brand-600 hover:underline">New Jersey</Link>,{" "}
               <Link href="/heat-pumps/states/mi" className="text-brand-600 hover:underline">Michigan</Link>, and{" "}
               <Link href="/heat-pumps/states/vt" className="text-brand-600 hover:underline">Vermont</Link>{" "}
@@ -457,8 +456,8 @@ export default function RebatesByStatePage() {
 
           <p className="text-gray-700 leading-relaxed mb-6">
             Heat pump rebates in 2026 depend on four factors. Understanding these helps
-            explain why the same heat pump installation might cost $8,000 out of pocket in
-            Colorado but $15,000 in Florida.
+            explain why the same installation can cost thousands less in one place than
+            another.
           </p>
 
           <div className="space-y-4 mb-8">
