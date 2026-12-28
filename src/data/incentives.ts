@@ -2369,106 +2369,174 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "PA",
     stateName: "Pennsylvania",
     status: "limited",
-    lastVerified: "2026-12-22",
-    lastUpdated: "2026-12-26",
+    lastVerified: "2026-12-28",
+    lastUpdated: "2026-12-28",
     summary:
-      "Five large utilities now pay heat pump rebates: FirstEnergy $750\u2013$1,000 ($1,500 when replacing working electric resistance heat), UGI Electric $500 (mini-splits up to $1,500), PPL $225\u2013$475, PECO $150\u2013$300, and Duquesne Light $80\u2013$215 off at purchase. Some rural co-ops pay smaller amounts. Penn Energy Savers ($258.9M HEAR/HOMES) has not opened; its site lists spring 2027. HEAR won't pay to replace gas, oil, or propane heat. The Philadelphia-area EAP fall rebate closed to new contracts November 13. Federal 25C/25D ended Dec 31, 2025. Also available: HEELP (1% APR) and KEEP loans, WAP, LIHEAP, and Philadelphia's Built to Last (waitlist).",
+      "Most Pennsylvania rebates come from the company that sends your electric bill. FirstEnergy pays $750 or $1,000 for a ducted heat pump, and $1,500 to replace working electric resistance heat. UGI Electric pays $500, or $175 to $1,500 for a mini-split. PPL pays $225 or $325, or up to $475 at a lower income. PECO pays $150 to $300, and Duquesne Light takes $80 or $215 off. Some co-ops pay $100 to $500. The state's Penn Energy Savers rebate, up to $8,000, isn't open yet, and its site says spring 2027. The EAP rebate in the Philadelphia area is closed for now. Federal tax credits ended December 31, 2025.",
     sources: [
       {
-        label: "PA DEP — Inflation Reduction Act / Penn Energy Savers",
-        url: "https://www.pa.gov/agencies/dep/residents/saving-energy/inflation-reduction-act",
-      },
-      {
-        label: "Penn Energy Savers (consumer site)",
+        label: "Penn Energy Savers — State HEAR and HOMES rebates (not open yet)",
         url: "https://www.pennenergysavers.com",
       },
       {
-        label: "PECO Heating & Cooling Rebates",
-        url: "https://pecohomerebateprogram.com/heating-cooling-rebates.html",
-      },
-      {
-        label: "PECO Water Heating Rebates",
-        url: "https://pecohomerebateprogram.com/water-heating-rebates.html",
-      },
-      {
-        label: "PPL — Electric Savings Portal",
-        url: "https://ppl.clearesult.com/",
-      },
-      {
-        label: "PPL — Rebates overview (PDF, published June 1, 2026)",
-        url: "https://www.pplelectricsavings.com/ppl/media/allresrebates_612026.pdf",
-      },
-      {
-        label: "FirstEnergy PA — HVAC Rebates",
+        label: "FirstEnergy — Heating and cooling rebates",
         url: "https://firstenergy.clearesult.com/rebates/hvac",
       },
       {
-        label: "FirstEnergy PA — HVAC Rebate Form (Rev. 12/01/2026)",
-        url: "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
+        label: "PECO — Heating and cooling rebates",
+        url: "https://pecohomerebateprogram.com/heating-cooling-rebates.html",
       },
       {
-        label: "Duquesne Light — Energy Rebates hub",
-        url: "https://dlcenergyrebates.com/",
+        label: "PPL — Rebate site",
+        url: "https://ppl.clearesult.com/",
       },
       {
         label: "Duquesne Light — Residential Instant Discounts",
         url: "https://dlcinstantdiscount.com/",
       },
       {
-        label: "Duquesne Light — Residential HVAC Discount Table (December 1, 2026)",
-        url: "https://dlcinstantdiscount.com/wp-content/uploads/2026/12/DLC-Residential-HVAC-Product-Incentives-Customers-v261201.pdf",
-      },
-      {
-        label: "UGI Electric Equipment Rebates",
+        label: "UGI Electric — Equipment rebates",
         url: "https://www.ugi.com/rebates-for-home/electric/equipment-rebate-program/",
       },
       {
-        label: "EAP Residential HVAC Rebate Program (fall 2026 round, closed)",
-        url: "https://www.eap.org/rebate/2026-hvac-rebate",
+        label: "United Electric Cooperative — Heat pumps",
+        url: "https://unitedpa.com/heat-pumps",
       },
       {
-        label: "PHFA HEELP Loan Program",
-        url: "https://www.phfa.org/programs/repairs/heelp.aspx",
+        label: "Claverack Rural Electric Cooperative — Rebate programs",
+        url: "https://claverack.com/rebate-programs",
       },
       {
-        label: "KEEP Home Energy Loan (NEIF)",
-        url: "https://neifund.org/keepenergyloan",
-      },
-      {
-        label: "Philadelphia Energy Authority — Built to Last",
-        url: "https://philaenergy.org/programs/residents-communities/built-to-last/",
-      },
-      {
-        label: "Philadelphia Energy Authority — FY26 Q2 Board Update",
-        url: "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf",
-      },
-      {
-        label: "Claverack Rural Electric Cooperative \u2014 Rebate programs",
-        url: "https://claverack.com/claverack-rebate-programs",
-      },
-      {
-        label: "Tri-County Rural Electric Cooperative \u2014 Energy Star rebates",
+        label: "Tri-County Rural Electric Cooperative — Rebates",
         url: "https://www.tri-countyrec.com/energy-star-appliances/",
       },
       {
-        label: "DOE \u2014 Home Energy Rebates FAQ, September 2026 (posted by NASEO)",
+        label: "Adams Electric Cooperative — U-Shift credits",
+        url: "https://adamsec.coop/u-shift-u-save",
+      },
+      {
+        label: "Penn Energy Savers — Customer questions",
+        url: "https://www.pennenergysavers.com/customer-faqs",
+      },
+      {
+        label: "Penn Energy Savers — Rebate amounts (contractor questions)",
+        url: "https://www.pennenergysavers.com/contractor-faqs",
+      },
+      {
+        label: "PA DEP — Penn Energy Savers status",
+        url: "https://www.pa.gov/agencies/dep/residents/saving-energy/inflation-reduction-act",
+      },
+      {
+        label: "DOE — Home Energy Rebates FAQ, September 2026 (posted by NASEO)",
         url: "https://www.naseo.org/Data/Sites/1/media/tknaseo/home-energy-rebates-faq-september-2026.pdf",
       },
       {
-        label: "Pittsburgh Post-Gazette — Penn Energy Savers pilot and spring 2027 launch",
-        url: "https://www.post-gazette.com/business/energy/pennsylvania-utility-bill-help-FMPQ7EKL3NGNHOS2S3SQFXB7RA/",
+        label: "Penn Energy Savers — Contractor manual (August 2025)",
+        url: "https://www.pennenergysavers.com/s/PennEnergySaversContractorParticipationManual82925.pdf",
       },
       {
-        label: "PA PUC — Act 129 Phase V Approval",
+        label: "FirstEnergy — HVAC rebate form (Rev. 12/01/2026)",
+        url: "https://firstenergy.clearesult.com/media/wysiwyg/FEPA/1126_FEPA___RES_7912531_ResReb_HVAC_Fillable_Final.pdf",
+      },
+      {
+        label: "FirstEnergy — Replacing electric heat with a heat pump",
+        url: "https://firstenergy.clearesult.com/resistive-electric-heat-to-air-source-heat-pump",
+      },
+      {
+        label: "FirstEnergy — Income-qualified programs",
+        url: "https://home.energysavepa.com/firstenergy/eligibility-based-programs/",
+      },
+      {
+        label: "PECO — Rebate application forms",
+        url: "https://pecohomerebateprogram.com/rebate-download.html",
+      },
+      {
+        label: "PECO — Water heating rebates",
+        url: "https://pecohomerebateprogram.com/water-heating-rebates.html",
+      },
+      {
+        label: "PPL — Air-source heat pump rebate form (June 2026)",
+        url: "https://ppl.clearesult.com/media/wysiwyg/PPL/PY18_Rebate_Form_6.30.26_ASHP_FILL.pdf",
+      },
+      {
+        label: "PPL — Income-based offers",
+        url: "https://www.pplelectricsavings.com/ppl/income-based-offers",
+      },
+      {
+        label: "PPL — Rebates overview (PDF, June 1, 2026)",
+        url: "https://www.pplelectricsavings.com/ppl/media/allresrebates_612026.pdf",
+      },
+      {
+        label: "Duquesne Light — Residential discount table (December 1, 2026)",
+        url: "https://dlcinstantdiscount.com/wp-content/uploads/2026/12/DLC-Residential-HVAC-Product-Incentives-Customers-v261201.pdf",
+      },
+      {
+        label: "UGI Electric — Rebate form (2026)",
+        url: "https://www.ugi.com/wp-content/uploads/2026/03/ResidentialHVACApplication_2026_v1.pdf",
+      },
+      {
+        label: "UGI Electric — All home rebates",
+        url: "https://www.ugi.com/rebates-for-home/electric/",
+      },
+      {
+        label: "Duquesne Light — Income-eligible energy assessment",
+        url: "https://duquesnelight.com/account-billing/payment-assistance/income-eligible-energy-assessment",
+      },
+      {
+        label: "UGI — Low Income Usage Reduction Program",
+        url: "https://www.ugi.com/assistance-programs/liurp/",
+      },
+      {
+        label: "EAP — Fall 2026 rebate round (closed)",
+        url: "https://www.eap.org/rebate/2026-hvac-rebate",
+      },
+      {
+        label: "Philadelphia Energy Authority — Built to Last",
+        url: "https://philaenergy.org/programs/residents-communities/built-to-last-process/",
+      },
+      {
+        label: "Philadelphia Energy Authority — January 2026 board update (heat pump pilot)",
+        url: "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q2-Board-Overview.pptx.pdf",
+      },
+      {
+        label: "Philadelphia Energy Authority — July 2026 board update",
+        url: "https://philaenergy.org/wp-content/uploads/2026/08/PEA-FY26-Q4-Board-Overview.pdf",
+      },
+      {
+        label: "Columbia Gas of Pennsylvania — Rebates",
+        url: "https://www.columbiagaspa.com/energy-efficiency/for-your-home/available-rebates",
+      },
+      {
+        label: "PGW — Home rebates",
+        url: "https://pgwenergysense.com/residential-rebates/",
+      },
+      {
+        label: "PHFA — HEELP loan",
+        url: "https://www.phfa.org/programs/repairs/heelp.aspx",
+      },
+      {
+        label: "NEIF — KEEP Home Energy Loan",
+        url: "https://www.neifund.org/keepenergyloan/",
+      },
+      {
+        label: "PA DCED — Weatherization income limits",
+        url: "https://dced.pa.gov/housing-and-development/weatherization/income-eligibility/",
+      },
+      {
+        label: "PA DHS — LIHEAP 2026–27 facts for customers",
+        url: "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/liheap-vendors/2026-2027-liheap-important-facts-for-customers.pdf",
+      },
+      {
+        label: "PA DHS — LIHEAP income limits",
+        url: "https://www.pa.gov/agencies/dhs/resources/liheap",
+      },
+      {
+        label: "PA PUC — Act 129 programs, 2026 to 2031",
         url: "https://www.puc.pa.gov/press-release/2025/puc-approves-next-phase-of-state-energy-efficiency-program-06182025",
       },
       {
-        label: "PA PUC — Voluntary Electric Efficiency Programs (UGI Electric)",
+        label: "PA PUC — UGI Electric's voluntary program",
         url: "https://www.puc.pa.gov/electricity/voluntary-electric-eec-programs/",
-      },
-      {
-        label: "PA DHS — LIHEAP 2026–27 Facts for Customers",
-        url: "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/providers/documents/liheap-vendors/2026-2027-liheap-important-facts-for-customers.pdf",
       },
     ],
   },
