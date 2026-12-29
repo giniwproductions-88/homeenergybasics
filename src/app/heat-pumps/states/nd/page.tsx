@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "North Dakota Heat Pump Rebates 2026: Up to $800/Ton From Otter Tail + HEAR Status | Home Energy Basics",
+    "North Dakota Heat Pump Rebates 2026: Up to $600/Ton From Otter Tail + HEAR Status | Home Energy Basics",
   description:
-    "Otter Tail pays up to $800/ton with a certified installer, and Minnkota co-ops $150/ton. Five city utilities offer rebates too. No Xcel heat pump rebate.",
+    "Otter Tail pays $400 to $600/ton for cold-climate heat pumps, and Minnkota co-ops $150/ton. Five city utilities offer rebates too. No Xcel heat pump rebate.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/nd",
   },
   openGraph: {
     title: "North Dakota Heat Pump Rebates 2026",
     description:
-      "Otter Tail up to $800/ton with a certified installer, Minnkota co-ops $150/ton, no Xcel rebate — a guide to North Dakota heat pump incentives after federal credits expired.",
+      "Otter Tail $400 to $600/ton for cold-climate heat pumps, Minnkota co-ops $150/ton, no Xcel rebate — a guide to North Dakota heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/nd",
     type: "article",
     publishedTime: "2026-03-24T11:08:03-05:00",
@@ -33,7 +33,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in North Dakota in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "With federal tax credits expired and state HEAR/HOMES programs not yet launched, utility rebates are the only active incentives. Otter Tail Power offers $400\u2013$600 per ton for cold-climate heat pumps on a controlled rate, plus $200 per ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota Power co-ops offer $150 per ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. Montana-Dakota Utilities offers no rebates.",
+        text: "With federal tax credits expired and state HEAR/HOMES programs not yet launched, utility rebates are the only active incentives. Otter Tail Power offers $400\u2013$600 per ton for cold-climate heat pumps on a controlled rate. Xcel Energy has no heat pump rebate in North Dakota. Minnkota Power co-ops offer $150 per ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. Montana-Dakota Utilities offers no rebates.",
       },
     },
     {
@@ -105,8 +105,8 @@ export default function NorthDakotaPage() {
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             North Dakota&apos;s heat pump incentives come entirely from utilities in 2026.
-            Otter Tail Power offers up to <strong>$800 per ton</strong> for cold-climate systems
-            on one of its controlled rates, including a $200 bonus for certified installation,
+            Otter Tail Power offers up to <strong>$600 per ton</strong> for cold-climate systems
+            on one of its controlled rates,
             and Minnkota Power co-ops pay <strong>$150 per ton</strong>.
             City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer
             rebates, with Valley City paying <strong>$150–$1,050</strong> for an air-source heat pump.
@@ -143,8 +143,8 @@ export default function NorthDakotaPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">The Short Version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Otter Tail Power: Up to $800/Ton (With QI)</p>
-              <p className="text-sm text-green-900">Cold-climate ducted heat pumps earn $600 per ton, plus $200 per ton for certified Quality Installation. The heat pump must be on a controlled rate. A 4-ton system yields $3,200. Geothermal earns $700 per ton, or $900 with the bonus.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Otter Tail Power: Up to $600/Ton</p>
+              <p className="text-sm text-green-900">Cold-climate ducted heat pumps earn $600 per ton, and ductless ones earn $400. The heat pump must be on a controlled rate. A 4-ton ducted system earns $2,400. Geothermal earns $700 per ton.</p>
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
               <p className="font-semibold text-amber-800 mb-1">⚠ Xcel Energy: No Heat Pump Rebate in North Dakota</p>
@@ -156,7 +156,7 @@ export default function NorthDakotaPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$150 (Valley City, with electric backup) to $3,200 (4-ton system, Otter Tail Power territory with QI) from utility rebates alone. Minnkota co-ops pay $600 on a 4-ton system. Xcel and MDU customers get nothing. If HEAR launches, income-qualified households could reach ~$16,950.</p>
+              <p className="text-sm text-green-900">$150 (Valley City, with electric backup) to $2,400 (4-ton ducted system, Otter Tail Power territory) from utility rebates alone. Minnkota co-ops pay $600 on a 4-ton system. Xcel and MDU customers get nothing. If HEAR launches, income-qualified households could reach ~$16,150.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -316,8 +316,7 @@ export default function NorthDakotaPage() {
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
                   <th className="text-left p-3 font-semibold">Requirements</th>
-                  <th className="text-left p-3 font-semibold">Base Rebate</th>
-                  <th className="text-left p-3 font-semibold">With QI</th>
+                  <th className="text-left p-3 font-semibold">Rebate</th>
                 </tr>
               </thead>
               <tbody>
@@ -325,25 +324,21 @@ export default function NorthDakotaPage() {
                   <td className="p-3">Cold-climate ASHP (ducted)</td>
                   <td className="p-3">HSPF2 ≥7.5, controlled rate</td>
                   <td className="p-3 font-semibold">$600/ton</td>
-                  <td className="p-3 font-semibold">$800/ton</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Cold-climate ASHP (ductless)</td>
                   <td className="p-3">HSPF2 ≥7.5, controlled rate</td>
                   <td className="p-3 font-semibold">$400/ton</td>
-                  <td className="p-3 font-semibold">$600/ton</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Air-to-water HP</td>
                   <td className="p-3">COP ≥1.7 at 5°F, Dual Fuel rate</td>
                   <td className="p-3 font-semibold">$400/ton</td>
-                  <td className="p-3 font-semibold">$600/ton</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Geothermal HP</td>
                   <td className="p-3">Controlled rate</td>
                   <td className="p-3 font-semibold">$700/ton</td>
-                  <td className="p-3 font-semibold">$900/ton</td>
                 </tr>
               </tbody>
             </table>
@@ -351,10 +346,10 @@ export default function NorthDakotaPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             Every rebate above requires putting the heat pump on Otter Tail&apos;s Dual Fuel, Deferred
             Load, or Residential Demand Control rate, which lets the utility cycle it at busy times.
-            Otter Tail lists no North Dakota rebate for standard heat pumps. The{" "}
-            <strong>$200/ton Quality Installation (QI) bonus</strong> applies when a certified
-            contractor does the work. A 4-ton ducted cold-climate system earns{" "}
-            <strong>$2,400</strong>, or <strong>$3,200</strong> with the bonus. Requests are due by{" "}
+            Otter Tail lists no North Dakota rebate for standard heat pumps. A 4-ton ducted
+            cold-climate system earns <strong>$2,400</strong>. Its page also mentions a Quality
+            Installation rebate but gives no North Dakota amount, so call 800-493-3299 before you
+            count on one. Requests are due by{" "}
             <strong>March 31</strong> of the year after installation.
           </p>
 
@@ -504,11 +499,11 @@ export default function NorthDakotaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — 4-Ton Cold-Climate ASHP</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>OTP ccASHP rebate (4 tons × $800 with QI): $3,200</li>
+                <li>OTP ccASHP rebate (4 tons × $600): $2,400</li>
                 <li>Federal tax credit: $0 (expired)</li>
                 <li>HEAR: $0 (not launched; above 150% AMI ineligible even when active)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,200</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,400</p>
               <p className="text-sm text-gray-500 mt-1">Minnkota co-op territory: ~$600. Xcel and MDU territory: $0.</p>
             </div>
 
@@ -518,9 +513,9 @@ export default function NorthDakotaPage() {
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>HEAR heat pump rebate (50% of cost): up to $8,000</li>
                 <li>HEAR heat pump water heater (50% of cost): up to $1,750</li>
-                <li>OTP ccASHP rebate (4 tons × $800 with QI): $3,200</li>
+                <li>OTP ccASHP rebate (4 tons × $600): $2,400</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum if HEAR launches: ~$12,950</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum if HEAR launches: ~$12,150</p>
               <p className="text-sm text-gray-500 mt-1">Without HEAR (current reality): same as above 150% AMI — utility rebates only.</p>
             </div>
 
@@ -531,10 +526,10 @@ export default function NorthDakotaPage() {
                 <li>HEAR heat pump rebate (100% coverage): up to $8,000</li>
                 <li>HEAR heat pump water heater (100%): up to $1,750</li>
                 <li>HEAR electrical panel (if needed): up to $4,000</li>
-                <li>OTP ccASHP rebate (4 tons × $800 with QI): $3,200</li>
+                <li>OTP ccASHP rebate (4 tons × $600): $2,400</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Theoretical maximum if HEAR launches: ~$16,950 ($13,750 HEAR + $3,200 utility)</p>
-              <p className="text-sm text-green-800 mt-1">Without HEAR (current reality): utility rebates only — ~$3,200 in OTP territory.</p>
+              <p className="font-semibold text-green-700 mt-2">Theoretical maximum if HEAR launches: ~$16,150 ($13,750 HEAR + $2,400 utility)</p>
+              <p className="text-sm text-green-800 mt-1">Without HEAR (current reality): utility rebates only — ~$2,400 in OTP territory.</p>
             </div>
           </div>
 
@@ -543,8 +538,8 @@ export default function NorthDakotaPage() {
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay (2026, Utility Rebates Only)</p>
             <p className="text-sm text-gray-700">
               For a 4-ton cold-climate system installed for $16,000–$20,000: expect to pay{" "}
-              <strong>$12,800–$20,000 out of pocket</strong> depending on your utility territory.
-              OTP customers using a QI contractor pay the least (~$12,800–$16,800).
+              <strong>$13,600–$20,000 out of pocket</strong> depending on your utility territory.
+              OTP customers pay the least (~$13,600–$17,600).
               Minnkota co-op customers pay ~$15,400–$19,400. Xcel and MDU customers pay the full cost with
               no utility offset.
             </p>
@@ -678,7 +673,7 @@ export default function NorthDakotaPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Choose a Qualifying System and Contractor</p>
-                <p className="text-sm text-gray-700">Select a cold-climate heat pump that meets your utility&apos;s minimum efficiency requirements (SEER2, HSPF2, NEEP listing). For OTP, using a QI-certified contractor adds $200/ton to your rebate — confirm the per-ton tier before purchasing.</p>
+                <p className="text-sm text-gray-700">Select a cold-climate heat pump that meets your utility&apos;s minimum efficiency requirements (SEER2, HSPF2, NEEP listing). For OTP, confirm the per-ton amount before you buy.</p>
               </div>
             </div>
             <div className="flex gap-4">

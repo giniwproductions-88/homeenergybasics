@@ -3542,9 +3542,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "North Dakota",
     status: "limited",
     lastVerified: "2026-12-24",
-    lastUpdated: "2026-12-27",
+    lastUpdated: "2026-12-29",
     summary:
-      "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate, plus $200/ton for certified installation. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
+      "Utility rebates only. Otter Tail Power offers $400\u2013$600/ton for cold-climate heat pumps on a controlled rate. Xcel Energy has no heat pump rebate in North Dakota. Minnkota co-ops offer $150/ton. City utilities in Valley City, Cavalier, Hillsboro, Lakota, and Northwood also offer rebates, with Valley City paying $150\u2013$1,050 for an air-source heat pump. MDU offers nothing. Federal 25C/25D credits expired. HEAR ($37.1M) and HOMES ($37.2M) funded but not launched.",
     sources: [
       {
         label: "ND Commerce \u2014 Home Energy Rebates Program",
