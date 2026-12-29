@@ -5466,50 +5466,122 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "OK",
     stateName: "Oklahoma",
     status: "limited",
-    lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-28",
+    lastUpdated: "2026-12-28",
     summary:
-      "PSO rebates ($600\u2013$1,400) are the primary active incentive \u2014 OG&E\u2019s program (up to $3,000) has temporarily closed Oklahoma applications. Rural co-ops offer $200\u2013$1,050/ton. Oklahoma\u2019s $129M in IRA-funded HEAR/HOMES rebates have not launched. Federal 25C/25D expired Dec 2025. ONG offers no heat pump rebates.",
+      "PSO pays $600\u2013$1,400 for a ducted heat pump. Edmond Electric pays $175\u2013$300 a ton for an all-electric one. Verdigris Valley and East Central pay $300 or $500 a ton with gas, propane or oil backup heat. CKenergy pays $2,000 a ton for new geothermal. OG&E\u2019s HVAC rebate needs a call to confirm, because its rules don\u2019t mention heat pumps. Oklahoma\u2019s HEAR and HOMES rebates haven\u2019t opened, and the state says a timeline is likely in late 2027. Federal 25C/25D ended December 31, 2025.",
     sources: [
       {
-        label: "OG&E \u2014 Home Energy Efficiency Program",
-        url: "https://www.oge.com/wps/portal/oge/save-energy/residential/heep",
+        label: "Oklahoma Dept. of Commerce \u2014 State Energy Office (HEAR and HOMES)",
+        url: "https://www.okcommerce.gov/community-development/local-governments-edos/oklahoma-state-energy-office/",
       },
       {
-        label: "OG&E \u2014 Oklahoma HVAC Rebate Guidelines (PDF)",
-        url: "https://www.oge.com/documents/d/portal/ok-rebates-hvac-guidelines",
+        label: "OG&E \u2014 Rebates",
+        url: "https://www.oge.com/web/portal/label_ord/energy-solutions/efficiency-programs/rebates",
+      },
+      {
+        label: "OG&E \u2014 Oklahoma HVAC Rules, 2026 (PDF)",
+        url: "https://www.oge.com/documents/d/portal/ok-hvac-replacement-guidelines-1",
+      },
+      {
+        label: "OG&E \u2014 Efficiency Programs",
+        url: "https://www.oge.com/web/portal/label_ord/energy-solutions/efficiency-programs",
+      },
+      {
+        label: "PSO Power Forward \u2014 Heat Pumps",
+        url: "https://powerforwardwithpso.com/programs/heat-pump/",
       },
       {
         label: "PSO Power Forward \u2014 Rebates",
         url: "https://powerforwardwithpso.com/rebates/",
       },
       {
-        label: "Oklahoma Dept. of Commerce \u2014 State Energy Office",
-        url: "https://www.okcommerce.gov/community-development/local-governments-edos/oklahoma-state-energy-office/",
+        label: "PSO Power Forward \u2014 Questions and Answers",
+        url: "https://powerforwardwithpso.com/support/frequently-asked-questions/",
       },
       {
-        label: "Oklahoma Dept. of Commerce \u2014 Weatherization Assistance",
-        url: "https://www.okcommerce.gov/weatherization/",
+        label: "PSO \u2014 Online Rebate Application",
+        url: "https://pso-esp.com/",
       },
       {
-        label: "Oklahoma Natural Gas \u2014 Residential Rebates",
-        url: "https://www.oklahomanaturalgas.com/save-money/rebates-and-incentives/residential-rebates/residential-rebates-heating-system",
+        label: "Oklahoma Electric Cooperative \u2014 Rebates",
+        url: "https://okcoop.org/rebates/",
+      },
+      {
+        label: "Edmond Electric \u2014 Rebate Summary, 2026 (PDF)",
+        url: "https://www.edmondok.gov/DocumentCenter/View/3157/WISE-REBATE-SUMMARY-RESIDENTIAL-and-COMMERCIAL-2026",
       },
       {
         label: "Edmond Electric \u2014 Heat Pump Rebates",
         url: "https://www.edmondok.gov/1292/Heat-Pump-Rebates",
       },
       {
-        label: "OMPA \u2014 Rebate Programs",
-        url: "https://www.ompa.com/services/rebate-programs/",
+        label: "Northeast Oklahoma Electric Cooperative \u2014 Rebates",
+        url: "https://www.noec.coop/energy-solutions/rebates/",
       },
       {
-        label: "NOEC \u2014 Rebates",
-        url: "https://www.noec.coop/energy-services/rebates/",
+        label: "Verdigris Valley Electric Cooperative \u2014 Rebates",
+        url: "https://www.vvec.com/rebates",
+      },
+      {
+        label: "East Central Oklahoma Electric Cooperative \u2014 Rebates",
+        url: "https://ecoec.com/rebates",
+      },
+      {
+        label: "CKenergy \u2014 Geothermal Rebate",
+        url: "https://www.ckenergy.coop/energy-efficiency-geothermals",
+      },
+      {
+        label: "Central Rural Electric Cooperative \u2014 Rebates",
+        url: "https://mycentral.coop/rebates",
+      },
+      {
+        label: "Central Rural Electric Cooperative \u2014 Program Guide, 2025 (PDF)",
+        url: "https://mycentral.coop/sites/default/files/documents/2025_program_Guide.pdf",
+      },
+      {
+        label: "Cimarron Electric Cooperative \u2014 2026 Rebates",
+        url: "https://cimarronelectric.com/home/member-center/rebate-form/",
+      },
+      {
+        label: "OMPA \u2014 WISE Rebate Program",
+        url: "https://ompa.com/programs/wise-rebate-program/",
+      },
+      {
+        label: "OMPA \u2014 Participating Cities, 2025 (PDF)",
+        url: "https://www.ompa.com/wp-content/uploads/2025/03/WISE-Participation-By-City.pdf",
+      },
+      {
+        label: "Oklahoma Natural Gas \u2014 Heating System Rebates",
+        url: "https://www.oklahomanaturalgas.com/save-money/rebates-and-incentives/residential-rebates/residential-rebates-heating-system",
+      },
+      {
+        label: "Oklahoma Dept. of Commerce \u2014 Weatherization Assistance",
+        url: "https://www.okcommerce.gov/weatherization/",
+      },
+      {
+        label: "City of Oklahoma City \u2014 Green Home Loan",
+        url: "https://www.okc.gov/Infrastructure-Development/Development-Planning/Housing-Neighborhood-Programs/Sustainability/Green-Home-Loan",
+      },
+      {
+        label: "U.S. DOE \u2014 Home Energy Rebates Program Notice 26-2",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "ENERGY STAR \u2014 HEAR Program Limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/hear-program",
+      },
+      {
+        label: "ENERGY STAR \u2014 HOMES Program Limits",
+        url: "https://www.energystar.gov/partner-resources/state-and-tribal-rebate-programs/homes-program",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",
         url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "IRS \u2014 Residential Clean Energy Credit (25D)",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
     ],
   },

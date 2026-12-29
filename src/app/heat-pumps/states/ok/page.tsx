@@ -1,74 +1,28 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { incentives, formatDate } from "@/data/incentives";
-import StatusCard from "@/components/StatusCard";
+import { incentives } from "@/data/incentives";
+import { oklahoma } from "@/data/states/ok";
 import JsonLd from "@/components/JsonLd";
 import SourceList from "@/components/SourceList";
+import StateSheets, { LinkList, MoreItem, SourcesBox } from "@/components/state/StateSheets";
 
 export const metadata: Metadata = {
   title:
-    "Oklahoma Heat Pump Rebates 2026: Up to $3,000 + OG&E & PSO Programs | Home Energy Basics",
+    "Oklahoma Heat Pump Rebates 2026: What Each Utility Pays | Home Energy Basics",
   description:
-    "OG&E offers up to $3,000. PSO covers $600\u2013$1,400. Federal credits ended. Here\u2019s every Oklahoma heat pump incentive in 2026.",
+    "What PSO, Edmond Electric and Oklahoma\u2019s electric co-ops pay for a heat pump, what to ask OG&E, how your current heat changes it, and where the state rebates stand.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ok",
   },
   openGraph: {
-    title: "Oklahoma Heat Pump Rebates 2026",
+    title: "Oklahoma Heat Pump Rebates 2026: What Each Utility Pays",
     description:
-      "Utility rebates up to $3,000 from OG&E and $1,400 from PSO \u2014 the complete guide to Oklahoma heat pump incentives after federal credits expired.",
+      "What Oklahoma electric companies pay for a heat pump, the deadlines to apply, and where the state rebates stand.",
     url: "https://homeenergybasics.com/heat-pumps/states/ok",
     type: "article",
     publishedTime: "2026-03-24T18:37:37-05:00",
     modifiedTime: `${incentives.OK.lastUpdated}T00:00:00Z`,
   },
-};
-
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What heat pump rebates are available in Oklahoma in 2026?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Oklahoma heat pump rebates in 2026 come primarily from utilities. OG&E\u2019s program offers up to $3,000 for qualifying heat pumps, but Oklahoma applications are temporarily closed as of June 2026 \u2014 check oge.com for reopening. PSO (AEP Oklahoma) offers $600\u2013$1,400 based on SEER2 rating, plus $750 for heat pump water heaters. Rural electric cooperatives offer $200\u2013$1,050 per ton. Federal tax credits (25C/25D) expired December 31, 2025. Oklahoma\u2019s IRA-funded HEAR and HOMES rebates have not launched yet.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Can I stack utility rebates with IRA rebates in Oklahoma?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "When Oklahoma\u2019s HEAR and HOMES programs launch, utility rebates will stack with federal IRA rebates. No anti-stacking provisions were found in OG&E or PSO program rules. The only constraint is that combined rebates generally cannot exceed total project cost. Until HEAR launches, utility rebates are the only option.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "When will Oklahoma\u2019s IRA HEAR rebates launch?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "As of December 2026, Oklahoma\u2019s HEAR and HOMES programs have not launched for consumers. The state is still seeking a vendor and expects to post a timeline in late 2027. A solicitation for implementation contractors was issued in late September 2024. No specific launch date has been announced. Households below 150% of Area Median Income will be eligible for up to $8,000 per heat pump once the program goes live.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Does Oklahoma Natural Gas offer heat pump rebates?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "No. Oklahoma Natural Gas does not offer heat pump rebates. ONG\u2019s rebate program exclusively covers natural gas appliances and actually offers $1,950 for homeowners who replace a heat pump with a natural gas furnace plus air conditioner \u2014 incentivizing fuel-switching away from heat pumps. This creates a structural headwind against heat pump adoption in Oklahoma.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Who administers Oklahoma\u2019s heat pump incentive programs?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Oklahoma\u2019s IRA rebate programs (HEAR and HOMES) are administered by the Oklahoma Department of Commerce through its State Energy Office. Utility rebates are administered directly by each utility: OG&E, PSO (AEP Oklahoma), and individual rural electric cooperatives. There is no single statewide rebate program.",
-      },
-    },
-  ],
 };
 
 const articleJsonLd = {
@@ -82,993 +36,341 @@ const articleJsonLd = {
   mainEntityOfPage: "https://homeenergybasics.com/heat-pumps/states/ok",
 };
 
+// OGE_ANSWER: OG&E hasn't confirmed its HVAC rebate. When it does, change these
+// three constants, then the other places listed in src/data/states/ok.ts.
+const OGE_SHORT =
+  "OG&E lists up to $1,500 per unit for replacing an HVAC system, but its rules don\u2019t mention heat pumps, so call 877-898-1759 before you count on it.";
+const OGE_FULL =
+  "We can\u2019t confirm one yet, so call 877-898-1759 before you sign a contract. OG&E lists up to $1,500 per unit for replacing an HVAC system, for up to two units a year. Its rules never mention heat pumps or geothermal systems. Its rebate page also says some Oklahoma rebates \u201cwill return in 2027,\u201d without saying which ones. Ask if it\u2019s taking applications, if a heat pump counts, and how much you\u2019d get. If the answer is yes, the invoice has to be dated from January 1 to December 1, and OG&E has to receive your application within 30 days of installation. Homes built in the last 10 years, apartments and multifamily homes don\u2019t count.";
+const OGE_ROW = {
+  amount: "Call to confirm",
+  note: "Its HVAC rules list up to $1,500 per unit but don\u2019t mention heat pumps. Call 877-898-1759",
+};
+
 export default function OklahomaPage() {
   const okIncentive = incentives.OK;
-  const formattedDate = formatDate(okIncentive.lastVerified);
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What heat pump rebates are available in Oklahoma in 2026?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: `It depends on your electric company. PSO pays $600, $1,000 or $1,400 for a ducted heat pump, depending on its SEER2 rating, $1,400 for a geothermal one, and $600 for a mini-split its contractor installs. Edmond Electric pays $175 to $300 a ton for an all-electric ducted heat pump. Verdigris Valley and East Central pay $300 or $500 a ton for a ducted heat pump with gas, propane or oil backup heat, and Central Rural\u2019s 2025 guide lists the same. Oklahoma Electric Cooperative pays $750 for switching from gas heat to dual fuel, or $600 for switching from electric resistance heat to a ductless mini-split. Cimarron pays $250 to $600. CKenergy pays $2,000 a ton, but only for a new geothermal system. Northeast Oklahoma Electric has rebates but doesn\u2019t post the amounts. ${OGE_SHORT} The state\u2019s HEAR and HOMES rebates aren\u2019t open yet. The federal tax credits ended December 31, 2025.`,
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Does OG&E have a heat pump rebate?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: OGE_FULL,
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can I get a rebate if I heat with gas, propane or oil?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "At some companies, yes. Oklahoma Electric Cooperative pays $750 for switching from gas to a heat pump with dual-fuel backup. East Central and Northeast Oklahoma Electric let a heat pump replace gas, propane or oil heat, but a ducted one still needs gas, propane or oil as backup. Verdigris Valley\u2019s forms say the same, but its rebate page doesn\u2019t list replacing a gas furnace, so ask before you buy. PSO says heat pumps can replace most types of existing systems and has no rule about your old heat, so have its contractor confirm it. Edmond and the OMPA cities won\u2019t pay if the replacement raises your power use, so ask about that first. CKenergy and Cimarron don\u2019t say if replacing a gas furnace is a problem, so call. Central Rural\u2019s guide lists replacing gas or propane heat only for geothermal. When the state\u2019s HEAR rebate opens, federal rules won\u2019t let it pay to replace gas, propane or oil heat. They do let a home keep that system and add a heat pump.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "When will Oklahoma\u2019s HEAR and HOMES rebates open?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "There\u2019s no date. The Oklahoma Department of Commerce is still looking for a company to run them. It says it will post a timeline once it picks one, \u201clikely in late 2027.\u201d Oklahoma is set to get $129,152,880 for the two programs. HEAR could pay up to $8,000 for a heat pump, and covers the full cost only at 80% of your area\u2019s median income or below. HOMES could pay up to $2,000 or $4,000 depending on how much energy you save, and double that for low and moderate incomes. If you buy now, don\u2019t expect to be paid back later. The state says the answer to that is \u201clikely no.\u201d It also says to be careful if someone offers you a state rebate, because it has no active program.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Can I combine a utility rebate with HEAR or HOMES?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Oklahoma hasn\u2019t said yet. Federal rules encourage states to let HEAR work with other programs, but HEAR can\u2019t be combined with another federal rebate, including HOMES, for the same upgrade. Neither one is open in Oklahoma, so a utility rebate is the one to use today. When they open, ask both programs before you sign a contract.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Will these rebates continue in 2027?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Some amounts are only posted for 2026. CKenergy\u2019s $2,000 a ton and Cimarron\u2019s $250 to $600 are 2026 amounts. PSO\u2019s online form, for mini-splits and water heaters bought at a store, covers purchases through December 31, 2026. None of the three had posted 2027 amounts when we checked. The other companies\u2019 pages don\u2019t give an end date, but several say the amounts can change or the program can end. If your work will be done in 2027, call your company and ask what you\u2019ll get before you sign.",
+        },
+      },
+    ],
+  };
+
+  // Closed until tapped. The amounts for each company are in src/data/states/ok.ts.
+  const more = (
+    <>
+      {faqJsonLd.mainEntity.map((faq) => (
+        <MoreItem key={faq.name} title={faq.name}>
+          <p>{faq.acceptedAnswer.text}</p>
+        </MoreItem>
+      ))}
+
+      <MoreItem title="What will I pay after the rebate?">
+        <p>
+          Prices vary a lot, so get at least two quotes and take the rebate off each one. Our cost guide explains what goes into the price. Here&apos;s what a <b>3-ton ducted air-source heat pump</b> gets:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Electric company</th>
+              <th>Rebate</th>
+              <th>What to know</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>OG&amp;E</td>
+              <td>{OGE_ROW.amount}</td>
+              <td>{OGE_ROW.note}</td>
+            </tr>
+            <tr>
+              <td>PSO</td>
+              <td>$600, $1,000 or $1,400</td>
+              <td>A higher SEER2 rating gets more. You have to use a contractor from PSO&apos;s list</td>
+            </tr>
+            <tr>
+              <td>Oklahoma Electric Cooperative</td>
+              <td>$750</td>
+              <td>Only for switching from gas heat, with dual-fuel backup</td>
+            </tr>
+            <tr>
+              <td>Edmond Electric, all electric</td>
+              <td>$525, $600, $825 or $900</td>
+              <td>A higher SEER2 rating gets more. The free energy audit comes first</td>
+            </tr>
+            <tr>
+              <td>Edmond Electric, dual fuel</td>
+              <td>$375, $450, $675 or $750</td>
+              <td>The same rules</td>
+            </tr>
+            <tr>
+              <td>Verdigris Valley or East Central</td>
+              <td>$900 or $1,500</td>
+              <td>It needs gas, propane or oil backup heat. New backup heat gets the higher amount</td>
+            </tr>
+            <tr>
+              <td>Central Rural</td>
+              <td>$900 or $1,500</td>
+              <td>The same backup heat rule. From its 2025 guide, so confirm it. The co-op says a rebate over $600 may be taxable</td>
+            </tr>
+            <tr>
+              <td>Cimarron</td>
+              <td>$500</td>
+              <td>2026 amount</td>
+            </tr>
+            <tr>
+              <td>Northeast Oklahoma Electric</td>
+              <td>Call 918-256-6405</td>
+              <td>It has a rebate for dual fuel but doesn&apos;t post the amount</td>
+            </tr>
+            <tr>
+              <td>CKenergy</td>
+              <td>None listed</td>
+              <td>It pays $2,000 a ton for a new geothermal system, so $6,000 for 3 tons</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          PSO takes the rebate off your contractor&apos;s invoice. Most of the others want your invoice or receipt with the form, so plan to pay the full price first. Ask how long the money takes.
+        </p>
+        <LinkList>
+          <li><Link href="/heat-pumps/cost">Heat pump cost guide: what goes into the price</Link></li>
+        </LinkList>
+      </MoreItem>
+
+      <MoreItem title="My income is low. Is there more help?">
+        <p>
+          <b>Weatherization, open now in most counties:</b> free work that makes a home use less energy, for owners and renters. It can include replacing the heating and cooling system. The state&apos;s page doesn&apos;t name heat pumps, so ask.
+        </p>
+        <p>
+          <b>Not served right now:</b> Canadian, Cleveland, Lincoln, Oklahoma and Pottawatomie counties, which include Oklahoma City and Norman. Call and ask when that will change.
+        </p>
+        <p>
+          <b>Who can get it:</b> the income limit is $31,920 for one person or $66,000 for four, through March 30, 2027. You also meet the income rule if someone in your home gets SSI, TANF or LIHEAP. People 60 and older, people with disabilities, families with children and homes with high energy costs go first.
+        </p>
+        <p>
+          <b>How to apply:</b> call 405-949-1495 to find the Community Action Agency for your county. It takes the applications.
+        </p>
+        <p>
+          <b>PSO customers:</b> free attic insulation, air and duct sealing and more, if your household income is $65,000 or less. The home has to be smaller than 2,200 square feet and at least 10 years old. Call 888-776-1366.
+        </p>
+        <p>
+          <b>OG&amp;E customers:</b> up to $3,000 in free upgrades such as sealing air leaks, duct repair and attic insulation, depending on your income. Call 877-898-1759.
+        </p>
+        <p>
+          <b>Not open yet:</b> HEAR could pay up to $8,000 for a heat pump. It can cover up to the full cost if your income is at 80% of the median for your area or below.
+        </p>
+        <LinkList>
+          <li>
+            <a href="https://www.okcommerce.gov/weatherization/" target="_blank" rel="noopener noreferrer">
+              Weatherization: apply, or find your agency
+            </a>
+          </li>
+          <li>
+            <a href="https://www.okcommerce.gov/wp-content/uploads/Attachment-A-DOE-26-DHS-26-Income-Guidelines.pdf" target="_blank" rel="noopener noreferrer">
+              Weatherization: income limits (PDF)
+            </a>
+          </li>
+          <li>
+            <a href="https://powerforwardwithpso.com/programs/weatherization-assistance/" target="_blank" rel="noopener noreferrer">
+              PSO: ask for free upgrades
+            </a>
+          </li>
+        </LinkList>
+      </MoreItem>
+
+      <MoreItem title="What temperatures do installers plan for in Oklahoma?">
+        <p>
+          These are the temperatures installers plan around:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>County (city)</th>
+              <th>Winter</th>
+              <th>Summer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Comanche (Lawton)</td>
+              <td>19°F</td>
+              <td>102°F</td>
+            </tr>
+            <tr>
+              <td>Pittsburg (McAlester)</td>
+              <td>19°F</td>
+              <td>98°F</td>
+            </tr>
+            <tr>
+              <td>Tulsa (Tulsa)</td>
+              <td>17°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Carter (Ardmore)</td>
+              <td>17°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Payne (Stillwater)</td>
+              <td>15°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Muskogee (Muskogee)</td>
+              <td>15°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Kay (Ponca City)</td>
+              <td>14°F</td>
+              <td>99°F</td>
+            </tr>
+            <tr>
+              <td>Oklahoma (Oklahoma City, Edmond)</td>
+              <td>13°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Cleveland (Norman)</td>
+              <td>13°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Garfield (Enid)</td>
+              <td>13°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Texas (Guymon)</td>
+              <td>11°F</td>
+              <td>100°F</td>
+            </tr>
+            <tr>
+              <td>Washington (Bartlesville)</td>
+              <td>10°F</td>
+              <td>98°F</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          These are the 99% winter and 1% summer design temperatures used to size a system. The guide lists them by county and can use a weather station some distance away. Ask your installer which number they use for your town.
+        </p>
+        <LinkList>
+          <li>
+            <a href="https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf#page=98" target="_blank" rel="noopener noreferrer">
+              Source: ENERGY STAR design temperatures by county, 2019 edition
+            </a>
+          </li>
+        </LinkList>
+        <p>
+          Ask how much heat the model you&apos;re quoted makes at your area&apos;s winter temperature, and what takes over when it&apos;s colder. If it falls short, ask for a quote on a cold-climate model too. Ask for a Manual J load calculation, and who gets the permits.
+        </p>
+      </MoreItem>
+
+      <MoreItem title="Can I still get the federal tax credit?">
+        <p>
+          No. The Section 25C Energy Efficient Home Improvement Credit (up to $2,000 a year for heat pumps) and the Section 25D Residential Clean Energy Credit (30% of the cost of a geothermal heat pump) both ended December 31, 2025. What counts is when the installation is finished, so <b>a system you paid for in 2025 but had installed in 2026 doesn&apos;t qualify</b>. If yours was installed in 2025, claim the credit with IRS Form 5695 on your 2025 tax return.
+        </p>
+        <p>
+          <b>Have unused 25D credit?</b> The IRS says you can carry it forward to lower the tax you owe in future years.
+        </p>
+        <LinkList>
+          <li><Link href="/federal-heat-pump-tax-credit-expired">Full details on the federal credit expiration</Link></li>
+        </LinkList>
+      </MoreItem>
+
+      <MoreItem title="Sources: where these numbers come from">
+        <SourcesBox>
+          <SourceList sources={okIncentive.sources} />
+        </SourcesBox>
+      </MoreItem>
+
+      <MoreItem title="See also">
+        <LinkList>
+          <li><Link href="/heat-pumps/states/tx">Texas Heat Pump Rebates &amp; Incentives</Link></li>
+          <li><Link href="/heat-pumps/states/nm">New Mexico Heat Pump Rebates &amp; Incentives</Link></li>
+          <li><Link href="/heat-pumps/states/ar">Arkansas Heat Pump Rebates &amp; Incentives</Link></li>
+          <li><Link href="/heat-pumps/states/ks">Kansas Heat Pump Rebates &amp; Incentives</Link></li>
+          <li><Link href="/federal-heat-pump-tax-credit-expired">Federal Heat Pump Tax Credits Ended — What It Means</Link></li>
+          <li><Link href="/heat-pumps">All State Heat Pump Incentives</Link></li>
+        </LinkList>
+      </MoreItem>
+    </>
+  );
 
   return (
     <>
       <JsonLd data={faqJsonLd} />
       <JsonLd data={articleJsonLd} />
 
-      {/* 1. Hero */}
-      <section className="bg-gradient-to-b from-blue-50 to-white py-12">
-        <div className="container-narrow">
-          <nav className="text-sm text-gray-500 mb-6">
-            <Link href="/" className="hover:text-brand-600">
-              Home
-            </Link>
-            {" "}/{" "}
-            <Link href="/heat-pumps" className="hover:text-brand-600">
-              Heat Pumps
-            </Link>
-            {" "}/ Oklahoma
-          </nav>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Oklahoma Heat Pump Rebates &amp; Incentives (2026)
-          </h1>
-          <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Oklahoma heat pump incentives in 2026 are limited but still
-            available. Federal tax credits expired in 2025 and the state&apos;s
-            IRA rebate programs have not launched yet, leaving utility rebates as
-            the main financial incentive. PSO customers can currently access{" "}
-            <strong>$600–$1,400</strong> in rebates, while OG&amp;E&apos;s
-            up-to-<strong>$3,000</strong> program has temporarily closed
-            Oklahoma applications.
-            This guide covers all major Oklahoma heat pump incentives available
-            in 2026, including OG&amp;E, PSO, rural cooperative rebates, and the
-            upcoming HEAR and HOMES programs. Here&apos;s what&apos;s actually
-            available.
-          </p>
-          <p className="text-sm text-gray-500">
-            {okIncentive.lastUpdated === okIncentive.lastVerified ? (
-              <>Updated and sources last checked {formattedDate}</>
-            ) : (
-              <>Updated {formatDate(okIncentive.lastUpdated)} · Sources last checked {formattedDate}</>
-            )}
-          </p>
-          <p className="text-xs text-gray-400 mt-1">
-            Rates and program availability may change after this date.
-          </p>
-        </div>
-      </section>
-
-      {/* 2. Status Card */}
-      <section className="py-8">
-        <div className="container-narrow">
-          <StatusCard incentive={okIncentive} />
-        </div>
-      </section>
-
-      {/* 3. Short Version */}
-      <section className="py-8">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Short Version
-          </h2>
-          <div className="grid md:grid-cols-2 gap-4">
-            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">
-                ⚠ OG&amp;E Applications Temporarily Closed
-              </p>
-              <p className="text-sm text-amber-900">
-                OG&amp;E&apos;s program pays up to $500/ton (max $3,000 per
-                year) plus $750–$1,000/ton geothermal, but Oklahoma rebate
-                applications are temporarily closed as of June 2026. Check
-                oge.com for reopening before purchasing.
-              </p>
-            </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">
-                ✓ PSO Tiered Rebates
-              </p>
-              <p className="text-sm text-green-900">
-                $600–$1,400 based on SEER2 efficiency tier. Heat pump water
-                heaters: $750. Geothermal: $1,400. Multiple-upgrade bonuses
-                available.
-              </p>
-            </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">
-                ✓ Future Savings Potential
-              </p>
-              <p className="text-sm text-green-900">
-                $600–$3,000 (above 150% AMI, utility only) to $8,000–$11,000+
-                (below 80% AMI, after HEAR launches). Full electrification
-                packages can reach ~$14,000 total incentives.
-              </p>
-            </div>
-            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
-              <p className="font-semibold text-red-800 mb-1">
-                ✗ Federal Tax Credits Expired
-              </p>
-              <p className="text-sm text-red-900">
-                Section 25C ($2,000/year for heat pumps) and Section 25D (30%
-                for geothermal) both ended December 31, 2025. No transition rule
-                for late installations.
-              </p>
-            </div>
-            <div className="md:col-span-2 bg-amber-50 border border-amber-200 rounded-lg p-5">
-              <p className="font-semibold text-amber-800 mb-1">
-                ⚠ Oklahoma Is in an Incentive Gap
-              </p>
-              <p className="text-sm text-amber-900">
-                Federal credits expired and Oklahoma&apos;s $129 million in
-                IRA-funded HEAR/HOMES rebates have not launched yet. Utility
-                rebates are the only incentive available today. Monitor the
-                Oklahoma Department of Commerce for HEAR launch announcements
-                before finalizing plans if timing permits.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Federal Expired */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Federal Tax Credits Ended
-          </h2>
-          <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-6">
-            <p className="text-red-900 leading-relaxed">
-              <strong>Section 25C</strong> (Energy Efficient Home Improvement
-              Credit) and <strong>Section 25D</strong> (Residential Clean Energy
-              Credit) both expired on{" "}
-              <strong>December 31, 2025</strong>. The One Big Beautiful Bill Act
-              terminated these credits seven years early. There is no federal tax
-              credit for heat pumps, heat pump water heaters, or geothermal
-              systems installed after that date. Homeowners who completed
-              installations by December 31, 2025 can still claim credits on
-              their 2025 tax returns. Read more:{" "}
-              <Link
-                href="/federal-heat-pump-tax-credit-expired"
-                className="text-brand-600 hover:underline"
-              >
-                Federal Heat Pump Tax Credits Ended
-              </Link>
-              .
-            </p>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The IRS defines eligibility based on when equipment was{" "}
-            <strong>&quot;placed in service&quot;</strong> — fully installed and
-            operational — not when purchased. If installation was completed after
-            December 31, 2025, neither credit applies. Unlike clean vehicle
-            credits, Congress provided no safe harbor or transition rule for home
-            energy equipment.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            Unused Section 25D credits from prior years can carry forward to
-            future tax returns, but no new credits can be generated.
-          </p>
-        </div>
-      </section>
-
-      {/* 5. HEAR / Primary */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Home Electrification and Appliance Rebates (HEAR)
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Oklahoma received <strong>$129 million</strong> in combined HEAR and
-            HOMES funding through the Inflation Reduction Act. The Oklahoma
-            Department of Commerce (ODOC) administers both programs through its
-            State Energy Office. As of December 2026,{" "}
-            <strong>neither program has launched</strong>. The Oklahoma
-            Department of Commerce is still seeking a vendor and expects to
-            post a timeline in late 2027.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            ODOC originally estimated an 18–24-month development timeline,
-            targeting a window between winter 2025 and summer 2026. A
-            solicitation for implementation contractors was issued in late
-            September 2024. Both programs survived the One Big Beautiful Bill Act
-            and remain authorized through September 30, 2031, or until funds are
-            exhausted.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            What Oklahoma Homeowners Will Get When HEAR Launches
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            HEAR provides point-of-sale rebates for electrification upgrades
-            with income-based eligibility tied to Area Median Income (AMI):
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Income Tier</th>
-                  <th className="text-left p-3 font-semibold">Coverage</th>
-                  <th className="text-left p-3 font-semibold">
-                    Heat Pump Cap
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Below 80% AMI</td>
-                  <td className="p-3">100% of costs</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">80–150% AMI</td>
-                  <td className="p-3">50% of costs</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 text-gray-500">Above 150% AMI</td>
-                  <td className="p-3 text-gray-500">—</td>
-                  <td className="p-3 text-gray-500">Not eligible</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Additional HEAR caps include <strong>$1,750</strong> for heat pump
-            water heaters, <strong>$4,000</strong> for electrical panel
-            upgrades, <strong>$2,500</strong> for electric wiring, and{" "}
-            <strong>$1,600</strong> for insulation and air sealing. The
-            per-household cap is <strong>$14,000</strong>.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            When Will Oklahoma&apos;s HEAR Rebates Launch?
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            There is no launch date. The state expects to post a timeline in
-            late 2027. Other states have launched HEAR programs
-            — Oklahoma is not yet among them. Homeowners with urgent
-            replacements should secure utility rebates now. Those with
-            flexibility may benefit from waiting for HEAR launch announcements on
-            ODOC&apos;s State Energy Office website.
-          </p>
-
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
-            <p className="font-semibold text-amber-800 mb-1">
-              ⚠ Projects Started Before HEAR Launches Are Not Eligible
-            </p>
-            <p className="text-sm text-amber-900">
-              HEAR rebates apply at point of sale through approved contractors.
-              Equipment purchased or installed before the program is live in
-              Oklahoma will not qualify retroactively. Do not assume HEAR funds
-              can be claimed for work completed before launch.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. HOMES / Secondary */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Home Efficiency Rebates (HOMES)
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            The HOMES program (IRA Section 50121) offers performance-based
-            rebates for whole-house energy improvements that achieve verified
-            savings of 20% or more. Unlike HEAR, HOMES is available at{" "}
-            <strong>all income levels</strong> — though low- and
-            moderate-income households receive double the rebate amounts.
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">
-                    Energy Savings
-                  </th>
-                  <th className="text-left p-3 font-semibold">
-                    Standard Rebate
-                  </th>
-                  <th className="text-left p-3 font-semibold">
-                    LMI Rebate (≤80% AMI)
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">20–35% reduction</td>
-                  <td className="p-3 font-semibold">$2,000</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">35%+ reduction</td>
-                  <td className="p-3 font-semibold">$4,000</td>
-                  <td className="p-3 font-semibold">$8,000</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed">
-            HOMES and HEAR{" "}
-            <strong>cannot be combined for the same single upgrade</strong> but
-            can apply to different measures within the same home — for example,
-            HEAR for a heat pump and HOMES for a whole-house insulation and air
-            sealing project. Like HEAR, the HOMES program has not launched in
-            Oklahoma as of December 2026.
-          </p>
-        </div>
-      </section>
-
-      {/* 7. Utility Programs */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Utility Rebates
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Utility rebates are the only active heat pump incentive for most
-            Oklahoma homeowners in 2026. Programs vary significantly by
-            provider.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            OG&amp;E (Oklahoma Gas &amp; Electric)
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Oklahoma&apos;s largest electric utility offers HVAC replacement
-            rebates of up to <strong>$500 per ton</strong> for qualifying heat
-            pumps, with a maximum of <strong>$1,500 per unit</strong> and a
-            limit of two units per year — yielding a potential{" "}
-            <strong>$3,000 maximum</strong>. Geothermal heat pump rebates reach{" "}
-            <strong>$750–$1,000 per ton</strong>. All systems must be ENERGY
-            STAR certified and installed by a licensed professional.
-          </p>
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-amber-800 mb-1">
-              ⚠ Oklahoma Applications Temporarily Closed
-            </p>
-            <p className="text-sm text-amber-900">
-              As of June 2026, OG&amp;E&apos;s rebate page states that Oklahoma
-              rebate applications are temporarily closed (Arkansas applications
-              remain open). The amounts below are the program&apos;s published
-              rates — confirm applications have reopened at oge.com before
-              purchasing equipment.
-            </p>
-          </div>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">System Type</th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
-                  <th className="text-left p-3 font-semibold">Notes</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Air-source heat pump</td>
-                  <td className="p-3 font-semibold">$500/ton (max $1,500)</td>
-                  <td className="p-3">
-                    ENERGY STAR certified, AHRI certificate required
-                  </td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3 font-semibold">$750–$1,000/ton</td>
-                  <td className="p-3">ENERGY STAR certified</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Per-year maximum</td>
-                  <td className="p-3 font-semibold">$3,000</td>
-                  <td className="p-3">2 units/year limit</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Restrictions: homes built within the last 10 years are ineligible,
-            multi-family properties do not qualify, and systems can only be
-            rebated once every 20 years. Funding is limited and first-come,
-            first-served — and as of June 2026, Oklahoma applications are
-            temporarily closed. OG&amp;E also runs a Home Energy Efficiency Program
-            (HEEP) providing free assessments and up to{" "}
-            <strong>$4,000</strong> for eligible measures including HVAC for
-            qualifying customers.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            PSO (Public Service Company of Oklahoma / AEP)
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            PSO runs Oklahoma&apos;s most detailed tiered heat pump rebate
-            program through its Power Forward initiative:
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">
-                    System Type / Tier
-                  </th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Air-source HP (15.2–17.1 SEER2)</td>
-                  <td className="p-3 font-semibold">$600</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Air-source HP (17.2–19.0 SEER2)</td>
-                  <td className="p-3 font-semibold">$1,000</td>
-                </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">Air-source HP (19.1+ SEER2)</td>
-                  <td className="p-3 font-semibold">$1,400</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Ductless mini-split (19.1+ SEER2)</td>
-                  <td className="p-3 font-semibold">$600</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3 font-semibold">$1,400</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3 font-semibold">$750</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Heat pump tune-up</td>
-                  <td className="p-3 font-semibold">$200</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            PSO&apos;s Multiple Upgrade track provides bonus incentives when
-            three or more eligible upgrades are completed simultaneously,
-            including <strong>$3,000</strong> for duct replacement and{" "}
-            <strong>$1,800</strong> for duct sealing. All equipment must be
-            installed by a PSO-registered participating contractor.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Oklahoma Natural Gas (ONG)
-          </h3>
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">
-              ONG Does Not Offer Heat Pump Rebates — and Actively Incentivizes
-              Gas
-            </p>
-            <p className="text-sm text-blue-900">
-              Oklahoma Natural Gas offers <strong>$1,950</strong> for homeowners
-              who replace a heat pump with a natural gas furnace plus air
-              conditioner. They also offer $850 for electric-to-gas water heater
-              conversions. ONG&apos;s rebate structure directly opposes heat pump
-              adoption. If you heat with gas in Oklahoma, your gas utility has a
-              financial incentive to keep you on gas.
-            </p>
-          </div>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Rural Electric Cooperatives
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Several Oklahoma co-ops offer competitive heat pump rebates,
-            particularly for geothermal systems:
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">Cooperative</th>
-                  <th className="text-left p-3 font-semibold">
-                    Air-Source HP
-                  </th>
-                  <th className="text-left p-3 font-semibold">
-                    Geothermal HP
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Oklahoma Electric (OEC)</td>
-                  <td className="p-3 font-semibold">$200–$325/ton</td>
-                  <td className="p-3 font-semibold">$400–$700/ton</td>
-                </tr>
-                <tr className="border-b bg-green-50">
-                  <td className="p-3">CKenergy</td>
-                  <td className="p-3">—</td>
-                  <td className="p-3 font-semibold">
-                    $1,000/ton (max $4,000)
-                  </td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Verdigris Valley (VVEC)</td>
-                  <td className="p-3 font-semibold">$300/ton</td>
-                  <td className="p-3">—</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Northeast Oklahoma (NOEC)</td>
-                  <td className="p-3 font-semibold">
-                    Requires 8.1+ HSPF2
-                  </td>
-                  <td className="p-3">—</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Central Rural</td>
-                  <td className="p-3">—</td>
-                  <td className="p-3 font-semibold">$750/ton</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Cimarron</td>
-                  <td className="p-3">—</td>
-                  <td className="p-3 font-semibold">
-                    $1,050/ton + $225 desuperheater
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            OEC also offers a <strong>$500 bonus</strong> for gas-to-heat-pump
-            conversions. VVEC offers <strong>$500</strong> for heat pump water
-            heaters. Contact your cooperative directly for current program
-            details and application requirements.
-          </p>
-
-          <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Municipal Utilities
-          </h3>
-          <p className="text-gray-700 leading-relaxed">
-            Edmond Electric, operating under the Oklahoma Municipal Power
-            Authority (OMPA) WISE program, offers air-source rebates of{" "}
-            <strong>$175–$300 per ton</strong> tiered by SEER rating and{" "}
-            <strong>$800 per ton for new geothermal</strong> installations with
-            desuperheater. A free home energy audit is required. Other OMPA
-            member cities including Altus have access to similar programs.
-            Oklahoma City&apos;s Community Action Agency offers an energy
-            efficiency loan of up to{" "}
-            <strong>$15,000 at 3% fixed interest</strong> for homeowners with
-            household income at or below $100,000.
-          </p>
-        </div>
-      </section>
-
-      {/* 9. Stacking */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            How Programs Stack
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Federal law permits stacking HEAR rebates with utility rebates, and
-            no anti-stacking provisions were found in Oklahoma utility programs.
-            The key constraint is that combined rebates generally cannot exceed
-            total project cost. For a typical 3-ton air-source heat pump
-            installation costing <strong>$8,000–$12,000</strong>:
-          </p>
-
-          <div className="space-y-4 mb-8">
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">
-                Above 150% AMI — 3-Ton Ducted Heat Pump
-              </p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>OG&amp;E utility rebate (when applications reopen): $1,500</li>
-                <li>HEAR: not eligible</li>
-                <li>HOMES (when launched, 20%+ savings): $2,000</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$3,500
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">
-                80–150% AMI — 3-Ton Ducted Heat Pump
-              </p>
-              <ul className="text-sm text-gray-700 space-y-1">
-                <li>OG&amp;E utility rebate (when applications reopen): $1,500</li>
-                <li>HEAR (when launched, 50% of cost): $4,000–$6,000</li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$7,500
-              </p>
-            </div>
-
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">
-                Below 80% AMI — 3-Ton Ducted Heat Pump
-              </p>
-              <ul className="text-sm text-green-900 space-y-1">
-                <li>OG&amp;E utility rebate (when applications reopen): $1,500</li>
-                <li>
-                  HEAR (when launched, 100% of cost): up to $8,000
-                </li>
-              </ul>
-              <p className="font-semibold text-green-700 mt-2">
-                Realistic maximum: ~$9,500
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-gray-100 rounded-lg p-5">
-            <p className="font-semibold text-gray-900 mb-1">
-              What You&apos;ll Actually Pay
-            </p>
-            <p className="text-sm text-gray-700">
-              Until HEAR launches, most Oklahoma homeowners pay{" "}
-              <strong>$5,000 to $11,400 out of pocket</strong> after utility
-              rebates for a typical ducted heat pump system. Once HEAR is
-              available, income-qualified households below 80% AMI could see
-              full coverage of installation costs. No Oklahoma state tax credit,
-              state loan program, or sales tax exemption applies to reduce this
-              further.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 10. Weatherization */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Weatherization Assistance
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The Oklahoma Weatherization Assistance Program (WAP), administered
-            by ODOC through eight Community Action Agency subgrantees across all
-            77 counties, provides <strong>free weatherization services</strong>{" "}
-            to households at or below 200% of the federal poverty level.
-            Services are determined by a computerized energy audit and can
-            include heat pump replacement if identified as cost-effective.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            A waitlist is typical due to demand. Contact your local Community
-            Action Agency to apply. Priority is given to elderly, disabled, and
-            families with children.
-          </p>
-        </div>
-      </section>
-
-      {/* 11. Climate */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Climate Context
-          </h2>
-          <p className="text-gray-700 leading-relaxed mb-6">
-            Oklahoma sits in{" "}
-            <strong>IECC climate zones 3A and 4A</strong> (warm-humid to
-            mixed-humid). Design temperatures are well within the operating
-            range of modern air-source heat pumps — cold-climate-rated equipment
-            is beneficial for northern Oklahoma but not strictly required
-            statewide.
-          </p>
-          <div className="overflow-x-auto mb-6">
-            <table className="min-w-full text-sm">
-              <thead>
-                <tr className="bg-gray-100">
-                  <th className="text-left p-3 font-semibold">City</th>
-                  <th className="text-left p-3 font-semibold">
-                    ASHRAE 99.6% Heating Design Temp
-                  </th>
-                  <th className="text-left p-3 font-semibold">Climate Zone</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b">
-                  <td className="p-3">Oklahoma City</td>
-                  <td className="p-3 font-semibold">10.3°F</td>
-                  <td className="p-3">3A</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Tulsa</td>
-                  <td className="p-3 font-semibold">9.4°F</td>
-                  <td className="p-3">3A/4A</td>
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3">Lawton</td>
-                  <td className="p-3 font-semibold">~13°F</td>
-                  <td className="p-3">3A</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Oklahoma is heating-dominant by degree-day count (approximately
-            3,500–3,700 HDD versus 1,800–2,100 CDD annually), but cooling costs
-            often dominate utility bills because electricity for air conditioning
-            costs more per BTU than natural gas for heating. A heat pump
-            replaces both a furnace and an air conditioner in a single system,
-            delivering efficient heating and cooling year-round.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Roughly half of Oklahoma households heat with natural gas and about
-            40% use electricity. The barrier is not the technology — it&apos;s
-            Oklahoma&apos;s deeply entrenched natural gas infrastructure. For
-            more on how batteries pair with heat pumps for energy resilience,
-            see our{" "}
-            <Link href="/battery" className="text-brand-600 hover:underline">
-              home battery guide
-            </Link>
-            .
-          </p>
-
-          <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-            <p className="font-semibold text-green-800 mb-1">
-              ✓ Best Candidates for a Heat Pump in Oklahoma
-            </p>
-            <p className="text-sm text-green-900">
-              Homeowners replacing both a furnace and AC simultaneously, those
-              with aging electric resistance heating, OG&amp;E or PSO customers
-              eligible for utility rebates, households below 150% AMI (once HEAR
-              launches), and anyone on a rural electric cooperative with
-              geothermal rebates exceeding $750/ton. Oklahoma&apos;s mixed
-              climate means standard air-source heat pumps perform well without
-              cold-climate ratings in most of the state.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 12. How to Apply */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            How to Apply
-          </h2>
-          <div className="space-y-4">
-            <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
-                1
-              </div>
-              <div>
-                <p className="font-semibold text-gray-900">
-                  Identify your electric utility
-                </p>
-                <p className="text-sm text-gray-700">
-                  OG&amp;E, PSO, a rural cooperative, or a municipal utility —
-                  each has different rebate amounts and requirements. Check your
-                  electric bill for your provider.
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
-                2
-              </div>
-              <div>
-                <p className="font-semibold text-gray-900">
-                  Get quotes from participating contractors
-                </p>
-                <p className="text-sm text-gray-700">
-                  PSO requires a registered participating contractor. OG&amp;E
-                  requires a licensed professional. Request AHRI certificates
-                  for all equipment and confirm ENERGY STAR certification.
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
-                3
-              </div>
-              <div>
-                <p className="font-semibold text-gray-900">
-                  Submit your rebate application
-                </p>
-                <p className="text-sm text-gray-700">
-                  OG&amp;E applications are available through their website or
-                  by calling their rebate line. PSO applications go through the
-                  Power Forward portal. Include all required documentation
-                  (invoices, AHRI certificates, proof of utility account).
-                </p>
-              </div>
-            </div>
-            <div className="flex gap-4">
-              <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">
-                4
-              </div>
-              <div>
-                <p className="font-semibold text-gray-900">
-                  Monitor HEAR launch for additional savings
-                </p>
-                <p className="text-sm text-gray-700">
-                  Check the Oklahoma Department of Commerce State Energy Office
-                  website for HEAR and HOMES launch announcements. If you
-                  qualify by income, HEAR could add up to $8,000, but there is no
-                  launch date and the state doesn&apos;t expect a timeline until
-                  late 2027.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 13. What to Watch */}
-      <section className="bg-gray-50 py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            What to Watch
-          </h2>
-          <div className="space-y-4">
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">
-                Oklahoma HEAR / HOMES Launch Date
-              </p>
-              <p className="text-sm text-gray-600 mt-1">
-                The $129 million in IRA funding is allocated but not yet
-                distributed to consumers. Once launched, income-qualified
-                households gain access to up to $8,000 for heat pumps at point
-                of sale. This is the single biggest potential change in
-                Oklahoma&apos;s incentive landscape.
-              </p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">IRA Funding Runway</p>
-              <p className="text-sm text-gray-600 mt-1">
-                IRA rebate funds are authorized through September 30, 2031, or
-                until exhausted. In states that launched early (Wisconsin,
-                Arizona, Michigan), funds are moving faster than projected.
-                Oklahoma&apos;s late launch means its allocation should last
-                longer, but once open, funds are first-come, first-served.
-              </p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">
-                OG&amp;E Program Funding
-              </p>
-              <p className="text-sm text-gray-600 mt-1">
-                OG&amp;E&apos;s rebate programs are limited in annual funding
-                and operate first-come, first-served. As of June 2026, Oklahoma
-                rebate applications are temporarily closed on OG&amp;E&apos;s
-                site. Watch oge.com for reopening and apply early once
-                applications resume.
-              </p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">
-                Natural Gas Utility Counter-Incentives
-              </p>
-              <p className="text-sm text-gray-600 mt-1">
-                ONG&apos;s $1,950 rebate for replacing heat pumps with gas
-                furnaces is unusual and may change as electrification gains
-                traction. Contractors receiving ONG referral fees may steer
-                customers toward gas systems even when a heat pump is the better
-                fit.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 14. FAQ */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Frequently Asked Questions
-          </h2>
-          <div className="space-y-6">
-            {faqJsonLd.mainEntity.map(
-              (
-                faq: { name: string; acceptedAnswer: { text: string } },
-                index: number
-              ) => (
-                <div
-                  key={index}
-                  className="border-b border-gray-200 pb-6"
-                >
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                    {faq.name}
-                  </h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    {faq.acceptedAnswer.text}
-                  </p>
-                </div>
-              )
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* 15. See Also */}
-      <section className="py-8 bg-gray-50">
-        <div className="container-narrow">
-          <h2 className="text-xl font-bold text-gray-900 mb-3">See also</h2>
-          <ul className="space-y-2 text-sm">
-            <li>
-              <Link
-                href="/heat-pumps/states/tx"
-                className="text-brand-600 hover:underline"
-              >
-                Texas Heat Pump Rebates &amp; Incentives
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/heat-pumps/states/nm"
-                className="text-brand-600 hover:underline"
-              >
-                New Mexico Heat Pump Rebates &amp; Incentives
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/heat-pumps/states/ar"
-                className="text-brand-600 hover:underline"
-              >
-                Arkansas Heat Pump Rebates &amp; Incentives
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/heat-pumps/states/ks"
-                className="text-brand-600 hover:underline"
-              >
-                Kansas Heat Pump Rebates &amp; Incentives
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/federal-heat-pump-tax-credit-expired"
-                className="text-brand-600 hover:underline"
-              >
-                Federal Heat Pump Tax Credits Ended
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/heat-pumps"
-                className="text-brand-600 hover:underline"
-              >
-                All State Heat Pump Incentives
-              </Link>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      {/* 16. Sources */}
-      <section className="py-12">
-        <div className="container-narrow">
-          <h2 className="text-xl font-bold text-gray-900 mb-4">Sources</h2>
-          <SourceList sources={okIncentive.sources} />
-        </div>
-      </section>
-
-      {/* 17. Disclaimer */}
-      <section className="py-8">
-        <div className="container-narrow">
-          <div className="bg-gray-100 rounded-lg p-6">
-            <p className="text-gray-500 text-xs leading-relaxed">
-              <strong>Disclaimer:</strong> This page covers the main statewide,
-              utility, and IRA heat pump incentives available to Oklahoma
-              homeowners in 2026. It does not calculate savings, guarantee
-              eligibility, or represent any incentive program. Oklahoma has no
-              statewide rebate program — incentives vary entirely by utility
-              territory and income level. We verify status regularly but
-              programs can change without notice. Always confirm current amounts
-              and eligibility with your utility provider, the Oklahoma
-              Department of Commerce, and your contractor before making
-              decisions.
-            </p>
-          </div>
-              <p className="text-sm text-gray-600 mt-4">
-            See how this state compares →{" "}
-            <Link
-              href="/heat-pumps/rebates-by-state"
-              className="text-brand-600 hover:underline"
-            >
-              Heat Pump Rebates by State (2026)
-            </Link>
-          </p>
-      <div className="mt-6 text-center">
-            <Link
-              href="/heat-pumps"
-              className="text-brand-600 hover:underline text-sm"
-            >
-              ← Back to Heat Pumps overview
-            </Link>
-          </div>
-        </div>
-      </section>
+      <StateSheets
+        sheet={oklahoma}
+        incentive={okIncentive}
+        title="Oklahoma Heat Pump Rebates & Incentives (2026)"
+        more={more}
+      >
+        <LinkList>
+          <li><Link href="/heat-pumps/rebates-by-state">Heat Pump Rebates by State (2026)</Link></li>
+          <li><Link href="/heat-pumps">Heat Pumps overview</Link></li>
+          <li><Link href="/heat-pumps/cost">Heat pump cost guide</Link></li>
+          <li><Link href="/battery">Guide to home batteries in 2026</Link></li>
+          <li><Link href="/federal-heat-pump-tax-credit-expired">Federal tax credits have ended</Link></li>
+        </LinkList>
+        <p>
+          <b>Disclaimer:</b> This page covers the main statewide, utility, and IRA heat pump incentives available to Oklahoma homeowners in 2026. It does not estimate your energy bill savings, guarantee eligibility, or represent any incentive program. Not every Oklahoma co-op or municipal utility has its own sheet here. Utility rebate amounts and program rules vary by provider and are subject to change. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with your utility, the Oklahoma Department of Commerce, and your contractor before making decisions.
+        </p>
+      </StateSheets>
     </>
   );
 }
