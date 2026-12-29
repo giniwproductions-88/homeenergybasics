@@ -9,7 +9,7 @@
 // winter temperatures are in src/app/heat-pumps/states/ky/page.tsx.
 //
 // Duke's Kentucky amounts show only after you pick Kentucky on its site, so they
-// were read in a browser on December 26, 2026.
+// were read in a browser on December 26 and 29, 2026.
 
 import type { Item, Program, Question, Row, StateSheet } from "./types";
 
@@ -646,7 +646,8 @@ export const kentucky: StateSheet = {
           link: "Open the amounts (choose Kentucky)",
           rules: [
             ["Location:", "Duke has the same program in other states, with other amounts. Set your location to Kentucky before you go by a number on its site."],
-            ["Duct sealing:", "Duke’s own duct sealing is required with the new system. Ask your contractor what it adds to the price."],
+            ["“Still works” means:", "it both heats and cools. A failed compressor, a cracked heat exchanger or a large refrigerant leak counts as failed."],
+            ["Duct sealing:", "Duke’s own duct sealing is required with a new ducted heat pump, geothermal system or central air conditioner. Duke’s list doesn’t mark it for mini-splits. Ask your contractor what it adds to the price."],
             ["Mini-split rating:", "at least 18 SEER2 and 9.0 HSPF2, unless it replaces electric resistance heat."],
             ["Backup heat:", "it can be natural gas or any other fuel."],
             ["AHRI:", "the new equipment has to be listed there. Your contractor can show you the certificate."],
@@ -661,7 +662,7 @@ export const kentucky: StateSheet = {
             ["Smart thermostat, bought with the new system", "$65"],
           ],
           alsoNote: [
-            "The water heater has to be ENERGY STAR certified. Buying one from a store yourself? Ask Duke first if it counts, and how long you have to apply.",
+            "The water heater has to be ENERGY STAR certified, and installed and working before anyone applies. If one of Duke’s contractors puts it in, they have to send in the application within 60 days. If you buy it from a participating store, you can apply online yourself at smartsaverincentives.com. Ask Duke which stores take part and how long you have.",
             "Duke’s rebate page also lists insulation, air sealing and pool pumps. Its 2020 filed rates allow up to $175 for work on ducts, so ask if the required sealing gets a rebate.",
           ],
         },

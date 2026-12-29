@@ -4569,7 +4569,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "KY",
     stateName: "Kentucky",
     status: "limited",
-    lastVerified: "2026-12-26",
+    lastVerified: "2026-12-29",
     lastUpdated: "2026-12-29",
     summary:
       "Kentucky’s statewide rebates haven’t opened. LG&E and KU pay $400 for a heat pump. In homes that already heat with electricity, East Kentucky Power co-ops pay $500 to $1,000 for a ducted heat pump, TVA’s power companies pay $500 or $800 ($1,500 for geothermal), and Kentucky Power pays $400 or $500 for a ducted one. Duke Energy Kentucky pays $300 to $800, and Henderson pays $150 to $350. Federal tax credits ended December 31, 2025, and HEAR and HOMES have no opening date.",
