@@ -3830,17 +3830,13 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Ohio",
     status: "limited",
     lastVerified: "2026-12-23",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-29",
     summary:
-      "Few heat pump rebates are open in Ohio right now. Five rural co-ops we checked pay $300 to $600, and Efficiency Smart pays $100 to $750 in 16 cities and villages. Ohio Power (formerly AEP Ohio) pays up to $15,000 through its income-qualified HELP program for homes with electric heat, but applications are paused until January 2027. The state\u2019s $249M in IRA rebates (HEAR/HOMES) have not launched, and most utility rebates ended under HB 6. HWAP weatherization is free for low-income households, with county waiting lists. Federal 25C/25D ended December 31, 2025.",
+      "Most of Ohio\u2019s big electric companies don\u2019t pay for heat pumps. The Energy Cooperative pays $400 or $600, and five smaller co-ops pay $300 to $600. Ohio Power\u2019s HELP program is for limited incomes and electric heat. It has paid up to $15,000 for a ducted heat pump or $20,000 for a mini-split, and it\u2019s paused until January 2027. Efficiency Smart pays $100 to $750 in 16 cities and villages. The state\u2019s HEAR and HOMES rebates aren\u2019t open and have no date. HWAP weatherization is free for lower incomes, with a waiting list in each county. The federal tax credits ended December 31, 2025.",
     sources: [
       {
         label: "Ohio Department of Development \u2014 Home Energy Savings Program",
         url: "https://development.ohio.gov/individual/energy-assistance/energy-savings",
-      },
-      {
-        label: "Ohio Treasurer \u2014 Programs for Ohioans & Small Businesses",
-        url: "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/",
       },
       {
         label: "Ohio Power (formerly AEP Ohio) \u2014 HELP Program",
@@ -3851,52 +3847,36 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_Program-Manual_V3-1v1.pdf",
       },
       {
-        label: "Ohio Power \u2014 HELP Customer Fact Sheet",
-        url: "https://www.aepohio.com/lib/docs/savings/home/contractors/AEPOH26-29_HELP-Program-Customer-Fact-Sheet_V2.pdf",
+        label: "FirstEnergy Ohio \u2014 Programs for Your Home",
+        url: "https://www.firstenergycorp.com/save_energy/save_energy_ohio/for_your_home.html",
       },
       {
-        label: "Ohio Job & Family Services \u2014 Energy Assistance (HWAP)",
-        url: "https://jfs.ohio.gov/public-assistance/energy-and-community-assistance",
+        label: "Duke Energy Ohio \u2014 Electric security plan (PUCO)",
+        url: "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio",
       },
       {
         label: "AES Ohio \u2014 HB 6 Program End Notice",
         url: "https://www.aes-ohio.com/mandated-end-energy-efficiency-programs",
       },
       {
-        label: "PUCO \u2014 Duke Energy Ohio electric security plan",
-        url: "https://puco.ohio.gov/news/puco-authorizes-electric-security-plan-for-duke-energy-ohio",
-      },
-      {
-        label: "FirstEnergy Ohio Efficiency Programs",
-        url: "https://www.firstenergycorp.com/save_energy/save_energy_ohio/for_your_home.html",
+        label: "The Energy Cooperative \u2014 Rebate Programs",
+        url: "https://myenergycoop.com/rebate-programs",
       },
       {
         label: "Efficiency Smart \u2014 Home Energy Rebates",
         url: "https://www.efficiencysmart.org/home-energy-rebates",
       },
       {
-        label: "Ohio\u2019s Electric Cooperatives \u2014 Member Co-ops",
-        url: "https://ohioec.org/ohios-cooperatives",
-      },
-      {
         label: "Butler Rural Electric \u2014 Heat Pump Rebates",
         url: "https://butlerrural.coop/heat-pump-rebates",
       },
       {
+        label: "Butler Rural Electric \u2014 All Rebates",
+        url: "https://butlerrural.coop/co-op-rebates",
+      },
+      {
         label: "Butler Rural Electric \u2014 2026 Rebates Insert",
         url: "https://butlerrural.coop/sites/default/files/2026-01/rebate-bill-insert-february.pdf",
-      },
-      {
-        label: "Consolidated Cooperative \u2014 Residential Rebates",
-        url: "https://www.consolidated.coop/residential-rebates",
-      },
-      {
-        label: "Midwest Electric \u2014 Member Rebate Form",
-        url: "https://www.midwestrec.com/form/member-rebate-form",
-      },
-      {
-        label: "Mid-Ohio Energy \u2014 Heat Pumps and Geothermal",
-        url: "https://www.midohioenergy.com/heat-pumps-geothermal",
       },
       {
         label: "Carroll Electric \u2014 Heat Pump Rebate 2026\u201327",
@@ -3907,28 +3887,56 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://cecpower.coop/sites/default/files/2026-07/geothermal-rebate-2026-27.pdf",
       },
       {
-        label: "Electrify Cincy",
-        url: "https://electrifycincy.org/replace/",
+        label: "Consolidated Cooperative \u2014 Residential Rebates",
+        url: "https://www.consolidated.coop/residential-rebates",
+      },
+      {
+        label: "Mid-Ohio Energy \u2014 Heat Pumps and Geothermal",
+        url: "https://www.midohioenergy.com/heat-pumps-geothermal",
+      },
+      {
+        label: "Mid-Ohio Energy \u2014 All Rebates",
+        url: "https://www.midohioenergy.com/rebates",
+      },
+      {
+        label: "Midwest Electric \u2014 Rebates",
+        url: "https://www.midwestrec.com/rebates",
+      },
+      {
+        label: "Midwest Electric \u2014 Member Rebate Form",
+        url: "https://www.midwestrec.com/form/member-rebate-form",
+      },
+      {
+        label: "South Central Power \u2014 Savings Program",
+        url: "https://www.southcentralpower.com/savings/",
+      },
+      {
+        label: "Columbia Gas of Ohio \u2014 WarmChoice",
+        url: "https://www.columbiagasohio.com/WarmChoice",
+      },
+      {
+        label: "LISC Greater Cincinnati \u2014 Revive + Thrive Loan",
+        url: "https://lisc.org/greater-cincinnati/what-we-do/housing-our-future/revive-thrive-hamilton-county",
+      },
+      {
+        label: "The Port, Cincinnati \u2014 Legacy Home Improvement Loan",
+        url: "https://www.cincinnatiport.org/legacy-loan-program/",
       },
       {
         label: "Ohio Consumers\u2019 Counsel \u2014 HWAP Factsheet",
         url: "https://www.occ.ohio.gov/factsheet/home-weatherization-assistance-program-hwap",
       },
       {
-        label: "DOE \u2014 Program Notice 26-2 (HEAR rules)",
-        url: "https://www.energy.gov/documents/program-notice-26-2",
-      },
-      {
         label: "Ohio JFS \u2014 2026 HWAP State Plan",
         url: "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/Energy%20and%20Community%20Assistance/PY2026_OH-HWAP_State_Plan_-_APPROVED_1.pdf",
       },
       {
-        label: "U.S. EIA \u2014 Main Heating Fuel by State (2020)",
-        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
+        label: "DOE \u2014 Program Notice 26-2 (HEAR rules)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
       },
       {
-        label: "Ohio Administrative Code 4101:8-11-01 \u2014 Climate zones by county",
-        url: "https://law.cornell.edu/regulations/ohio/Ohio-Admin-Code-4101-8-11-01",
+        label: "Ohio Treasurer \u2014 Programs for Ohioans & Small Businesses",
+        url: "https://tos.ohio.gov/initiatives-for-a-stronger-ohio/",
       },
       {
         label: "IRS \u2014 25C/25D Termination FAQ",

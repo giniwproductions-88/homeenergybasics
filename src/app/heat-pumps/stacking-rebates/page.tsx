@@ -649,7 +649,7 @@ export default function StackingRebatesPage() {
                 a few exceptions. The Idaho Falls city utility pays up to $2,400, Rocky Mountain
                 Power pays up to $2,000 for a dual-fuel system in eastern Idaho, Otter Tail
                 Power pays up to $4,000 in South Dakota, Escambia River Electric pays up to $1,750
-                for a large dual-fuel or mini-split system in Florida&apos;s Panhandle, and Ohio Power&apos;s income-qualified HELP program can pay up to $15,000 for homes
+                for a large dual-fuel or mini-split system in Florida&apos;s Panhandle, and Ohio Power&apos;s income-qualified HELP program can pay up to $15,000 for a ducted heat pump or $20,000 for a mini-split in homes
                 with electric heat once it reopens in January 2027.
                 The decision to install a heat pump in these states depends on energy
                 savings, not incentives.

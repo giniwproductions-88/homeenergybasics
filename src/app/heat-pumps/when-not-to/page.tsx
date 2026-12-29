@@ -262,7 +262,7 @@ export default function WhenNotToPage() {
               With federal tax credits gone, the financial case for a heat pump depends
               on state and utility rebates.{" "}
               <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> has
-              no general rebate open, and in{" "}
+              no statewide heat pump rebate open, and in{" "}
               <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>{" "}
               utility rebates run from <strong>$40 to $1,750</strong>, and some companies list none. If you also
               earn above 150% AMI (making you ineligible for HEAR), you are paying
