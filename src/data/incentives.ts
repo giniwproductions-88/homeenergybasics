@@ -4461,46 +4461,130 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "DC",
     stateName: "Washington DC",
     status: "open",
-    lastVerified: "2026-09-20",
-    lastUpdated: "2026-09-22",
+    lastVerified: "2026-12-29",
+    lastUpdated: "2026-12-29",
     summary:
-      "DCSEU offers up to $5,000 for heat pumps and $1,600 for HPWHs when switching from gas to electric, plus $3,200 in electrification service rebates. Total realistic rebates reach $9,800. Federal 25C/25D credits expired. AHEP provides no-cost electrification for households below 80% AMI but is currently waitlisted.",
+      "DCSEU pays $4,000 or $5,000 for a heat pump that replaces gas heat, and $1,000 or $1,500 if you already heat with electricity. Heat pump water heaters get $750 to $1,600. If you heat with oil or propane, ask DCSEU first. The free program for homes at or below 80% of area median income has a waitlist, and its rules are changing. Federal tax credits have ended.",
     sources: [
       {
-        label: "DCSEU \u2014 Residential Electrification Rebates",
-        url: "https://www.dcseu.com/residential-rebates/electrify",
+        label: "DCSEU — Heating & Cooling Rebate Form, fiscal year 2027 (PDF)",
+        url: "https://www.dcseu.com/uploads/documents/applications/homeowners-renters/residential-heating-cooling-rebateform.pdf",
       },
       {
-        label: "DCSEU \u2014 Residential Electric HVAC Rebates",
-        url: "https://www.dcseu.com/residential-rebates/heating-cooling",
+        label: "DCSEU — Electrification Rebate Form, fiscal year 2027 (PDF)",
+        url: "https://www.dcseu.com/uploads/documents/applications/homeowners-renters/residential-electrification-rebateform.pdf",
       },
       {
-        label: "DCSEU \u2014 Affordable Home Electrification Program",
-        url: "https://www.dcseu.com/affordable-home-electrification",
+        label: "DCSEU — Water Heater Rebate Form, fiscal year 2027 (PDF)",
+        url: "https://www.dcseu.com/uploads/documents/applications/homeowners-renters/residential-water-heating-rebateform.pdf",
       },
       {
-        label: "DOEE \u2014 Federal Home Energy Rebates and the Healthy Homes Act of 2024",
-        url: "https://doee.dc.gov/service/federal-home-energy-rebates-and-healthy-homes-act-2024",
-      },
-      {
-        label: "DCSEU \u2014 Apply for Residential Rebates",
+        label: "DCSEU — Apply for Residential Rebates",
         url: "https://www.dcseu.com/residential-rebates/apply",
       },
       {
-        label: "DCSEU \u2014 Apply for AHEP",
-        url: "https://www.dcseu.com/ahep-sfa-apply",
+        label: "DCSEU — Residential Electric HVAC Rebates",
+        url: "https://www.dcseu.com/residential-rebates/heating-cooling",
       },
       {
-        label: "DCSEU \u2014 Terms & Conditions",
+        label: "DCSEU — Residential Electrification Rebates",
+        url: "https://www.dcseu.com/residential-rebates/electrify",
+      },
+      {
+        label: "DCSEU — Terms & Conditions",
         url: "https://www.dcseu.com/terms-and-conditions",
       },
       {
-        label: "DC Green Bank \u2014 Clean Energy Advantage Loan",
+        label: "DCSEU — Affordable Home Electrification Program",
+        url: "https://www.dcseu.com/affordable-home-electrification",
+      },
+      {
+        label: "DCSEU — Income limits, July 2026",
+        url: "https://www.dcseu.com/homeowners-renters/qualify",
+      },
+      {
+        label: "DCSEU — What AHEP replaces",
+        url: "https://www.dcseu.com/resource-library/affordable-home-electrification-equipment-eligibility-cheat-sheet",
+      },
+      {
+        label: "DCSEU — Apply for AHEP",
+        url: "https://www.dcseu.com/ahep-sfa-apply",
+      },
+      {
+        label: "DCSEU — AHEP Application (PDF)",
+        url: "https://www.dcseu.com/uploads/documents/applications/homeowners-renters/dcseu-print-ahep-sfa-application.pdf",
+      },
+      {
+        label: "DCSEU — AHEP Application for owners of 2 to 20 unit buildings (PDF)",
+        url: "https://www.dcseu.com/uploads/documents/applications/property-owners-managers/dcseu-ahep-mf-application-full.pdf",
+      },
+      {
+        label: "DOEE — Federal Home Energy Rebates and the Healthy Homes Act of 2024",
+        url: "https://doee.dc.gov/service/federal-home-energy-rebates-and-healthy-homes-act-2024",
+      },
+      {
+        label: "DOEE — HEAR Consumer Protection Plan, September 2025 (PDF)",
+        url: "https://doee.dc.gov/sites/default/files/dc/sites/doee/service_content/attachments/DC%2050122%20HEAR%20Consumer%20Protection%20Plan_updated%20Sept%202025.pdf",
+      },
+      {
+        label: "DOEE — Weatherization Assistance Program",
+        url: "https://doee.dc.gov/service/weatherization-assistance-program-wap",
+      },
+      {
+        label: "DOEE — Emergency Repair and Weatherization Application, fiscal year 2027 (PDF)",
+        url: "https://doee.dc.gov/sites/default/files/dc/sites/doee/documents/DOEE%20EMS-LRP-WAP%20Application_FY27%20%281%29.pdf",
+      },
+      {
+        label: "DOEE — Residential Services Operations Manual, August 2026 (PDF)",
+        url: "https://doee.dc.gov/sites/default/files/dc/sites/doee/documents/RSD%20Operation%20Manual_FY27-28_Final.pdf",
+      },
+      {
+        label: "DOEE — DC Sustainable Energy Utility",
+        url: "https://doee.dc.gov/service/dcseu",
+      },
+      {
+        label: "Pepco — DC Home Energy Savings",
+        url: "https://homeenergysavings.pepco.com/dc",
+      },
+      {
+        label: "Pepco — Energy Wise Rewards in DC",
+        url: "https://energywiserewards.pepco.com/dc/",
+      },
+      {
+        label: "Washington Gas — DC Residential Programs",
+        url: "https://wgsmartsavings.com/programs-rebates/home/dc",
+      },
+      {
+        label: "DC Green Bank — Clean Energy Advantage Loan",
         url: "https://cealoan.org/washington-dc/",
       },
       {
-        label: "DOEE \u2014 Weatherization Assistance Program",
-        url: "https://doee.dc.gov/service/weatherization-assistance-program-wap",
+        label: "U.S. Department of Energy — DC’s Home Energy Rebates launch, November 2024",
+        url: "https://content.govdelivery.com/accounts/USDOESCEP/bulletins/3bf5e18",
+      },
+      {
+        label: "U.S. Department of Energy — HEAR Program Notice 26-2 (May 29, 2026)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "U.S. Department of Energy — Home Energy Rebate allocations",
+        url: "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+      },
+      {
+        label: "IRS — When the 25C and 25D credits ended",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "IRS — Energy Efficient Home Improvement Credit",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "ENERGY STAR — Design temperatures by county (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "EIA — Home Heating Fuels by State (2020 survey)",
+        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
       },
     ],
   },
