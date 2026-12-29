@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title:
     "Maryland Heat Pump Rebates 2026: Up to $15,000 EmPOWER + Utility Programs | Home Energy Basics",
   description:
-    "EmPOWER Maryland offers up to $15,000 for electrification. Midstream rebates $800\u20131,700. Potomac Edison adds $4,000. Federal credits ended.",
+    "EmPOWER Maryland offers up to $15,000 for electrification. Instant rebates pay up to $3,000\u2013$5,700 to replace gas, oil or propane heat. Federal credits ended.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/md",
   },
@@ -48,7 +48,7 @@ export default function MarylandPage() {
         name: "What heat pump rebates are available in Maryland in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Maryland\u2019s main incentive is EmPOWER Maryland, which offers up to $15,000 (or 75% of project cost) for electrification projects through the whole-home pathway \u2014 HPwES at BGE, Pepco and Delmarva, HEIP at SMECO, and a $10,000 cap at Potomac Edison. Each utility also offers midstream rebates of $800\u2013$1,700 per heat pump without requiring an audit. Potomac Edison\u2019s Switch-to-Electric program adds up to $4,000 on top. Montgomery County\u2019s Electrify MC adds $2,500 for cold-climate heat pumps. The federal 25C tax credit expired December 31, 2025.",
+          text: "Maryland\u2019s main incentive is EmPOWER Maryland, which offers up to $15,000 (or 75% of project cost) for electrification projects through the whole-home pathway \u2014 HPwES at BGE, Pepco and Delmarva, HEIP at SMECO, and a $10,000 cap at Potomac Edison. Without an audit, a cold-climate heat pump that replaces gas, oil or propane heat gets up to $3,000 at BGE, $3,500 at Pepco or Delmarva Power, and up to $5,700 at Potomac Edison. Replacing electric heat pays less. Montgomery County\u2019s Electrify MC adds $2,500 for cold-climate heat pumps. The federal 25C tax credit expired December 31, 2025.",
         },
       },
       {
@@ -56,7 +56,7 @@ export default function MarylandPage() {
         name: "What is EmPOWER Maryland?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "EmPOWER Maryland is a state-mandated energy efficiency program funded by utility ratepayer surcharges. It operates through each utility (BGE, Pepco, Potomac Edison, Delmarva Power, SMECO) \u2014 though Potomac Edison\u2019s whole-home rebate caps at $10,000 rather than $15,000 \u2014 and offers two pathways: the whole-home pathway (up to $15,000 for electrification, run as HPwES at most utilities and as HEIP at SMECO) and midstream HVAC rebates ($800\u2013$1,700 instant through contractors). A $100 energy audit is required for the HPwES pathway.",
+          text: "EmPOWER Maryland is a state-mandated energy efficiency program funded by utility ratepayer surcharges. It operates through each utility (BGE, Pepco, Potomac Edison, Delmarva Power, SMECO) \u2014 though Potomac Edison\u2019s whole-home rebate caps at $10,000 rather than $15,000 \u2014 and offers two pathways: the whole-home pathway (up to $15,000 for electrification, run as HPwES at most utilities and as HEIP at SMECO) and midstream HVAC rebates (instant, through contractors, with amounts set by each utility). A $100 energy audit is required for the HPwES pathway.",
         },
       },
       {
@@ -72,7 +72,7 @@ export default function MarylandPage() {
         name: "Which Maryland utility has the best heat pump rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Potomac Edison is the only Maryland utility that publishes its switch-to-electric amounts: a cold-climate heat pump can receive $1,700 standard plus a $4,000 adder, $5,700 total. BGE and Pepco also pay extra for converting from gas, oil or propane to electric but do not publish the amounts, so ask a participating contractor. Every utility offers $800\u2013$1,700 through midstream rebates, or up to $15,000 through the whole-home pathway \u2014 $10,000 at Potomac Edison.",
+          text: "Potomac Edison pays the most for one cold-climate heat pump that replaces gas, oil or propane heat: $1,700 standard plus up to $4,000, or $5,700 in all. Pepco and Delmarva Power pay $3,500, and BGE pays up to $3,000. SMECO posts no amounts, so ask a participating contractor. The whole-home pathway pays up to $15,000, or $10,000 at Potomac Edison.",
         },
       },
       {
@@ -157,15 +157,16 @@ export default function MarylandPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Midstream + Switch-to-Electric</p>
               <p className="text-sm text-green-900">
-                Instant rebates of <strong>$800–$1,700</strong> per unit through contractors,
-                no audit needed. Potomac Edison adds up to <strong>$4,000</strong> through
-                Switch-to-Electric for a combined <strong>$5,700</strong> per heat pump.
+                No audit needed. A cold-climate heat pump that replaces gas, oil or propane heat
+                gets up to <strong>$3,000</strong> at BGE, <strong>$3,500</strong> at Pepco or
+                Delmarva Power, and up to <strong>$5,700</strong> at Potomac Edison.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
               <p className="text-sm text-green-900">
-                $1,700 (midstream, any income) to ~$17,500 (HPwES + Montgomery County).
+                Replacing gas, oil or propane heat: up to $3,000 (one cold-climate heat pump at BGE, any income) to
+                ~$17,500 (HPwES + Montgomery County).
                 Income-qualified households may pay nothing through LIEEP. Full
                 electrification packages can reach ~$18,000+ in total incentives.
               </p>
@@ -265,11 +266,14 @@ export default function MarylandPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Path 2: Midstream HVAC Rebates — Per-Equipment, No Audit</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Instant rebates applied at the point of sale through participating
-            contractors. No energy audit required. Available to all homeowners. The
-            amounts below are standardized across EmPOWER, but none of the five utilities
-            publishes them: their rebate pages list only minimum efficiency tiers and tell
-            you to ask a participating contractor. Confirm the current amount with your
-            contractor before signing.
+            contractors. No energy audit required, and any income qualifies. Each utility sets
+            its own amounts, and most pay much more when the heat pump replaces gas, oil or
+            propane heat. SMECO posts no amounts, so ask a participating contractor.
+          </p>
+
+          <p className="text-gray-700 leading-relaxed mb-4">
+            In each box, the first amount is for replacing electric heat and the second is for replacing
+            gas, oil or propane heat. A dash means the utility lists no amount.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -277,36 +281,71 @@ export default function MarylandPage() {
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Equipment</th>
-                  <th className="text-left p-3 font-semibold">Midstream Rebate</th>
+                  <th className="text-left p-3 font-semibold">BGE</th>
+                  <th className="text-left p-3 font-semibold">Pepco</th>
+                  <th className="text-left p-3 font-semibold">Delmarva Power</th>
+                  <th className="text-left p-3 font-semibold">Potomac Edison</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="p-3">Cold-climate heat pump (ducted)</td>
-                  <td className="p-3 font-semibold">$1,700</td>
+                  <td className="p-3">Cold-climate heat pump</td>
+                  <td className="p-3 font-semibold">— / up to $3,000</td>
+                  <td className="p-3 font-semibold">— / $3,500</td>
+                  <td className="p-3 font-semibold">— / $3,500</td>
+                  <td className="p-3 font-semibold">$1,700 / up to $5,700</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Standard air-source heat pump (ducted)</td>
-                  <td className="p-3 font-semibold">Up to $1,300</td>
+                  <td className="p-3">Standard heat pump, 16.9+ SEER2</td>
+                  <td className="p-3 font-semibold">Up to $1,000 / $2,000</td>
+                  <td className="p-3 font-semibold">$1,300 / $2,500</td>
+                  <td className="p-3 font-semibold">$975 / $2,500</td>
+                  <td className="p-3 font-semibold">Up to $1,500 / $5,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Ductless mini-split</td>
-                  <td className="p-3 font-semibold">$800</td>
+                  <td className="p-3">Standard heat pump, 15.2+ SEER2</td>
+                  <td className="p-3 font-semibold">Up to $500 / $1,500</td>
+                  <td className="p-3 font-semibold">$800 / $2,000</td>
+                  <td className="p-3 font-semibold">$600 / $2,000</td>
+                  <td className="p-3 font-semibold">Ask</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Heat pump water heater</td>
-                  <td className="p-3 font-semibold">$900–$1,600</td>
+                  <td className="p-3">Ductless mini-split, multi-zone</td>
+                  <td className="p-3 font-semibold">Up to $500 / $3,000</td>
+                  <td className="p-3 font-semibold">$800 / $3,500</td>
+                  <td className="p-3 font-semibold">$600 / $3,500</td>
+                  <td className="p-3 font-semibold">Up to $800 / $3,800</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Geothermal heat pump</td>
-                  <td className="p-3 font-semibold">$7,000–$7,100</td>
+                  <td className="p-3">Ductless mini-split, single-zone</td>
+                  <td className="p-3 font-semibold">Up to $400 / —</td>
+                  <td className="p-3 font-semibold">$500 / —</td>
+                  <td className="p-3 font-semibold">$375 / —</td>
+                  <td className="p-3 font-semibold">Ask</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Smart thermostat</td>
-                  <td className="p-3 font-semibold">$100</td>
+                  <td className="p-3">Geothermal (closed loop)</td>
+                  <td className="p-3 font-semibold">Up to $3,000 / $5,000</td>
+                  <td className="p-3 font-semibold">$3,000 / $5,500</td>
+                  <td className="p-3 font-semibold">$2,250 / $5,500</td>
+                  <td className="p-3 font-semibold">$7,100</td>
                 </tr>
               </tbody>
             </table>
+          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Heat pump water heaters get up to $1,600 at BGE, Pepco, Delmarva Power and SMECO, and $1,500 at Potomac
+            Edison, or up to $4,000 there if one replaces a gas, oil or propane unit.
+          </p>
+
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
+            <p className="font-semibold text-amber-800 mb-1">⚠ These Amounts Are for Work Installed by December 31, 2026</p>
+            <p className="text-sm text-amber-900">
+              BGE and Potomac Edison both give that date, and Potomac Edison needs your application by
+              January 6, 2027. When we checked on December 28, 2026, the state hadn&apos;t approved the 2027
+              programs yet. SMECO says work installed after December 31 may not qualify until it does.
+              Ask your utility before you sign for a 2027 installation.
+            </p>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
@@ -353,7 +392,7 @@ export default function MarylandPage() {
               to $1,600 via appliance rebate program (instant at Lowe&apos;s/Home Depot or
               mail-in), plus 75% of home-preparation costs up to $1,500.{" "}
               <strong>Electrification</strong>: additional rebates for replacing a gas, oil
-              or propane system with electric; BGE publishes no amounts.
+              or propane system with electric, in the table above.
             </p>
             <p className="text-sm text-gray-600">
               <strong>Income-qualified</strong>: Limited Income Program — pay $250–$750
@@ -370,11 +409,10 @@ export default function MarylandPage() {
             <p className="text-sm text-gray-600 mt-1 mb-2">
               <strong>HPwES</strong>: Up to $15,000 electrification. Includes 0% interest
               financing for 24 months option.{" "}
-              <strong>Midstream</strong>: Same as BGE.{" "}
+              <strong>Midstream</strong>: Its own amounts, in the table above.{" "}
               <strong>HPWH</strong>: Up to $1,600.{" "}
-              <strong>Electrification</strong>: participating contractors receive additional
-              rebates for converting heating and cooling from gas, oil or propane to
-              electric; Pepco publishes no amounts.
+              <strong>Electrification</strong>: $3,500 for a
+              cold-climate heat pump that replaces gas, oil or propane heat.
             </p>
             <p className="text-sm text-gray-600">
               Pepco territory overlaps with Montgomery County&apos;s Electrify MC program
@@ -384,7 +422,7 @@ export default function MarylandPage() {
 
           {/* Potomac Edison */}
           <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-4">
-            <h3 className="text-lg font-semibold text-gray-900 mb-3">Potomac Edison (FirstEnergy) — Published Switch-to-Electric Amounts</h3>
+            <h3 className="text-lg font-semibold text-gray-900 mb-3">Potomac Edison (FirstEnergy) — Switch-to-Electric Amounts</h3>
             <p className="text-sm text-green-900 mb-3">
               Western Maryland: Frederick, Hagerstown, Cumberland.
             </p>
@@ -393,10 +431,8 @@ export default function MarylandPage() {
             </p>
             <p className="text-sm text-green-900 mb-3">
               Potomac Edison runs a <strong>Switch-to-Electric Program</strong> that adds a{" "}
-              bonus on top of standard midstream rebates. BGE and Pepco also pay extra
-              for replacing a gas, oil or propane system with electric, but neither
-              publishes its amounts, so Potomac Edison&apos;s are the only ones we can
-              state:
+              bonus on top of standard midstream rebates. It pays more per heat pump than
+              BGE, Pepco or Delmarva Power:
             </p>
             <div className="overflow-x-auto mb-6">
               <table className="min-w-full text-sm">
@@ -459,8 +495,8 @@ export default function MarylandPage() {
               $2,000 in Make-Ready electrical incentives within that cap. Home energy analysis required,
               provided at no cost. Hybrid systems retaining fossil backup qualify.{" "}
               <strong>HPWH</strong>: $1,600 instant rebate.{" "}
-              <strong>ASHP midstream</strong>: Participates in EmPOWER midstream
-              (~$1,300–$1,700 range, applied through contractors).{" "}
+              <strong>ASHP midstream</strong>: Instant rebates through
+              participating contractors. SMECO posts no amounts, so ask first.{" "}
               <strong>Bonus</strong>: FlexHome Pilot — $800 enrollment bonus + up to
               $96/year in bill credits for HPWH owners who join demand response.
             </p>
@@ -475,7 +511,7 @@ export default function MarylandPage() {
             <p className="text-sm text-gray-600">
               <strong>HPwES</strong>: Up to $15,000 electrification / $10,000 non-electrification.{" "}
               <strong>HPWH</strong>: Up to $1,600.{" "}
-              Standard EmPOWER midstream structure. Eastern Shore has higher propane and
+              Its instant rebates are in the table above. Eastern Shore has higher propane and
               fuel oil use — electrification rebates are particularly relevant here.
             </p>
           </div>
@@ -492,16 +528,15 @@ export default function MarylandPage() {
           </div>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
-            <p className="font-semibold text-blue-800 mb-1">Potomac Edison Is the Only Utility That Publishes Its Switch-to-Electric Amounts</p>
+            <p className="font-semibold text-blue-800 mb-1">Potomac Edison Pays the Most Per Heat Pump</p>
             <p className="text-sm text-blue-900">
               Western Maryland homeowners on Potomac Edison can receive up to <strong>$5,700</strong> for
-              a single cold-climate heat pump through the Switch-to-Electric program. BGE and
-              Pepco pay their own fossil-to-electric adders but publish no amounts, so a
-              like-for-like comparison is not possible from published sources. Potomac
+              a single cold-climate heat pump through the Switch-to-Electric program. Pepco
+              and Delmarva Power pay $3,500 for the same switch, and BGE pays up to $3,000. Potomac
               Edison&apos;s whole-home cap is lower — $10,000 against $15,000 elsewhere —
               so the audit pathway is worth less here. If you&apos;re in Frederick,
-              Hagerstown, or Cumberland and still heating with oil or gas, ask every
-              utility-participating contractor what the conversion adder is worth.
+              Hagerstown, or Cumberland and still heating with oil or gas, ask a
+              participating contractor to confirm the amount in writing.
             </p>
           </div>
         </div>
@@ -570,15 +605,15 @@ export default function MarylandPage() {
 
           <div className="space-y-4 mb-8">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Midstream Path (Any Utility)</p>
+              <p className="font-semibold text-gray-900 mb-2">Above 150% AMI — Midstream Path</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>EmPOWER midstream cold-climate HP: $1,700</li>
-                <li>EmPOWER midstream HPWH: $1,600</li>
+                <li>Cold-climate heat pump: up to $3,000 (BGE), $3,500 (Pepco, Delmarva Power) or $5,700 (Potomac Edison)</li>
+                <li>Heat pump water heater: up to $1,600 ($4,000 at Potomac Edison if it replaces gas, oil or propane)</li>
                 <li>Montgomery County Electrify MC (if applicable): $2,500 + $500</li>
                 <li>Federal 25C/25D: $0 (expired)</li>
                 <li>HEAR: not launched</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,300 (most territories) to ~$6,300 (Montgomery County)</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$4,600 (BGE), ~$5,100 (Pepco, Delmarva Power), ~$8,100 (Pepco in Montgomery County) or ~$9,700 (Potomac Edison)</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -607,7 +642,7 @@ export default function MarylandPage() {
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
             <p className="text-sm text-gray-700">
-              <strong>$0 (income-qualified through LIEEP/WAP) to ~$14,000–$17,000 out of pocket</strong>{" "}
+              <strong>$0 (income-qualified through LIEEP/WAP) to ~$10,300–$17,000 out of pocket</strong>{" "}
               (above 150% AMI, midstream path on a $16,000–$20,000 project). The HPwES
               pathway significantly reduces out-of-pocket to ~$3,000–$5,000 for most
               projects, or ~$4,000–$10,000 at Potomac Edison, where the whole-home cap
@@ -648,9 +683,9 @@ export default function MarylandPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">OR midstream (no audit)</td>
-                  <td className="p-3 font-semibold">$1,700</td>
-                  <td className="p-3 font-semibold">$1,700</td>
-                  <td className="p-3 font-semibold">$5,700</td>
+                  <td className="p-3 font-semibold">Up to $3,000</td>
+                  <td className="p-3 font-semibold">$3,500</td>
+                  <td className="p-3 font-semibold">Up to $5,700</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Local programs</td>
@@ -666,8 +701,8 @@ export default function MarylandPage() {
                 </tr>
                 <tr className="bg-green-50">
                   <td className="p-3 font-semibold">Realistic today</td>
-                  <td className="p-3 font-semibold">~$1,700–$15,000</td>
-                  <td className="p-3 font-semibold">~$4,200–$17,500</td>
+                  <td className="p-3 font-semibold">~$3,000–$15,000</td>
+                  <td className="p-3 font-semibold">~$6,000–$17,500</td>
                   <td className="p-3 font-semibold">~$5,700–$10,000</td>
                 </tr>
               </tbody>
@@ -851,7 +886,7 @@ export default function MarylandPage() {
                 <p className="font-semibold text-gray-900">Choose your path: HPwES or midstream</p>
                 <p className="text-sm text-gray-700">
                   For maximum rebate (up to $15,000, or $10,000 at Potomac Edison), schedule a $100 HPwES energy audit
-                  through your utility. For a quick rebate ($800–$1,700), go midstream
+                  through your utility. For a quick rebate (amounts in the table above), go midstream
                   through a participating contractor — no audit needed.
                 </p>
               </div>

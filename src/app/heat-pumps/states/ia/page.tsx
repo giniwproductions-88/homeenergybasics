@@ -144,7 +144,7 @@ export default function IowaPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Municipal &amp; co-op rebates</p>
-              <p className="text-sm text-green-900">Ames Electric offers up to <strong>$1,200</strong> for cold-climate heat pumps. Rural cooperatives like Eastern Iowa REC offer <strong>$300–$650/ton</strong> plus discounted electric heating rates.</p>
+              <p className="text-sm text-green-900">Ames Electric offers up to <strong>$1,200</strong> for cold-climate heat pumps. Rural cooperatives like Eastern Iowa REC offer <strong>$200–$500/ton</strong> plus discounted electric heating rates.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings range</p>
@@ -378,9 +378,9 @@ export default function IowaPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Eastern Iowa REC</td>
-                  <td className="p-3 font-semibold">$500/ton (NEEP ccHP)</td>
+                  <td className="p-3 font-semibold">$500/ton (cold-climate), $300/ton (other ENERGY STAR)</td>
                   <td className="p-3 font-semibold">$650</td>
-                  <td className="p-3">+$150 &quot;Fire to Wire&quot; bonus for gas-to-electric switch</td>
+                  <td className="p-3">$200/ton for mini-splits. $150 more for a water heater that replaces a gas one</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Midland Power Cooperative</td>

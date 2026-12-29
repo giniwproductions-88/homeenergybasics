@@ -251,7 +251,7 @@ export default function RhodeIslandPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">HEAR program &mdash; electrical upgrades only</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Rhode Island was the first New England state to launch the HEAR low-income pathway (September 2024), using <strong>$31.8 million</strong> in federal IRA funding. However, <strong>Rhode Island strategically excluded heat pump HVAC systems and heat pump water heaters</strong> from HEAR because those are already covered by Clean Heat RI. HEAR covers enabling infrastructure and appliances only:
+            Rhode Island was the first New England state to launch the HEAR low-income pathway (September 2024), using <strong>$31.8 million</strong> in federal IRA funding. However, <strong>Rhode Island strategically excluded heat pump HVAC systems and heat pump water heaters</strong> from HEAR because those are already covered by Clean Heat RI. HEAR covers enabling infrastructure and appliances only. Since September 1, 2026, the equipment rebates only cover replacing an electric appliance with a more efficient electric one, so switching from a gas stove or dryer no longer counts. Get your approval letter before you buy anything or start work:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">

@@ -48,7 +48,7 @@ export default function IllinoisPage() {
         name: "What heat pump rebates are available in Illinois in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Illinois heat pump rebates in 2026 come from your electric utility. ComEd offers up to $2,000 for ducted heat pumps, up to $1,000 for ductless systems, $750 for a heat pump water heater and $6,000 for geothermal. Ameren Illinois offers $900 for ducted, $630 for ductless and $1,080–$4,320 for geothermal by heating capacity. MidAmerican Energy offers $300–$563 standard and $563–$713 cold-climate for ducted, plus $900–$1,200 for geothermal. The federal 25C tax credit expired December 31, 2025. Illinois HEAR and HOMES rebate programs have not yet launched.",
+          text: "Illinois heat pump rebates in 2026 come from your electric utility. ComEd offers up to $2,000 for ducted heat pumps, up to $1,000 for ductless systems, $750 for a heat pump water heater and $6,000 for geothermal. Ameren Illinois offers $900 for ducted, $630 for ductless and $1,350–$5,400 for geothermal by heating capacity. MidAmerican Energy offers $300–$563 standard and $563–$713 cold-climate for ducted, plus $900–$1,200 for geothermal. The federal 25C tax credit expired December 31, 2025. Illinois HEAR and HOMES rebate programs have not yet launched.",
         },
       },
       {
@@ -122,7 +122,7 @@ export default function IllinoisPage() {
             available to Illinois homeowners in 2026. ComEd customers in the
             Chicago area can access up to $2,000, Ameren Illinois serves central
             and southern Illinois with instant discounts of $900 on a ducted heat
-            pump and up to $4,320 on geothermal, and
+            pump and up to $5,400 on geothermal, and
             MidAmerican Energy is the only major utility offering a cold-climate
             heat pump premium. Here&apos;s what&apos;s actually available.
           </p>
@@ -174,7 +174,7 @@ export default function IllinoisPage() {
               </p>
               <p className="text-sm text-gray-600 mt-1">
                 Central and southern Illinois. Applied at point of purchase
-                through participating distributors. Geothermal runs $1,080–$4,320
+                through participating distributors. Geothermal runs $1,350–$5,400
                 by heating capacity.
               </p>
             </div>
@@ -500,7 +500,7 @@ export default function IllinoisPage() {
                     { equip: "Ductless mini-split", amt: "$630", notes: "≥16 SEER2, ≥8.55 HSPF2; limit 2/acct" },
                     { equip: "HPWH (installed)", amt: "$1,150", notes: "Through Program Ally contractor" },
                     { equip: "HPWH (self-install)", amt: "$800", notes: "Online rebate or Lowe's/HD coupon" },
-                    { equip: "Geothermal", amt: "$1,080–$4,320", notes: "By heating capacity, ten tiers; +$500 with desuperheater" },
+                    { equip: "Geothermal", amt: "$1,350–$5,400", notes: "By heating capacity; +$500 with desuperheater" },
                   ].map((row) => (
                     <tr key={row.equip} className="border-b border-gray-100">
                       <td className="py-2 px-3">{row.equip}</td>

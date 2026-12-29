@@ -69,7 +69,7 @@ const moderateStates: StateTier[] = [
   { code: "MO", name: "Missouri", headlineAmount: "$400–$2,400", primaryProgram: "Columbia, Springfield, electric co-ops", note: "Ameren and Evergy are closed. Columbia pays $800–$2,400, Springfield $400–$500. Many co-ops pay $300 or $500 a ton with gas or propane backup. HEAR/HOMES not launched." },
   { code: "HI", name: "Hawaii", headlineAmount: "$450–$700", primaryProgram: "Hawaii Energy", note: "Mini-splits $450–$550; HPWHs $500–$700 through June 30, 2027. eHale still pending DOE approval. KIUC offers separate $500 HPWH on Kauai." },
   { code: "LA", name: "Louisiana", headlineAmount: "Up to $3,500", primaryProgram: "SWEPCO + Cleco", note: "SWEPCO strongest. Entergy only $500. HEAR/HOMES not launched." },
-  { code: "IL", name: "Illinois", headlineAmount: "Up to $1,800", primaryProgram: "ComEd + Ameren", note: "Utility-only. HEAR and HOMES still pending launch." },
+  { code: "IL", name: "Illinois", headlineAmount: "Up to $2,000", primaryProgram: "ComEd + Ameren", note: "Utility-only. HEAR and HOMES still pending launch." },
 ];
 
 const limitedStates: StateTier[] = [

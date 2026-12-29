@@ -395,7 +395,7 @@ export default function MontanaPage() {
                   <td className="p-3">Missoula Electric</td>
                   <td className="p-3 font-semibold">$920</td>
                   <td className="p-3 font-semibold">$1,400–$1,800</td>
-                  <td className="p-3">Ductless, electric-heat homes only (not gas), one per home, licensed HVAC contractor; income-qualified program for households ≤ 200% FPL or meeting state/tribal low-income criteria</td>
+                  <td className="p-3">Ductless, electric-heat homes only (not gas), one per home, licensed HVAC contractor; households ≤ 200% FPL (or meeting state/tribal low-income rules) can get up to $6,000 for a mini-split, up to $9,000 for a ducted heat pump, and up to $3,000 for a water heater</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Yellowstone Valley Electric (Billings area)</td>

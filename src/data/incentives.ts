@@ -1886,7 +1886,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Illinois",
     status: "open",
     lastVerified: "2026-09-18",
-    lastUpdated: "2026-09-18",
+    lastUpdated: "2026-12-29",
     summary:
       "Federal tax credits expired. Utility rebates are the primary incentive: ComEd up to $2,000 ducted, Ameren Illinois up to $900 ducted, MidAmerican up to $713. Illinois HEAR has not been processed by DOE; HOMES is awarded and awaiting approval for a two-agency pilot.",
     sources: [
@@ -2246,9 +2246,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Maryland",
     status: "open",
     lastVerified: "2026-09-17",
-    lastUpdated: "2026-09-17",
+    lastUpdated: "2026-12-29",
     summary:
-      "EmPOWER Maryland is the main incentive: whole-home electrification up to $15,000 (75% of cost) at BGE, Pepco, Delmarva and SMECO, and $10,000 at Potomac Edison. Midstream per-equipment rebates run $800–$1,700, though no utility publishes its own amounts. BGE, Pepco and Potomac Edison each pay extra for fossil-to-electric conversions; only Potomac Edison publishes the figures (up to $4,000 per heat pump). Montgomery County's Electrify MC adds up to $2,500, but only through Elysian Energy. Federal 25C/25D expired Dec 2025. Maryland's IRA rebates (HEAR and HERO, formerly HOMES) have DOE conditional approval only, with no launch date.",
+      "EmPOWER Maryland is the main incentive: whole-home electrification up to $15,000 (75% of cost) at BGE, Pepco, Delmarva and SMECO, and $10,000 at Potomac Edison. Without an audit, a cold-climate heat pump that replaces gas, oil or propane heat gets up to $3,000 at BGE, $3,500 at Pepco or Delmarva Power, and up to $5,700 at Potomac Edison. BGE and Potomac Edison say those amounts are for work installed by December 31, 2026. Montgomery County's Electrify MC adds up to $2,500, but only through Elysian Energy. Federal 25C/25D expired Dec 2025. Maryland's IRA rebates (HEAR and HERO, formerly HOMES) have DOE conditional approval only, with no launch date.",
     sources: [
       {
         label: "BGE Smart Energy — Heating & Cooling",
@@ -2666,7 +2666,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Rhode Island",
     status: "open",
     lastVerified: "2026-07-14",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-29",
     summary:
       "Clean Heat RI covers up to 60% of heat pump costs (max $11,500) and is the primary incentive available in 2026. Rhode Island Energy adds smaller per-ton rebates. Federal tax credits are gone, and HEAR does not cover heat pump HVAC systems in Rhode Island (only electrical upgrades and appliances).",
     sources: [
@@ -3050,7 +3050,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Iowa",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-29",
     summary:
       "MidAmerican Energy and Alliant Energy offer $300\u2013$713 instant discounts for air-source heat pumps, with cold-climate models at the top tier. Iowa has an IRA allocation of more than $120 million, but its HEAR and HOMES rebates haven\u2019t launched and there is no current launch date. Federal 25C/25D credits expired Dec 31, 2025.",
     sources: [
@@ -5336,7 +5336,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Montana",
     status: "limited",
     lastVerified: "2026-09-22",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-29",
     summary:
       "NorthWestern Energy offers $450 per air-source heat pump (Aug 2026\u2013Jun 2027 cycle) and up to $3,000 for a heat pump water heater replacing an electric water heater. Cooperatives pay more: Flathead Electric $600\u2013$1,560 for variable-speed systems, Missoula Electric $1,400\u2013$1,800 for HPWHs. Bozeman has offered $500 for HPWHs, but the city\u2019s rebate page was gone when we checked on December 24, 2026, so call the city before you count on it. Missoula County\u2019s rebate has closed, and the county\u2019s page no longer lists it. Federal 25C/25D expired Dec 2025 and Montana\u2019s geothermal credit was repealed. HEAR and HOMES have not launched.",
     sources: [
