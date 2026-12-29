@@ -88,7 +88,7 @@ export default function MarylandPage() {
         name: "Do I need a cold-climate heat pump in Maryland?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "For most of Maryland (Baltimore, Annapolis, DC suburbs), a standard heat pump works well \u2014 design temperatures are 13\u201317\u00b0F. For western Maryland (Frederick, Hagerstown, Cumberland), cold-climate models are advisable since design temperatures drop to 8\u201312\u00b0F. All EmPOWER utilities offer higher rebates for cold-climate models ($1,700 vs. $1,300).",
+          text: "For most of Maryland (Baltimore, Annapolis, DC suburbs), a standard heat pump works well \u2014 design temperatures are 13\u201317\u00b0F. For western Maryland (Frederick, Hagerstown, Cumberland), cold-climate models are advisable since design temperatures drop to 8\u201312\u00b0F. BGE, Pepco, Delmarva Power and Potomac Edison pay more for a cold-climate model when it replaces gas, oil or propane heat.",
         },
       },
     ],

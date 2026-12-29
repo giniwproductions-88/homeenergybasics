@@ -1570,7 +1570,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Connecticut",
     status: "open",
     lastVerified: "2026-09-18",
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2026-12-29",
     summary:
       "Connecticut heat pump incentives are active through Energize CT. Rebates range from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. A new Smart-E Loan offer provides 1.99% APR heat pump financing on 5-year terms through March 31, 2027.",
     sources: [
@@ -3370,7 +3370,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "New Mexico",
     status: "limited",
     lastVerified: "2026-09-06",
-    lastUpdated: "2026-09-06",
+    lastUpdated: "2026-12-29",
     summary:
       "HEAR offers up to $8,000 per heat pump for households below 80% AMI, but New Mexico's program page lists heat pump rebates as both 'Coming Soon' and 'Apply Now' in two tables, and one HVAC contractor is approved statewide. Under DOE Program Notice 26-2, HEAR reaches only upgrades from existing electric equipment. PNM rebates cover $550\u2013$700. Sustainable Building Tax Credit adds up to $1,000\u2013$2,000. Geothermal credit covers 30% up to $9,000 at all income levels. Federal 25C/25D credits expired.",
     sources: [

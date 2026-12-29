@@ -398,7 +398,7 @@ export default function NewMexicoPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The Home Energy Checkup requires a free energy audit first; purchases must be made within 6 months. The CLEAResult HPWH instant rebate is available at Best Buy, Home Depot, and Lowe&apos;s through December 31, 2026 or while funds last. PNM does not offer income-qualified adders.
+            The Home Energy Checkup requires a free energy audit first; purchases must be made within 6 months. The CLEAResult HPWH instant rebate is available at Best Buy, Home Depot, and Lowe&apos;s through December 31, 2026 or while funds last. PNM has posted the same $700 for units bought January 1 through December 31, 2027, while funds last. PNM does not offer income-qualified adders.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">El Paso Electric (southern NM)</h3>

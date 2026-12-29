@@ -305,7 +305,7 @@ export default function ConnecticutPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Heat pump water heaters</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Energize CT offers a <strong>$900 instant discount</strong> on qualifying heat pump water heaters for Eversource and UI electric customers. Available through participating distributors, participating retailers (present the Energize CT barcode), or as a mail-in rebate. Units must be ENERGY STAR certified with UEF &ge;3.40 (integrated) or &ge;2.20 (split-system or 120V/15A).
+            Energize CT offers a <strong>$900 instant discount</strong> on qualifying heat pump water heaters for Eversource and UI electric customers. Available through participating distributors, participating retailers (present the Energize CT barcode), or as a mail-in rebate. Income-eligible homes can get <strong>$1,000 more</strong>, up to $1,900 in all, for water heaters installed on or after June 1, 2026. Verify your income first. The unit has to be bought by December 31, 2026. Units must be ENERGY STAR certified with UEF &ge;3.40 (integrated) or &ge;2.20 (split-system or 120V/15A).
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Smart-E Loan financing</h3>
