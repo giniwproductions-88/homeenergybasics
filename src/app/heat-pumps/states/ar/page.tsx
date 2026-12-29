@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Arkansas Heat Pump Rebates 2026: Up to $3,000 OG&amp;E + $2,500 SWEPCO | Home Energy Basics",
+    "Arkansas Heat Pump Rebates 2026: SWEPCO Pays $250\u2013$600 a Ton | Home Energy Basics",
   description:
-    "SWEPCO offers up to $2,500 for heat pumps. OG&E adds up to $3,000. Federal tax credits ended. Here\u2019s every Arkansas heat pump incentive in 2026.",
+    "SWEPCO pays $250\u2013$600 a ton for heat pumps. OG&E\u2019s Arkansas rebates are closed until 2027. Federal tax credits ended. Here\u2019s every Arkansas heat pump incentive in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ar",
   },
   openGraph: {
     title: "Arkansas Heat Pump Rebates 2026",
     description:
-      "SWEPCO offers up to $2,500 and OG&E up to $3,000 for heat pumps \u2014 the complete guide to Arkansas heat pump incentives after federal credits expired.",
+      "SWEPCO pays $250\u2013$600 a ton for heat pumps, and OG&E\u2019s Arkansas rebates are closed until 2027 \u2014 the complete guide to Arkansas heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/ar",
     type: "article",
     publishedTime: "2026-03-24T20:56:38-05:00",
@@ -48,7 +48,7 @@ export default function ArkansasPage() {
         name: "What heat pump rebates are available in Arkansas in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Arkansas heat pump rebates come from your electric utility. SWEPCO offers $250\u2013$600 per ton (up to ~$2,500\u2013$3,000 for a typical 5-ton system) in northwest and western Arkansas. OG\u0026E offers up to $3,000 in the Fort Smith area. Entergy Arkansas does not offer a central heat pump rebate but provides $500 for heat pump water heaters. Federal tax credits (25C/25D) expired December 31, 2025. The state\u2019s $105 million in IRA-funded HEAR/HOMES rebates have not launched yet.",
+          text: "Arkansas heat pump rebates come from your electric utility. SWEPCO offers $250\u2013$600 per ton in northwest and western Arkansas and advertises up to $2,500. OG\u0026E, which serves the Fort Smith area, says all its Arkansas rebates are closed and will return in 2027. Entergy Arkansas does not offer a central heat pump rebate but provides $500 for heat pump water heaters. Federal tax credits (25C/25D) expired December 31, 2025. The state\u2019s $105 million in IRA-funded HEAR/HOMES rebates have not launched yet.",
         },
       },
       {
@@ -56,7 +56,7 @@ export default function ArkansasPage() {
         name: "Can I stack utility rebates with HEAR in Arkansas?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. When Arkansas launches its HEAR program, federal guidelines allow HEAR rebates to stack with utility rebates. A household below 80% AMI could combine up to $8,000 in HEAR with up to $3,000 in utility rebates for roughly $11,000 total. HEAR and HOMES cannot be combined for the same measure, and total incentives cannot exceed project cost.",
+          text: "Yes. When Arkansas launches its HEAR program, federal guidelines allow HEAR rebates to stack with utility rebates. A household below 80% AMI could combine up to $8,000 in HEAR with up to $2,500 from SWEPCO for roughly $10,500 total. HEAR and HOMES cannot be combined for the same measure, and total incentives cannot exceed project cost.",
         },
       },
       {
@@ -104,7 +104,7 @@ export default function ArkansasPage() {
             Arkansas Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Arkansas heat pump incentives in 2026 are limited to utility rebates. SWEPCO offers up to <strong>$2,500</strong> and OG&amp;E up to <strong>$3,000</strong> for qualifying systems, but Entergy Arkansas &mdash; the state&apos;s largest utility &mdash; has no central heat pump rebate. The state&apos;s <strong>$105 million</strong> in IRA-funded HEAR/HOMES rebates have not launched yet. This guide covers all major Arkansas heat pump incentives available in 2026, including SWEPCO, OG&amp;E, Entergy, cooperative programs, and the pending IRA rebates. Here&apos;s what&apos;s actually available.
+            Arkansas heat pump incentives in 2026 are limited to utility rebates. SWEPCO pays <strong>$250&ndash;$600 a ton</strong> for qualifying systems. OG&amp;E&apos;s Arkansas rebates are <strong>closed until 2027</strong>, and Entergy Arkansas &mdash; the state&apos;s largest utility &mdash; has no central heat pump rebate. The state&apos;s <strong>$105 million</strong> in IRA-funded HEAR/HOMES rebates have not launched yet. This guide covers all major Arkansas heat pump incentives available in 2026, including SWEPCO, OG&amp;E, Entergy, cooperative programs, and the pending IRA rebates. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {arIncentive.lastUpdated === arIncentive.lastVerified ? (
@@ -133,15 +133,15 @@ export default function ArkansasPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ SWEPCO utility rebates</p>
-              <p className="text-sm text-green-900">Up to <strong>$500/ton</strong> for qualifying heat pumps (max ~$2,500 per address) or <strong>$600/ton</strong> for electric resistance conversions (max ~$3,000). Up to $1,150 for heat pump water heaters.</p>
+              <p className="text-sm text-green-900"><strong>$250&ndash;$500/ton</strong> for qualifying heat pumps or <strong>$600/ton</strong> for electric resistance conversions. $1,150 for heat pump water heaters. SWEPCO advertises up to $2,500.</p>
             </div>
-            <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ OG&amp;E utility rebates</p>
-              <p className="text-sm text-green-900">Up to <strong>$3,000</strong> for HVAC replacement in the Fort Smith area. Must be an existing home built before 2016.</p>
+            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
+              <p className="font-semibold text-red-800 mb-1">✗ OG&amp;E rebates closed until 2027</p>
+              <p className="text-sm text-red-900">OG&amp;E says all its Arkansas rebates are closed and will return in 2027. It serves the Fort Smith area.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings</p>
-              <p className="text-sm text-green-900"><strong>$2,500&ndash;$3,000</strong> (above 150% AMI) to <strong>$11,000+</strong> (below 80% AMI, when HEAR launches). Full electrification packages can reach ~$17,000 total incentives.</p>
+              <p className="text-sm text-green-900">For SWEPCO customers: up to about <strong>$2,500</strong> today, or about <strong>$10,500</strong> below 80% AMI when HEAR launches. Full electrification packages could reach about $16,500.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -326,13 +326,13 @@ export default function ArkansasPage() {
             </table>
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
-            All SWEPCO HVAC work must use a SWEPCO-approved contractor. For a typical 3-ton system, expect <strong>$750&ndash;$1,500</strong> depending on efficiency tier. A 5-ton system at the highest tier reaches <strong>$2,500</strong>. Households replacing electric resistance heating can receive up to <strong>$600/ton</strong> &mdash; up to <strong>$3,000</strong> for a 5-ton system. SWEPCO caps total incentives at $2,500 per service address for standard replacements.
+            All SWEPCO HVAC work must use a SWEPCO-approved contractor. For a typical 3-ton system, expect <strong>$750&ndash;$1,500</strong> depending on efficiency tier. A 5-ton system at the highest tier reaches <strong>$2,500</strong>. Replacing electric resistance heating pays <strong>$600/ton</strong>, or $1,800 for 3 tons. SWEPCO advertises incentives of up to $2,500, so ask your contractor whether a larger project can get more. Its 2026 table says switching from another fuel isn&apos;t covered, and the system you replace must be 13 SEER or lower.
           </p>
 
           {/* OG&E */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">OG&amp;E (Fort Smith Area)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Oklahoma Gas &amp; Electric serves western Arkansas including Fort Smith. Their Home Energy Efficiency Program offers up to <strong>$3,000</strong> for HVAC replacement in existing homes built before 2016. An Arkansas-licensed HVAC professional and AHRI Certificate are required. Applications must be submitted within 30 days of installation. Funds are first-come, first-served. Income-qualified weatherization services (free caulking, sealing, insulation) are available through their partner Skyline Energy Solutions.
+            Oklahoma Gas &amp; Electric serves western Arkansas including Fort Smith. Its website says <strong>all Arkansas rebates are closed and will return in 2027</strong>. Before you buy, ask OG&amp;E what it will pay in 2027 and whether a system installed now could qualify. Income-qualified weatherization services (free caulking, sealing, insulation) are available through their partner Skyline Energy Solutions.
           </p>
 
           {/* Entergy */}
@@ -365,8 +365,8 @@ export default function ArkansasPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Carroll Electric</td>
-                  <td className="p-3 font-semibold">Cash rebate</td>
-                  <td className="p-3">Heat pump rebate available (contact for current amounts)</td>
+                  <td className="p-3">Free energy audit</td>
+                  <td className="p-3">No heat pump rebate on its efficiency pages. Call 800-432-9720 to confirm</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">North Arkansas Electric</td>
@@ -389,7 +389,7 @@ export default function ArkansasPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Your utility territory determines your rebate</p>
-            <p className="text-sm text-blue-900">The gap between SWEPCO/OG&amp;E customers ($1,500&ndash;$3,000) and Entergy customers ($0 for central heat pumps) is the defining feature of Arkansas heat pump incentives. Check your electric bill to confirm your utility before planning.</p>
+            <p className="text-sm text-blue-900">SWEPCO pays $250&ndash;$600 a ton. Entergy pays $0 for central heat pumps, and OG&amp;E is closed until 2027. Check your electric bill to confirm your utility before planning.</p>
           </div>
         </div>
       </section>
@@ -406,35 +406,35 @@ export default function ArkansasPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Above 150% AMI &mdash; Ducted heat pump replacement</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>SWEPCO or OG&amp;E utility rebate: $1,500&ndash;$3,000</li>
+                <li>SWEPCO rebate: $750&ndash;$2,500 for a 3- to 5-ton system</li>
                 <li>HEAR: not eligible</li>
                 <li>Federal tax credit: expired</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$2,500</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">80&ndash;150% AMI &mdash; Ducted heat pump replacement (when HEAR launches)</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>HEAR heat pump rebate (50% of cost): $6,000&ndash;$8,000</li>
-                <li>SWEPCO or OG&amp;E utility rebate: $1,500&ndash;$3,000</li>
+                <li>SWEPCO rebate: $750&ndash;$2,500 for a 3- to 5-ton system</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,500</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Below 80% AMI &mdash; Ducted heat pump replacement (when HEAR launches)</p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>HEAR heat pump rebate (100% of cost): up to $8,000</li>
-                <li>SWEPCO or OG&amp;E utility rebate: $1,500&ndash;$3,000</li>
+                <li>SWEPCO rebate: $750&ndash;$2,500 for a 3- to 5-ton system</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$11,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$10,500</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, with utility rebates only, expect <strong>$9,000 to $15,000 out of pocket</strong>. If you qualify for HEAR when it launches, that drops to <strong>$1,000 to $10,000 out of pocket</strong> depending on income and utility territory. Entergy customers have the least support &mdash; plan for higher out-of-pocket costs.</p>
+            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, SWEPCO customers can expect to pay about <strong>$9,500 to $17,250 out of pocket</strong>. If you qualify for HEAR when it launches, that could drop to about <strong>$1,500 to $10,000</strong> depending on income and utility territory. Entergy and OG&amp;E customers have no central heat pump rebate right now, so plan for the full cost.</p>
           </div>
 
           <p className="text-sm text-gray-700 mt-4">
@@ -538,14 +538,14 @@ export default function ArkansasPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
               <div>
                 <p className="font-semibold text-gray-900">Get quotes from approved contractors</p>
-                <p className="text-sm text-gray-700">SWEPCO requires a SWEPCO-approved contractor. OG&amp;E requires an Arkansas-licensed HVAC professional. Get 2&ndash;3 quotes and confirm they&apos;ll handle rebate paperwork.</p>
+                <p className="text-sm text-gray-700">SWEPCO requires a SWEPCO-approved contractor. Get 2&ndash;3 quotes and confirm they&apos;ll handle rebate paperwork.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
                 <p className="font-semibold text-gray-900">Submit your utility rebate application</p>
-                <p className="text-sm text-gray-700">OG&amp;E applications must be submitted within 30 days of installation. SWEPCO rebates are processed through approved contractors. Keep all receipts, AHRI certificates, and contractor documentation.</p>
+                <p className="text-sm text-gray-700">SWEPCO rebates are processed through approved contractors. Keep all receipts, AHRI certificates, and contractor documentation.</p>
               </div>
             </div>
             <div className="flex gap-4">

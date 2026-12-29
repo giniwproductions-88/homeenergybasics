@@ -1570,9 +1570,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Connecticut",
     status: "open",
     lastVerified: "2026-09-18",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-28",
     summary:
-      "Connecticut heat pump incentives are active through Energize CT. Rebates range from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. A new Smart-E Loan offer provides 1.99% APR heat pump financing on 5-year terms, August 1–December 31, 2026.",
+      "Connecticut heat pump incentives are active through Energize CT. Rebates range from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. A new Smart-E Loan offer provides 1.99% APR heat pump financing on 5-year terms through March 31, 2027.",
     sources: [
       {
         label: "Energize CT — 2026 Residential Rebates: Air Source Heat Pump (PDF, rev 04/26)",
@@ -1603,7 +1603,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.energizect.com/IRA-FAQ",
       },
       {
-        label: "CT Green Bank — Smart-E Heat Pump Special Offer (1.99% APR, Aug 1–Dec 31, 2026)",
+        label: "CT Green Bank — Smart-E Heat Pump Special Offer (1.99% APR, extended to Mar 31, 2027)",
         url: "https://www.ctgreenbank.com/smart-e-heat-pump-special-offer-2026/",
       },
       {
@@ -5726,9 +5726,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Arkansas",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2026-12-28",
     summary:
-      "Arkansas heat pump incentives are limited to utility rebates. SWEPCO offers $250\u2013$600/ton (up to ~$2,500\u2013$3,000 per address). OG\u0026E offers up to $3,000 in the Fort Smith area. Entergy Arkansas has no central HP rebate. Federal 25C/25D expired Dec 2025. The state\u2019s $105M HEAR/HOMES allocation has not launched.",
+      "Arkansas heat pump incentives are limited to utility rebates. SWEPCO offers $250\u2013$600/ton and advertises up to $2,500. OG\u0026E says all its Arkansas rebates are closed and will return in 2027. Entergy Arkansas has no central HP rebate. Federal 25C/25D expired Dec 2025. The state\u2019s $105M HEAR/HOMES allocation has not launched.",
     sources: [
       {
         label: "Arkansas DEQ \u2014 Home Energy Rebates Program",
@@ -5755,8 +5755,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.entergyarkansas.com/energyefficiency/residential/point-of-purchase",
       },
       {
-        label: "Carroll Electric Cooperative \u2014 Heat Pump Rebate",
-        url: "https://www.cecpower.coop/heat-pump-rebate",
+        label: "Carroll Electric Cooperative (Arkansas) \u2014 Home Energy Audits",
+        url: "https://www.carrollecc.com/energy-audits",
       },
       {
         label: "North Arkansas Electric Cooperative \u2014 Energy Efficiency Loans",
