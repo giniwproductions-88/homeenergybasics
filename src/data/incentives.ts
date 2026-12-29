@@ -3001,46 +3001,178 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "HI",
     stateName: "Hawaii",
     status: "open",
-    lastVerified: "2026-09-16",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-29",
+    lastUpdated: "2026-12-29",
     summary:
-      "Hawaii Energy instant rebates are the main heat pump incentive open now, on every island except Kauai: up to $550 per mini-split unit, $1,250 for a central AC retrofit, and up to $700 for a heat pump water heater, through June 30, 2027 while funding lasts. Kauai is served by KIUC instead ($500 HPWH, no mini-split rebate). The state\u2019s eHale program (HEEHR and HOMES) is pending DOE approval \u2014 HSEO\u2019s page says late 2026 while its own FAQ says it cannot estimate a date \u2014 and publishes no rebate amounts. Federal 25C/25D expired Dec 2025.",
+      "On every island except Kauai, Hawaii Energy pays $400 to $550 for each mini-split that qualifies and $500 or $700 for a heat pump water heater, through June 30, 2027 or until the money runs out. On Kauai, KIUC pays $500 for a heat pump water heater, and $250 or $350 for a split air conditioner (ask if a heat pump counts). The state\u2019s eHale program (HEAR and HOMES) isn\u2019t open: its page says early 2027 in one place and that it can\u2019t estimate a date in another. Federal tax credits ended December 31, 2025.",
     sources: [
+      {
+        label: "Hawaii Energy \u2014 2026\u201327 mini-split application",
+        url: "https://hawaiienergy.com/wp-content/uploads/mini-split-app_fillable.pdf",
+      },
       {
         label: "Hawaii State Energy Office \u2014 eHale Energy Saver Rebate Program",
         url: "https://energy.hawaii.gov/ehale-rebates/",
       },
       {
-        label: "Hawaii Energy \u2014 HVAC Rebates",
-        url: "https://hawaiienergy.com/for-homes/rebates/hvac/",
-      },
-      {
-        label: "Hawaii Energy \u2014 Water Heating Rebates",
-        url: "https://hawaiienergy.com/for-homes/rebates/water-heating/",
-      },
-      {
-        label: "KIUC \u2014 Heat Pump Water Heater Rebate Program",
-        url: "https://kiuc.coop/form/heat-pump-water-heater-rebate-pr",
+        label: "KIUC \u2014 Cooling and ventilation rebates",
+        url: "https://kiuc.coop/cooling",
       },
       {
         label: "HGIA \u2014 GEM$ home energy efficiency financing",
         url: "https://gems.hawaii.gov/residential-energy-efficiency-applications/",
       },
       {
-        label: "HGIA \u2014 Approved improvements list",
-        url: "https://gems.hawaii.gov/approved-energy-improvements-ei-list/",
+        label: "Hawaii DLIR \u2014 Weatherization Assistance Program",
+        url: "https://labor.hawaii.gov/ocs/service-programs-index/weatherization-assistance-program/",
       },
       {
-        label: "HGIA \u2014 $18 million in loan capital (December 2025)",
-        url: "https://gems.hawaii.gov/main/press-release-hgia-releases-18m/",
+        label: "Department of Energy \u2014 Program Notice 26-2, the May 2026 HEAR changes",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "IRS \u2014 25C/25D Termination FAQ",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "HHFDC \u2014 2026 income limits, Honolulu",
+        url: "https://dbedt.hawaii.gov/hhfdc/2026/06/23/honolulu-county-income-rent-sales-price-guidelines-2026/",
+      },
+      {
+        label: "Hawaii Energy \u2014 HVAC Rebates",
+        url: "https://hawaiienergy.com/for-homes/rebates/hvac/",
+      },
+      {
+        label: "Hawaii Energy \u2014 2026\u201327 central AC application",
+        url: "https://hawaiienergy.com/wp-content/uploads/cac-retrofit-app_fillable.pdf",
+      },
+      {
+        label: "Hawaii Energy \u2014 Home HVAC contractor rules",
+        url: "https://hawaiienergy.com/clean-energy-allies/residential-hvac-participating-contractors/",
+      },
+      {
+        label: "Hawaii Energy \u2014 Water Heating Rebates",
+        url: "https://hawaiienergy.com/for-homes/rebates/water-heating/",
+      },
+      {
+        label: "Hawaii Energy \u2014 Heat pump water heater guide",
+        url: "https://hawaiienergy.com/for-homes/water-heating/heat-pump/",
+      },
+      {
+        label: "Hawaii Energy \u2014 Heat pump water heater guide (PDF)",
+        url: "https://hawaiienergy.com/wp-content/uploads/guide-to-heat-pump-water-heaters.pdf",
+      },
+      {
+        label: "Hawaii Energy \u2014 2026\u201327 rebates announcement",
+        url: "https://hawaiienergy.com/news/hawaii-energy-announces-2026-2027-rebates-to-help-residents-and-businesses-lower-energy-costs/",
+      },
+      {
+        label: "KIUC \u2014 Split A/C rebate application",
+        url: "https://kiuc.coop/sites/default/files/2025-03/splitacrebateapplication.pdf",
+      },
+      {
+        label: "KIUC \u2014 Water heating programs",
+        url: "https://kiuc.coop/solar-water-heating-programs",
+      },
+      {
+        label: "KIUC \u2014 Heat pump water heater rebate form",
+        url: "https://kiuc.coop/form/heat-pump-water-heater-rebate-pr",
+      },
+      {
+        label: "Hawaii Energy \u2014 Appliance Rebates",
+        url: "https://hawaiienergy.com/for-homes/rebates/appliances/",
+      },
+      {
+        label: "Hawaii Energy \u2014 Energy Smart 4 Homes",
+        url: "https://hawaiienergy.com/for-homes/energy-smart-4-homes/",
+      },
+      {
+        label: "KIUC \u2014 Appliance programs",
+        url: "https://kiuc.coop/appliance-programs",
+      },
+      {
+        label: "KIUC \u2014 Commercial programs",
+        url: "https://kiuc.coop/commercial-programs",
+      },
+      {
+        label: "ENERGY STAR \u2014 Hawaii utility rebate list",
+        url: "https://www.energystar.gov/dime?state_filter=Hawaii&page_number=1",
+      },
+      {
+        label: "Hawaii State Energy Office \u2014 June 2026 newsletter, HEAR changes",
+        url: "https://createsend.com/t/t-AFB9A209D3A25A602540EF23F30FEDED",
+      },
+      {
+        label: "Hawaii State Energy Office \u2014 Rebates and incentives",
+        url: "https://energy.hawaii.gov/rebates-and-incentives/",
+      },
+      {
+        label: "Hawaii State Energy Office \u2014 February 2024 rebate plans",
+        url: "https://energy.hawaii.gov/wp-content/uploads/2024/02/HSEO-HER-and-HEAR-Program-Overview.pdf",
       },
       {
         label: "Governor Green \u2014 HEAR Program Announcement",
         url: "https://governor.hawaii.gov/main/lowering-costs-for-working-class-families-the-home-electrification-and-appliance-rebates-hear-program/",
       },
       {
-        label: "Hawaii DLIR \u2014 Weatherization Assistance Program",
-        url: "https://labor.hawaii.gov/ocs/service-programs-index/weatherization-assistance-program/",
+        label: "Public Law 117-169 \u2014 HEAR rebate limits, section 50122",
+        url: "https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm",
+      },
+      {
+        label: "HGIA \u2014 GEM$ for landlords and tenants",
+        url: "https://gems.hawaii.gov/landlord-tenant-applications/",
+      },
+      {
+        label: "HGIA \u2014 Approved improvements list",
+        url: "https://gems.hawaii.gov/approved-energy-improvements-ei-list/",
+      },
+      {
+        label: "HGIA \u2014 Approved contractors",
+        url: "https://gems.hawaii.gov/hgia-approved-contractors/",
+      },
+      {
+        label: "HGIA \u2014 $18 million in loan capital (December 2025)",
+        url: "https://gems.hawaii.gov/main/press-release-hgia-releases-18m/",
+      },
+      {
+        label: "HGIA \u2014 Other programs that lower energy bills",
+        url: "https://gems.hawaii.gov/save-on-your-energy-bill-programs-for-hawaii-households/",
+      },
+      {
+        label: "Hawaii DLIR \u2014 Weatherization policies, April 2025 (PDF)",
+        url: "https://labor.hawaii.gov/ocs/files/2025/04/WAP-Policies-and-Procedures-Updated-04.10.2025-1.pdf",
+      },
+      {
+        label: "HHFDC \u2014 2026 income limits, Maui County",
+        url: "https://dbedt.hawaii.gov/hhfdc/2026/06/23/mauai-county-income-rent-sales-price-guidelines-2026-2/",
+      },
+      {
+        label: "HHFDC \u2014 2026 income limits, Kauai",
+        url: "https://dbedt.hawaii.gov/hhfdc/2026/06/23/kauai-county-income-rent-sales-price-guidelines-2026/",
+      },
+      {
+        label: "HHFDC \u2014 2026 income limits, Hawaii County",
+        url: "https://dbedt.hawaii.gov/hhfdc/2026/06/23/hawaii-county-income-rent-sales-price-guidelines-2026/",
+      },
+      {
+        label: "IRS \u2014 Energy Efficient Home Improvement Credit",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "Hawaii State Energy Office \u2014 State renewable energy tax credit",
+        url: "https://energy.hawaii.gov/retitc/",
+      },
+      {
+        label: "Hawaii Gas \u2014 Rewards",
+        url: "https://www.hawaiigas.com/for-home/hawaii-gas-rewards",
+      },
+      {
+        label: "EIA \u2014 Electricity prices by state",
+        url: "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+      },
+      {
+        label: "ENERGY STAR \u2014 2019 design temperatures by county",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
       },
     ],
   },
