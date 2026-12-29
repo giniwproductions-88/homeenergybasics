@@ -269,6 +269,7 @@ src/data/utilities.ts                     canonical utility data
 scripts/check-sources.mjs                 scraper
 scripts/source-baseline.json              scraper baseline
 scripts/source-proof.mjs                  saves source pages, checks quotes
+scripts/master-import.mjs                 writes a state's import file for the rebate master
 .claude/skills/check-state/SKILL.md       the /check-state command
 _sources/<XX>/                            saved pages and report (gitignored)
 ```

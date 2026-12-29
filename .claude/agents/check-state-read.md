@@ -13,7 +13,7 @@ You check a rebate page you haven't seen before. You're given a state code. Read
 - the old page: `git show HEAD:<file>` for `src/app/heat-pumps/states/<xx>/page.tsx`, `src/data/states/<xx>.ts` if there
   was one, and this state's entry in `src/data/incentives.ts`. `<xx>` is the state code in small letters
 
-Don't open `handoff.md` or `quotes/`. They hold the other agents' conclusions. The smallest companies are marked "call and
+Don't open `handoff.md`, `quotes/`, `leads.md` or `master-now.json`. They hold other people's conclusions. The smallest companies are marked "call and
 ask" in `companies.md`. Leaving out their details is on purpose.
 
 Look for:

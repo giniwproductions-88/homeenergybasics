@@ -13,7 +13,8 @@ there, use `<STATE>-report.md`. Then read only the files and saved pages the fix
 The repo already has uncommitted edits. That's expected, so don't stop on `git status`.
 
 Make every fix at once. Set `lastVerified` only to a date that's in the operator's message, and set `lastUpdated` to
-today. Run steps 1, 3 and 4 of section 5, and step 2 on what you changed, save the two files from section 7 again, and update `handoff.md`.
+today. Run steps 1, 3 and 4 of section 5, and step 2 on what you changed, and update `handoff.md`. If a fix changes an
+amount, a rule, a date or a link, change it in `master-rows.json` too and run section 6b's build. Then save the files from section 7 again.
 
 No git writes. Send back less than a page, and never page text: the result of each check, anything you couldn't do, and
 the exact `git add` command.

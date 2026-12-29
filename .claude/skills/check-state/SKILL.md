@@ -14,17 +14,21 @@ Below, `<xx>` is the state code in small letters.
 CLAUDE.md applies in full, 1.4 and 1.5 above all. One state per run. No git writes.
 Every step below is here because skipping it caused a mistake.
 
+**The goal.** The operator keeps every rebate in one database on his computer, the master. This is the state's one full
+check: it fixes the page and puts the state in the master with proof. After that, we only open what the scraper flags.
+
 ## Who does what
 
 You run the agents. They do the work, and their files in `.claude/agents/` set the model and effort.
 
 | Step | Who | Does | Leaves in `_sources/$0/` |
 |---|---|---|---|
-| 1 | You | `git status`, then the size list | `companies.md`, an empty `blocked.md` |
+| 1 | You | `git status`, `leads.md` and `master-now.json`, then the size list | those, `companies.md`, an empty `blocked.md` |
 | 2 | `check-state-collect` | Sections 1 and 2 | `pages/`, `quotes/` |
 | 3 | `check-state-page` | Sections 0, 3, 4 and 5 | `facts.json`, `finder.md`, `handoff.md` |
 | 4 | `check-state-read` | Section 6 | `second-read.md` |
-| 5 | You | Section 7 | the two files for chat |
+| 5 | `check-state-page` again | The second reader's findings, then section 6b | `master-rows.json`, `$0-master.csv` |
+| 6 | You | Section 7 | the three files for chat |
 
 - Run them one at a time. If an agent runs in the background, end your message and wait until it's back.
 - Give each one only the state code and the operator's note, word for word. Give the second reader only the state code.
@@ -49,6 +53,11 @@ rebate the old page left out, put it in the report.
 ## 0. Start clean
 
 - `git status --short` must print nothing before the first agent starts. If it doesn't, stop and show it.
+- Run `node scripts/master-import.mjs leads $0` and `node scripts/master-import.mjs now $0`. The first saves what the
+  scraper flagged for this state, the second what the master says today. Skip this if they're already there. If one can't
+  find its file, say so and go on.
+- `leads.md` holds leads, not proof. The scraper reads the wrong table sometimes and can't read some PDFs, so "not shown on
+  the pages that were read" doesn't mean a rebate ended. Never use its words as a quote.
 - Read the state's `page.tsx` top to bottom, its entry in `src/data/incentives.ts`, and `src/data/states/<xx>.ts` if
   there is one. List every amount, deadline, open or closed claim, phone number and utility named.
 - Read `src/data/states/types.ts`, `src/data/states/mo.ts` and `src/app/heat-pumps/states/mo/page.tsx`. They're the model.
@@ -102,6 +111,11 @@ Show the operator the sorted list in one short message, then keep going. Don't w
   Chrome to see which one readers see.
 - Page didn't load, or nearly empty? Try it in the operator's Chrome if the browser tools are connected. Save the words
   you see to a file and run `node scripts/source-proof.mjs hand $0 <url> <file>`.
+- **That file holds the page's own words, copied. Never a summary.** In Colorado and Minnesota we filed our own wording,
+  such as "Geothermal $500 a ton new, $250 a ton replacement", and the proof check passed it as a quote. Use the browser's
+  page text tool and keep the lines as they are. If you can only see an amount in a picture, copy the words in the
+  picture. If you can't copy the words at all, don't file it: put the link in `blocked.md`.
+- Open the page behind each flag in `leads.md` for a company that gets a check, and copy the words that settle it.
 - At a login or a human check, stop using that site and add it to `blocked.md`.
 
 ## 2. Find what our page is missing
@@ -244,16 +258,43 @@ Run these, and fix problems together, not one at a time:
 ## 6. Get a second reader
 
 `check-state-read` looks at the page without seeing anyone's conclusions. When it's back, continue the `check-state-page`
-agent that did the work and point it to `second-read.md`. If you can't continue it, start a new one with the same
+agent that did the work and point it to `second-read.md`, even if it found nothing: section 6b still has to be done. If you can't continue it, start a new one with the same
 message. Don't write a report, or anything that looks like one, until it's back.
+
+## 6b. The master's import file
+
+Do this last, after the second reader's findings are fixed and section 5 passes again. It's the same facts as the page, so
+don't research anything new.
+
+1. Write `_sources/$0/master-rows.json`. The format is in the comment at the top of `scripts/master-import.mjs`.
+2. Run `node scripts/master-import.mjs build $0`. It checks every quote and amount and tries the file on a copy. Fix what's
+   under FIX THESE and run it again. Never change a quote to make it pass. Fix the record, or leave it alone.
+
+- One record for each rebate: a company, a kind of equipment and an amount. Different amounts for different homes can
+  share one record if `rules` says which home gets which.
+- Every record in `master-now.json` goes on the list. Change it, or give `left` and the reason, such as "call and ask,
+  not opened". Don't add new records for "call and ask" companies.
+- `quotes` are copied from `facts.json`, and every amount in `amount` has to be in them. Put the rest in `rules`, in short
+  plain sentences: what it has to replace, who applies, how to get the higher amount. If it isn't stated, say so.
+- Every sentence in `rules` needs a fact in `facts.json` behind it. The script only checks the figures.
+- `source_url` is the program's own page, the one that will change when the rebate does. Not a news story or another group's list.
+- `status` is what someone can do today: `Open`, `Limited`, `Paused`, `Not launched`, `Closed` or `Unconfirmed`. Add
+  `ends_on` if the program has a last day, and `conflict` if two sources disagree.
+- Words read in a browser are allowed, but the script lists them. They go in the report under NEEDS YOUR EYE.
+- `equipment` is one of: Heat pump, Mini-split, Dual fuel, Geothermal, Water heater, Insulation and sealing, Panel and wiring,
+  Whole home, Dryer and stove, Thermostat, Tune-up. `kind` is one of: Rebate, Grant, Free or no-cost, Bill credit, Tax
+  credit, Loan. `income` is empty, `Limited incomes only` or `Pays more for limited incomes`.
+- Never run the master's own program, and never import the file. The operator does that, once, after chat has read it.
 
 ## 7. Report and stop
 
-First save the two files the operator sends to chat. Save them again after any later fix, so they're never out of date:
+First save the files the operator sends to chat. Save them again after any later fix, so they're never out of date:
 
 - `git diff --output=_sources/$0/$0-changes.txt -- src`. A new file doesn't show up in that. For each one, add
   `git diff --no-index -- /dev/null <file>` to the end of `$0-changes.txt`. It exits with 1, which is normal here
-- copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`, then add `finder.md` to the end of that copy
+- copy `_sources/$0/report.md` to `_sources/$0/$0-report.md`, then add `finder.md` and `master-report.txt` to the end of
+  that copy
+- `$0-master.csv` is already there from section 6b
 
 Then report from `handoff.md`. Short and plain, most important first:
 
@@ -265,14 +306,16 @@ Then report from `handoff.md`. Short and plain, most important first:
    companies
 5. Lines on other pages that are now wrong
 6. The proof result, word for word: proven, need your eye, failed, no proof
-7. The files changed, and the exact `git add` command for them
+7. The master: the READY line word for word, and the records left alone and why
+8. The scraper's flags: which were real, in one line each, and how many weren't
+9. The files changed, and the exact `git add` command for them
 
 The operator can't tell from the chat whether you're finished. So the LAST line of every message is one of
 these:
 
 - `STILL WORKING. Don't send anything yet.`
 - `WAITING FOR YOU:` and the one thing you need
-- `DONE. Send $0-changes.txt and $0-report.md to chat. They're in _sources/$0.`
+- `DONE. Send $0-changes.txt, $0-report.md and $0-master.csv to chat. They're in _sources/$0.`
 - After a fix list: `DONE. Ready to commit.`
 
 With all but the first, also send a notification to the operator's phone if you can.
