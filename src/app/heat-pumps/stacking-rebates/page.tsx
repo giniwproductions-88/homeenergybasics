@@ -611,8 +611,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-green-900">
                 Households below 80% AMI in states with active HEAR programs (North
                 Carolina, Arizona, and Indiana). These households
-                can stack HEAR (100% coverage up to $8,000) + utility rebates + HOMES for
-                insulation work. Many can get a full system for $0–$2,000 out of pocket.
+                can stack HEAR (100% coverage up to $8,000) + utility rebates, plus HOMES for
+                insulation work where it&apos;s open. Many can get a full system for $0–$2,000 out of pocket.
               </p>
             </div>
 
@@ -842,8 +842,8 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-gray-600 mt-1">
                 Utility rebate programs reset annually. Amounts, equipment requirements,
                 and eligibility rules can change each program year. Pennsylvania&apos;s
-                Act 129 Phase IV ended May 31, 2026 (Phase V began June 1), and APS in Arizona eliminated all
-                residential rebates in 2026.
+                Act 129 Phase IV ended May 31, 2026 (Phase V began June 1), and APS in Arizona no longer lists a
+                heat pump rebate.
               </p>
             </div>
           </div>

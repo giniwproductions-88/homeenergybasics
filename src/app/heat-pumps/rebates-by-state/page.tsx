@@ -48,7 +48,7 @@ const strongStates: StateTier[] = [
   { code: "NC", name: "North Carolina", headlineAmount: "Up to $16,000", primaryProgram: "Energy Saver NC", note: "HEAR + HOMES live statewide. Duke Energy adds $500–$1,000." },
   { code: "GA", name: "Georgia", headlineAmount: "Up to $16,000", primaryProgram: "HER", note: "HER whole-home up to $16,000 under 80% AMI, up to $4,000 at or above. HEAR now covers wiring and panels only." },
   { code: "IN", name: "Indiana", headlineAmount: "Up to $8,000+", primaryProgram: "Indiana Energy Saver (HEAR)", note: "HEAR and HOMES both active. Utility rebates add $275–$3,000." },
-  { code: "AZ", name: "Arizona", headlineAmount: "Up to $8,000", primaryProgram: "Efficiency Arizona HEAR", note: "HEAR for ≤150% AMI. SRP Cool Cash adds $1,125. APS eliminated rebates." },
+  { code: "AZ", name: "Arizona", headlineAmount: "Up to $8,000", primaryProgram: "Efficiency Arizona HEAR", note: "HEAR for ≤150% AMI. SRP adds up to $1,125 and TEP up to $720. APS doesn't list a heat pump rebate." },
   { code: "DC", name: "Washington DC", headlineAmount: "Up to $9,800", primaryProgram: "DCSEU electrification", note: "Up to $5,000 for heat pumps + $3,200 electrification service rebates." },
   { code: "VT", name: "Vermont", headlineAmount: "Up to $7,950", primaryProgram: "Efficiency VT + BED", note: "Burlington Electric pays up to $7,950 for income-qualified ducted systems." },
   { code: "NH", name: "New Hampshire", headlineAmount: "Up to $14,000", primaryProgram: "Energy Saver NH (HEAR) + NHSaves", note: "HEAR open since November 2026: up to $8,000 for a heat pump at or below 150% AMI, including homes that keep oil or propane heat. NHSaves $250–$2,000/ton. R-410A banned from qualified list." },

@@ -3170,9 +3170,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Arizona",
     status: "open",
     lastVerified: "2026-12-26",
-    lastUpdated: "2026-12-26",
+    lastUpdated: "2026-12-29",
     summary:
-      "Efficiency Arizona, the state’s HEAR program, pays up to $8,000 toward a heat pump if your household earns 150% of the area median income or less. It can’t pay to replace gas, propane or oil heat, but you can keep that system and add a heat pump. SRP pays up to $1,125, TEP up to $720 and UniSource up to $450, and some co-ops have rebates too. APS doesn’t list a heat pump rebate, and Flagstaff’s program is closed until July 1, 2027. Federal tax credits ended December 31, 2025. The state planned to open HOMES in November 2026, but its rebate website’s HOMES page doesn’t say it has opened.",
+      "Efficiency Arizona, the state’s HEAR program, pays up to $8,000 toward a heat pump if your household earns 150% of the area median income or less. It can’t pay to replace gas, propane or oil heat, but you can keep that system and add a heat pump. SRP pays up to $1,125, TEP up to $720 and UniSource up to $450, and some co-ops have rebates too. APS doesn’t list a heat pump rebate, and Flagstaff’s program is out of money. The city says more may be available from July 1, 2027. Federal tax credits ended December 31, 2025. The state planned to open HOMES in November 2026, but its rebate website’s HOMES page doesn’t say it has opened.",
     sources: [
       {
         label: "Efficiency Arizona — Products and rebate amounts",
@@ -3185,6 +3185,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Efficiency Arizona — Eligibility",
         url: "https://efficiencyarizona.com/eligibility/",
+      },
+      {
+        label: "Efficiency Arizona — Income limits by county, from June 2026 (PDF)",
+        url: "https://efficiencyarizona.com/wp-content/uploads/2026/10/Arizona-AMI-2026-27-2-3.pdf",
       },
       {
         label: "Efficiency Arizona — Program Guideline Changes (July 2026)",
@@ -3215,6 +3219,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.srpnet.com/energy-savings-rebates/home/rebates/air-conditioner",
       },
       {
+        label: "SRP — Cool Cash Rebate Application (PDF)",
+        url: "https://www.srpnet.com/v3/assets/bltefc1fc708dcc94e7/blt61c06c646c8371af/ac-rebate-application.pdf",
+      },
+      {
+        label: "SRP — Residential rebates",
+        url: "https://www.srpnet.com/energy-savings-rebates/home/rebates/residential-rebates",
+      },
+      {
         label: "SRP — Heat Pump Water Heater Rebates",
         url: "https://www.srpnet.com/energy-savings-rebates/home/rebates/heat-pump-water-heater",
       },
@@ -3239,6 +3251,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.mohaveelectric.com/energy-solutions/rebates/mini-split-rebate/",
       },
       {
+        label: "Mohave Electric — Heat Pump Rebate Form (PDF)",
+        url: "https://www.mohaveelectric.com/wp-content/uploads/Heat-Pump-Rebate-Income-2025.pdf",
+      },
+      {
         label: "Columbus Electric — 2026 Heat Pump Rebate Application (PDF)",
         url: "https://www.columbusco-op.org/sites/default/files/Heat%20Pump%20Whole%20House%20Fan%20Evap%20Rebate%20Application%202026.pdf",
       },
@@ -3249,6 +3265,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "ED3 — Residential Rebates",
         url: "https://ed3online.org/energy-services/residential-rebates",
+      },
+      {
+        label: "ED3 — HVAC Rebate Application (PDF)",
+        url: "https://www.ed3online.org/home/showpublisheddocument/166/639155655680130000",
       },
       {
         label: "Garkane Energy — Energy Efficient Rebates",
@@ -3267,6 +3287,10 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.dixiepower.com/services/rebates/",
       },
       {
+        label: "Dixie Power — Heat Pump Rebate Form",
+        url: "https://www.dixiepower.com/forms/heat-pump-rebate/",
+      },
+      {
         label: "Trico Electric — Energy Efficiency Loan Program",
         url: "https://trico.coop/sustainable-programs/energy-efficiency-loan-program/",
       },
@@ -3279,16 +3303,20 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.aps.com/en/Residential/Account/Assistance-Programs",
       },
       {
-        label: "City of Flagstaff — Home Weatherization and Energy Rebate Program",
-        url: "https://www.flagstaff.az.gov/2912/Home-Weatherization-and-Energy-Rebate-Pr",
+        label: "City of Flagstaff — Rebates and Healthy Homes",
+        url: "https://www.flagstaff.az.gov/5298/Information-For-Residents",
       },
       {
-        label: "City of Flagstaff — Switch Together Heat Pump Co-op",
-        url: "https://www.flagstaff.az.gov/5229/Switch-Together-Heat-Pump-Co-op",
+        label: "City of Flagstaff — Money and Rebates",
+        url: "https://www.flagstaff.az.gov/5268/Money-Rebates",
       },
       {
-        label: "City of Flagstaff — Energy Upgrades for Healthy Homes",
-        url: "https://www.flagstaff.az.gov/4856/Energy-Upgrades-for-Healthy-Homes",
+        label: "City of Flagstaff — 2026–27 Heat Pump Rebate Application (PDF)",
+        url: "https://www.flagstaff.az.gov/DocumentCenter/View/95782",
+      },
+      {
+        label: "Switch Together — Flagstaff heat pump group discount",
+        url: "https://switchtogether.com/en-us/heatpumps/flagstaff",
       },
       {
         label: "Arizona Department of Housing — Weatherization Assistance Program",
@@ -3303,8 +3331,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.uesaz.com/weatherization-assistance/",
       },
       {
+        label: "TEP — Weatherization in Tucson and Pima County",
+        url: "https://www.tep.com/weatherization-assistance/",
+      },
+      {
         label: "SHILA — Home Improvement Loans",
         url: "https://shilaaz.org/home-improvement/",
+      },
+      {
+        label: "ENERGY STAR — Design Temperatures by County (2019, PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
       },
       {
         label: "Arizona Corporation Commission — Energy Efficiency Rules Repealed (July 8, 2026)",
@@ -3829,7 +3865,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "OH",
     stateName: "Ohio",
     status: "limited",
-    lastVerified: "2026-12-23",
+    lastVerified: "2026-12-29",
     lastUpdated: "2026-12-29",
     summary:
       "Most of Ohio\u2019s big electric companies don\u2019t pay for heat pumps. The Energy Cooperative pays $400 or $600, and five smaller co-ops pay $300 to $600. Ohio Power\u2019s HELP program is for limited incomes and electric heat. It has paid up to $15,000 for a ducted heat pump or $20,000 for a mini-split, and it\u2019s paused until January 2027. Efficiency Smart pays $100 to $750 in 16 cities and villages. The state\u2019s HEAR and HOMES rebates aren\u2019t open and have no date. HWAP weatherization is free for lower incomes, with a waiting list in each county. The federal tax credits ended December 31, 2025.",
