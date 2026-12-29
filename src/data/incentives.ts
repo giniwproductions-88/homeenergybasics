@@ -4570,13 +4570,45 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Kentucky",
     status: "limited",
     lastVerified: "2026-12-26",
-    lastUpdated: "2026-12-26",
+    lastUpdated: "2026-12-29",
     summary:
-      "Kentucky\u2019s statewide rebates haven\u2019t opened. LG&E and KU pay $400 for a heat pump. In homes that already heat with electricity, East Kentucky Power co-ops pay $500–$1,000 for a ducted heat pump, TVA EnergyRight pays $500–$800 ($1,500 for geothermal), and Kentucky Power pays $400 or $500. Duke Energy Kentucky pays $300–$800, and Henderson pays $150–$350. Federal tax credits have expired, and HEAR and HOMES have no opening date.",
+      "Kentucky’s statewide rebates haven’t opened. LG&E and KU pay $400 for a heat pump. In homes that already heat with electricity, East Kentucky Power co-ops pay $500 to $1,000 for a ducted heat pump, TVA’s power companies pay $500 or $800 ($1,500 for geothermal), and Kentucky Power pays $400 or $500 for a ducted one. Duke Energy Kentucky pays $300 to $800, and Henderson pays $150 to $350. Federal tax credits ended December 31, 2025, and HEAR and HOMES have no opening date.",
     sources: [
       {
         label: "Kentucky Energy Rebates Program — energyrebates.ky.gov",
         url: "https://energyrebates.ky.gov/",
+      },
+      {
+        label: "LG&E and KU — Residential Rebates",
+        url: "https://lge-ku.com/residential-rebates",
+      },
+      {
+        label: "East Kentucky Power Cooperative — Energy Efficiency",
+        url: "https://www.ekpc.coop/energy-efficiency",
+      },
+      {
+        label: "TVA EnergyRight — Residential Rebates",
+        url: "https://energyright.com/residential/rebates/",
+      },
+      {
+        label: "Kentucky Power — EnergyAdvantage at Home",
+        url: "https://www.kentuckypower.com/savings/home/energy-advantage/",
+      },
+      {
+        label: "Duke Energy — HVAC Rebate Amounts (choose Kentucky)",
+        url: "https://www.duke-energy.com/home/products/smart-saver/hvac-install",
+      },
+      {
+        label: "Henderson Municipal Power & Light — HVAC Rebate Program",
+        url: "https://www.hmpl.com/hvac-system-rebate-program.html",
+      },
+      {
+        label: "Paducah Power System — Ways to Save",
+        url: "https://paducahpower.com/pps-tips/ways-to-save/",
+      },
+      {
+        label: "Kentucky Housing Corporation — Weatherization",
+        url: "https://www.kyhousing.org/programs/administering-weatherization",
       },
       {
         label: "Kentucky Energy Rebates — FAQ and Resources",
@@ -4587,10 +4619,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyrebates.ky.gov/wp-content/uploads/2025/01/KY-Home-Energy-Rebates-Gas-Utility-Companies-Presentation_FINAL-12.4.2024-v2.pdf",
       },
       {
-        label: "LG&E and KU — Residential Rebates",
-        url: "https://lge-ku.com/residential-rebates",
-      },
-      {
         label: "LG&E and KU — WeCare",
         url: "https://lge-ku.com/wecare",
       },
@@ -4599,24 +4627,12 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://lge-ku.com/energy-efficiency-programs",
       },
       {
-        label: "East Kentucky Power Cooperative — Energy Efficiency",
-        url: "https://www.ekpc.coop/energy-efficiency",
-      },
-      {
         label: "Duke Energy — Smart $aver Rebates",
         url: "https://www.duke-energy.com/home/products/smart-saver",
       },
       {
-        label: "Duke Energy — HVAC Rebate Amounts (choose Kentucky)",
-        url: "https://www.duke-energy.com/home/products/smart-saver/hvac-install",
-      },
-      {
         label: "Duke Energy — Heat Pump Water Heater Rebate (choose Kentucky)",
         url: "https://www.duke-energy.com/home/products/smart-saver/heat-pump-water-heater",
-      },
-      {
-        label: "Kentucky Power — EnergyAdvantage at Home",
-        url: "https://www.kentuckypower.com/savings/home/energy-advantage/",
       },
       {
         label: "Kentucky Power — EnergyAdvantage at Home FAQ (PDF)",
@@ -4629,10 +4645,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
       {
         label: "Kentucky Power — Homeowner Incentive Guide (PDF)",
         url: "https://trccontenthub.com/wp-content/uploads/2025/07/HEI-Incentive-Guide.pdf",
-      },
-      {
-        label: "TVA EnergyRight — Residential Rebates",
-        url: "https://energyright.com/residential/rebates/",
       },
       {
         label: "TVA EnergyRight — Heat Pump Rebate",
@@ -4675,10 +4687,6 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://energyright.com/residential/rebates/smartthermostat/",
       },
       {
-        label: "Henderson Municipal Power & Light — HVAC Rebate Program",
-        url: "https://www.hmpl.com/hvac-system-rebate-program.html",
-      },
-      {
         label: "Henderson Municipal Power & Light — Rebate Amounts (PDF)",
         url: "https://www.hmpl.com/uploads/1/3/6/2/136286291/heating_and_cooling_rebate_program.pdf",
       },
@@ -4695,6 +4703,74 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://togetherwesaveky.com/cooperatives",
       },
       {
+        label: "Blue Grass Energy — Replacing electric heat",
+        url: "https://www.bgenergy.com/replacing-resistance-heat",
+      },
+      {
+        label: "Clark Energy — Heat pump rebate",
+        url: "https://www.clarkenergy.com/heat-pump-retrofit",
+      },
+      {
+        label: "Cumberland Valley Electric — Energy efficiency programs",
+        url: "https://www.cumberlandvalley.coop/energy-efficiency-programs",
+      },
+      {
+        label: "Cumberland Valley Electric — Filed rates (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Cumberland%20Valley%20Electric/Tariff.pdf",
+      },
+      {
+        label: "Farmers RECC — Energy efficiency",
+        url: "https://farmersrecc.com/energy-efficiency",
+      },
+      {
+        label: "Fleming-Mason Energy — Heat pump rebates",
+        url: "https://www.fme.coop/heat-pump-retrofit",
+      },
+      {
+        label: "Grayson RECC — Heat pump rebate",
+        url: "https://graysonrecc.com/heat-pump-retrofit",
+      },
+      {
+        label: "Grayson RECC — Filed rates (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Grayson%20RECC/Tariff.pdf",
+      },
+      {
+        label: "Inter-County Energy — Rebates and loans",
+        url: "https://www.intercountyenergy.net/energy-efficiency-rebates",
+      },
+      {
+        label: "Licking Valley RECC — Heat pump rebate and application",
+        url: "https://lvrecc.com/heat-pump-retrofit-program/",
+      },
+      {
+        label: "Owen Electric — Rebates",
+        url: "https://owenelectric.com/energy-efficiency-rebates",
+      },
+      {
+        label: "Owen Electric — Heat pump application (PDF)",
+        url: "https://owenelectric.com/sites/default/files/2026-11/heat-pump-rebate-form-v5.pdf",
+      },
+      {
+        label: "Salt River Electric — Heat pump rebates",
+        url: "https://www.srelectric.com/heat-pump-retrofit/",
+      },
+      {
+        label: "Salt River Electric — All rebates",
+        url: "https://www.srelectric.com/rebates/",
+      },
+      {
+        label: "Salt River Electric — Heat pump application (PDF)",
+        url: "https://www.srelectric.com/wp-content/uploads/2026/04/Heat-Pump-Form.pdf",
+      },
+      {
+        label: "Shelby Energy — Rebates",
+        url: "https://shelbyenergy.com/index.php/programs-rebates",
+      },
+      {
+        label: "Taylor County RECC — Energy savings",
+        url: "https://tcrecc.com/energy-savings",
+      },
+      {
         label: "Hopkinsville Electric — Energy Efficiency Rebates, for the electric heat rule",
         url: "https://hop-electric.com/program/energy-efficiency-rebates/",
       },
@@ -4703,16 +4779,16 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.wrecc.com/heat-pump-loan-program/",
       },
       {
+        label: "Hopkinsville Electric — Heat Pump Loan",
+        url: "https://hop-electric.com/program/heat-pump-loan-program/",
+      },
+      {
+        label: "West Kentucky RECC — Heat Pump Loan",
+        url: "https://www.wkrecc.com/heat-pump-loan-program",
+      },
+      {
         label: "Tri-County Electric — Heat Pump Loans",
         url: "https://tcemc.org/heat-pump-loans/",
-      },
-      {
-        label: "Paducah Power System — Ways to Save",
-        url: "https://paducahpower.com/pps-tips/ways-to-save/",
-      },
-      {
-        label: "Kentucky Housing Corporation — Weatherization",
-        url: "https://www.kyhousing.org/programs/administering-weatherization",
       },
       {
         label: "Kentucky Housing Corporation — 2026 Weatherization Plan (PDF)",
@@ -4763,6 +4839,14 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf",
       },
       {
+        label: "Duke Energy Kentucky — Filed rates, for the 2020 limits (PDF)",
+        url: "https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf",
+      },
+      {
+        label: "Kentucky Power — Program Quick Reference Guide (PDF)",
+        url: "https://www.kentuckypower.com/lib/docs/savings/energyefficiencyprograms/HEIP_Program_Quick_Reference_Guide.pdf",
+      },
+      {
         label: "Jackson Purchase Energy — Filed rates (PDF)",
         url: "https://psc.ky.gov/tariffs/Electric/Jackson%20Purchase%20Electric%20Coop%20Corp/Tariff.pdf",
       },
@@ -4783,12 +4867,32 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
       {
-        label: "EIA — Home Heating Fuel by State, 2020 (PDF)",
-        url: "https://www.eia.gov/consumption/residential/data/2020/state/pdf/State%20Space%20Heating%20Fuels.pdf",
-      },
-      {
         label: "DOE Building America — Climate zones by county",
         url: "https://www.energy.gov/sites/prod/files/2015/10/f27/ba_climate_region_guide_7.3.pdf",
+      },
+      {
+        label: "TVA EnergyRight — Quality Contractor Network",
+        url: "https://energyright.com/residential/quality-contractor-network/",
+      },
+      {
+        label: "Kentucky Power — Rebate application site",
+        url: "https://homeenergyimprovement.kentuckypowergateway.com/",
+      },
+      {
+        label: "Duke Energy — Find it Duke contractors",
+        url: "https://finditduke.duke-energy.com/",
+      },
+      {
+        label: "Henderson Municipal Power & Light — Weatherization Assistance",
+        url: "https://www.hmpl.com/weatherization-assistance.html",
+      },
+      {
+        label: "Henderson Municipal Power & Light — Energy audit form (PDF)",
+        url: "https://www.hmpl.com/uploads/1/3/6/2/136286291/energy_audit.pdf",
+      },
+      {
+        label: "ENERGY STAR — Design temperatures by county, 2019 edition (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
       },
     ],
   },

@@ -169,14 +169,12 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // SCRAPER NOTE: duke-energy.com bot-blocks fetchers AND cookie-gates
     // jurisdictions — mute-list candidate, human-verify browser cadence
     // like Xcel. Do not add to check-sources.mjs targets.
-    // KY HPWH: category offered; amount not captured 7/20 — verify on
-    // next Duke touch before quoting a KY HPWH figure anywhere.
     territories: [
       { state: "NC", hasHeatPumpProgram: true, note: "Smart $aver: $350–$900 heat pump replacement, up to $2,500 conversions; $500 HPWH" },
       { state: "SC", hasHeatPumpProgram: true, note: "Same Smart $aver tables as NC; some Greenwood customers aren't eligible" },
       { state: "IN", hasHeatPumpProgram: true, note: "Smart $aver: $400–$700 replacement, up to $3,000 dual-fuel conversion; $350 HPWH" },
       { state: "FL", hasHeatPumpProgram: true, note: "Home Energy Improvement: $500 heat pump, up to $1,000 strip-heat conversion; free Home Energy Check required" },
-      { state: "KY", hasHeatPumpProgram: true, note: "Smart $aver: $300–$800 by efficiency tier and replacement timing" },
+      { state: "KY", hasHeatPumpProgram: true, note: "Smart $aver: $300–$800 by efficiency tier and replacement timing; $350 HPWH" },
       { state: "OH", hasHeatPumpProgram: false, note: "No Duke heat pump rebate" },
     ],
     status: "open",

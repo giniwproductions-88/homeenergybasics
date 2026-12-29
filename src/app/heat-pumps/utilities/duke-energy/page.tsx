@@ -626,10 +626,8 @@ export default function DukeEnergyPage() {
             Duke Energy Kentucky (the Cincinnati-adjacent northern Kentucky
             territory) runs a compact Smart $aver table: replacement rebates
             by tier and timing, one conversion measure, and no dual-fuel or
-            cold-climate conversion tiers. A heat pump water heater rebate is
-            offered; Duke&apos;s Kentucky page did not display the amount at
-            our last verification, so confirm it on Duke&apos;s site before
-            counting on it.
+            cold-climate conversion tiers. A heat pump water heater with a UEF of
+            3.3 or higher gets <strong>$350</strong>.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -688,6 +686,14 @@ export default function DukeEnergyPage() {
                   </td>
                   <td className="p-3 font-semibold">$500</td>
                   <td className="p-3 font-semibold">$800</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="p-3">
+                    Central air conditioner{" "}
+                    <span className="block text-gray-500">15.2 SEER2</span>
+                  </td>
+                  <td className="p-3 font-semibold">None</td>
+                  <td className="p-3 font-semibold">$300</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Smart thermostat (with eligible HVAC)</td>
