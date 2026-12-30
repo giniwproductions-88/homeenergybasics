@@ -214,42 +214,210 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateCode: "AK",
     stateName: "Alaska",
     status: "limited",
-    lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-24",
+    lastVerified: "2026-12-29",
+    lastUpdated: "2026-12-29",
     summary:
-      "Alaska incentives depend heavily on location. The ACES program offers $4,000\u2013$8,500 for 43 coastal communities. Fairbanks provides up to $17,500 through its air-quality change-out program. Utility rebates range $900\u2013$1,000 (Chugach Electric, Homer Electric). Federal 25C/25D credits expired Dec 2025. HEAR/HOMES ($74.6M) have not launched.",
+      "In Alaska, rebates depend on where you live. ACES pays $4,000, $6,000 or $8,500, by income, in coastal towns from Metlakatla to Kodiak, if your main heat is oil, propane, gas or wood. In part of the Fairbanks area, the borough pays up to $7,500 to replace a wood, pellet or coal stove with a heat pump, or up to $17,500 to replace a hydronic heater, but nothing for going from oil to a heat pump. Chugach Electric pays up to $900. Homer Electric gives members $500, for 20 systems only. HEAR and HOMES aren\u2019t open; the state projects 2027. Federal tax credits ended December 31, 2025.",
     sources: [
       {
-        label: "AHFC \u2014 Alaska Residential Energy Rebates",
-        url: "https://www.ahfc.us/efficiency/programs-for-homeowners/alaska-residential-energy-rebates",
-      },
-      {
-        label: "Alaska Heat Smart \u2014 ACES Program",
+        label: "Alaska Heat Smart \u2014 ACES rebates",
         url: "https://akheatsmart.org/aces/",
       },
       {
-        label: "FNSB Air Quality \u2014 Change Out Program",
+        label: "Fairbanks North Star Borough \u2014 Change Out Program",
         url: "https://aq.fnsb.gov/changeout/",
+      },
+      {
+        label: "AHFC \u2014 HEAR and HOMES status",
+        url: "https://www.ahfc.us/efficiency/programs-for-homeowners/alaska-residential-energy-rebates",
       },
       {
         label: "Chugach Electric \u2014 Heat Pump Pilot Program",
         url: "https://www.chugachelectric.com/energy-solutions/beneficial-electrification/heat-pump-pilot-program",
       },
       {
-        label: "Homer Electric \u2014 Heat Pump Rebate",
+        label: "Homer Electric \u2014 Heat Pump Rebate Program",
         url: "https://www.homerelectric.com/energy-efficiency/heat-pump-program/",
       },
       {
-        label: "AP&T \u2014 Power incentives",
-        url: "https://aptalaska.com/power/incentives/",
+        label: "Alaska Carbon Reduction Fund",
+        url: "https://akheatsmart.org/programs/alaska-carbon-reduction-fund/",
+      },
+      {
+        label: "AHFC \u2014 Weatherization",
+        url: "https://www.ahfc.us/efficiency/weatherization",
+      },
+      {
+        label: "IRS \u2014 25C/25D Termination FAQ",
+        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 ACES income limits by community",
+        url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ-oFb4w3a0he2FoFsjsIg30SQ8mVarOwATJAMyz3yJxlkm_6yQnjWWNrVVO-VDJF0_IFo47MxZsntN/pubhtml/sheet?headers=false&gid=600915251",
+      },
+      {
+        label: "Southeast Conference \u2014 ACES",
+        url: "https://seconference.org/program/accelerating-clean-energy-savings-aces/",
       },
       {
         label: "EPA \u2014 Southeast Conference Alaska (ACES Grant)",
         url: "https://www.epa.gov/inflation-reduction-act/southeast-conference-alaska",
       },
       {
-        label: "IRS \u2014 25C/25D Termination FAQ",
-        url: "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb",
+        label: "Fairbanks North Star Borough \u2014 Change Out Program status and forms",
+        url: "https://www.fnsb.gov/386/Change-Out-Programs",
+      },
+      {
+        label: "Fairbanks North Star Borough \u2014 Wood, pellet and coal application (PDF)",
+        url: "https://www.fnsb.gov/DocumentCenter/View/811/WoodPelletCoal-Appliance-Change-Out-Program-Application-PDF",
+      },
+      {
+        label: "Fairbanks North Star Borough \u2014 Change-out quick guide (PDF)",
+        url: "https://www.fnsb.gov/DocumentCenter/View/12121",
+      },
+      {
+        label: "Fairbanks North Star Borough \u2014 Bounty Program application (PDF)",
+        url: "https://www.fnsb.gov/DocumentCenter/View/9362",
+      },
+      {
+        label: "Fairbanks North Star Borough \u2014 Common questions",
+        url: "https://www.fnsb.gov/FAQ.aspx",
+      },
+      {
+        label: "Fairbanks North Star Borough \u2014 Oil to gas application (PDF)",
+        url: "https://www.fnsb.gov/DocumentCenter/View/9311",
+      },
+      {
+        label: "Chugach Electric \u2014 Heat pump rules (PDF)",
+        url: "https://www.chugachelectric.com/system/files/Heat%20Pump%20Pilot%20Program_requirements_2.2.pdf",
+      },
+      {
+        label: "Homer Electric \u2014 Heat pump rebate application",
+        url: "https://www.homerelectric.com/hea-heat-pump-rebate-application/",
+      },
+      {
+        label: "Alaska Carbon Reduction Fund \u2014 Application",
+        url: "https://akcarbonreduction.org/apply/",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Update on the Carbon Reduction Fund",
+        url: "https://akheatsmart.org/news/update-ak-carbon-reduction-fund/",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Late 2026 newsletter (PDF)",
+        url: "https://akheatsmart.org/wp-content/uploads/Q4-newsletter-2026-3.pdf",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Healthy Homes",
+        url: "https://akheatsmart.org/programs/healthy-homes-program/",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Spruce Root POWER",
+        url: "https://akheatsmart.org/programs/spruce-root-power/",
+      },
+      {
+        label: "Spruce Root \u2014 POWER",
+        url: "https://www.spruceroot.org/power",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Heat pump loans",
+        url: "https://akheatsmart.org/programs/heat-pump-loan-program/",
+      },
+      {
+        label: "True North Federal Credit Union \u2014 Heat pump loan",
+        url: "https://www.truenorthfcu.org/borrow/personal/heat-pump-loan-program.html",
+      },
+      {
+        label: "Petersburg \u2014 Energy Assistance and Rebate Programs",
+        url: "https://petersburgak.gov/node/4620",
+      },
+      {
+        label: "GVEA \u2014 REDUCE loan",
+        url: "https://www.gvea.com/services/reduce/",
+      },
+      {
+        label: "MEA \u2014 Energy efficiency",
+        url: "https://www.mea.coop/innovation/energy-efficiency",
+      },
+      {
+        label: "AEL&P \u2014 Heat pumps",
+        url: "https://www.aelp.com/Energy-Conservation/Heat-Pumps",
+      },
+      {
+        label: "AEL&P \u2014 Hot water switch",
+        url: "https://www.aelp.com/Energy-Conservation/Hot-Water-Switch",
+      },
+      {
+        label: "ENSTAR \u2014 Energy conservation",
+        url: "https://www.enstarnaturalgas.com/energy-conservation/",
+      },
+      {
+        label: "Inflation Reduction Act \u2014 HEAR and HOMES limits",
+        url: "https://www.govinfo.gov/content/pkg/PLAW-117publ169/html/PLAW-117publ169.htm",
+      },
+      {
+        label: "NANA \u2014 Northwest Alaska heat pump award, February 2024",
+        url: "https://www.nana.com/northwest-alaska-receives-54-8-million-in-clean-energy-funding-from-doe/",
+      },
+      {
+        label: "Alaska Energy Authority \u2014 February 2026 presentation, HEAR and HOMES limits (PDF)",
+        url: "https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/News%20Room/Presentations/2026.01.30%20AEA%20Programs,%20Projects%20and%20Priorities%20Presentation%20to%20APA%20(Final).pdf",
+      },
+      {
+        label: "U.S. Department of Energy \u2014 Program Notice 26-2, HEAR rules (PDF)",
+        url: "https://www.energy.gov/documents/program-notice-26-2",
+      },
+      {
+        label: "U.S. Department of Energy \u2014 HEAR and HOMES amounts by income",
+        url: "https://www.energy.gov/articles/biden-harris-administration-announces-state-and-tribe-allocations-home-energy-rebate",
+      },
+      {
+        label: "NASEO \u2014 Tribal home electric rebates",
+        url: "https://naseo.org/home-energy-rebates/tribal-high-efficiency-electric-home-rebate-program",
+      },
+      {
+        label: "AHFC \u2014 Weatherization providers",
+        url: "https://www.ahfc.us/efficiency/weatherization/weatherization-service-providers",
+      },
+      {
+        label: "AHFC \u2014 Weatherization Operations Manual 2026 (PDF)",
+        url: "https://www.ahfc.us/download_file/view/dfa6667b-a545-4301-9c76-f03f66888118/807",
+      },
+      {
+        label: "AHFC \u2014 Weatherization income limits (PDF)",
+        url: "https://www.ahfc.us/download_file/view/9361/670",
+      },
+      {
+        label: "AHFC \u2014 New Home Construction Rebate",
+        url: "https://www.alaskahousingenergy.us/applicants/new-home-construction-rebate",
+      },
+      {
+        label: "AHFC \u2014 Renovation loans",
+        url: "https://www.ahfc.us/buy/renovation-loan-programs",
+      },
+      {
+        label: "AHFC \u2014 Energy efficiency interest rate reduction",
+        url: "https://www.ahfc.us/efficiency/programs-for-homeowners/energy-efficiency-rate-reduction",
+      },
+      {
+        label: "University of Alaska \u2014 Heat pumps in Anchorage, June 2025 (PDF)",
+        url: "https://npr.brightspotcdn.com/76/a6/c8c349bd40c0b50b5fb58bd79c8d/anchorageheatpumpdeployment.pdf",
+      },
+      {
+        label: "Alaska Heat Smart \u2014 Heat pump guide",
+        url: "https://akheatsmart.org/heat-pumps/",
+      },
+      {
+        label: "ENERGY STAR \u2014 Design temperatures by county, 2019 (PDF)",
+        url: "https://www.energystar.gov/sites/default/files/Design%20Temperature%20Limit%20Reference%20Guide%20(2019%20Ed)%20-%20ENERGY%20STAR%20Single-Family%20New%20Homes_Rev11.pdf",
+      },
+      {
+        label: "IRS \u2014 Energy Efficient Home Improvement Credit",
+        url: "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit",
+      },
+      {
+        label: "IRS \u2014 Residential Clean Energy Credit",
+        url: "https://www.irs.gov/credits-deductions/residential-clean-energy-credit",
       },
     ],
   },
