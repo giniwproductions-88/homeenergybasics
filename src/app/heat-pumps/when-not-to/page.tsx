@@ -4,14 +4,14 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "When NOT to Get a Heat Pump: 7 Situations Where It Doesn't Make Sense (2026) | Home Energy Basics",
+    "When NOT to Get a Heat Pump: 7 Situations Where It Doesn't Make Sense (2027) | Home Energy Basics",
   description:
     "Heat pumps aren't for everyone. Cheap natural gas, mild climates, bad ductwork, and disappearing rebates can make the math worse. Here are 7 situations where a heat pump may not be worth it.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/when-not-to",
   },
   openGraph: {
-    title: "When NOT to Get a Heat Pump (2026)",
+    title: "When NOT to Get a Heat Pump (2027)",
     description:
       "Heat pumps are great — except when they're not. Here are 7 real situations where the math doesn't work.",
     url: "https://homeenergybasics.com/heat-pumps/when-not-to",
@@ -28,7 +28,7 @@ const faqJsonLd = {
       name: "Is a heat pump worth it if I have cheap natural gas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Often not, purely on operating cost. If your natural gas rate is below $1.00/therm and your electricity rate is above $0.15/kWh, a gas furnace can be cheaper to run than a heat pump in cold climates. The math changes if your state offers large rebates ($5,000+) that offset the higher installation cost, or if you also need air conditioning (a heat pump replaces both systems).",
+        text: "Often not, purely on operating cost. At the national average prices forecast for 2027 (about $1.40/therm for gas and $0.187/kWh for electricity), a new gas furnace already costs a little less to heat with than a heat pump. Below $1.00/therm, the gap is usually wider. The math changes if your state offers large rebates ($5,000+) that offset the higher installation cost, or if you also need air conditioning (a heat pump replaces both systems).",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "Is a heat pump worth it without rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on what you're replacing and your energy prices. If you're replacing an oil or propane furnace, the fuel savings alone usually justify the cost within 5-8 years even without rebates. If you're replacing a working gas furnace with cheap gas, the payback without rebates can be 12-20+ years, which doesn't make financial sense for most homeowners.",
+        text: "It depends on what you're replacing and your energy prices. If you're replacing an oil or propane furnace, the fuel savings alone usually justify the cost within 5-8 years even without rebates. If you're replacing a working gas furnace, the heat pump can cost more to run at average energy prices, so without rebates it may never pay for itself.",
       },
     },
     {
@@ -68,7 +68,7 @@ const faqJsonLd = {
       name: "Is a heat pump worth it in the Midwest?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In most Midwestern states, heat pumps work well — especially modern cold-climate models rated to -15°F or below. However, homes with very cheap natural gas (under $1.00/therm) or poor insulation may see smaller savings. Dual-fuel systems that combine a heat pump with a gas furnace backup are common in the Midwest because they provide efficient heating most of the season while using gas during extreme cold. States like Minnesota, Wisconsin, Michigan, and Illinois all have active utility rebate programs for heat pumps.",
+        text: "In most Midwestern states, heat pumps work well — especially modern cold-climate models rated to -15°F or below. However, natural gas is cheap in much of the region, and a gas furnace often costs less to run. Poor insulation makes a heat pump's bills higher still. Dual-fuel systems that combine a heat pump with a gas furnace backup are common in the Midwest because they provide efficient heating most of the season while using gas during extreme cold. States like Minnesota, Wisconsin, Michigan, and Illinois all have active utility rebate programs for heat pumps.",
       },
     },
   ],
@@ -90,7 +90,7 @@ export default function WhenNotToPage() {
           </nav>
 
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            When NOT to Get a Heat Pump: 7 Situations Where It Doesn&apos;t Make Sense (2026)
+            When NOT to Get a Heat Pump: 7 Situations Where It Doesn&apos;t Make Sense (2027)
           </h1>
 
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
@@ -108,7 +108,7 @@ export default function WhenNotToPage() {
             <Link href="/heat-pumps/stacking-rebates" className="text-brand-600 hover:underline">
               stacking rules
             </Link>,{" "}
-            and energy pricing in 2026.
+            and energy pricing in 2027.
           </p>
 
           <p className="text-sm text-gray-500">
@@ -196,11 +196,19 @@ export default function WhenNotToPage() {
               1. Your natural gas is cheap and your furnace still works
             </h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              If you pay less than <strong>$1.00/therm</strong> for natural gas and your
-              electricity rate is above <strong>$0.15/kWh</strong>, running a gas furnace
-              is often cheaper than running a heat pump — especially in cold climates
-              where the heat pump&apos;s efficiency drops. States like Texas, Oklahoma,
-              Ohio, and parts of the Midwest have some of the cheapest gas in the country.
+              Running a gas furnace is often cheaper than running a heat pump, especially
+              in cold climates where the heat pump&apos;s efficiency drops. The{" "}
+              <a href="https://www.eia.gov/outlooks/steo/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
+                U.S. Energy Information Administration
+              </a>{" "}
+              expects home prices to average about <strong>$1.40/therm</strong> for gas
+              and <strong>$0.187/kWh</strong> for electricity in 2027. At those prices, a
+              new gas furnace already costs a little less to heat with. The gap grows if
+              your gas costs less than $1.00/therm. Idaho, Iowa, Minnesota, and South Dakota
+              have some of the lowest gas prices in our{" "}
+              <Link href="/heat-pumps/savings-by-state" className="text-brand-600 hover:underline">
+                state-by-state comparison
+              </Link>.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
               The exception: if your furnace is 15+ years old and you also need a new AC
@@ -210,14 +218,12 @@ export default function WhenNotToPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">The math</p>
               <p className="text-sm text-gray-600 mt-1">
-                A 96% efficient gas furnace burning gas at $0.80/therm costs roughly
-                $0.83/therm of delivered heat. A heat pump with a COP of 3.0 using
-                electricity at $0.16/kWh costs roughly $1.56/therm — nearly double.
-                Even at a lower electricity rate of $0.12/kWh, the heat pump costs
-                about $1.17/therm, still above cheap gas. The heat pump only wins on
-                total annual HVAC cost when its seasonal COP is high (3.5+) and you
-                factor in eliminated AC costs. In cold weather at COP 2.0, the heat
-                pump climbs to $2.34/therm at $0.16/kWh — far above gas.
+                A 96% efficient gas furnace costs roughly $1.46 per therm of delivered
+                heat with gas at $1.40/therm, or $0.83 with gas at $0.80/therm. A heat
+                pump with a COP of 3.0 costs roughly $1.83 with electricity at
+                $0.187/kWh. At a lower rate of $0.12/kWh, it costs about $1.17, which
+                beats average-priced gas but not cheap gas. In cold weather at COP 2.0,
+                the heat pump climbs to $2.74 at $0.187/kWh — far above gas.
               </p>
             </div>
           </div>
@@ -261,9 +267,9 @@ export default function WhenNotToPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               With federal tax credits gone, the financial case for a heat pump depends
               on state and utility rebates.{" "}
-              <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> has
-              no statewide heat pump rebate open, and in{" "}
-              <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>{" "}
+              <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link> pays
+              <strong> $100–$750</strong> in some areas and nothing in others. In{" "}
+              <Link href="/heat-pumps/states/fl" className="text-brand-600 hover:underline">Florida</Link>,{" "}
               utility rebates run from <strong>$40 to $1,750</strong>, and some companies list none. If you also
               earn above 150% AMI (making you ineligible for HEAR), you are paying
               essentially full price for the equipment.
@@ -280,10 +286,10 @@ export default function WhenNotToPage() {
               utility before assuming there is nothing available.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
-              On a $15,000 installation with $500 in utility rebates and no tax credit,
-              the payback from energy savings alone can be <strong>12–20 years</strong> —
-              longer than the expected lifespan of many components. That&apos;s a hard
-              financial case to make unless you are also replacing a failed AC system.
+              On a $15,000 installation with $500 in utility rebates and no tax credit, a
+              heat pump that replaces gas heat <strong>may never pay for itself</strong>{" "}
+              through lower bills, because gas often costs less to heat with. That&apos;s a
+              hard financial case to make unless you are also replacing a failed AC system.
             </p>
             <p className="text-gray-700 leading-relaxed">
               <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
@@ -301,8 +307,8 @@ export default function WhenNotToPage() {
               Heat pumps save the most money in climates with significant heating and
               cooling loads — the mid-Atlantic, upper South, Midwest, and Pacific
               Northwest. If you live somewhere with low annual heating and cooling
-              demand — parts of coastal California, the Pacific Northwest lowlands, or
-              Hawaii — the annual savings from a heat pump may be too small
+              demand — parts of coastal California or the Pacific Northwest
+              lowlands — the annual savings from a heat pump may be too small
               to justify the upfront cost.
             </p>
             <p className="text-gray-700 leading-relaxed">
@@ -407,10 +413,11 @@ export default function WhenNotToPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ You heat with oil or propane</p>
               <p className="text-sm text-green-900">
-                Oil costs $3.50–$5.00/gallon and propane $2.00–$3.50/gallon in most markets.
+                The federal forecast for 2027 puts heating oil at about $4.50/gallon and
+                winter propane at about $2.70/gallon.
                 A heat pump cuts heating costs by 30–60% compared to these fuels even
                 without rebates. With rebates, the payback is often 3–5 years. This is the
-                strongest financial case for a heat pump in 2026.
+                strongest financial case for a heat pump in 2027.
               </p>
             </div>
 
@@ -429,10 +436,12 @@ export default function WhenNotToPage() {
               <p className="text-sm text-green-900">
                 In states like{" "}
                 <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">New York</Link>,{" "}
-                <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">Maryland</Link>, and{" "}
+                <Link href="/heat-pumps/states/nc" className="text-brand-600 hover:underline">North Carolina</Link>,{" "}
+                <Link href="/heat-pumps/states/nh" className="text-brand-600 hover:underline">New Hampshire</Link>, and{" "}
                 <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">Rhode Island</Link>,{" "}
-                rebates cover $5,000–$15,000 of the installation cost. At those levels,
-                the payback is fast even replacing cheap gas heat.
+                rebates can cover $5,000 or more of the installation cost for qualifying
+                households. At that level, a heat pump can cost less to buy than a new
+                furnace and AC together.
               </p>
             </div>
 
@@ -613,19 +622,19 @@ export default function WhenNotToPage() {
         </div>
       </section>
 
-      {/* ---- 7. WHAT CHANGED IN 2026 ---- */}
+      {/* ---- 7. WHAT CHANGED FOR 2027 ---- */}
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            What Changed in 2026 That Affects This Decision
+            What Changed for 2027 That Affects This Decision
           </h2>
 
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Federal tax credits are gone</p>
+              <p className="font-semibold text-gray-900">Federal tax credits are still gone</p>
               <p className="text-sm text-gray-600 mt-1">
                 The $2,000 Section 25C credit and the 30% Section 25D credit both expired
-                December 31, 2025. This removes $2,000–$6,000+ from the math depending on
+                December 31, 2025, and nothing replaced them for 2027. This removes $2,000–$6,000+ from the math depending on
                 your system. Everyone&apos;s payback period got longer.{" "}
                 <Link href="/federal-heat-pump-tax-credit-expired" className="text-brand-600 hover:underline">
                   Full details →
@@ -634,12 +643,31 @@ export default function WhenNotToPage() {
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">HEAR programs are rolling out</p>
+              <p className="font-semibold text-gray-900">Energy prices moved in gas&apos;s favor</p>
               <p className="text-sm text-gray-600 mt-1">
-                About a dozen states have launched HEAR, offering up to $8,000 per heat
-                pump for income-qualifying households. This partially replaces the lost
-                federal credit — but only for households below 150% AMI and only in states
-                that have launched.
+                The federal forecast for 2027 has the average home electric rate rising
+                about 3% while the average home gas price falls about 12%. That makes it
+                harder for a heat pump to beat a gas furnace on running cost.
+              </p>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">Some rebates got smaller</p>
+              <p className="text-sm text-gray-600 mt-1">
+                Massachusetts cut its whole-home Mass Save rebate from $2,650 to $2,350 per
+                ton for systems installed from January 1, 2027. Maryland lowered its utility
+                savings targets through 2029. Many utilities reset amounts each January, so
+                confirm yours before you sign a contract.
+              </p>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg p-5">
+              <p className="font-semibold text-gray-900">HEAR is in more states, with tighter rules</p>
+              <p className="text-sm text-gray-600 mt-1">
+                About 15 states have launched HEAR, offering up to $8,000 per heat pump for
+                households below 150% AMI. Some have since closed, paused or narrowed it. Since May
+                2026, federal rules no longer let HEAR pay to replace a gas, oil, or propane
+                system.
               </p>
             </div>
 
@@ -699,7 +727,7 @@ export default function WhenNotToPage() {
           <ul className="space-y-2 text-sm">
             <li>
               <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
-                Heat Pump Rebates by State — Where Incentives Are Still Available (2026)
+                Heat Pump Rebates by State — Where Incentives Are Still Available (2027)
               </Link>
             </li>
             <li>
@@ -709,7 +737,7 @@ export default function WhenNotToPage() {
             </li>
             <li>
               <Link href="/heat-pumps/vs-furnace" className="text-brand-600 hover:underline">
-                Heat Pump vs Furnace: The Real Math in 2026
+                Heat Pump vs Furnace: The Real Math in 2027
               </Link>
             </li>
             <li>
@@ -779,7 +807,7 @@ export default function WhenNotToPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-4 text-center">

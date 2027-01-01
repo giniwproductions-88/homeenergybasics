@@ -672,7 +672,7 @@ export default function HeatPumpCostPage() {
 
           <p className="text-gray-700 leading-relaxed">
             <Link href="/heat-pumps/vs-furnace" className="text-brand-600 hover:underline">
-              Heat Pump vs Furnace: The Real Math in 2026 →
+              Heat Pump vs Furnace: The Real Math in 2027 →
             </Link>
           </p>
         </div>
@@ -707,7 +707,7 @@ export default function HeatPumpCostPage() {
           <ul className="space-y-2 text-sm">
             <li>
               <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
-                Heat Pump Rebates by State — Where Incentives Are Still Available (2026)
+                Heat Pump Rebates by State — Where Incentives Are Still Available (2027)
               </Link>
             </li>
             <li>
@@ -717,7 +717,7 @@ export default function HeatPumpCostPage() {
             </li>
             <li>
               <Link href="/heat-pumps/vs-furnace" className="text-brand-600 hover:underline">
-                Heat Pump vs Furnace: The Real Math in 2026
+                Heat Pump vs Furnace: The Real Math in 2027
               </Link>
             </li>
             <li>
@@ -788,7 +788,7 @@ export default function HeatPumpCostPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-4 text-center">

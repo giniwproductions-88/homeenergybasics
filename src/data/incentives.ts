@@ -815,9 +815,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Maine",
     status: "open",
     lastVerified: "2026-08-23",
-    lastUpdated: "2026-08-23",
+    lastUpdated: "2027-01-01",
     summary:
-      "Efficiency Maine heat pump rebates are active through Triennial Plan VI ($529.3M): $1,000–$3,000 per outdoor unit (all-other-whole-home systems) and $3,000–$9,000 lump sum (ducted), by income tier. A $500 per housing unit whole-home bonus runs March–December 2026. NEHPA funds in Maine flow through Efficiency Maine’s water heater discounts — no separate per-unit consumer discount. HEAR is limited to mobile homes and affordable multifamily. Federal 25C/25D ended Dec 31, 2025.",
+      "Efficiency Maine heat pump rebates are active through Triennial Plan VI ($529.3M): $1,000–$3,000 per outdoor unit (all-other-whole-home systems) and $3,000–$9,000 lump sum (ducted), by income tier. A $500 whole-home bonus ended December 31, 2026. NEHPA funds in Maine flow through Efficiency Maine’s water heater discounts — no separate per-unit consumer discount. HEAR is limited to mobile homes and affordable multifamily. Federal 25C/25D ended Dec 31, 2025.",
     sources: [
       {
         label: "Efficiency Maine — Whole-Home Heat Pump Rebates",
@@ -863,9 +863,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Massachusetts",
     status: "open",
     lastVerified: "2026-08-23",
-    lastUpdated: "2026-08-23",
+    lastUpdated: "2027-01-01",
     summary:
-      "Mass Save heat pump rebates are active: whole-home $2,650/ton (max $8,500), partial $1,125/ton, ground-source $13,500. Income-qualified households (family of four up to $132,764) get $16,000–$25,000 or no-cost turnkey — pre-existing oil, propane, or electric-resistance heat required. NEHPA adds $650/unit at point of sale. R-410A excluded. Federal 25C/25D ended Dec 31, 2025.",
+      "Mass Save heat pump rebates for systems installed in 2027: whole-home $2,350/ton (max $7,500), partial $1,000/ton (max $7,500), whole-home ground-source $12,000. Income-qualified households (family of four up to $137,399, varies by area) could get up to $16,000–$25,000 in 2026, or no-cost turnkey — pre-existing oil, propane, or electric-resistance heat required. NEHPA adds $650/unit at point of sale. R-410A excluded. Federal 25C/25D ended Dec 31, 2025.",
     sources: [
       {
         label: "Mass Save — Air-Source Heat Pump Rebates",
@@ -1738,9 +1738,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Connecticut",
     status: "open",
     lastVerified: "2026-09-18",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     summary:
-      "Connecticut heat pump incentives are active through Energize CT. Rebates range from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. A new Smart-E Loan offer provides 1.99% APR heat pump financing on 5-year terms through March 31, 2027.",
+      "Connecticut heat pump incentives are active through Energize CT. In 2026, rebates ranged from $250–$1,500 per ton depending on system type and fuel switching; the Energy Optimization rate rose to $1,500/ton for all qualifying installs on September 1, 2026. Federal tax credits ended December 31, 2025. HEAR rebates are funded but not yet available. The 2027 amounts weren’t posted when we checked on December 28, 2026. The Smart-E Loan offer of 1.99% APR on 5-year terms was extended through March 31, 2027.",
     sources: [
       {
         label: "Energize CT — 2026 Residential Rebates: Air Source Heat Pump (PDF, rev 04/26)",
@@ -1771,8 +1771,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://www.energizect.com/IRA-FAQ",
       },
       {
-        label: "CT Green Bank — Smart-E Heat Pump Special Offer (1.99% APR, extended to Mar 31, 2027)",
-        url: "https://www.ctgreenbank.com/smart-e-heat-pump-special-offer-2026/",
+        label: "CT Green Bank — Smart-E Heat Pump Special Offer (1.99% APR, through March 31, 2027)",
+        url: "https://www.ctgreenbank.com/smart-e-heat-pump-special-offer/",
       },
       {
         label: "IRS 25C (expired)",
@@ -2478,9 +2478,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Michigan",
     status: "limited",
     lastVerified: "2026-08-22",
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2027-01-01",
     summary:
-      "Michigan's MiHER program stopped taking new home applications on December 22, 2026, and expects to reopen in spring or early summer 2027. If you already applied, send all income papers by December 31, 2026. If your income is already approved, your contractor can send a project proposal through January 6, 2027. Approved projects are still supported. Utility rebates: DTE Energy pays $150–$1,200 (electric-heat replacements only). Consumers Energy offers $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP in Traverse City pays up to $3,000 per heat pump system through December 31, 2026. Ann Arbor A2ZERO's $4,000–$5,500 belongs to a 2025–26 program year that ended June 30, 2026; a new schedule was pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
+      "Michigan's MiHER program stopped taking new home applications on December 22, 2026, and expects to reopen in spring or early summer 2027. If you applied before then, your income papers were due December 31, 2026. If your income is already approved, your contractor can send a project proposal through January 6, 2027. Approved projects are still supported. Utility rebates, 2026 amounts: DTE Energy paid $150–$1,200 (electric-heat replacements only). Consumers Energy paid $300–$350 (existing-heat-pump replacements for ducted/GSHP). TCLP in Traverse City paid up to $3,000 per heat pump system. Ann Arbor A2ZERO's $4,000–$5,500 belongs to a 2025–26 program year that ended June 30, 2026; a new schedule was pending as of July 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
     sources: [
       {
         label: "MiHER Home Energy Rebates (EGLE)",
@@ -2882,9 +2882,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Vermont",
     status: "open",
     lastVerified: "2026-09-25",
-    lastUpdated: "2026-10-03",
+    lastUpdated: "2027-01-01",
     summary:
-      "Vermont heat pump rebates come from Efficiency Vermont ($1,200–$2,200 ducted; ductless $375–$475 per system, not per head) and utility-specific programs. Burlington Electric offers up to $7,950 for income-qualified ducted systems — the highest in the state. GMP income bonus adds $2,200/condenser for ≤80% AMI households. Federal 25C/25D ended Dec 31, 2025. HEAR ($29.2M) is on pause.",
+      "Vermont heat pump rebates come from Efficiency Vermont ($1,200–$2,200 ducted; ductless $375–$475 per system, not per head) and utility-specific programs. Burlington Electric lists up to $5,250 for income-qualified ducted systems installed in 2027, down from $7,950 in 2026. GMP income bonus adds $2,200/condenser for ≤80% AMI households. Federal 25C/25D ended Dec 31, 2025. HEAR ($29.2M) is on pause.",
     sources: [
       {
         label: "Efficiency Vermont — Heat Pump Rebates",
@@ -4286,7 +4286,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Indiana",
     status: "open",
     lastVerified: "2026-07-20",
-    lastUpdated: "2026-12-24",
+    lastUpdated: "2027-01-01",
     summary:
       "Indiana Energy Saver Program (HEAR) offers up to $8,000 for heat pumps for households below 150% AMI; under DOE Program Notice 26-2, HEAR reaches only upgrades from existing electric equipment. HOMES rebates cover up to $4,000 for other homeowners and remain fuel-neutral. Utility rebates add $275\u2013$3,000. Federal tax credits expired Dec 31, 2025.",
     sources: [
@@ -6258,9 +6258,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Arkansas",
     status: "limited",
     lastVerified: "2026-06-11",
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2027-01-01",
     summary:
-      "Arkansas heat pump incentives are limited to utility rebates. SWEPCO offers $250\u2013$600/ton and advertises up to $2,500. OG\u0026E says all its Arkansas rebates are closed and will return in 2027. Entergy Arkansas has no central HP rebate. Federal 25C/25D expired Dec 2025. The state\u2019s $105M HEAR/HOMES allocation has not launched.",
+      "Arkansas heat pump incentives are limited to utility rebates. SWEPCO paid $250\u2013$600/ton in 2026 and advertised up to $2,500. OG\u0026E\u2019s Arkansas rebates were closed in December 2026, and it said they would return in 2027. Entergy Arkansas has no central HP rebate. Federal 25C/25D expired Dec 2025. The state\u2019s $105M HEAR/HOMES allocation has not launched.",
     sources: [
       {
         label: "Arkansas DEQ \u2014 Home Energy Rebates Program",

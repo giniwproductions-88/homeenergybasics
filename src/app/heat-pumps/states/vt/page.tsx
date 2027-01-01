@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Vermont Heat Pump Rebates 2026: $1,200–$7,950 + Efficiency Vermont & BED Programs | Home Energy Basics",
+    "Vermont Heat Pump Rebates: $1,200–$5,250 + Efficiency Vermont & BED Programs | Home Energy Basics",
   description:
-    "Efficiency Vermont offers $1,200–$2,200 for ducted systems. Burlington Electric leads at $7,950. GMP adds $2,200 income bonus. Federal credits ended. Every Vermont heat pump incentive in 2026.",
+    "Efficiency Vermont offers $1,200–$2,200 for ducted systems. Burlington Electric paid up to $7,950 in 2026 and lists up to $5,250 for 2027. GMP adds $2,200 income bonus. Federal credits ended. Every Vermont heat pump incentive in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/vt",
   },
   openGraph: {
     title: "Vermont Heat Pump Rebates 2026",
     description:
-      "Efficiency Vermont $1,200–$2,200 ducted, Burlington Electric up to $7,950, GMP income bonus $2,200 — the complete guide to Vermont heat pump incentives after federal credits expired.",
+      "Efficiency Vermont $1,200–$2,200 ducted, Burlington Electric up to $5,250 for 2027 installs, GMP income bonus $2,200 — the complete guide to Vermont heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/vt",
     type: "article",
     publishedTime: "2026-03-22T20:50:28-05:00",
@@ -48,7 +48,7 @@ export default function VermontPage() {
         name: "What heat pump rebates are available in Vermont in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Vermont heat pump rebates come primarily from Efficiency Vermont (ducted up to $2,200; ductless $375\u2013$475 per system, meaning one outdoor unit plus one or more indoor units, not per head) and your electric utility. Burlington Electric Department offers the richest incentives \u2014 up to $7,950 for income-qualified high-performance ducted systems. Green Mountain Power customers can get up to $2,200 in income-qualified bonuses per condenser. Federal tax credits (25C/25D) ended December 31, 2025.",
+          text: "Vermont heat pump rebates come primarily from Efficiency Vermont (ducted up to $2,200; ductless $375\u2013$475 per system, meaning one outdoor unit plus one or more indoor units, not per head) and your electric utility. Burlington Electric Department offers the richest incentives \u2014 up to $5,250 for income-qualified high-performance ducted systems installed in 2027, down from $7,950 in 2026. Green Mountain Power customers can get up to $2,200 in income-qualified bonuses per condenser. Federal tax credits (25C/25D) ended December 31, 2025.",
         },
       },
       {
@@ -72,7 +72,7 @@ export default function VermontPage() {
         name: "What\u2019s the difference between Burlington Electric and Efficiency Vermont rebates?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Burlington Electric Department (BED) operates its own rebate program, separate from Efficiency Vermont. BED rebates are significantly higher \u2014 up to $7,450 for a high-performance ducted system over 4 tons, compared to $1,200–$2,200 from Efficiency Vermont. Burlington residents are not eligible for EVT income bonuses but BED\u2019s standalone program more than compensates. All other Vermont electric customers access rebates through Efficiency Vermont.",
+          text: "Burlington Electric Department (BED) operates its own rebate program, separate from Efficiency Vermont. BED rebates are higher for large systems \u2014 up to $5,000 for a high-performance ducted system over 4 tons installed in 2027 ($7,450 in 2026), compared to $1,200–$2,200 from Efficiency Vermont. Burlington residents are not eligible for EVT income bonuses but BED\u2019s standalone program more than compensates. All other Vermont electric customers access rebates through Efficiency Vermont.",
         },
       },
       {
@@ -112,7 +112,7 @@ export default function VermontPage() {
             Vermont Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Vermont still offers heat pump rebates in 2026 — but they&apos;re smaller and more fragmented than before. With federal tax credits gone and the Clean Heat Standard canceled, most homeowners now rely on utility programs through Efficiency Vermont and Burlington Electric. Rebates range from <strong>$1,200 to $7,950</strong> for a ducted system — up to <strong>~$9,150</strong> with a heat pump water heater — depending on your utility and income. Burlington Electric leads the state at up to <strong>$7,950</strong> for income-qualified ducted systems. Green Mountain Power customers can stack up to <strong>$5,400</strong> at ≤80% AMI. This guide covers all major Vermont heat pump incentives available in 2026, including Efficiency Vermont, Burlington Electric, Green Mountain Power, VEC, and the paused HEAR program. Here&apos;s what&apos;s actually available.
+            Vermont still offers heat pump rebates in 2026 — but they&apos;re smaller and more fragmented than before. With federal tax credits gone and the Clean Heat Standard canceled, most homeowners now rely on utility programs through Efficiency Vermont and Burlington Electric. In 2026, rebates ranged from <strong>$1,200 to $7,950</strong> for a ducted system — up to <strong>~$9,150</strong> with a heat pump water heater — depending on your utility and income. For 2027 installs, Burlington Electric lists much less: up to <strong>$5,250</strong> for income-qualified ducted systems. Green Mountain Power customers can stack up to <strong>$5,400</strong> at ≤80% AMI. This guide covers all major Vermont heat pump incentives available in 2026, including Efficiency Vermont, Burlington Electric, Green Mountain Power, VEC, and the paused HEAR program. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {vtIncentive.lastUpdated === vtIncentive.lastVerified ? (
@@ -145,11 +145,11 @@ export default function VermontPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Burlington Electric — Highest in VT</p>
-              <p className="text-sm text-green-900">Up to $7,950 for income-qualified ducted systems. Separate program from EVT. All BED rebates capped at 75% of installed cost.</p>
+              <p className="text-sm text-green-900">Up to $5,250 for income-qualified ducted systems installed in 2027 ($7,950 in 2026). Separate program from EVT. All BED rebates capped at 75% of installed cost.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">$1,200–$3,000 (above 150% AMI) to $4,400+ (below 80% AMI) for GMP customers. BED customers can reach ~$9,150. 0% financing available through the Home Energy Loan on terms of five years or less.</p>
+              <p className="text-sm text-green-900">$1,200–$3,000 (above 150% AMI) to $4,400+ (below 80% AMI) for GMP customers. BED customers could reach ~$9,150 in 2026; the 2027 ducted amounts are lower. 0% financing available through the Home Energy Loan on terms of five years or less.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -256,7 +256,7 @@ export default function VermontPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Efficiency Vermont — The Statewide Baseline</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Efficiency Vermont operates the baseline rebate program covering nearly all Vermont electric customers (except Burlington Electric territory). Rebates are applied as instant point-of-sale discounts through participating HVAC distributors. Equipment must be new, installed in Vermont, and carry <strong>ENERGY STAR Cold Climate certification</strong>.
+            Efficiency Vermont operates the baseline rebate program covering nearly all Vermont electric customers (except Burlington Electric territory). Rebates are applied as instant point-of-sale discounts through participating HVAC distributors. Equipment must be new, installed in Vermont, and carry <strong>ENERGY STAR Cold Climate certification</strong>. These are 2026 amounts. We found no 2027 amounts on its site when we checked on December 29, 2026, so confirm yours before you buy.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -348,7 +348,7 @@ export default function VermontPage() {
               <tbody>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Burlington Electric Department</td>
-                  <td className="p-3 font-semibold">Up to $2,900</td>
+                  <td className="p-3 font-semibold">Up to $2,900 (2026)</td>
                   <td className="p-3">Post-purchase rebate</td>
                 </tr>
                 <tr className="border-b">
@@ -400,7 +400,7 @@ export default function VermontPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Utility Programs — Where You Live Changes the Math</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Vermont&apos;s six major utilities offer strikingly different incentive levels. Your utility determines whether you get $1,200–$2,200 or as much as $7,950 for the same installation.
+            Vermont&apos;s six major utilities offer strikingly different incentive levels. Your utility determines whether you get $1,200–$2,200 or, through Burlington Electric, up to $5,250 for a 2027 install ($7,950 in 2026).
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Green Mountain Power (GMP) — 75% of Vermont Customers</h3>
@@ -448,12 +448,12 @@ export default function VermontPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Burlington Electric Department (BED) — Highest Rebates in Vermont</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            BED operates its own program, independent from Efficiency Vermont. Burlington residents are <strong>not eligible</strong> for EVT income bonuses but benefit from BED&apos;s significantly more generous standalone rebates (valid through December 31, 2026). All BED rebates are capped at <strong>75% of installed cost</strong>.
+            BED operates its own program, independent from Efficiency Vermont. Burlington residents are <strong>not eligible</strong> for EVT income bonuses but benefit from BED&apos;s its own standalone rebates. BED&apos;s rebate terms list lower amounts for 2027 installs on ducted high-performance systems and mini-splits, shown below. Its main page still showed the 2026 figures when we checked on January 1, 2027, so confirm yours with BED at 802-865-7300 before you buy. All BED rebates are capped at <strong>75% of installed cost</strong>.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">BED Centrally Ducted ASHP — High Performance</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            BED splits centrally ducted systems into two classes. The figures below are for High Performance systems only — Standard Performance systems receive no BED online rebate, so a &gt;4 ton system is $2,000 rather than $7,450.
+            BED splits centrally ducted systems into two classes. The table below shows 2027 installs, for High Performance systems only — Standard Performance systems receive no BED online rebate, so a &gt;4 ton system is $2,000 rather than $5,000. In 2026, High Performance totals were $2,350, $5,450 and $7,450 by size, or $500 more with the income bonus.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
@@ -470,23 +470,23 @@ export default function VermontPage() {
                 <tr className="border-b">
                   <td className="p-3">≤2 ton</td>
                   <td className="p-3">$1,000</td>
-                  <td className="p-3">$1,350</td>
-                  <td className="p-3 font-semibold">$2,350</td>
-                  <td className="p-3 font-semibold">$2,850</td>
+                  <td className="p-3">$500</td>
+                  <td className="p-3 font-semibold">$1,500</td>
+                  <td className="p-3 font-semibold">$1,750</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">&gt;2–≤4 ton</td>
                   <td className="p-3">$1,500</td>
-                  <td className="p-3">$3,950</td>
-                  <td className="p-3 font-semibold">$5,450</td>
-                  <td className="p-3 font-semibold">$5,950</td>
+                  <td className="p-3">$1,000</td>
+                  <td className="p-3 font-semibold">$2,500</td>
+                  <td className="p-3 font-semibold">$2,750</td>
                 </tr>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">&gt;4 ton</td>
                   <td className="p-3">$2,000</td>
-                  <td className="p-3">$5,450</td>
-                  <td className="p-3 font-semibold">$7,450</td>
-                  <td className="p-3 font-semibold">$7,950</td>
+                  <td className="p-3">$3,000</td>
+                  <td className="p-3 font-semibold">$5,000</td>
+                  <td className="p-3 font-semibold">$5,250</td>
                 </tr>
               </tbody>
             </table>
@@ -497,7 +497,7 @@ export default function VermontPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">BED Ductless Mini-Splits</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            ≤2 tons: <strong>$2,450–$2,550</strong> base (+$400 income bonus). &gt;2 tons: <strong>$2,850–$2,950</strong> base (+$500 income bonus). HPWH: up to <strong>$800</strong> (+$400 income bonus). Air-to-water: up to <strong>$12,000</strong> ($2,000/ton).
+            For 2027 installs, ≤2 tons: <strong>$1,100–$1,200</strong> base (+$250 income bonus). &gt;2 tons: <strong>$1,350–$1,450</strong> base (+$500 income bonus). In 2026 these were $2,450–$2,550 (+$400) and $2,850–$2,950 (+$500). HPWH: up to <strong>$800</strong> (+$400 income bonus). Air-to-water: up to <strong>$12,000</strong> ($2,000/ton).
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Vermont Electric Cooperative (VEC)</h3>
@@ -517,7 +517,7 @@ export default function VermontPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Your utility determines your rebate</p>
-            <p className="text-sm text-blue-900">The same ducted heat pump installation that gets $1,200–$2,200 through Efficiency Vermont in most of the state could qualify for $7,450–$7,950 through Burlington Electric. Before budgeting, confirm which electric utility serves your address — it&apos;s the single biggest variable in Vermont&apos;s incentive math.</p>
+            <p className="text-sm text-blue-900">The same ducted heat pump installation that gets $1,200–$2,200 through Efficiency Vermont in most of the state could qualify for $5,000–$5,250 through Burlington Electric for a system over 4 tons installed in 2027. Before budgeting, confirm which electric utility serves your address — it&apos;s the single biggest variable in Vermont&apos;s incentive math.</p>
           </div>
         </div>
       </section>
@@ -528,6 +528,7 @@ export default function VermontPage() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">How Programs Stack</h2>
+          <p className="text-sm text-amber-900 mb-4">The totals here are 2026 amounts. For a 2027 install, Burlington Electric&apos;s ducted part is up to $5,000, or $5,250 if your income qualifies.</p>
           <p className="text-gray-700 leading-relaxed mb-6">
             EVT rebates and utility income bonuses stack automatically through a single streamlined form. Burlington Electric operates separately. The key variable is which utility serves your home.
           </p>
@@ -618,7 +619,7 @@ export default function VermontPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Vermont Heat Pump Incentives</p>
-            <p className="text-sm text-green-900">Burlington Electric customers — access the highest rebates in the state ($7,450–$7,950 for ducted systems). GMP customers at ≤80% AMI — $2,200 income bonus per condenser stacks with EVT base rebate. Homeowners replacing fuel oil or propane (~60% of VT homes) — the fuel cost savings are substantial even without federal credits. Any household that weatherizes first — EVT&apos;s 90% cash back on weatherization means a smaller, cheaper heat pump system.</p>
+            <p className="text-sm text-green-900">Burlington Electric customers — access the highest ducted rebates in the state for large systems ($5,000–$5,250 over 4 tons, 2027 installs). GMP customers at ≤80% AMI — $2,200 income bonus per condenser stacks with EVT base rebate. Homeowners replacing fuel oil or propane (~60% of VT homes) — the fuel cost savings are substantial even without federal credits. Any household that weatherizes first — EVT&apos;s 90% cash back on weatherization means a smaller, cheaper heat pump system.</p>
           </div>
         </div>
       </section>
@@ -816,7 +817,7 @@ export default function VermontPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
       <div className="mt-6 text-center">

@@ -96,7 +96,7 @@ export default function RootLayout({
               <h4 className="text-white font-semibold mb-4">Heat Pump Rebates by State</h4>
               <p className="text-sm mb-4">
                 <Link href="/heat-pumps/rebates-by-state" className="hover:text-white">
-                  Where Rebates Are Still Available (2026) →
+                  Where Rebates Are Still Available (2027) →
                 </Link>
               </p>
               <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-x-6 gap-y-2 text-sm">

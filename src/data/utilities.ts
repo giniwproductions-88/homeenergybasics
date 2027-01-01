@@ -133,12 +133,12 @@ export const utilities: Record<UtilitySlug, UtilityEntity> = {
     // (low-income supplemental = $3,000 for one unit), loans PDF rev
     // 5-15-2025 (program active; rates verified 7/14 via operator paste).
     territories: [
-      { state: "ME", hasHeatPumpProgram: true, note: "$1,000–$9,000 by income and system type; $500 whole-home bonus through Dec 2026" },
+      { state: "ME", hasHeatPumpProgram: true, note: "$1,000–$9,000 by income and system type" },
     ],
     status: "open",
     lastVerified: "2026-07-16",
-    lastUpdated: "2026-09-16",
-    summary: "Efficiency Maine, the state's independent efficiency program administrator, pays $1,000–$3,000 per outdoor unit or $3,000–$9,000 for ducted whole-home heat pumps by income tier, plus a $500 bonus through Dec 2026, $1,150 for heat pump water heaters, and Green Bank loans up to $25,000. Federal 25C/25D credits ended Dec 31, 2025.",
+    lastUpdated: "2027-01-01",
+    summary: "Efficiency Maine, the state's independent efficiency program administrator, pays $1,000–$3,000 per outdoor unit or $3,000–$9,000 for ducted whole-home heat pumps by income tier, $1,150 for heat pump water heaters, and Green Bank loans up to $25,000. Federal 25C/25D credits ended Dec 31, 2025.",
     sources: [
       { label: "Efficiency Maine — Whole-Home Heat Pump Rebates", url: "https://www.efficiencymaine.com/whole-home-heat-pump-rebates/" },
       { label: "Efficiency Maine — Heat Pump Rebate Brochure (PDF)", url: "https://www.efficiencymaine.com/docs/Heat-Pump-Rebate-Brochure.pdf" },

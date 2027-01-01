@@ -743,7 +743,7 @@ export default function NebraskaPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
       <div className="mt-6 text-center">

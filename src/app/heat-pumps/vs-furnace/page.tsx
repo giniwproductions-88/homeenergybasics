@@ -4,14 +4,14 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Heat Pump vs Furnace: The Real Math in 2026 | Home Energy Basics",
+    "Heat Pump vs Furnace: The Real Math in 2027 | Home Energy Basics",
   description:
-    "Heat pump vs gas furnace — real installation costs, operating costs, and rebates compared. Federal credits are gone. Here's the honest math for 2026.",
+    "Heat pump vs gas furnace — real installation costs, operating costs, and rebates compared. Federal credits are gone. Here's the honest math for 2027.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/vs-furnace",
   },
   openGraph: {
-    title: "Heat Pump vs Furnace: The Real Math in 2026",
+    title: "Heat Pump vs Furnace: The Real Math in 2027",
     description:
       "Installation cost, operating cost, rebates, and total cost of ownership compared — with real numbers, not marketing.",
     url: "https://homeenergybasics.com/heat-pumps/vs-furnace",
@@ -28,15 +28,15 @@ const faqJsonLd = {
       name: "Is a heat pump cheaper than a gas furnace?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on what you're comparing. A heat pump costs more to install ($12,000–$18,000 vs $5,000–$9,000 for a furnace + AC). But a heat pump replaces both your furnace and air conditioner in one system. When you compare heat pump vs furnace + AC together, the installation cost gap narrows to $2,000–$5,000. Operating costs depend on your local gas and electricity prices — heat pumps are cheaper to run in most of the country, but homes with very cheap natural gas (under $1.00/therm) may see similar or lower operating costs with gas.",
+        text: "It depends on what you're comparing. A heat pump costs more to install ($12,000–$18,000 vs $5,000–$9,000 for a furnace alone). But a heat pump replaces both your furnace and air conditioner in one system. When you compare heat pump vs furnace + AC together, the installation cost gap narrows to $2,000–$5,000. Running costs depend on your local gas and electricity prices. At the national average prices forecast for 2027, a new high-efficiency gas furnace costs a little less to heat with than a heat pump. A heat pump is usually much cheaper to run than oil, propane, or electric resistance heat.",
       },
     },
     {
       "@type": "Question",
-      name: "How much does a heat pump cost vs a furnace in 2026?",
+      name: "How much does a heat pump cost vs a furnace in 2027?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A ducted heat pump system typically costs $12,000–$18,000 installed. A gas furnace costs $5,000–$9,000 installed, and a central AC unit adds $4,000–$8,000. So furnace + AC together costs $9,000–$17,000 — comparable to a heat pump. After state and utility rebates ($2,000–$10,000+ in many states), the heat pump often costs less than furnace + AC. Federal tax credits are no longer available as of 2026.",
+        text: "A ducted heat pump system typically costs $12,000–$18,000 installed. A gas furnace costs $5,000–$9,000 installed, and a central AC unit adds $4,000–$8,000. So furnace + AC together costs $9,000–$17,000 — comparable to a heat pump. After state and utility rebates ($2,000–$10,000+ in many states), the heat pump often costs less than furnace + AC. There is no federal tax credit for heat pumps installed in 2027.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "Is it worth replacing a gas furnace with a heat pump?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "If your furnace is working and gas is cheap, replacing it purely for efficiency gains usually has a long payback (12–20 years). But if your furnace is 15+ years old or your AC also needs replacement, a heat pump makes financial sense because it replaces both systems. Strong state rebates ($5,000+) can also tip the math in favor of early replacement.",
+        text: "If your furnace is working and gas is cheap, replacing it just to save on heating usually doesn't pay off, because the heat pump can cost more to run. But if your furnace is 15+ years old or your AC also needs replacement, a heat pump can make financial sense because it replaces both systems. Strong state rebates ($5,000+) can also tip the math in favor of early replacement.",
       },
     },
     {
@@ -76,7 +76,7 @@ const faqJsonLd = {
       name: "Is a heat pump cheaper than a furnace in cold climates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "In many cold climates, modern cold-climate heat pumps remain efficient down to -15°F or lower and cost less to operate than a gas furnace at average energy prices. However, homes with very cheap natural gas (under $0.80/therm) or poor insulation may still see lower operating costs with a gas furnace during the coldest months. Dual-fuel systems that pair a heat pump with a gas furnace backup are a practical middle ground in these situations.",
+        text: "Usually not if you heat with natural gas. Modern cold-climate heat pumps keep working at -15°F or lower, but at the national average prices forecast for 2027, a new gas furnace costs less to run in a cold climate. A heat pump is usually cheaper than oil, propane, or electric resistance heat. Dual-fuel systems that pair a heat pump with a gas furnace backup are a practical middle ground for gas homes.",
       },
     },
   ],
@@ -98,7 +98,7 @@ export default function VsFurnacePage() {
           </nav>
 
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Heat Pump vs Furnace: The Real Math in 2026
+            Heat Pump vs Furnace: The Real Math in 2027
           </h1>
 
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
@@ -111,7 +111,7 @@ export default function VsFurnacePage() {
             federal tax credits gone, the comparison has shifted. This guide walks
             through the real numbers: installation cost, operating cost, rebate
             impact, and total cost of ownership over 10 and 15 years. No marketing —
-            just the math that matters for your decision in 2026.
+            just the math that matters for your decision in 2027.
           </p>
 
           <p className="text-sm text-gray-500">
@@ -146,7 +146,7 @@ export default function VsFurnacePage() {
                 <li>Install cost: <strong>$12,000–$18,000</strong></li>
                 <li>Replaces: furnace + AC (one system)</li>
                 <li>Rebates available: <strong>$2,000–$15,000+</strong></li>
-                <li>Operating cost: lower in most climates</li>
+                <li>Heating cost: lower than oil, propane, or electric resistance</li>
                 <li>Lifespan: 15–20 years</li>
               </ul>
             </div>
@@ -157,7 +157,7 @@ export default function VsFurnacePage() {
                 <li>Install cost: <strong>$9,000–$17,000</strong> (both units)</li>
                 <li>Replaces: furnace + AC (two systems)</li>
                 <li>Rebates available: <strong>$0–$500</strong> (minimal)</li>
-                <li>Operating cost: lower if gas is very cheap</li>
+                <li>Heating cost: a little lower than a heat pump at average prices</li>
                 <li>Lifespan: 15–25 years (furnace), 15–20 years (AC)</li>
               </ul>
             </div>
@@ -272,9 +272,13 @@ export default function VsFurnacePage() {
 
           <p className="text-gray-700 leading-relaxed mb-6">
             Operating costs depend on three things: your fuel prices, your climate, and
-            the efficiency of your equipment. Here is the per-unit heating cost at two
-            common electricity rates. Formula: (electricity rate × 29.3 kWh per therm)
-            ÷ COP = cost per therm of delivered heat.
+            the efficiency of your equipment. The table uses the{" "}
+            <a href="https://www.eia.gov/outlooks/steo/" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">
+              U.S. Energy Information Administration&apos;s
+            </a>{" "}
+            average home price forecasts for 2027: $0.187/kWh for electricity and about
+            $1.40/therm for gas. It also shows a low $0.12/kWh rate. Formula: (electricity
+            rate × 29.3 kWh per therm) ÷ COP = cost per therm of delivered heat.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -297,26 +301,26 @@ export default function VsFurnacePage() {
                 <tr className="border-b">
                   <td className="p-3">Heat pump (COP 3.0, mild weather)</td>
                   <td className="p-3">300% (COP 3.0)</td>
-                  <td className="p-3">$0.16/kWh</td>
-                  <td className="p-3 font-semibold">$1.56/therm</td>
+                  <td className="p-3">$0.187/kWh</td>
+                  <td className="p-3 font-semibold">$1.83/therm</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump (COP 2.0, cold weather)</td>
                   <td className="p-3">200% (COP 2.0)</td>
-                  <td className="p-3">$0.16/kWh</td>
-                  <td className="p-3 font-semibold text-red-700">$2.34/therm</td>
+                  <td className="p-3">$0.187/kWh</td>
+                  <td className="p-3 font-semibold text-red-700">$2.74/therm</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Gas furnace (96% AFUE)</td>
                   <td className="p-3">96%</td>
-                  <td className="p-3">$1.10/therm</td>
-                  <td className="p-3 font-semibold">$1.15/therm</td>
+                  <td className="p-3">$1.40/therm</td>
+                  <td className="p-3 font-semibold">$1.46/therm</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Gas furnace (80% AFUE, older)</td>
                   <td className="p-3">80%</td>
-                  <td className="p-3">$1.10/therm</td>
-                  <td className="p-3 font-semibold">$1.38/therm</td>
+                  <td className="p-3">$1.40/therm</td>
+                  <td className="p-3 font-semibold">$1.75/therm</td>
                 </tr>
               </tbody>
             </table>
@@ -324,28 +328,33 @@ export default function VsFurnacePage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-blue-800 mb-1">
-              Per-unit heating cost often favors gas — but that is not the full picture
+              At average prices, gas is the cheaper heat
             </p>
             <p className="text-sm text-blue-900">
-              At the national average electricity rate ($0.16/kWh), a heat pump at COP 3.0
-              costs <strong>more per therm of heat</strong> than a 96% gas furnace at average
-              gas prices. A heat pump only beats gas on per-unit heating cost when electricity
-              is below ~$0.12/kWh. So why do heat pump owners often have lower total bills?
-              Two reasons: (1) a heat pump replaces your AC too — you compare one energy bill
-              against two, and (2) seasonal COP averages 3.0–4.0+ because mild-weather
-              operation (COP 4–6 at 40–60°F) outweighs cold-weather dips. The annual total
-              is what matters, not the per-therm snapshot.
+              At the 2027 average prices, a heat pump at COP 3.0
+              costs <strong>more per therm of heat</strong> than a 96% gas furnace. To match
+              one, you&apos;d need electricity below about $0.15/kWh, or a heat pump that
+              averages a COP of about 3.8 over the season. Local prices change the answer.
+              In our{" "}
+              <Link href="/heat-pumps/savings-by-state" className="text-brand-600 hover:underline">
+                state-by-state comparison
+              </Link>
+              , a heat pump costs less to heat with than an older 80% furnace in 26 states
+              and more in 18. Cooling doesn&apos;t change the picture, because a heat pump
+              uses about as much electricity to cool as a central AC with the same
+              efficiency rating.
             </p>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-6">
             <p className="font-semibold text-amber-800 mb-1">⚠ The cheap gas exception</p>
             <p className="text-sm text-amber-900">
-              If your gas rate is below <strong>$0.80/therm</strong> (common in Texas,
-              Oklahoma, Ohio, and parts of the Midwest), even a heat pump with a seasonal
-              COP of 3.5 struggles to beat gas on heating cost alone. The heat pump&apos;s
-              advantage in those markets comes primarily from eliminating separate AC costs,
-              not cheaper heating per unit.{" "}
+              If your gas rate is below <strong>$0.80/therm</strong> (Idaho, Iowa,
+              Minnesota, and South Dakota averages are this low in our state comparison),
+              even a heat pump with a seasonal COP of 3.5 costs more to heat with unless
+              your electricity is under about $0.10/kWh. The case for a heat pump there
+              rests on rebates and on replacing an aging AC at the same time, not on
+              cheaper heat.{" "}
               <Link href="/heat-pumps/when-not-to" className="text-brand-600 hover:underline">
                 See when a heat pump may not make sense
               </Link>.
@@ -353,20 +362,21 @@ export default function VsFurnacePage() {
           </div>
 
           <div className="bg-white border border-gray-200 rounded-lg p-5">
-            <p className="font-semibold text-gray-900 mb-2">Typical annual operating cost (total HVAC)</p>
+            <p className="font-semibold text-gray-900 mb-2">Typical annual heating cost</p>
             <p className="text-sm text-gray-700">
-              For a 2,000 sq ft home in a cold climate (5,500 heating degree days):
+              For a 2,000 sq ft home with moderate insulation in a cold climate (5,500
+              heating degree days):
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mt-2">
-              <li>Heat pump (seasonal COP ~3.0, heating + cooling): <strong>$900–$1,300/year</strong></li>
-              <li>Gas furnace + central AC (gas heating + electricity for cooling): <strong>$1,200–$1,800/year</strong></li>
-              <li>Typical annual savings with heat pump: <strong>$200–$600/year</strong></li>
+              <li>Heat pump (seasonal COP ~3.3): <strong>about $1,100/year</strong></li>
+              <li>New gas furnace (96% AFUE): <strong>about $960/year</strong></li>
+              <li>Older gas furnace (80% AFUE): <strong>about $1,150/year</strong></li>
             </ul>
             <p className="text-xs text-gray-500 mt-2">
-              Estimates based on national average rates. The heat pump number includes both
-              heating and cooling. The gas number includes gas for heating plus electricity
-              for a separate AC unit. Your actual savings depend on local gas/electric
-              prices, insulation, and climate.
+              Estimates use the 2027 average prices above and the same home model as our
+              state comparison. Cooling is left out because it costs about the same either
+              way. Your actual costs depend on local gas and electric prices, insulation,
+              and climate.
             </p>
           </div>
         </div>
@@ -380,7 +390,7 @@ export default function VsFurnacePage() {
           </h2>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            Heat pump rebates are the single biggest factor in the 2026 comparison.
+            Heat pump rebates are the single biggest factor in the 2027 comparison.
             Gas furnaces have almost no rebates available — most utility and state
             programs focus on electrification. This means the effective cost gap
             between a heat pump and furnace + AC shifts dramatically depending on
@@ -439,13 +449,26 @@ export default function VsFurnacePage() {
             <p className="text-sm text-green-900">
               States like{" "}
               <Link href="/heat-pumps/states/ny" className="text-brand-600 hover:underline">New York</Link>,{" "}
-              <Link href="/heat-pumps/states/md" className="text-brand-600 hover:underline">Maryland</Link>, and{" "}
+              <Link href="/heat-pumps/states/nc" className="text-brand-600 hover:underline">North Carolina</Link>,{" "}
+              <Link href="/heat-pumps/states/nh" className="text-brand-600 hover:underline">New Hampshire</Link>, and{" "}
               <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">Rhode Island</Link>{" "}
-              offer enough in combined rebates that a heat pump costs less to install
-              than furnace + AC — and less to operate.{" "}
+              offer enough to qualifying households that a heat pump can cost less to
+              install than furnace + AC.{" "}
               <Link href="/heat-pumps/stacking-rebates" className="text-brand-600 hover:underline">
                 See stacking rules →
               </Link>
+            </p>
+          </div>
+
+          <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 mb-4">
+            <p className="font-semibold text-amber-800 mb-1">⚠ If you heat with gas, check the HEAR rules first</p>
+            <p className="text-sm text-amber-900">
+              Since May 2026, federal rules no longer let HEAR pay to replace a gas, oil,
+              or propane system with a heat pump. Some states, such as{" "}
+              <Link href="/heat-pumps/states/nh" className="text-brand-600 hover:underline">New Hampshire</Link>,
+              still pay when you add a heat pump and keep the old system. HOMES and utility
+              rebates have their own rules, so check your state guide before you count on
+              $8,000.
             </p>
           </div>
 
@@ -467,7 +490,8 @@ export default function VsFurnacePage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             The real comparison is not just installation or operating cost alone — it
             is the total you spend over the life of the system. This includes
-            installation, annual fuel and electricity, and maintenance.
+            installation, heating, and maintenance, at 2027 average energy prices.
+            Cooling costs about the same either way, so it isn&apos;t included.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
@@ -490,9 +514,9 @@ export default function VsFurnacePage() {
                   <td className="p-3 font-semibold">$13,000</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Annual operating cost</td>
+                  <td className="p-3">Annual heating cost</td>
                   <td className="p-3">$1,100</td>
-                  <td className="p-3">$1,500</td>
+                  <td className="p-3">$960</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Annual maintenance</td>
@@ -502,12 +526,12 @@ export default function VsFurnacePage() {
                 <tr className="border-b">
                   <td className="p-3 font-semibold">10-year total</td>
                   <td className="p-3 font-semibold text-green-700">$22,500</td>
-                  <td className="p-3 font-semibold">$30,000</td>
+                  <td className="p-3 font-semibold">$24,600</td>
                 </tr>
                 <tr className="border-b bg-green-50">
                   <td className="p-3 font-semibold">15-year total</td>
                   <td className="p-3 font-semibold text-green-700">$28,750</td>
-                  <td className="p-3 font-semibold">$38,500</td>
+                  <td className="p-3 font-semibold">$30,400</td>
                 </tr>
               </tbody>
             </table>
@@ -515,24 +539,24 @@ export default function VsFurnacePage() {
 
           <div className="bg-gray-100 rounded-lg p-5 mb-6">
             <p className="font-semibold text-gray-900 mb-1">
-              15-year savings with heat pump: ~$9,750
+              15-year savings with heat pump: ~$1,650
             </p>
             <p className="text-sm text-gray-700">
-              In this scenario, the heat pump saves roughly <strong>$400/year</strong> in
-              operating costs, starts $3,000 cheaper after rebates, and delivers about
-              <strong> ~$9,750 in total savings</strong> over 15 years. Without rebates,
-              the savings shrink to about $3,000–$4,000 over 15 years.
+              In this scenario, the heat pump starts <strong>$3,000 cheaper</strong> after
+              rebates. It costs about $140 a year more to heat with and $50 a year less to
+              maintain, so its lead shrinks to about $2,100 after 10 years
+              and <strong>$1,650 after 15</strong>. Without rebates, furnace + AC comes out
+              about $3,350 cheaper over 15 years.
             </p>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ When the furnace wins on total cost</p>
             <p className="text-sm text-amber-900">
-              If your gas is cheap (under $0.80/therm), you get no meaningful rebates,
-              and you are only replacing the furnace (not the AC), the gas furnace can
-              have a lower total cost of ownership. The crossover typically happens
-              when gas is 40%+ cheaper than the national average <strong>and</strong>{" "}
-              heat pump rebates are under $2,000.
+              At average prices, the heat pump needs roughly <strong>$3,400 in rebates</strong>{" "}
+              to break even with furnace + AC over 15 years. With less than that, or if you
+              are only replacing the furnace and keeping your AC, the gas furnace usually has
+              the lower total cost. Cheaper gas raises the rebate you&apos;d need.
             </p>
           </div>
         </div>
@@ -567,8 +591,8 @@ export default function VsFurnacePage() {
                 <Link href="/heat-pumps/stacking-rebates" className="text-brand-600 hover:underline">
                   stackable rebates
                 </Link>, the heat pump is often cheaper to install than furnace + AC.
-                Combined with lower operating costs, it wins on total cost of ownership
-                at every time horizon.
+                In the scenario above, $5,000 in rebates keeps it ahead of gas on total
+                cost for at least 15 years.
               </p>
             </div>
 
@@ -584,9 +608,9 @@ export default function VsFurnacePage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ You plan to stay 5+ years</p>
               <p className="text-sm text-green-900">
-                The heat pump&apos;s lower operating costs compound over time. With
-                moderate rebates, the payback period is typically 3–7 years. After that,
-                every year is pure savings.
+                If you are leaving oil, propane, or electric resistance heat, lower bills
+                add up every year. With moderate rebates, the payback period is typically
+                3–7 years. If you are leaving gas, the savings come from rebates instead.
               </p>
             </div>
           </div>
@@ -601,21 +625,22 @@ export default function VsFurnacePage() {
               <p className="text-sm text-gray-600 mt-1">
                 If your AC is relatively new and only the furnace needs replacement, a
                 heat pump is competing against just the furnace cost ($5,000–$9,000 vs
-                $12,000–$18,000). That is a big gap to close with operating savings alone.
+                $12,000–$18,000). That is a big gap to close, and heating with gas often costs less anyway.
               </p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">Very cheap natural gas + expensive electricity</p>
+              <p className="font-semibold text-gray-900">Cheap natural gas or expensive electricity</p>
               <p className="text-sm text-gray-600 mt-1">
-                If gas is under $0.80/therm and electricity is over $0.18/kWh, the
-                operating cost advantage of a heat pump shrinks or disappears. States
-                like{" "}
-                <Link href="/heat-pumps/states/tx" className="text-brand-600 hover:underline">Texas</Link>,{" "}
-                <Link href="/heat-pumps/states/ok" className="text-brand-600 hover:underline">Oklahoma</Link>,
-                and parts of{" "}
-                <Link href="/heat-pumps/states/oh" className="text-brand-600 hover:underline">Ohio</Link>{" "}
-                have this dynamic.
+                Where gas is cheap compared with electricity, a furnace costs less to heat
+                with. In our{" "}
+                <Link href="/heat-pumps/savings-by-state" className="text-brand-600 hover:underline">state comparison</Link>, the
+                gap is widest in{" "}
+                <Link href="/heat-pumps/states/mn" className="text-brand-600 hover:underline">Minnesota</Link>,{" "}
+                <Link href="/heat-pumps/states/mi" className="text-brand-600 hover:underline">Michigan</Link>,{" "}
+                <Link href="/heat-pumps/states/ct" className="text-brand-600 hover:underline">Connecticut</Link>,{" "}
+                <Link href="/heat-pumps/states/mt" className="text-brand-600 hover:underline">Montana</Link>, and{" "}
+                <Link href="/heat-pumps/states/wi" className="text-brand-600 hover:underline">Wisconsin</Link>.
               </p>
             </div>
 
@@ -623,8 +648,8 @@ export default function VsFurnacePage() {
               <p className="font-semibold text-gray-900">No meaningful rebates available</p>
               <p className="text-sm text-gray-600 mt-1">
                 In states with under $1,500 in total heat pump rebates and no active
-                HEAR program, the higher installation cost is hard to justify on
-                operating savings alone — especially with cheap gas.
+                HEAR program, the higher installation cost is hard to justify if you
+                heat with gas, because there are usually no heating savings to make it up.
               </p>
             </div>
 
@@ -779,7 +804,7 @@ export default function VsFurnacePage() {
           <ul className="space-y-2 text-sm">
             <li>
               <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
-                Heat Pump Rebates by State — Where Incentives Are Still Available (2026)
+                Heat Pump Rebates by State — Where Incentives Are Still Available (2027)
               </Link>
             </li>
             <li>
@@ -855,7 +880,7 @@ export default function VsFurnacePage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-4 text-center">

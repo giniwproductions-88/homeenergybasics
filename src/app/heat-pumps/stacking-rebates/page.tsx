@@ -4,14 +4,14 @@ import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title:
-    "Can You Stack Heat Pump Rebates? State-by-State Stacking Rules (2026) | Home Energy Basics",
+    "Can You Stack Heat Pump Rebates? State-by-State Stacking Rules (2027) | Home Energy Basics",
   description:
     "Yes — most heat pump rebates stack. HEAR + utility + state programs can combine to cover $5,000–$20,000+. Here's how stacking works in every state, with real dollar examples.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/stacking-rebates",
   },
   openGraph: {
-    title: "Can You Stack Heat Pump Rebates? (2026)",
+    title: "Can You Stack Heat Pump Rebates? (2027)",
     description:
       "HEAR, utility, and state rebates can stack. Here's exactly how — with real dollar math from 10 states.",
     url: "https://homeenergybasics.com/heat-pumps/stacking-rebates",
@@ -44,7 +44,7 @@ const faqJsonLd = {
       name: "Can you stack HEAR and HOMES rebates on the same project?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, but for different components. HEAR covers specific appliances (heat pumps, heat pump water heaters, electric panels, wiring). HOMES covers whole-home energy efficiency improvements measured by total energy savings. You cannot use both for the same piece of equipment, but you can use HEAR for the heat pump and HOMES for insulation, air sealing, and other efficiency work on the same project.",
+        text: "In most states, yes, but for different components. HEAR covers specific appliances (heat pumps, heat pump water heaters, electric panels, wiring). HOMES covers whole-home energy efficiency improvements measured by total energy savings. You cannot use both for the same piece of equipment, but you can use HEAR for the heat pump and HOMES for insulation, air sealing, and other efficiency work on the same project. Some states are stricter. One Wisconsin program page says a household can use only one of the two programs at a time, so confirm before you plan around both.",
       },
     },
     {
@@ -52,7 +52,7 @@ const faqJsonLd = {
       name: "What is the maximum amount of rebates you can stack?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The practical maximum varies by state, and by which programs a household can hold at once. New York and Maryland run the deepest programs, but the combined figure depends on rules that differ by state \u2014 in New York, for example, the utility Clean Heat program and the income-qualified EmPower+ program cannot both pay for the same installed measure, so their caps do not add. Check the state guide for what actually combines. The general rule is that total incentives cannot exceed 100% of project cost. Most homeowners above 150% AMI can realistically stack $2,000\u2013$5,000.",
+        text: "The practical maximum varies by state, and by which programs a household can hold at once. North Carolina and New York run some of the deepest programs, but the combined figure depends on rules that differ by state \u2014 in New York, for example, the utility Clean Heat program and the income-qualified EmPower+ program cannot both pay for the same project, so their caps do not add. Check the state guide for what actually combines. The general rule is that total incentives cannot exceed 100% of project cost. Most homeowners above 150% AMI can realistically stack $2,000\u2013$5,000.",
       },
     },
     {
@@ -65,10 +65,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "Can I still claim a federal tax credit for a heat pump in 2026?",
+      name: "Can I still claim a federal tax credit for a heat pump in 2027?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Federal heat pump tax credits under Sections 25C and 25D expired December 31, 2025. They were repealed by the One Big Beautiful Bill Act. There is no federal tax credit to stack in 2026. HEAR and HOMES are rebate programs, not tax credits.",
+        text: "No. Federal heat pump tax credits under Sections 25C and 25D expired December 31, 2025. They were repealed by the One Big Beautiful Bill Act. There is no federal tax credit to stack in 2027. HEAR and HOMES are rebate programs, not tax credits.",
       },
     },
   ],
@@ -90,7 +90,7 @@ export default function StackingRebatesPage() {
           </nav>
 
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Can You Stack Heat Pump Rebates? State-by-State Stacking Rules (2026)
+            Can You Stack Heat Pump Rebates? State-by-State Stacking Rules (2027)
           </h1>
 
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
@@ -145,8 +145,8 @@ export default function StackingRebatesPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ HEAR + HOMES together</p>
               <p className="text-sm text-green-900">
-                Yes, but for different items. HEAR for the heat pump, HOMES for insulation
-                and air sealing. Not both for the same equipment.
+                Usually, but for different items. HEAR for the heat pump, HOMES for
+                insulation and air sealing. Never both for the same equipment.
               </p>
             </div>
 
@@ -197,7 +197,9 @@ export default function StackingRebatesPage() {
             AMI, HEAR does not apply. Not every state has launched HEAR yet — check your{" "}
             <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
               state&apos;s status
-            </Link>.
+            </Link>. Since May 2026, federal rules no longer let HEAR pay to replace a gas,
+            oil, or propane system. Some states still pay when you add a heat pump and keep
+            the old system.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
@@ -207,17 +209,17 @@ export default function StackingRebatesPage() {
             The Home Efficiency Rebates program rewards measured energy savings across
             your entire home. If your project achieves 35%+ energy reduction, HOMES pays
             up to <strong>$4,000</strong> (above 80% AMI) or <strong>$8,000–$10,000</strong>{" "}
-            (below 80% AMI). HOMES and HEAR can apply to the same project for different
+            (below 80% AMI). In most states, HOMES and HEAR can apply to the same project for different
             components — HEAR for the heat pump, HOMES for insulation, air sealing, and
             other efficiency work.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            Layer 3: Utility rebates — $200–$5,000
+            Layer 3: Utility rebates — $200–$7,000+
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             Your electric utility likely offers its own rebate, separate from state and
-            federal programs. These range from $200 (small co-ops) to $5,000+ (Con
+            federal programs. These range from $200 (small co-ops) to $7,000 or more (Con
             Edison in New York). Utility rebates usually stack with
             HEAR and HOMES because they come from different funding sources (ratepayer
             charges, not federal money).
@@ -231,7 +233,7 @@ export default function StackingRebatesPage() {
             has a <strong>$1,000</strong> credit that your contractor claims, with at
             least $333 taken off your price. New York covers{" "}
             <strong>25% up to $10,000</strong> for geothermal, South Carolina offers a
-            <strong> 25% geothermal credit (up to $3,500)</strong>, and New Mexico has both a sustainable building
+            <strong> 25% geothermal credit (up to $3,500 a year)</strong>, and New Mexico has both a sustainable building
             credit and a geothermal credit. Tax credits always stack with rebates because
             they are a different type of incentive — in most states they reduce your state
             taxes, not your upfront cost.
@@ -242,8 +244,9 @@ export default function StackingRebatesPage() {
           </h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Some cities and counties add their own incentives on top. Ann Arbor&apos;s
-            A2ZERO paid <strong>$4,000–$5,500</strong> in a program year that ended June 30, 2026, Montgomery County&apos;s Electrify
-            MC adds <strong>$2,500</strong>, and Minneapolis Green Cost Share paid up to{" "}
+            A2ZERO paid <strong>$4,000–$5,500</strong> in the program year that ended June
+            30, 2026, Montgomery County&apos;s Electrify MC adds up
+            to <strong>$2,500</strong>, and Minneapolis Green Cost Share paid up to{" "}
             <strong>$5,000</strong> toward a heat pump in its Green Zones in 2026. These are
             the most commonly overlooked layer.
           </p>
@@ -296,7 +299,7 @@ export default function StackingRebatesPage() {
               Out of pocket on a $15,000 project: ~$10,200
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Note: Xcel cut its bonus rate from $2,250 to $1,500 per ton on October 1, 2026 and has paused payments until 2027. HEAR is closed for single-family homes in Colorado. DRCOG&apos;s Power Ahead rebate covers the Denver metro and requires preapproval before work begins.
+              Note: The Xcel amount is its 2026 rate. Xcel cut the bonus from $2,250 to $1,500 per ton on October 1, 2026, then paused payments until 2027. It hadn&apos;t posted 2027 amounts when we checked on December 27, 2026, so confirm the rate before you sign. HEAR is closed for single-family homes in Colorado. DRCOG&apos;s Power Ahead rebate covers the Denver metro and requires preapproval before work begins.
             </p>
           </div>
 
@@ -332,7 +335,7 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>Clean Heat Program (utility): <strong>$1,000–$12,000</strong></li>
+              <li>Clean Heat Program (utility): <strong>$2,500–$14,000 for a single-family home</strong></li>
               <li>EmPower+ (income-qualified): <strong>$12,000 upstate / $14,000 downstate</strong></li>
               <li>Geothermal tax credit (25% up to $10,000): <strong>if applicable</strong></li>
             </ul>
@@ -340,9 +343,9 @@ export default function StackingRebatesPage() {
               These do not simply add up.
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Clean Heat and EmPower+ cannot both pay for the same installed measure &mdash; an
-              income-qualified household picks one pathway for the heat pump itself. DAC
-              (Disadvantaged Community) designation unlocks the highest utility tier. See the
+              Clean Heat and EmPower+ cannot both pay for the same project, so an
+              income-qualified household has to pick one. The highest Clean Heat amounts go to
+              weatherized homes in a DAC (Disadvantaged Community). See the
               New York guide for which combination applies to your household.
             </p>
           </div>
@@ -367,7 +370,8 @@ export default function StackingRebatesPage() {
               Potomac Edison pays the most per heat pump in Maryland. Its
               whole-home cap is $10,000 against $15,000 at BGE, Pepco and Delmarva, and
               the utility has not published whether Switch-to-Electric can be claimed on
-              the same project as Home Performance.
+              the same project as Home Performance. These are 2026 amounts. On January 1, 2027, BGE&apos;s website
+              still said it was awaiting a state decision on 2027 programs.
             </p>
           </div>
 
@@ -376,7 +380,7 @@ export default function StackingRebatesPage() {
             <Link href="/heat-pumps/states/mi" className="text-brand-600 hover:underline">
               Michigan
             </Link>{" "}
-            — Ann Arbor, below 150% AMI
+            — Ann Arbor, below 80% AMI (Replacing Electric Heat)
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
@@ -389,7 +393,8 @@ export default function StackingRebatesPage() {
             </p>
             <p className="text-sm text-gray-600 mt-1">
               If MiHER already approved your project, it&apos;s still supported during the pause. See the
-              Michigan guide for the December 31 and January 6 deadlines.
+              Michigan guide for the January 6 and March 5 deadlines. Ann Arbor has said it plans to
+              offer its rebates again.
             </p>
           </div>
 
@@ -403,14 +408,13 @@ export default function StackingRebatesPage() {
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
               <li>Efficiency Maine Tier 3 rebate: <strong>$9,000</strong> (ducted whole-home)</li>
-              <li>Whole-home bonus (Mar–Dec 2026): <strong>$500</strong></li>
-              <li>Home Energy Loan (0% APR): <strong>covers remainder</strong></li>
+              <li>Home Energy Loan: <strong>up to $25,000</strong> (one year at 0% APR with a $500 fee, or 5.99%–7.99% for longer terms)</li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$9,500 + 0% financing
+              Total stacked: ~$9,000 + financing
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Maine does not have active HEAR for most homeowners yet, but Efficiency
+              Efficiency Maine&apos;s $500 whole-home bonus ended December 31, 2026. Maine does not have active HEAR for most homeowners yet, but Efficiency
               Maine&apos;s own income-tiered program is generous enough to stand alone.
             </p>
           </div>
@@ -424,16 +428,16 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>Mass Save whole-home rebate ($2,650/ton, max 3.5 ton): <strong>$8,500</strong></li>
-              <li>Sizing bonus: <strong>$500</strong></li>
-              <li>Weatherization bonus: <strong>$500</strong></li>
-              <li>HEAT Loan (0% APR, up to $50,000): <strong>covers remainder</strong></li>
+              <li>Mass Save whole-home rebate ($2,350/ton for 2027 installs): <strong>up to $7,500</strong></li>
+              <li>HEAT Loan (0% APR, up to $25,000): <strong>covers remainder</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$9,500 + 0% financing
+              Total stacked: up to $7,500 + 0% financing
             </p>
             <p className="text-sm text-gray-600 mt-1">
-              Must use R-32 or R-454B refrigerant — R-410A systems are excluded from Mass Save.
+              Systems installed in 2026 earned $2,650 per ton, up to $8,500. Mass Save&apos;s
+              $500 sizing and weatherization bonuses apply only to its smaller partial-home
+              rebate. Must use R-32 or R-454B refrigerant — R-410A systems are excluded from Mass Save.
             </p>
           </div>
 
@@ -446,7 +450,7 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>NHSaves utility rebate: <strong>$250–$2,000/ton</strong> ($2,000/ton for electric-resistance conversions)</li>
+              <li>NHSaves utility rebate: <strong>$250–$2,000/ton</strong> (2026 amounts; $2,000/ton for electric-resistance conversions)</li>
               <li>NE Heat Pump Accelerator: <strong>$650/unit</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
@@ -465,15 +469,15 @@ export default function StackingRebatesPage() {
             <Link href="/heat-pumps/states/ri" className="text-brand-600 hover:underline">
               Rhode Island
             </Link>{" "}
-            — Clean Heat RI
+            — At or below 150% of state median income
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
               <li>Clean Heat RI (60% of cost, max $11,500): <strong>$9,000</strong></li>
-              <li>RI Energy per-ton rebate: <strong>$200–$400</strong></li>
+              <li>RI Energy rebate ($625/ton, 3 tons): <strong>$1,875</strong></li>
             </ul>
             <p className="font-semibold text-green-700 mt-2">
-              Total stacked: ~$9,200–$11,900
+              Total stacked: ~$10,875
             </p>
             <p className="text-sm text-gray-600 mt-1">
               Note: HEAR in Rhode Island does not cover heat pump HVAC — only electrical
@@ -490,17 +494,17 @@ export default function StackingRebatesPage() {
           </h3>
           <div className="bg-white border border-gray-200 rounded-lg p-5 mb-6">
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>Austin Energy rebates: <strong>~$3,000</strong></li>
-              <li>Austin Energy 0% APR financing: <strong>available</strong></li>
+              <li>Austin Energy rebate in a whole-home project: <strong>$1,000–$1,600</strong></li>
+              <li>Austin Energy loan: <strong>as low as 0% if you qualify</strong></li>
               <li>No state program, no HEAR: <strong>$0</strong></li>
             </ul>
             <p className="font-semibold text-amber-700 mt-2">
-              Total stacked: ~$3,000
+              Total stacked: $1,000–$1,600
             </p>
             <p className="text-sm text-gray-600 mt-1">
               Texas shows the other end of the spectrum — stacking is limited because
-              there is no state program and SECO has not launched HEAR. Most Texas
-              utilities offer less than Austin Energy.
+              there is no state program and SECO has not launched HEAR. Some
+              Texas utilities pay more. SWEPCO pays up to $3,500.
             </p>
           </div>
 
@@ -510,9 +514,9 @@ export default function StackingRebatesPage() {
             </p>
             <p className="text-sm text-gray-700">
               On a <strong>$15,000</strong> ducted heat pump installation: income-qualified
-              households in strong-stacking states pay <strong>$0–$3,000 out of pocket</strong>.
+              households in strong-stacking states pay <strong>$0–$7,000 out of pocket</strong>.
               Above-income households in moderate states pay{" "}
-              <strong>$8,000–$12,000</strong>. In limited states with no HEAR,
+              <strong>$7,500–$13,600</strong>. In limited states with no HEAR,
               expect <strong>$12,000–$15,000</strong> — essentially the full cost minus
               a small utility rebate.
             </p>
@@ -537,7 +541,7 @@ export default function StackingRebatesPage() {
                 but the program has not launched yet, installing a heat pump now means you
                 cannot claim HEAR later. In states like Pennsylvania, where the
                 program lists a spring 2027 launch, waiting could save you
-                up to $8,000.
+                up to $8,000 if your income and your current heating qualify.
               </p>
             </div>
 
@@ -571,8 +575,8 @@ export default function StackingRebatesPage() {
               </p>
               <p className="text-sm text-amber-900">
                 City and county rebates are the most overlooked stacking layer. Programs
-                like Ann Arbor A2ZERO ($4,000–$5,500 in the year that ended June 30, 2026), Montgomery County Electrify MC
-                ($2,500), and Minneapolis Green Cost Share (up to $5,000 for a Green Zone
+                like Ann Arbor A2ZERO ($4,000–$5,500 through June 2026), Montgomery County
+                Electrify MC (up to $2,500), and Minneapolis Green Cost Share (up to $5,000 for a Green Zone
                 heat pump in 2026) can dramatically change the math. These are not listed in state or federal databases —
                 check with your city directly.
               </p>
@@ -611,8 +615,10 @@ export default function StackingRebatesPage() {
               <p className="text-sm text-green-900">
                 Households below 80% AMI in states with active HEAR programs (North
                 Carolina, Arizona, and Indiana). These households
-                can stack HEAR (100% coverage up to $8,000) + utility rebates, plus HOMES for
-                insulation work where it&apos;s open. Many can get a full system for $0–$2,000 out of pocket.
+                can stack HEAR (100% coverage up to $8,000) with utility rebates, and with
+                HOMES for insulation work where it&apos;s open. Arizona&apos;s
+                HOMES program wasn&apos;t confirmed open when we checked in December 2026. In some of these states, lower-income households can get a full
+                system for little or nothing.
               </p>
             </div>
 
@@ -648,9 +654,11 @@ export default function StackingRebatesPage() {
                 Ohio, Florida, Idaho, South Dakota). Expect $0–$1,500 total rebates, with
                 a few exceptions. The Idaho Falls city utility pays up to $2,400, Rocky Mountain
                 Power pays up to $2,000 for a dual-fuel system in eastern Idaho, Otter Tail
-                Power pays up to $4,000 in South Dakota, Escambia River Electric pays up to $1,750
-                for a large dual-fuel or mini-split system in Florida&apos;s Panhandle, and Ohio Power&apos;s income-qualified HELP program can pay up to $15,000 for a ducted heat pump or $20,000 for a mini-split in homes
-                with electric heat once it reopens in January 2027.
+                Power pays up to $4,000 in South Dakota, SWEPCO pays up to $3,500 and Denton up to
+                $2,500 in Texas, Escambia River Electric pays up to $1,750 for a large dual-fuel or
+                mini-split system in Florida&apos;s Panhandle, and Ohio Power&apos;s income-qualified
+                HELP program can pay up to $15,000 for a ducted heat pump or $20,000 for a mini-split in homes with electric heat. HELP was due to
+                reopen in January 2027.
                 The decision to install a heat pump in these states depends on energy
                 savings, not incentives.
               </p>
@@ -691,8 +699,8 @@ export default function StackingRebatesPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">HEAR + HOMES (same project)</td>
-                  <td className="p-3 font-semibold">✓ Yes</td>
-                  <td className="p-3">For different items. HEAR for heat pump, HOMES for insulation.</td>
+                  <td className="p-3 font-semibold">✓ Usually</td>
+                  <td className="p-3">For different items. HEAR for heat pump, HOMES for insulation. Confirm in Wisconsin, which may allow only one.</td>
                 </tr>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">HEAR + state tax credit</td>
@@ -820,8 +828,8 @@ export default function StackingRebatesPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">HEAR launches in more states</p>
               <p className="text-sm text-gray-600 mt-1">
-                As of June 2026, about a dozen states have launched HEAR. Some of
-                those have since closed or paused, and many others have federal funding but no open program yet. Each new launch adds an $8,000 stacking layer for
+                About 15 states have launched HEAR, though some have since closed,
+                paused or narrowed it. Many others have federal funding but no open program yet. Each new launch adds an $8,000 stacking layer for
                 income-qualifying households. Check your state guide for the latest status.
               </p>
             </div>
@@ -841,9 +849,10 @@ export default function StackingRebatesPage() {
               <p className="font-semibold text-gray-900">Utility program changes</p>
               <p className="text-sm text-gray-600 mt-1">
                 Utility rebate programs reset annually. Amounts, equipment requirements,
-                and eligibility rules can change each program year. Pennsylvania&apos;s
-                Act 129 Phase IV ended May 31, 2026 (Phase V began June 1), and APS in Arizona no longer lists a
-                heat pump rebate.
+                and eligibility rules can change each program year. For 2027, Mass Save cut its
+                whole-home rebate from $2,650 to $2,350 per ton, and Maryland lowered its
+                utility savings targets through 2029. APS in Arizona no longer lists a heat
+                pump rebate.
               </p>
             </div>
           </div>
@@ -879,7 +888,7 @@ export default function StackingRebatesPage() {
           <ul className="space-y-2 text-sm">
             <li>
               <Link href="/heat-pumps/rebates-by-state" className="text-brand-600 hover:underline">
-                Heat Pump Rebates by State — Where Incentives Are Still Available (2026)
+                Heat Pump Rebates by State — Where Incentives Are Still Available (2027)
               </Link>
             </li>
             <li>
@@ -930,7 +939,7 @@ export default function StackingRebatesPage() {
           <div className="bg-gray-100 rounded-lg p-6">
             <p className="text-gray-500 text-xs leading-relaxed">
               <strong>Disclaimer:</strong> This page explains general stacking rules
-              for heat pump rebates across U.S. states in 2026. It does not calculate
+              for heat pump rebates across U.S. states in 2027. It does not calculate
               savings, guarantee eligibility, or represent any incentive program.
               Stacking examples use hypothetical project costs and may not reflect
               your actual installation. Program rules, dollar amounts, and stacking
@@ -945,7 +954,7 @@ export default function StackingRebatesPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-4 text-center">

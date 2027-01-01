@@ -15,14 +15,14 @@ export const metadata: Metadata = {
   title:
     "Efficiency Maine Heat Pump Rebates 2026: $1,000\u2013$9,000 by Income (Maine) | Home Energy Basics",
   description:
-    "Efficiency Maine pays $1,000\u2013$9,000 for heat pumps by income tier, plus a $500 bonus through Dec 2026 and $1,150 for water heaters. Every rebate, explained.",
+    "Efficiency Maine pays $1,000\u2013$9,000 for heat pumps by income tier, and $1,150 for water heaters. Every rebate, explained.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/utilities/efficiency-maine",
   },
   openGraph: {
     title: "Efficiency Maine Heat Pump Rebates 2026",
     description:
-      "$1,000\u2013$9,000 heat pump rebates by income, a $500 whole-home bonus, $1,150 water heater rebates, and Green Bank loans \u2014 the complete Efficiency Maine guide for Maine homeowners.",
+      "$1,000\u2013$9,000 heat pump rebates by income, $1,150 water heater rebates, and Green Bank loans \u2014 the complete Efficiency Maine guide for Maine homeowners.",
     url: "https://homeenergybasics.com/heat-pumps/utilities/efficiency-maine",
     type: "article",
     publishedTime: "2026-07-16T00:00:00Z",
@@ -54,7 +54,7 @@ export default function EfficiencyMainePage() {
         name: "What heat pump rebates does Efficiency Maine offer in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Efficiency Maine pays $1,000\u2013$3,000 per rebate-eligible outdoor unit for whole-home mini-split systems (lifetime cap $3,000\u2013$9,000 by income tier) and $3,000\u2013$9,000 lump sum for ducted whole-home systems. A $500 whole-home bonus runs March 1 through December 31, 2026. Heat pump water heaters get a $1,150 mail-in rebate or an instant discount at participating retailers. Geothermal systems receive one-third of project cost up to $3,000. Low-income homeowners can also get $3,000 for one supplemental single-zone heat pump.",
+          text: "Efficiency Maine pays $1,000\u2013$3,000 per rebate-eligible outdoor unit for whole-home mini-split systems (lifetime cap $3,000\u2013$9,000 by income tier) and $3,000\u2013$9,000 lump sum for ducted whole-home systems. A $500 whole-home bonus ended December 31, 2026. Heat pump water heaters get a $1,150 mail-in rebate or an instant discount at participating retailers. Geothermal systems receive one-third of project cost up to $3,000. Low-income homeowners can also get $3,000 for one supplemental single-zone heat pump.",
         },
       },
       {
@@ -78,7 +78,7 @@ export default function EfficiencyMainePage() {
         name: "Can I stack Efficiency Maine rebates with HEAR?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Only if your home qualifies for HEAR, which in Maine is limited to mobile/manufactured homes and new affordable multifamily construction. For homeowners, HEAR funding arrives through the Mobile Home Initiative set-price package rather than as a stackable line item: income-eligible single-wide mobile homes can receive a $13,900 enhanced rebate on a fixed-price ducted system, with no $500 bonus and no standard per-unit rebates on top. There is no separate $8,000 HEAR rebate to stack on the standard Efficiency Maine rebates. Standard single-family homes cannot access HEAR rebates.",
+          text: "Only if your home qualifies for HEAR, which in Maine is limited to mobile/manufactured homes and new affordable multifamily construction. For homeowners, HEAR funding arrives through the Mobile Home Initiative set-price package rather than as a stackable line item: income-eligible single-wide mobile homes can receive a $13,900 enhanced rebate on a fixed-price ducted system, with no standard per-unit rebates on top. There is no separate $8,000 HEAR rebate to stack on the standard Efficiency Maine rebates. Standard single-family homes cannot access HEAR rebates.",
         },
       },
       {
@@ -115,8 +115,7 @@ export default function EfficiencyMainePage() {
             Efficiency Maine Trust is the state&apos;s independent efficiency program
             administrator, not a utility. It runs every statewide residential heat pump
             rebate in Maine &mdash; <strong>$1,000&ndash;$9,000</strong> per system depending
-            on income and system type, plus a <strong>$500</strong> whole-home bonus through
-            December 2026, <strong>$1,150</strong> for heat pump water heaters, and Green Bank
+            on income and system type, <strong>$1,150</strong> for heat pump water heaters, and Green Bank
             loans up to <strong>$25,000</strong>. This guide covers every Efficiency Maine
             heat pump incentive available in 2026, including whole-home rebates, the
             low-income supplemental rebate, water heaters, geothermal, and loans.
@@ -144,8 +143,8 @@ export default function EfficiencyMainePage() {
             </p>
             <p className="text-sm text-green-900">
               Efficiency Maine heat pump rebates are active and funded under Triennial
-              Plan VI. All income tiers are open, the $500 whole-home bonus runs through
-              December 31, 2026, and Green Bank loans are available. Program terms state
+              Plan VI. All income tiers are open, and Green Bank loans are
+              available. The $500 whole-home bonus ended December 31, 2026. Program terms state
               that incentives are subject to change or termination.
             </p>
           </div>
@@ -166,9 +165,9 @@ export default function EfficiencyMainePage() {
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Bonus + Water Heaters + Loans</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Water Heaters + Loans</p>
               <p className="text-sm text-green-900">
-                $500 whole-home bonus through Dec 2026. $1,150 heat pump water heater
+                $1,150 heat pump water heater
                 rebate (or instant retail discounts). Green Bank loans up to $25,000 &mdash;
                 1-year 0% APR ($500 origination fee) or 5.99%&ndash;7.99% fixed.
               </p>
@@ -176,8 +175,8 @@ export default function EfficiencyMainePage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
               <p className="text-sm text-green-900">
-                $3,500 (any income) to $9,500+ (low income).
-                Income-eligible single-wide mobile homes: $13,900 through the Mobile Home Initiative, with no $500 bonus.
+                Up to $3,000 (any income) or $9,000 (low income).
+                Income-eligible single-wide mobile homes: $13,900 through the Mobile Home Initiative.
               </p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
@@ -311,23 +310,27 @@ export default function EfficiencyMainePage() {
           </div>
           <p className="text-gray-700 leading-relaxed mb-6">
             Single-wide mobile homes may qualify for up to <strong>$13,900</strong> through
-            the Mobile Home Initiative; that amount is a limited-time offer for rebate claims
-            emailed or postmarked on or before December 31, 2026. Single-wide mobile homes in the Mobile
-            Home Initiative are not eligible for the $500 bonus below.
+            the Mobile Home Initiative; that amount is a limited-time offer. The program
+            page gave no end date when we checked on December 28, 2026, so confirm it before you sign.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
-            $500 Whole-Home Bonus (March&ndash;December 2026)
+            $500 Whole-Home Bonus (Ended)
           </h3>
-          <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-green-800 mb-1">✓ $500 Bonus Active Now</p>
-            <p className="text-sm text-green-900">
-              An additional <strong>$500 per housing unit</strong> for eligible whole-home
-              heat pump upgrades completed, and rebate claims emailed or postmarked, from
-              March 1 through December 31, 2026. Stacks on top of standard mini-split or
-              ducted rebates.
-            </p>
-          </div>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Efficiency Maine paid an extra $500 per housing unit for whole-home upgrades completed,
+            with claims emailed or postmarked, from March 1 through December 31, 2026. The standard
+            rebates above haven&apos;t changed.
+          </p>
+
+          <h3 className="text-lg font-semibold text-gray-900 mb-3">
+            New Rule for Newly Built Homes
+          </h3>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            For a newly built home, a heat pump upgrade completed on or after January 1, 2027 only qualifies if
+            the house has no furnace or boiler. If you&apos;re adding mini-splits to an existing home, you can still
+            keep one for emergency backup only.
+          </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">
             Low-Income Supplemental Heat Pump Rebate
@@ -468,11 +471,11 @@ export default function EfficiencyMainePage() {
             How Efficiency Maine Rebates Stack
           </h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Efficiency Maine rebates and the $500 whole-home bonus stack automatically at
-            point of sale. Maine&apos;s homeowner-facing HEAR funding does not stack with
+            Efficiency Maine&apos;s $500 whole-home bonus ended December 31, 2026, so it
+            isn&apos;t counted below. Maine&apos;s homeowner-facing HEAR funding does not stack with
             Efficiency Maine&apos;s standard rebates: it arrives through the Mobile Home
-            Initiative&apos;s set-price package, and participants receive neither the $500
-            bonus nor the standard per-unit rebates. Maine&apos;s other HEAR initiative
+            Initiative&apos;s set-price package, and participants don&apos;t receive
+            the standard per-unit rebates. Maine&apos;s other HEAR initiative
             funds new affordable multifamily construction, not homeowner retrofits.
             Total incentives cannot exceed project cost.
           </p>
@@ -481,25 +484,22 @@ export default function EfficiencyMainePage() {
               <p className="font-semibold text-gray-900 mb-2">Any Income &mdash; 3-Zone Mini-Split System</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Efficiency Maine rebate: $1,000/unit &times; 3 = $3,000</li>
-                <li>Whole-home bonus: $500</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,500</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$3,000</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Moderate Income &mdash; 3-Zone Mini-Split System</p>
               <ul className="text-sm text-gray-700 space-y-1">
                 <li>Efficiency Maine rebate: $2,000/unit &times; 3 = $6,000</li>
-                <li>Whole-home bonus: $500</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$6,500</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$6,000</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-2">Low Income &mdash; 3-Zone Mini-Split System</p>
               <ul className="text-sm text-green-900 space-y-1">
                 <li>Efficiency Maine rebate: $3,000/unit &times; 3 = $9,000</li>
-                <li>Whole-home bonus: $500</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,500 (single-family). Income-eligible single-wide mobile homes use the Mobile Home Initiative instead: a $13,900 set-price rebate, with no $500 bonus and no per-unit rebates.</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$9,000 (single-family). Income-eligible single-wide mobile homes use the Mobile Home Initiative instead: a $13,900 set-price rebate, with no per-unit rebates.</p>
             </div>
           </div>
           <div className="bg-gray-100 rounded-lg p-5">
@@ -507,8 +507,8 @@ export default function EfficiencyMainePage() {
             <p className="text-sm text-gray-700">
               A typical 3-zone mini-split system costs <strong>$12,000&ndash;$18,000</strong>{" "}
               installed. After Efficiency Maine rebates:{" "}
-              <strong>$8,500&ndash;$14,500 out of pocket</strong> (any income) to{" "}
-              <strong>$2,500&ndash;$8,500 out of pocket</strong> (low income). Green Bank
+              <strong>$9,000&ndash;$15,000 out of pocket</strong> (any income) to{" "}
+              <strong>$3,000&ndash;$9,000 out of pocket</strong> (low income). Green Bank
               loans up to $25,000 can spread the remainder &mdash; the 1-year 0% APR option
               carries a $500 origination fee; 5- and 10-year terms run 5.99%&ndash;7.99%.
             </p>
@@ -597,10 +597,10 @@ export default function EfficiencyMainePage() {
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
-              <p className="font-semibold text-gray-900">$500 Bonus Expiration</p>
+              <p className="font-semibold text-gray-900">$500 Bonus Ended</p>
               <p className="text-sm text-gray-600 mt-1">
-                The whole-home bonus requires projects completed and claims emailed or
-                postmarked by December 31, 2026. No announcement on renewal.
+                The $500 whole-home bonus ended December 31, 2026. Efficiency Maine&apos;s rebate
+                page didn&apos;t mention a new one when we checked on December 28, 2026.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">

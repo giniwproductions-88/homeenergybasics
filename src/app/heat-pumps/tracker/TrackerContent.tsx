@@ -163,7 +163,7 @@ export default function TrackerContent() {
             </button>
           </div>
           <p className="text-gray-700 leading-relaxed mb-4">
-            As of June 2026, <strong>{counts.open} U.S. states have active heat pump rebate programs</strong>, while <strong>{counts.limited} states only offer limited incentives</strong> through utilities or pending HEAR/HOMES programs.
+            Right now, <strong>{counts.open} U.S. states have active heat pump rebate programs</strong>, while <strong>{counts.limited} states only offer limited incentives</strong> through utilities or pending HEAR/HOMES programs.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
             <strong>&quot;Open&quot;</strong> means the state has active,
@@ -181,7 +181,7 @@ export default function TrackerContent() {
       <section className="py-12 bg-gray-50">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            Heat Pump Rebates by State (2026)
+            Heat Pump Rebates by State (2027)
           </h2>
 
           {/* Filter pills */}

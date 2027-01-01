@@ -273,7 +273,7 @@ export default function FloridaPage() {
         more={more}
       >
         <LinkList>
-          <li><Link href="/heat-pumps/rebates-by-state">Heat Pump Rebates by State (2026)</Link></li>
+          <li><Link href="/heat-pumps/rebates-by-state">Heat Pump Rebates by State (2027)</Link></li>
           <li><Link href="/heat-pumps">Heat Pumps overview</Link></li>
           <li><Link href="/heat-pumps/cost">Heat pump cost guide</Link></li>
           <li><Link href="/battery">Guide to home batteries in 2026</Link></li>

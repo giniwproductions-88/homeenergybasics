@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   title:
     "Arkansas Heat Pump Rebates 2026: SWEPCO Pays $250\u2013$600 a Ton | Home Energy Basics",
   description:
-    "SWEPCO pays $250\u2013$600 a ton for heat pumps. OG&E\u2019s Arkansas rebates are closed until 2027. Federal tax credits ended. Here\u2019s every Arkansas heat pump incentive in 2026.",
+    "SWEPCO paid $250\u2013$600 a ton for heat pumps in 2026. OG&E said its closed Arkansas rebates would return in 2027. Federal tax credits ended. Here\u2019s every Arkansas heat pump incentive in 2026.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ar",
   },
   openGraph: {
     title: "Arkansas Heat Pump Rebates 2026",
     description:
-      "SWEPCO pays $250\u2013$600 a ton for heat pumps, and OG&E\u2019s Arkansas rebates are closed until 2027 \u2014 the complete guide to Arkansas heat pump incentives after federal credits expired.",
+      "SWEPCO paid $250\u2013$600 a ton for heat pumps in 2026, and OG&E said its closed Arkansas rebates would return in 2027 \u2014 the complete guide to Arkansas heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/ar",
     type: "article",
     publishedTime: "2026-03-24T20:56:38-05:00",
@@ -48,7 +48,7 @@ export default function ArkansasPage() {
         name: "What heat pump rebates are available in Arkansas in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Arkansas heat pump rebates come from your electric utility. SWEPCO offers $250\u2013$600 per ton in northwest and western Arkansas and advertises up to $2,500. OG\u0026E, which serves the Fort Smith area, says all its Arkansas rebates are closed and will return in 2027. Entergy Arkansas does not offer a central heat pump rebate but provides $500 for heat pump water heaters. Federal tax credits (25C/25D) expired December 31, 2025. The state\u2019s $105 million in IRA-funded HEAR/HOMES rebates have not launched yet.",
+          text: "Arkansas heat pump rebates come from your electric utility. SWEPCO offers $250\u2013$600 per ton in northwest and western Arkansas and advertises up to $2,500. OG\u0026E, which serves the Fort Smith area, had closed all its Arkansas rebates when we checked on December 28, 2026, and said they would return in 2027. SWEPCO\u2019s amounts are for 2026. Entergy Arkansas does not offer a central heat pump rebate but provides $500 for heat pump water heaters. Federal tax credits (25C/25D) expired December 31, 2025. The state\u2019s $105 million in IRA-funded HEAR/HOMES rebates have not launched yet.",
         },
       },
       {
@@ -104,7 +104,7 @@ export default function ArkansasPage() {
             Arkansas Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Arkansas heat pump incentives in 2026 are limited to utility rebates. SWEPCO pays <strong>$250&ndash;$600 a ton</strong> for qualifying systems. OG&amp;E&apos;s Arkansas rebates are <strong>closed until 2027</strong>, and Entergy Arkansas &mdash; the state&apos;s largest utility &mdash; has no central heat pump rebate. The state&apos;s <strong>$105 million</strong> in IRA-funded HEAR/HOMES rebates have not launched yet. This guide covers all major Arkansas heat pump incentives available in 2026, including SWEPCO, OG&amp;E, Entergy, cooperative programs, and the pending IRA rebates. Here&apos;s what&apos;s actually available.
+            Arkansas heat pump incentives in 2026 are limited to utility rebates. SWEPCO pays <strong>$250&ndash;$600 a ton</strong> for qualifying systems. These are 2026 amounts, so ask for 2027 before you sign. OG&amp;E&apos;s Arkansas rebates were <strong>closed</strong> when we checked on December 28, 2026, and it said they would return in 2027. Entergy Arkansas &mdash; the state&apos;s largest utility &mdash; has no central heat pump rebate. The state&apos;s <strong>$105 million</strong> in IRA-funded HEAR/HOMES rebates have not launched yet. This guide covers all major Arkansas heat pump incentives available in 2026, including SWEPCO, OG&amp;E, Entergy, cooperative programs, and the pending IRA rebates. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {arIncentive.lastUpdated === arIncentive.lastVerified ? (
@@ -133,11 +133,11 @@ export default function ArkansasPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ SWEPCO utility rebates</p>
-              <p className="text-sm text-green-900"><strong>$250&ndash;$500/ton</strong> for qualifying heat pumps or <strong>$600/ton</strong> for electric resistance conversions. $1,150 for heat pump water heaters. SWEPCO advertises up to $2,500.</p>
+              <p className="text-sm text-green-900"><strong>$250&ndash;$500/ton</strong> for qualifying heat pumps or <strong>$600/ton</strong> for electric resistance conversions. $1,150 for heat pump water heaters. SWEPCO advertises up to $2,500. These are 2026 amounts.</p>
             </div>
-            <div className="bg-red-50 border border-red-200 rounded-lg p-5">
-              <p className="font-semibold text-red-800 mb-1">✗ OG&amp;E rebates closed until 2027</p>
-              <p className="text-sm text-red-900">OG&amp;E says all its Arkansas rebates are closed and will return in 2027. It serves the Fort Smith area.</p>
+            <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
+              <p className="font-semibold text-amber-800 mb-1">⚠ OG&amp;E: ask if it has reopened</p>
+              <p className="text-sm text-amber-900">All its Arkansas rebates were closed when we checked on December 28, 2026. OG&amp;E said they would return in 2027. It serves the Fort Smith area.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Potential savings</p>
@@ -332,7 +332,7 @@ export default function ArkansasPage() {
           {/* OG&E */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">OG&amp;E (Fort Smith Area)</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Oklahoma Gas &amp; Electric serves western Arkansas including Fort Smith. Its website says <strong>all Arkansas rebates are closed and will return in 2027</strong>. Before you buy, ask OG&amp;E what it will pay in 2027 and whether a system installed now could qualify. Income-qualified weatherization services (free caulking, sealing, insulation) are available through their partner Skyline Energy Solutions.
+            Oklahoma Gas &amp; Electric serves western Arkansas including Fort Smith. When we checked on December 28, 2026, its website said <strong>all Arkansas rebates were closed and would return in 2027</strong>. Before you buy, ask OG&amp;E whether they&apos;ve reopened and what they pay. Income-qualified weatherization services (free caulking, sealing, insulation) are available through their partner Skyline Energy Solutions.
           </p>
 
           {/* Entergy */}
@@ -389,7 +389,7 @@ export default function ArkansasPage() {
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
             <p className="font-semibold text-blue-800 mb-1">Your utility territory determines your rebate</p>
-            <p className="text-sm text-blue-900">SWEPCO pays $250&ndash;$600 a ton. Entergy pays $0 for central heat pumps, and OG&amp;E is closed until 2027. Check your electric bill to confirm your utility before planning.</p>
+            <p className="text-sm text-blue-900">SWEPCO pays $250&ndash;$600 a ton. Entergy pays $0 for central heat pumps, and OG&amp;E had closed its rebates until 2027. Check your electric bill to confirm your utility before planning.</p>
           </div>
         </div>
       </section>
@@ -434,7 +434,7 @@ export default function ArkansasPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, SWEPCO customers can expect to pay about <strong>$9,500 to $17,250 out of pocket</strong>. If you qualify for HEAR when it launches, that could drop to about <strong>$1,500 to $10,000</strong> depending on income and utility territory. Entergy and OG&amp;E customers have no central heat pump rebate right now, so plan for the full cost.</p>
+            <p className="text-sm text-gray-700">A typical ducted heat pump system in Arkansas costs $12,000&ndash;$18,000 installed. Today, SWEPCO customers can expect to pay about <strong>$9,500 to $17,250 out of pocket</strong>. If you qualify for HEAR when it launches, that could drop to about <strong>$1,500 to $10,000</strong> depending on income and utility territory. Entergy customers have no central heat pump rebate, and OG&amp;E customers should ask whether theirs has reopened. Until then, plan for the full cost.</p>
           </div>
 
           <p className="text-sm text-gray-700 mt-4">
@@ -641,7 +641,7 @@ export default function ArkansasPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-6 text-center">

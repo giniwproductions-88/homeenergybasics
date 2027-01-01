@@ -48,7 +48,7 @@ export default function MichiganPage() {
         name: "What heat pump rebates are available in Michigan in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Right now, utility rebates. DTE Energy offers $150\u2013$1,200, Consumers Energy offers $300\u2013$350, and Lansing BWL offers $200\u2013$600. Traverse City Light & Power pays up to $3,000 per heat pump system through December 31, 2026. The state\u2019s MiHER program, which offered up to $8,000 for a heat pump, stopped taking new home applications at 5 PM on December 22, 2026. The state expects to reopen it in spring or early summer 2027. The federal Section 25C tax credit expired December 31, 2025.",
+          text: "Right now, utility rebates. In 2026, DTE Energy paid $150\u2013$1,200, Consumers Energy $300\u2013$350, and Lansing BWL $200\u2013$600. Traverse City Light & Power paid up to $3,000 per heat pump system. Ask your utility for its 2027 amounts before you buy. The state\u2019s MiHER program, which offered up to $8,000 for a heat pump, stopped taking new home applications at 5 PM on December 22, 2026. The state expects to reopen it in spring or early summer 2027. The federal Section 25C tax credit expired December 31, 2025.",
         },
       },
       {
@@ -56,7 +56,7 @@ export default function MichiganPage() {
         name: "Is the Michigan MiHER program still open?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "No, not for new home applications. MiHER stopped taking them at 5 PM on December 22, 2026, and the state expects to reopen in spring or early summer 2027. If you already applied, send all your income papers by December 31, 2026. The program\u2019s help center says applications not approved by then will be closed, and you can reapply after it reopens. The state\u2019s own questions page says they\u2019ll be held instead, so call 855-510-7080 to ask. If your income is already approved, your contractor can send in a project proposal through January 6, 2027, but don\u2019t start work until the program approves it. Approved projects are still supported.",
+          text: "No, not for new home applications. MiHER stopped taking them at 5 PM on December 22, 2026, and the state expects to reopen in spring or early summer 2027. If you applied before then, your income papers were due December 31, 2026. The program\u2019s help center says applications not approved by that date will be closed, and you can reapply after it reopens. The state\u2019s own questions page says they\u2019ll be held instead, so call 855-510-7080 to ask. If your income is already approved, your contractor can send in a project proposal through January 6, 2027, but don\u2019t start work until the program approves it. Approved projects are still supported.",
         },
       },
       {
@@ -115,8 +115,8 @@ export default function MichiganPage() {
             Federal tax credits are gone, and Michigan&apos;s MiHER program stopped taking
             new home applications on <strong>December 22, 2026</strong>. The state expects to
             reopen it in spring or early summer 2027. If you already applied, you have
-            deadlines coming up, starting December 31.
-            Utility rebates pay <strong>$150–$1,200</strong> from DTE and Consumers
+            deadlines coming up, starting January 6.
+            In 2026, utility rebates paid <strong>$150–$1,200</strong> from DTE and Consumers
             Energy. This guide covers all major Michigan heat pump incentives available
             in 2026, including MiHER HEAR and HOMES, utility rebates from DTE, Consumers
             Energy, TCLP, and BWL, plus Ann Arbor&apos;s A2ZERO program. Here&apos;s
@@ -151,8 +151,8 @@ export default function MichiganPage() {
               <p className="font-semibold text-red-800 mb-1">✗ MiHER: Paused for New Home Applications</p>
               <p className="text-sm text-red-900">
                 No new home applications since 5 PM on <strong>December 22, 2026</strong>. The
-                state expects to reopen in spring or early summer 2027. Already applied? Send
-                all income papers by <strong>December 31, 2026</strong>. If your income
+                state expects to reopen in spring or early summer 2027. Income papers
+                were due <strong>December 31, 2026</strong>. If your income
                 is already approved, your contractor can send a project proposal through{" "}
                 <strong>January 6, 2027</strong>. Don&apos;t start
                 work before you&apos;re approved.
@@ -161,9 +161,9 @@ export default function MichiganPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Utility Rebates</p>
               <p className="text-sm text-green-900">
-                DTE Energy up to <strong>$1,200</strong>. Consumers Energy <strong>$300–$350</strong>.
-                BWL up to <strong>$600</strong>. TCLP in Traverse City pays up
-                to <strong>$3,000</strong> per system through December 31, 2026. Ann Arbor
+                These are 2026 amounts, so ask for 2027. DTE Energy up to <strong>$1,200</strong>.
+                Consumers Energy <strong>$300–$350</strong>. BWL up to <strong>$600</strong>. TCLP in
+                Traverse City paid up to <strong>$3,000</strong> per system. Ann Arbor
                 A2ZERO&apos;s <strong>$4,000–$5,500</strong> belongs to a 2025–26 program year that
                 ended June 30, 2026 — a new schedule was pending as of July 2026.
               </p>
@@ -173,7 +173,7 @@ export default function MichiganPage() {
               <p className="text-sm text-green-900">
                 For a new project today, utility rebates only: <strong>$150–$1,200</strong> from
                 DTE or Consumers Energy, and only when replacing existing electric heat. TCLP
-                pays up to $3,000 through December 31, 2026. If MiHER already approved your
+                paid up to $3,000 in 2026. If MiHER already approved your
                 project, HEAR (up to $8,000) plus DTE ($1,200) could reach ~$9,200.
               </p>
             </div>
@@ -251,7 +251,7 @@ export default function MichiganPage() {
                 that in spring or early summer 2027.
               </li>
               <li>
-                <strong>Already applied:</strong> send all required income papers by December 31,
+                <strong>Applied before the pause:</strong> your income papers were due December 31,
                 2026. The program&apos;s help center says applications not approved by then will be
                 closed, and you can reapply after it reopens. The state&apos;s own questions
                 page says they&apos;ll be held until the program reopens instead. Call 855-510-7080
@@ -440,11 +440,11 @@ export default function MichiganPage() {
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-            <p className="font-semibold text-blue-800 mb-1">Traverse City Pays Up to $3,000 per Heat Pump System</p>
+            <p className="font-semibold text-blue-800 mb-1">Traverse City Paid Up to $3,000 per Heat Pump System in 2026</p>
             <p className="text-sm text-blue-900">
-              TCLP&apos;s 2026 program pays up to <strong>$3,000</strong> per cold-climate
+              TCLP&apos;s 2026 program paid up to <strong>$3,000</strong> per cold-climate
               heat pump system — far more than DTE&apos;s $1,200 or Consumers Energy&apos;s $350.
-              It runs January 1 to December 31, 2026. Confirm current amounts at 231-922-4940
+              It ended December 31, 2026. Ask about 2027 amounts at 231-922-4940
               before purchase. TCLP also offers on-bill financing ($5,000–$30,000 at 3%
               for up to 10 years).
             </p>
@@ -518,7 +518,7 @@ export default function MichiganPage() {
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-6">
-            2026 program covers installs January 1 – December 31, 2026, first-come,
+            The 2026 program covered installs January 1 – December 31, 2026, first-come,
             first-served while funds last. Does not differentiate between cold-climate
             and standard ASHPs. Eligibility is narrow: the ducted ASHP and ground-source
             rebates require replacement of an existing heat pump; the mini-split rebate
@@ -527,7 +527,7 @@ export default function MichiganPage() {
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Traverse City Light &amp; Power (TCLP)</h3>
-          <p className="text-sm text-gray-500 mb-4">Traverse City area: open through December 31, 2026</p>
+          <p className="text-sm text-gray-500 mb-4">Traverse City area: 2026 amounts, ended December 31, 2026</p>
           <div className="overflow-x-auto mb-6">
             <table className="min-w-full text-sm">
               <thead>
@@ -561,7 +561,7 @@ export default function MichiganPage() {
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-6">
-            These amounts are from TCLP&apos;s 2026 list, which runs January 1 to December 31,
+            These amounts are from TCLP&apos;s 2026 list, which ran January 1 to December 31,
             2026. Rebates are first come, first served, for TCLP customers only, and can&apos;t be
             more than the purchase price. TCLP must get your application within 6 months of
             purchase. The panel rebate requires an EV charger or 240V appliance. TCLP hadn&apos;t
@@ -595,7 +595,7 @@ export default function MichiganPage() {
             </table>
           </div>
           <p className="text-sm text-gray-500 mb-6">
-            Program runs January–December 2026. Administered by Michigan Energy Options.
+            These are 2026 amounts, for January–December 2026. Administered by Michigan Energy Options.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Other Michigan Utilities</h3>
@@ -758,7 +758,7 @@ export default function MichiganPage() {
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Heat Pumps in Michigan</p>
             <p className="text-sm text-green-900">
-              DTE electric customers replacing electric heat, who can get up to $1,200. Households whose MiHER project is already approved. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens. TCLP customers in Traverse City, who can get up to $3,000 per system through December 31, 2026. Low-income households who may qualify for WAP. If you can wait, MiHER is expected to reopen in spring or early summer 2027.
+              DTE electric customers replacing electric heat, who can get up to $1,200. Households whose MiHER project is already approved. Homeowners switching from propane or fuel oil in rural and northern Michigan (largest operating cost savings). Ann Arbor residents, once A2ZERO&apos;s next program year opens. TCLP customers in Traverse City, if its 2027 list is like 2026&apos;s, which paid up to $3,000 per system. Low-income households who may qualify for WAP. If you can wait, MiHER is expected to reopen in spring or early summer 2027.
             </p>
           </div>
         </div>
@@ -827,7 +827,7 @@ export default function MichiganPage() {
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
               <div>
                 <p className="font-semibold text-gray-900">Check where you stand with MiHER</p>
-                <p className="text-sm text-gray-700">MiHER isn&apos;t taking new home applications. The state expects to reopen in spring or early summer 2027. If you applied before 5 PM on December 22, 2026, send all your income papers by December 31, 2026. HEAR requires ≤150% AMI, with enhanced rebates at ≤80% AMI.</p>
+                <p className="text-sm text-gray-700">MiHER isn&apos;t taking new home applications. The state expects to reopen in spring or early summer 2027. If you applied before 5 PM on December 22, 2026, your income papers were due December 31, 2026. HEAR requires ≤150% AMI, with enhanced rebates at ≤80% AMI.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -874,7 +874,7 @@ export default function MichiganPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">TCLP and A2ZERO New Program Years</p>
-              <p className="text-sm text-gray-600 mt-1">TCLP&apos;s 2026 list runs through December 31, 2026. TCLP hadn&apos;t posted a 2027 list as of December 24, 2026. Ann Arbor&apos;s A2ZERO rebates ran on a program year that ended June 30, 2026. Ann Arbor has said it plans to offer rebates in future years under the Community Climate Action Millage. New schedules for either could raise or change the amounts on this page.</p>
+              <p className="text-sm text-gray-600 mt-1">TCLP&apos;s 2026 list ended December 31, 2026. TCLP hadn&apos;t posted a 2027 list as of December 24, 2026. Ann Arbor&apos;s A2ZERO rebates ran on a program year that ended June 30, 2026. Ann Arbor has said it plans to offer rebates in future years under the Community Climate Action Millage. New schedules for either could raise or change the amounts on this page.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Utility Gas-to-Electric Policy</p>
@@ -955,7 +955,7 @@ export default function MichiganPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
       <div className="mt-6 text-center">

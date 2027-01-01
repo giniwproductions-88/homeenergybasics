@@ -467,13 +467,13 @@ export default function IndianaPage() {
           {/* Rural co-ops */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Indiana rural electric cooperatives</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Many Indiana REMCs offer standardized heat pump rebates coordinated through Hoosier Energy and Wabash Valley Power Alliance. Confirmed active for 2026 at cooperatives including South Central Indiana REMC, WIN Energy REMC, Harrison REMC, and Southern Indiana Power. Common rebate amounts: <strong>$300&ndash;$500</strong> for ducted air-source heat pumps, <strong>$300&ndash;$500</strong> for mini-splits (SEER2 &ge; 17.3), <strong>$2,000</strong> for geothermal, and <strong>$500</strong> for heat pump water heaters (UEF &ge; 0.90). Harrison REMC offers an additional <strong>$200 dual-fuel bonus</strong>. Applications are due by December 15, 2026.
+            Many Indiana REMCs offer standardized heat pump rebates coordinated through Hoosier Energy and Wabash Valley Power Alliance. Offered in 2026 at cooperatives including South Central Indiana REMC, WIN Energy REMC, Harrison REMC, and Southern Indiana Power. Common rebate amounts: <strong>$300&ndash;$500</strong> for ducted air-source heat pumps, <strong>$300&ndash;$500</strong> for mini-splits (SEER2 &ge; 17.3), <strong>$2,000</strong> for geothermal, and <strong>$500</strong> for heat pump water heaters (UEF &ge; 0.90). Harrison REMC offers an additional <strong>$200 dual-fuel bonus</strong>. Applications for 2026 were due by December 15, 2026, so ask your co-op for its 2027 amounts. <a href="https://www.sciremc.com/rebates" target="_blank" rel="noopener noreferrer" className="text-brand-600 hover:underline">South Central Indiana REMC</a> has already posted its 2027 rebates.
           </p>
 
           {/* Bloomington local note */}
           <h3 className="text-lg font-semibold text-gray-900 mb-3">City of Bloomington &mdash; Green Home Improvement Program</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The Bloomington Green Home Improvement Program (BGHIP) provides rebates equal to <strong>25% of project cost</strong> (up to category-specific maximums) for heat pumps, heat pump water heaters, insulation, solar, and other efficiency upgrades. Income-qualified households receive higher percentages. BGHIP explicitly allows stacking with Indiana Energy Saver rebates and utility rebates, provided the combined total does not exceed project cost. No other Indiana city currently operates a comparable program.
+            Bloomington&apos;s 2026 program closed in September. When we checked on December 28, 2026, the city said applications would <strong>reopen in January 2027</strong>, only for work installed in 2027, and that its rules may change. Call 812-349-3418 before you sign a contract. In 2026 it paid <strong>25% of the project cost, up to $2,500</strong> for a heat pump and $1,000 for a heat pump water heater. Homes at or below 80% of the area median income got 40%, up to $4,000 and $1,600. You have to own and live in a home inside the city limits. It can be combined with Indiana Energy Saver and utility rebates, as long as the total isn&apos;t more than the project cost.
           </p>
         </div>
       </section>
@@ -812,7 +812,7 @@ export default function IndianaPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-6 text-center">

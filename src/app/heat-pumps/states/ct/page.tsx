@@ -33,7 +33,7 @@ const faqJsonLd = {
       name: "What heat pump rebates are available in Connecticut in 2026?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Energize CT offers $250 per ton (standard) or $1,500 per ton (Energy Optimization tier for fuel-switching) for qualifying air-source heat pumps, up to $10,000 per home. As of September 1, 2026, all qualifying Energy Optimization installations receive $1,500 per ton; before that date the rate was $1,000 per ton, with $1,500 available only to verified electric-resistance replacements and income-verified households. Heat pump water heaters receive a $900 instant discount. A new Smart-E Loan special offer provides 1.99% APR financing on 5-year terms, extended through March 31, 2027 (the prior 0.99% offer ended July 31). Federal tax credits (25C/25D) expired December 31, 2025. HEAR rebates (~$49.7 million allocated) have not launched in Connecticut.",
+        text: "Energize CT offers $250 per ton (standard) or $1,500 per ton (Energy Optimization tier for fuel-switching) for qualifying air-source heat pumps, up to $10,000 per home. As of September 1, 2026, all qualifying Energy Optimization installations receive $1,500 per ton; before that date the rate was $1,000 per ton, with $1,500 available only to verified electric-resistance replacements and income-verified households. Heat pump water heaters receive a $900 instant discount. These are 2026 amounts. Energize CT had not posted 2027 amounts when we checked on December 28, 2026. A Smart-E Loan special offer provides 1.99% APR financing on 5-year terms and has been extended through March 31, 2027. Federal tax credits (25C/25D) expired December 31, 2025. HEAR rebates (~$49.7 million allocated) have not launched in Connecticut.",
       },
     },
     {
@@ -104,7 +104,7 @@ export default function ConnecticutPage() {
             Connecticut Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Energize CT rebates of <strong>$250&ndash;$1,500 per ton</strong> are the primary heat pump incentive in Connecticut for 2026. A new Smart-E Loan special offer provides <strong>1.99% APR</strong> financing on 5-year terms through March 31, 2027. Federal tax credits ended December 31, 2025. Connecticut&apos;s <strong>$49.7 million</strong> in HEAR funding has not launched. This guide covers all major Connecticut heat pump incentives available in 2026, including Energize CT rebates, the Smart-E Loan, HES-IE income-eligible programs, and HEAR status. Here&apos;s what&apos;s actually available.
+            Energize CT rebates of <strong>$250&ndash;$1,500 per ton</strong> were the primary heat pump incentive in Connecticut in 2026. The 2027 amounts weren&apos;t posted when we checked on December 28, 2026, so confirm yours before you sign. A Smart-E Loan special offer provides <strong>1.99% APR</strong> financing on 5-year terms through March 31, 2027. Federal tax credits ended December 31, 2025. Connecticut&apos;s <strong>$49.7 million</strong> in HEAR funding has not launched. This guide covers all major Connecticut heat pump incentives available in 2026, including Energize CT rebates, the Smart-E Loan, HES-IE income-eligible programs, and HEAR status. Here&apos;s what&apos;s actually available.
           </p>
           <p className="text-sm text-gray-500">
             {ctIncentive.lastUpdated === ctIncentive.lastVerified ? (
@@ -140,7 +140,7 @@ export default function ConnecticutPage() {
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Smart-E Loan: 1.99% APR financing</p>
               <p className="text-sm text-green-900">
-                1.99% on 5-year terms up to $25,000 through CT Green Bank. Requires an approved Energize CT rebate. The offer runs through March 31, 2027 (replaces the 0.99% offer that ended July 31).
+                1.99% on 5-year terms up to $25,000 through CT Green Bank. Requires an approved Energize CT rebate. The offer has been extended through March 31, 2027.
               </p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
@@ -245,7 +245,7 @@ export default function ConnecticutPage() {
         <div className="container-narrow">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Energize CT rebates &mdash; the primary path in 2026</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            Energize CT is funded through a charge on customer energy bills and provides heat pump rebates to residential electric customers of <strong>Eversource</strong> and <strong>United Illuminating (UI)</strong>. Two rates are available, based on how completely you replace your existing heating system. Income and existing heat type no longer affect the rate; they did between April 1 and August 31, 2026.
+            Energize CT is funded through a charge on customer energy bills and provides heat pump rebates to residential electric customers of <strong>Eversource</strong> and <strong>United Illuminating (UI)</strong>. Two rates applied in 2026, based on how completely you replace your existing heating system. Income and existing heat type no longer affect the rate; they did between April 1 and August 31, 2026.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Air-source heat pump rebates</h3>
@@ -254,7 +254,7 @@ export default function ConnecticutPage() {
               <thead>
                 <tr className="bg-gray-100">
                   <th className="text-left p-3 font-semibold">Tier</th>
-                  <th className="text-left p-3 font-semibold">Rebate</th>
+                  <th className="text-left p-3 font-semibold">Rebate (2026)</th>
                   <th className="text-left p-3 font-semibold">Max per home</th>
                   <th className="text-left p-3 font-semibold">Qualifying scenario</th>
                 </tr>
@@ -310,7 +310,7 @@ export default function ConnecticutPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Smart-E Loan financing</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The Connecticut Green Bank launched a new Smart-E special heat pump offer on August 1, 2026, and has extended it <strong>through March 31, 2027</strong>: <strong>1.99% APR</strong> on 5-year terms up to <strong>$25,000</strong>. The prior 0.99% offer ended July 31, 2026, and its 7-year and 2.99% 10-year tiers were not renewed &mdash; standard Smart-E rates (6.99% on 5&ndash;10 year terms as of August 2026) apply to longer terms. The overall Smart-E cap remains $50,000 (amounts above the special-offer limit, or loans that include non-heat-pump measures, carry a blended rate), with no money down and no prepayment penalty. Must be an Eversource or United Illuminating (Avangrid) customer using an HPIN contractor, with an approved Energize CT heat pump rebate. Heat pump water heaters are also eligible for the special rate.
+            The Connecticut Green Bank has extended its Smart-E special heat pump offer through <strong>March 31, 2027</strong>: <strong>1.99% APR</strong> on 5-year terms up to <strong>$25,000</strong>. The prior 0.99% offer ended July 31, 2026, and its 7-year and 2.99% 10-year tiers were not renewed &mdash; standard Smart-E rates (6.99% on 5&ndash;10 year terms as of August 2026) apply to longer terms. The overall Smart-E cap remains $50,000 (amounts above the special-offer limit, or loans that include non-heat-pump measures, carry a blended rate), with no money down and no prepayment penalty. Must be an Eversource or United Illuminating (Avangrid) customer using an HPIN contractor, with an approved Energize CT heat pump rebate. Heat pump water heaters are also eligible for the special rate.
           </p>
 
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5">
@@ -464,8 +464,8 @@ export default function ConnecticutPage() {
             <div className="flex gap-4">
               <div className="flex-shrink-0 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
               <div>
-                <p className="font-semibold text-gray-900">Install within the 2026 program window</p>
-                <p className="text-sm text-gray-700">Your HPIN contractor installs the system. Installations must be completed between January 1 and December 31, 2026. If you pre-verified, that approval expires 60 days from its date or at year end, whichever comes first. If targeting Energy Optimization, make sure the full or partial displacement requirement is met &mdash; five inspection outcomes drop the claim to $250/ton.</p>
+                <p className="font-semibold text-gray-900">Confirm the 2027 rebate, then install</p>
+                <p className="text-sm text-gray-700">The 2026 rebates covered installations completed between January 1 and December 31, 2026. For a later installation, check the 2027 amount and dates at energizect.com before you sign. Your HPIN contractor installs the system. If you pre-verified, that approval expires 60 days from its date or at year end, whichever comes first. If targeting Energy Optimization, make sure the full or partial displacement requirement is met &mdash; five inspection outcomes drop the claim to $250/ton.</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -493,7 +493,7 @@ export default function ConnecticutPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Smart-E Loan special-offer window</p>
               <p className="text-sm text-gray-600 mt-1">
-                The current 1.99% special offer has been extended through March 31, 2027. The prior 0.99% offer expired July 31 and the rate stepped up between offers &mdash; don&apos;t assume a rate you saw earlier is still available. Rebate approval is required to qualify, so allow time for that process if you plan to finance.
+                The current 1.99% special offer has been extended through March 31, 2027. The prior 0.99% offer expired July 31, 2026, and the rate stepped up between offers &mdash; don&apos;t assume a rate you saw earlier is still available. Rebate approval is required to qualify, so allow time for that process if you plan to finance.
               </p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -583,7 +583,7 @@ export default function ConnecticutPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
           <div className="mt-6 text-center">

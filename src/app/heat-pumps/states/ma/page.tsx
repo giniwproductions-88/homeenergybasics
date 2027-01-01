@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Massachusetts Heat Pump Rebates 2026: Up to $8,500 + Mass Save HEAT Loan | Home Energy Basics",
+    "Massachusetts Heat Pump Rebates 2027: Up to $7,500 + Mass Save HEAT Loan | Home Energy Basics",
   description:
-    "Mass Save offers up to $8,500 for heat pumps. Income-qualified up to $25,000. Federal tax credits ended. Here's every Massachusetts heat pump incentive in 2026.",
+    "Mass Save pays up to $7,500 for heat pumps installed in 2027, and more for lower incomes. Federal tax credits ended. See the amounts and rules.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/ma",
   },
   openGraph: {
-    title: "Massachusetts Heat Pump Rebates 2026",
+    title: "Massachusetts Heat Pump Rebates 2027",
     description:
-      "Mass Save rebates up to $8,500 ($25,000 income-qualified), 0% HEAT Loan, seasonal electric rate — the complete guide to Massachusetts heat pump incentives after federal credits expired.",
+      "Mass Save rebates up to $7,500 (more for lower incomes), 0% HEAT Loan, seasonal electric rate — the complete guide to Massachusetts heat pump incentives after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/ma",
     type: "article",
     publishedTime: "2026-03-18T00:11:03-05:00",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Massachusetts Heat Pump Rebates & Incentives (2026)",
+  headline: "Massachusetts Heat Pump Rebates & Incentives (2027)",
   datePublished: "2026-03-18T00:11:03-05:00",
   dateModified: `${incentives.MA.lastUpdated}T00:00:00Z`,
   author: { "@type": "Organization", name: "Home Energy Basics", url: "https://homeenergybasics.com" },
@@ -45,10 +45,10 @@ export default function MassachusettsPage() {
     mainEntity: [
       {
         "@type": "Question",
-        name: "What heat pump rebates are available in Massachusetts in 2026?",
+        name: "What heat pump rebates are available in Massachusetts in 2027?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Mass Save offers up to $8,500 for whole-home air-source heat pump installations ($2,650 per ton), up to $13,500 for ground-source systems, and $750 for heat pump water heaters. Income-qualified households can receive up to $16,000–$25,000 (pre-existing heat must be oil, propane, or electric resistance), and the lowest-income households may qualify for no-cost installation. Federal tax credits (25C/25D) ended December 31, 2025.",
+          text: "For systems installed in 2027, Mass Save pays $2,350 per ton, up to $7,500, for a whole-home air-source heat pump, and $12,000 for a whole-home ground-source system. Heat pump water heaters got $750 in 2026. Income-qualified households could get up to $16,000–$25,000 in 2026 (pre-existing heat must be oil, propane, or electric resistance), and the lowest-income households may qualify for no-cost installation. Mass Save had not posted 2027 amounts for those when we checked on December 28, 2026. Federal tax credits (25C/25D) ended December 31, 2025.",
         },
       },
       {
@@ -77,7 +77,7 @@ export default function MassachusettsPage() {
       },
       {
         "@type": "Question",
-        name: "Are R-410A heat pumps eligible for Mass Save rebates in 2026?",
+        name: "Are R-410A heat pumps eligible for Mass Save rebates?",
         acceptedAnswer: {
           "@type": "Answer",
           text: "No. As of January 1, 2026, R-410A refrigerant systems are no longer eligible for Mass Save heat pump rebates. Only systems using next-generation refrigerants (R-32 or R-454B) qualify. All eligible systems must also be ENERGY STAR Cold Climate certified and appear on the Mass Save Qualified Products List.",
@@ -101,15 +101,15 @@ export default function MassachusettsPage() {
             {" "}/ Massachusetts
           </nav>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Massachusetts Heat Pump Rebates &amp; Incentives (2026)
+            Massachusetts Heat Pump Rebates &amp; Incentives (2027)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            There are <strong>no federal heat pump tax credits in 2026</strong>.
+            There are <strong>no federal heat pump tax credits in 2027</strong>.
             Massachusetts homeowners now rely on <strong>Mass Save rebates</strong> — up
-            to <strong>$8,500</strong> for whole-home installations, or up
-            to <strong>$25,000</strong> for income-qualified households, plus 0% financing
+            to <strong>$7,500</strong> for whole-home installations in 2027, or up
+            to <strong>$25,000</strong> for income-qualified households (2026 amount), plus 0% financing
             and a seasonal electric rate discount worth ~$540 per winter. This guide covers
-            all major Massachusetts heat pump incentives available in 2026, including Mass
+            all major Massachusetts heat pump incentives available in 2027, including Mass
             Save, HEAR, HOMES, and utility-specific programs. Here&apos;s what&apos;s
             actually available.
           </p>
@@ -139,16 +139,16 @@ export default function MassachusettsPage() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Short Version</h2>
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-1">✓ Mass Save rebates — up to $8,500</p>
-              <p className="text-sm text-green-900">Whole-home air-source heat pumps at $2,650/ton. Ground-source up to $13,500. HPWH $750 instant. R-32 or R-454B refrigerant required — R-410A no longer eligible.</p>
+              <p className="font-semibold text-green-800 mb-1">✓ Mass Save rebates — up to $7,500</p>
+              <p className="text-sm text-green-900">Whole-home air-source heat pumps at $2,350/ton for systems installed in 2027. Whole-home ground-source $12,000. HPWH $750 instant (2026 amount). R-32 or R-454B refrigerant required — R-410A no longer eligible.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Income-qualified — up to $25,000</p>
-              <p className="text-sm text-green-900">Two income bands (household of four, 2025&ndash;26 season): up to $99,573 qualifies for no-cost turnkey installation; $99,574&ndash;$132,764 qualifies for enhanced rebates ($16,000 ASHP / $25,000 GSHP). Pre-existing heat must be oil, propane, or electric resistance.</p>
+              <p className="text-sm text-green-900">Two income bands (household of four, 2026&ndash;27 season; limits vary by area): up to $103,049 qualifies for no-cost turnkey installation; $103,050&ndash;$137,399 qualifies for enhanced rebates (2026 amounts: up to $16,000 ASHP / $25,000 GSHP). Pre-existing heat must be oil, propane, or electric resistance.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total potential savings</p>
-              <p className="text-sm text-green-900">$8,500 (standard, no income limit) to $25,000 (income-qualified). Full electrification packages with weatherization, HEAT Loan, and AECs can reach ~$35,000 total incentives.</p>
+              <p className="text-sm text-green-900">$7,500 (standard air-source, no income limit) to $25,000 (income-qualified ground-source, 2026 amount). Full electrification packages with weatherization, HEAT Loan, and AECs can reach ~$35,000 total incentives.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal tax credits expired</p>
@@ -156,7 +156,7 @@ export default function MassachusettsPage() {
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-5 md:col-span-2">
               <p className="font-semibold text-amber-800 mb-1">⚠ Rebates are declining annually</p>
-              <p className="text-sm text-amber-900">Whole-home dropped from $3,000/ton in 2025 to $2,650/ton in 2026, with ~$2,500/ton projected for 2027. The DPU cut the Mass Save plan by $500M. Earlier action means higher savings.</p>
+              <p className="text-sm text-amber-900">Whole-home dropped from $3,000/ton in 2025 to $2,650/ton in 2026 and $2,350/ton in 2027. The cap fell from $8,500 to $7,500. The DPU cut the Mass Save plan by $500M. Confirm your amount before you sign a contract.</p>
             </div>
           </div>
         </div>
@@ -196,7 +196,7 @@ export default function MassachusettsPage() {
           <p className="text-gray-700 leading-relaxed mb-6">
             Mass Save — the statewide program funded by Eversource, National Grid, Cape Light
             Compact, Unitil, Berkshire Gas, and Liberty Utilities — offers three tiers of
-            air-source heat pump rebates in 2026. All systems must be ENERGY STAR Cold Climate
+            air-source heat pump rebates. The whole-home and partial-home amounts below are for systems installed on or after January 1, 2027. All systems must be ENERGY STAR Cold Climate
             certified, appear on the Mass Save Qualified Products List, and use next-generation
             refrigerants (R-32 or R-454B). R-410A systems are no longer eligible as of
             January 1, 2026.
@@ -216,18 +216,18 @@ export default function MassachusettsPage() {
               <tbody>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Whole-home</td>
-                  <td className="p-3 font-semibold">$2,650/ton</td>
-                  <td className="p-3 font-semibold">$8,500</td>
+                  <td className="p-3 font-semibold">$2,350/ton</td>
+                  <td className="p-3 font-semibold">$7,500</td>
                   <td className="p-3">Heat pump is the sole heating/cooling source; home must be sufficiently weatherized</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Partial-home</td>
-                  <td className="p-3 font-semibold">$1,125/ton</td>
-                  <td className="p-3 font-semibold">$8,500</td>
+                  <td className="p-3 font-semibold">$1,000/ton</td>
+                  <td className="p-3 font-semibold">$7,500</td>
                   <td className="p-3">Integrated control from the Mass Save QPL required where oil, propane, or gas remains in use</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="p-3">Basic</td>
+                  <td className="p-3">Basic (2026 amount)</td>
                   <td className="p-3 font-semibold">$250/ton</td>
                   <td className="p-3 font-semibold">$2,500</td>
                   <td className="p-3">Replacing an existing heat pump or central AC, previously unconditioned spaces, or homes not occupied in winter</td>
@@ -261,18 +261,18 @@ export default function MassachusettsPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Ground-source HP (whole-home)</td>
-                  <td className="p-3 font-semibold">$13,500 flat</td>
-                  <td className="p-3">Down from $15,000 in 2025</td>
+                  <td className="p-3 font-semibold">$12,000 flat</td>
+                  <td className="p-3">Installed in 2027. Down from $13,500 in 2026 and $15,000 in 2025</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ground-source HP (partial)</td>
                   <td className="p-3 font-semibold">$2,000/ton (cap $13,500)</td>
-                  <td className="p-3">Cape Light Compact income-qualified customers: 80% of installed cost (all heat pump types)</td>
+                  <td className="p-3">2026 amount. Cape Light Compact income-qualified customers: 80% of installed cost (all heat pump types)</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Heat pump water heater</td>
                   <td className="p-3 font-semibold">$750 instant</td>
-                  <td className="p-3">Point-of-sale via participating retailers — no mail-in claim</td>
+                  <td className="p-3">2026 amount. Point-of-sale via participating retailers — no mail-in claim</td>
                 </tr>
               </tbody>
             </table>
@@ -281,10 +281,11 @@ export default function MassachusettsPage() {
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Income-Qualified Enhanced Rebates</h3>
           <p className="text-gray-700 leading-relaxed mb-6">
             Mass Save uses two income bands (limits vary by area &mdash; check your zip code at
-            masssave.com). For a household of four in the 2025&ndash;26 heating season: the Income
-            Eligible band (<strong>up to $99,573</strong>) qualifies for no-cost turnkey installation,
-            and the Enhanced Incentive band (<strong>$99,574&ndash;$132,764</strong>) qualifies for the
-            enhanced rebates below. Enhanced heat pump rebates require pre-existing <strong>oil,
+            masssave.com). For a household of four in the 2026&ndash;27 heating season: the Income
+            Eligible band (<strong>up to $103,049</strong>) qualifies for no-cost turnkey installation,
+            and the Enhanced Incentive band (<strong>$103,050&ndash;$137,399</strong>) qualifies for the
+            enhanced rebates below. The income-qualified heat pump amounts are from 2026; Mass Save hadn&apos;t
+            posted 2027 ones when we checked on December 28, 2026. Enhanced heat pump rebates require pre-existing <strong>oil,
             propane, or electric-resistance</strong> heat. Households enrolled
             in SNAP, MassHealth, LIHEAP, or fuel assistance may auto-qualify without income
             documentation.
@@ -301,7 +302,7 @@ export default function MassachusettsPage() {
               <tbody>
                 <tr className="border-b">
                   <td className="p-3">Air-source HP (whole/partial)</td>
-                  <td className="p-3">Up to $8,500</td>
+                  <td className="p-3">Up to $7,500</td>
                   <td className="p-3 font-semibold">Up to $16,000</td>
                 </tr>
                 <tr className="border-b">
@@ -311,7 +312,7 @@ export default function MassachusettsPage() {
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Ground-source HP</td>
-                  <td className="p-3">$13,500</td>
+                  <td className="p-3">$12,000 (whole-home)</td>
                   <td className="p-3 font-semibold">Up to $25,000</td>
                 </tr>
                 <tr className="border-b">
@@ -330,7 +331,7 @@ export default function MassachusettsPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best candidates for Massachusetts heat pumps</p>
-            <p className="text-sm text-green-900">Income-qualified households (up to $99,573 for a household of four) eligible for no-cost turnkey installation. Oil or propane heating households converting to whole-home heat pumps ($2,650/ton tier). Homeowners ready to act in 2026 before rebates decline further. Households already weatherized or built after 2000 (fastest path to whole-home tier).</p>
+            <p className="text-sm text-green-900">Income-qualified households (up to $103,049 for a household of four) eligible for no-cost turnkey installation. Oil or propane heating households converting to whole-home heat pumps ($2,350/ton tier). Households already weatherized or built after 2000 (fastest path to whole-home tier).</p>
           </div>
         </div>
       </section>
@@ -427,45 +428,45 @@ export default function MassachusettsPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Standard (no income limit) — Whole-Home Ducted ASHP (3 ton)</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Mass Save whole-home rebate: $7,950 (3 × $2,650)</li>
+                <li>Mass Save whole-home rebate: $7,050 (3 × $2,350)</li>
                 <li>Sales tax exemption (6.25%): ~$625</li>
                 <li>Alternative Energy Credits: ~$400</li>
                 <li>HEAT Loan (0% APR, up to $25,000): covers remaining cost</li>
                 <li>Seasonal electric rate: ~$540/winter ongoing</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,975</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$8,075</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Standard (no income limit) — Partial-Home ASHP (3 ton) with bonuses</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Mass Save partial-home rebate: $3,375 (3 × $1,125)</li>
+                <li>Mass Save partial-home rebate: $3,000 (3 × $1,000)</li>
                 <li>Sizing bonus: $500</li>
                 <li>Weatherization bonus: $500</li>
                 <li>Sales tax exemption: ~$625</li>
                 <li>Alternative Energy Credits: ~$400</li>
                 <li>HEAT Loan (0% APR): covers remaining cost</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,400</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$5,025</p>
             </div>
 
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
-              <p className="font-semibold text-green-800 mb-2">Income-Qualified — Enhanced Whole-Home ASHP (household of 4 up to $132,764)</p>
+              <p className="font-semibold text-green-800 mb-2">Income-Qualified — Enhanced Whole-Home ASHP (household of 4 up to $137,399)</p>
               <ul className="text-sm text-green-900 space-y-1">
-                <li>Mass Save enhanced rebate: up to $16,000</li>
+                <li>Mass Save enhanced rebate: up to $16,000 (2026 amount)</li>
                 <li>Requires pre-existing oil, propane, or electric-resistance heat</li>
                 <li>Weatherization: no-cost (100% covered)</li>
                 <li>Electrical panel upgrade: 100% covered</li>
                 <li>HEAR funding: being integrated into this pathway &mdash; not a separate claimable rebate</li>
                 <li>HEAT Loan: typically unnecessary at this tier</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: ~$25,000+ (potentially no cost)</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: up to $16,000 for the heat pump, or no cost at the lowest incomes</p>
             </div>
           </div>
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What you&apos;ll actually pay</p>
-            <p className="text-sm text-gray-700">For a typical 3-ton whole-home ASHP installation (~$18,000–$22,000 installed), expect <strong>$9,000 to $13,000 out of pocket</strong> at the standard tier after Mass Save rebate, sales tax exemption, and AECs. The HEAT Loan covers the remainder at 0% interest. Income-qualified households pay significantly less — potentially nothing.</p>
+            <p className="text-sm text-gray-700">For a typical 3-ton whole-home ASHP installation (~$18,000–$22,000 installed), expect <strong>$10,000 to $14,000 out of pocket</strong> at the standard tier after Mass Save rebate, sales tax exemption, and AECs. The HEAT Loan covers the remainder at 0% interest. Income-qualified households pay significantly less — potentially nothing.</p>
           </div>
 
           <p className="text-sm text-gray-500 mt-4">
@@ -570,7 +571,7 @@ export default function MassachusettsPage() {
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-5">
             <p className="font-semibold text-amber-800 mb-1">⚠ Common mistake: skipping weatherization</p>
-            <p className="text-sm text-amber-900">Installing a heat pump in a poorly insulated Massachusetts home wastes money twice — the system runs harder, and you miss the whole-home rebate tier ($2,650/ton vs $1,125/ton). Schedule the free Home Energy Assessment first. If weatherization is needed, Mass Save covers 75–100% of the cost and the $500 weatherization bonus applies to partial-home installs.</p>
+            <p className="text-sm text-amber-900">Installing a heat pump in a poorly insulated Massachusetts home wastes money twice — the system runs harder, and you miss the whole-home rebate tier ($2,350/ton vs $1,000/ton). Schedule the free Home Energy Assessment first. If weatherization is needed, Mass Save covers 75–100% of the cost and the $500 weatherization bonus applies to partial-home installs.</p>
           </div>
         </div>
       </section>
@@ -614,7 +615,7 @@ export default function MassachusettsPage() {
               </div>
               <div>
                 <p className="font-semibold text-gray-900">Purchase, install, and submit rebate form</p>
-                <p className="text-sm text-gray-700">Install eligible equipment between January 1 and December 31, 2026. Submit the rebate form online or by mail with required documentation by February 28, 2027.</p>
+                <p className="text-sm text-gray-700">Submit the rebate form online or by mail with the required documents. For equipment installed in 2026, Mass Save has to receive it by February 28, 2027. For 2027 installs, check the deadline on the current form.</p>
               </div>
             </div>
           </div>
@@ -636,7 +637,7 @@ export default function MassachusettsPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Rebates trending downward</p>
-              <p className="text-sm text-gray-600 mt-1">Whole-home dropped from $3,000/ton in 2025 to $2,650/ton in 2026, with ~$2,500/ton projected for 2027. The DPU cut the 2025–2027 Mass Save plan by $500M (from $5B to $4.5B), with the entire reduction from the residential program.</p>
+              <p className="text-sm text-gray-600 mt-1">Whole-home dropped from $3,000/ton in 2025 to $2,650/ton in 2026 and $2,350/ton in 2027. The cap fell from $8,500 to $7,500. The DPU cut the 2025–2027 Mass Save plan by $500M (from $5B to $4.5B), with the entire reduction from the residential program.</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900">Clean Heat Standard delayed</p>
@@ -710,7 +711,7 @@ export default function MassachusettsPage() {
             <p className="text-gray-500 text-xs leading-relaxed">
               <strong>Disclaimer:</strong> This page covers the main statewide,
               utility, and IRA heat pump incentives available to Massachusetts
-              homeowners in 2026. It does not calculate savings, guarantee
+              homeowners in 2027. It does not calculate savings, guarantee
               eligibility, or represent any incentive program. Mass Save rebate
               amounts, income thresholds, and program terms are set by the
               program administrators and may change during the plan year.
@@ -726,7 +727,7 @@ export default function MassachusettsPage() {
               href="/heat-pumps/rebates-by-state"
               className="text-brand-600 hover:underline"
             >
-              Heat Pump Rebates by State (2026)
+              Heat Pump Rebates by State (2027)
             </Link>
           </p>
       <div className="mt-6 text-center">
