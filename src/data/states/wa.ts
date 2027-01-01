@@ -1143,11 +1143,11 @@ export const washington: StateSheet = {
             "Amounts can change with 45 days’ notice.",
           ],
           also: [
-            ["Heat pump water heater, installed by a network contractor", "Up to $2,000"],
+            ["Heat pump water heater, installed by a network contractor", "Up to $2,300"],
             ["Heat pump water heater you install", "$900"],
           ],
           alsoNote: [
-            "Pacific Power plans to raise the $2,000 to $2,300 on January 1, 2027. The old water heater has to be an electric tank.",
+            "The $2,300 started January 1, 2027. The old water heater has to be an electric tank.",
             "Some customers can get a heat pump water heater installed at no cost. Ask if you’re eligible.",
           ],
         },

@@ -7,16 +7,16 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "Virginia Heat Pump Rebates 2026: Up to $2,000, Depending on Your Utility | Home Energy Basics",
+    "Virginia Heat Pump Rebates 2026: Up to $1,500, Depending on Your Utility | Home Energy Basics",
   description:
-    "Washington Gas pays up to $2,000 for a dual-fuel heat pump. Dominion pays $1,000–$1,500 to swap baseboard heat for an air-source heat pump through Dec 31, 2026. Federal credits ended; HEAR and HOMES haven't launched.",
+    "Washington Gas pays up to $1,500 for a dual-fuel heat pump. Dominion pays $1,000–$1,500 to swap baseboard heat for an air-source heat pump through Dec 31, 2026. Federal credits ended; HEAR and HOMES haven't launched.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/va",
   },
   openGraph: {
     title: "Virginia Heat Pump Rebates 2026",
     description:
-      "Utility heat pump rebates of up to $2,000 from Washington Gas, Dominion, Appalachian Power and TVA power companies, and where Virginia's HEAR and HOMES programs stand after federal credits expired.",
+      "Utility heat pump rebates of up to $1,500 from Washington Gas, Dominion, Appalachian Power and TVA power companies, and where Virginia's HEAR and HOMES programs stand after federal credits expired.",
     url: "https://homeenergybasics.com/heat-pumps/states/va",
     type: "article",
     publishedTime: "2026-03-22T17:32:39-05:00",
@@ -48,7 +48,7 @@ export default function VirginiaPage() {
         name: "What heat pump rebates are available in Virginia in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Virginia\u2019s heat pump rebates in 2026 come from utilities. Washington Gas pays $2,000 for a dual-fuel heat pump with a new 95% AFUE furnace, or $1,400 with an existing 90% AFUE furnace, when it replaces central air conditioning. Dominion Energy\u2019s Home Energy Evaluation program pays $1,000\u2013$1,500 to replace electric baseboard heat with an air-source heat pump and $156\u2013$312 for a heat pump upgrade. Appalachian Power pays $300\u2013$400 for ductless mini-splits. The Dominion and Appalachian Power programs end December 31, 2026, and neither utility has posted 2027 amounts. Federal Section 25C and 25D tax credits ended December 31, 2025, and Virginia\u2019s HEAR and HOMES rebates have not launched.",
+          text: "Virginia\u2019s heat pump rebates in 2026 come from utilities. Washington Gas pays $1,500 for a dual-fuel heat pump with a new 95% AFUE furnace, or $1,000 with an existing 90% AFUE furnace, when it replaces central air conditioning. Dominion Energy\u2019s Home Energy Evaluation program pays $1,000\u2013$1,500 to replace electric baseboard heat with an air-source heat pump and $156\u2013$312 for a heat pump upgrade. Appalachian Power pays $300\u2013$400 for ductless mini-splits. The Dominion and Appalachian Power programs end December 31, 2026, and neither utility has posted 2027 amounts. Federal Section 25C and 25D tax credits ended December 31, 2025, and Virginia\u2019s HEAR and HOMES rebates have not launched.",
         },
       },
       {
@@ -72,7 +72,7 @@ export default function VirginiaPage() {
         name: "Does Washington Gas offer heat pump rebates in Virginia?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. Washington Gas pays $2,000 for a dual-fuel heat pump installed with a new 95% AFUE furnace, or $1,400 with an existing 90% AFUE furnace. The heat pump must be rated 15.2 SEER2. You must be replacing an existing central air conditioner; replacing an existing heat pump does not qualify. A Washington Gas network contractor completes the work. The system keeps a gas furnace for backup heat.",
+          text: "Yes. Washington Gas pays $1,500 for a dual-fuel heat pump installed with a new 95% AFUE furnace, or $1,000 with an existing 90% AFUE furnace. The heat pump must be rated 15.2 SEER2. You must be replacing an existing central air conditioner; replacing an existing heat pump does not qualify. A Washington Gas network contractor completes the work. The system keeps a gas furnace for backup heat.",
         },
       },
       {
@@ -104,7 +104,7 @@ export default function VirginiaPage() {
             Virginia Heat Pump Rebates &amp; Incentives (2026)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
-            Federal tax credits are gone, and Virginia&apos;s HEAR and HOMES rebates have not launched. Virginia Energy sent updated application materials to the U.S. Department of Energy in September 2026 and cannot give a launch date. What you can get now depends on your utility. Washington Gas pays up to <strong>$2,000</strong> for a dual-fuel heat pump that replaces central air conditioning. Dominion Energy pays <strong>$1,000–$1,500</strong> to replace electric baseboard heat with an air-source heat pump. Appalachian Power pays <strong>$300–$400</strong> for ductless mini-splits. Dominion&apos;s and Appalachian Power&apos;s current programs end <strong>December 31, 2026</strong>, and neither has posted 2027 amounts. None of the 11 electric cooperatives we checked lists its own heat pump rebate. Customers of Powell Valley Electric Cooperative and BVU Authority can use TVA&apos;s rebates (see below).
+            Federal tax credits are gone, and Virginia&apos;s HEAR and HOMES rebates have not launched. Virginia Energy sent updated application materials to the U.S. Department of Energy in September 2026 and cannot give a launch date. What you can get now depends on your utility. Washington Gas pays up to <strong>$1,500</strong> for a dual-fuel heat pump that replaces central air conditioning. Dominion Energy pays <strong>$1,000–$1,500</strong> to replace electric baseboard heat with an air-source heat pump. Appalachian Power pays <strong>$300–$400</strong> for ductless mini-splits. Dominion&apos;s and Appalachian Power&apos;s current programs end <strong>December 31, 2026</strong>, and neither has posted 2027 amounts. None of the 11 electric cooperatives we checked lists its own heat pump rebate. Customers of Powell Valley Electric Cooperative and BVU Authority can use TVA&apos;s rebates (see below).
           </p>
           <p className="text-sm text-gray-500">
             {vaIncentive.lastUpdated === vaIncentive.lastVerified ? (
@@ -133,7 +133,7 @@ export default function VirginiaPage() {
           <div className="grid md:grid-cols-2 gap-4">
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Washington Gas</p>
-              <p className="text-sm text-green-900">$2,000 for a dual-fuel heat pump with a new furnace, or $1,400 with an existing furnace. It must replace central air conditioning. The largest single heat pump rebate we found in Virginia.</p>
+              <p className="text-sm text-green-900">$1,500 for a dual-fuel heat pump with a new furnace, or $1,000 with an existing furnace. It must replace central air conditioning.</p>
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Dominion Energy (through Dec 31, 2026)</p>
@@ -141,7 +141,7 @@ export default function VirginiaPage() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-lg p-5">
               <p className="font-semibold text-green-800 mb-1">✓ Total Potential Savings</p>
-              <p className="text-sm text-green-900">Where your utility offers one, a heat pump rebate runs $156–$2,000, depending on the utility and what the heat pump replaces. Many co-op members get none. Heat pump water heater rebates are separate. If HEAR launches, a household below 80% of area median income could get up to $8,000 toward a heat pump, as long as it isn&apos;t replacing gas, propane or oil heat, and up to $14,000 in total.</p>
+              <p className="text-sm text-green-900">Where your utility offers one, a heat pump rebate runs $156–$1,500, depending on the utility and what the heat pump replaces. Many co-op members get none. Heat pump water heater rebates are separate. If HEAR launches, a household below 80% of area median income could get up to $8,000 toward a heat pump, as long as it isn&apos;t replacing gas, propane or oil heat, and up to $14,000 in total.</p>
             </div>
             <div className="bg-red-50 border border-red-200 rounded-lg p-5">
               <p className="font-semibold text-red-800 mb-1">✗ Federal Tax Credits Expired</p>
@@ -307,7 +307,7 @@ export default function VirginiaPage() {
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Washington Gas — Dual Fuel Heat Pump Rebate</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Washington Gas&apos;s Virginia rebate is the largest single heat pump rebate we found in the state.
+            Washington Gas&apos;s page showed these amounts on January 1, 2027. They&apos;re lower than the $2,000 and $1,400 it listed in December, so confirm yours before you sign.
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -322,12 +322,12 @@ export default function VirginiaPage() {
               <tbody>
                 <tr className="border-b bg-green-50">
                   <td className="p-3">Dual-fuel HP + new furnace</td>
-                  <td className="p-3 font-semibold">$2,000</td>
+                  <td className="p-3 font-semibold">$1,500</td>
                   <td className="p-3">Heat pump 15.2 SEER2 &amp; 7.5 HSPF (as Washington Gas lists it); furnace 95% AFUE</td>
                 </tr>
                 <tr className="border-b">
                   <td className="p-3">Dual-fuel HP + existing furnace</td>
-                  <td className="p-3 font-semibold">$1,400</td>
+                  <td className="p-3 font-semibold">$1,000</td>
                   <td className="p-3">Heat pump 15.2 SEER2 &amp; 7.5 HSPF; furnace 90% AFUE</td>
                 </tr>
               </tbody>
@@ -335,7 +335,7 @@ export default function VirginiaPage() {
           </div>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            This is a dual-fuel rebate that pairs a heat pump with gas furnace backup — not a full electrification incentive. You must be replacing an existing central air conditioner; replacing an existing heat pump does not qualify. A Washington Gas network contractor completes the work. A third-party listing, Virginia Energy Sense, shows this rebate as $2,000–$2,600. Washington Gas&apos;s own page shows $2,000 as the top amount, which is what we use.
+            This is a dual-fuel rebate that pairs a heat pump with gas furnace backup — not a full electrification incentive. You must be replacing an existing central air conditioner; replacing an existing heat pump does not qualify. A Washington Gas network contractor completes the work. A third-party listing, Virginia Energy Sense, shows this rebate as $2,000–$2,600. Washington Gas&apos;s own page shows $1,500 as the top amount, which is what we use.
           </p>
 
           <h3 className="text-lg font-semibold text-gray-900 mb-3">Appalachian Power (AEP Virginia)</h3>
@@ -431,11 +431,11 @@ export default function VirginiaPage() {
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="font-semibold text-gray-900 mb-2">Washington Gas customer replacing central AC with a dual-fuel heat pump</p>
               <ul className="text-sm text-gray-700 space-y-1">
-                <li>Washington Gas dual-fuel rebate (new furnace): $2,000</li>
+                <li>Washington Gas dual-fuel rebate (new furnace): $1,500</li>
                 <li>Federal tax credit: $0 (expired)</li>
                 <li>HEAR/HOMES: $0 (not launched)</li>
               </ul>
-              <p className="font-semibold text-green-700 mt-2">Realistic maximum: $2,000</p>
+              <p className="font-semibold text-green-700 mt-2">Realistic maximum: $1,500</p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
@@ -472,7 +472,7 @@ export default function VirginiaPage() {
 
           <div className="bg-gray-100 rounded-lg p-5">
             <p className="font-semibold text-gray-900 mb-1">What You&apos;ll Actually Pay</p>
-            <p className="text-sm text-gray-700">On a typical <strong>$10,000–$16,000</strong> heat pump installation, the largest current utility rebate ($2,000 from Washington Gas) brings the cost to <strong>$8,000–$14,000 out of pocket</strong>. Most Virginia homeowners will get less than that, and many co-op members get no rebate. If HEAR launches, a household below 80% AMI could get up to $8,000 toward a heat pump, bringing the same job to <strong>$2,000–$8,000</strong>. That wouldn&apos;t apply if the heat pump replaces gas, propane or oil heat.</p>
+            <p className="text-sm text-gray-700">On a typical <strong>$10,000–$16,000</strong> heat pump installation, Washington Gas&apos;s $1,500 rebate brings the cost to <strong>$8,500–$14,500 out of pocket</strong>. Most Virginia homeowners will get less than that, and many co-op members get no rebate. If HEAR launches, a household below 80% AMI could get up to $8,000 toward a heat pump, bringing the same job to <strong>$2,000–$8,000</strong>. That wouldn&apos;t apply if the heat pump replaces gas, propane or oil heat.</p>
           </div>
 
           <p className="text-sm text-gray-500 mt-4">
@@ -494,7 +494,7 @@ export default function VirginiaPage() {
 
           <div className="bg-green-50 border border-green-200 rounded-lg p-5">
             <p className="font-semibold text-green-800 mb-1">✓ Best Candidates for Virginia Heat Pump Incentives</p>
-            <p className="text-sm text-green-900">Washington Gas customers replacing central air conditioning who want gas backup heat ($2,000). Dominion customers replacing electric baseboard heat with an air-source heat pump ($1,000–$1,500 through December 31, 2026, then whatever the 2027 program offers). Income-qualified households through WAP, Dominion&apos;s Income and Age Qualifying program, or Appalachian Power&apos;s Home Performance Plus. Charlottesville residents, who can add the city&apos;s $1,000 heat pump grant.</p>
+            <p className="text-sm text-green-900">Washington Gas customers replacing central air conditioning who want gas backup heat ($1,500). Dominion customers replacing electric baseboard heat with an air-source heat pump ($1,000–$1,500 through December 31, 2026, then whatever the 2027 program offers). Income-qualified households through WAP, Dominion&apos;s Income and Age Qualifying program, or Appalachian Power&apos;s Home Performance Plus. Charlottesville residents, who can add the city&apos;s $1,000 heat pump grant.</p>
           </div>
         </div>
       </section>

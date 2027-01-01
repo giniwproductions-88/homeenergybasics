@@ -48,7 +48,7 @@ export default function MinnesotaPage() {
         name: "What heat pump rebates are available in Minnesota in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It depends on your electric company. For work installed and invoiced by December 31, 2026, Xcel Energy pays $1,600 or $2,000 for a ducted heat pump if it supplies your gas too, or $500 or $900 if it supplies only your electricity. A mini-split gets $1,600 or $2,000 either way. Minnesota Power pays $400 or $1,000 for an air-source heat pump, and Otter Tail Power pays $300 to $800 a ton. Rochester, Austin and Owatonna pay $1,500 for a ducted one. Many co-ops and smaller city utilities pay $500 to $1,000. CenterPoint Energy pays its gas customers $1,100 for a ducted heat pump that works with a gas furnace. Some cities add their own rebate. The state expects to open its HEAR program and its $4,000 heat pump rebate in early 2027 for lower incomes. The federal tax credits ended December 31, 2025.",
+          text: "It depends on your electric company. For work installed and invoiced by December 31, 2026, Xcel Energy pays $1,600 or $2,000 for a ducted heat pump if it supplies your gas too, or $500 or $900 if it supplies only your electricity. A mini-split gets $1,600 or $2,000 either way. For a 2027 purchase, Minnesota Power pays $1,000 or $2,000 for an air-source heat pump, and Otter Tail Power pays $300 to $800 a ton. Rochester, Austin and Owatonna pay $1,500 for a ducted one. Many co-ops and smaller city utilities pay $500 to $1,000. CenterPoint Energy pays its gas customers $1,100 for a ducted heat pump that works with a gas furnace. Some cities add their own rebate. The state expects to open its HEAR program and its $4,000 heat pump rebate in early 2027 for lower incomes. The federal tax credits ended December 31, 2025.",
         },
       },
       {
@@ -88,7 +88,7 @@ export default function MinnesotaPage() {
         name: "Do I need a cold-climate heat pump in Minnesota?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It\u2019s your choice, but it often pays more. Xcel pays $2,000 for a cold-climate mini-split and $1,600 for a standard one. Minnesota Power pays $1,000 or $400. The state\u2019s $4,000 rebate, once it opens, is only for cold-climate models. Winter design temperatures, which installers use to size a system, are about 11\u00b0F below zero in Minneapolis and St. Paul, 9\u00b0F below in Rochester and 21\u00b0F below in St. Louis County, which includes Duluth. Ask how much heat the model you\u2019re quoted makes at that temperature, and what takes over when it\u2019s colder.",
+          text: "It\u2019s your choice, but it often pays more. Xcel pays $2,000 for a cold-climate mini-split and $1,600 for a standard one. Minnesota Power pays $2,000 or $1,000 for one bought in 2027. The state\u2019s $4,000 rebate, once it opens, is only for cold-climate models. Winter design temperatures, which installers use to size a system, are about 11\u00b0F below zero in Minneapolis and St. Paul, 9\u00b0F below in Rochester and 21\u00b0F below in St. Louis County, which includes Duluth. Ask how much heat the model you\u2019re quoted makes at that temperature, and what takes over when it\u2019s colder.",
         },
       },
     ],
@@ -128,7 +128,7 @@ export default function MinnesotaPage() {
             </tr>
             <tr>
               <td>Minnesota Power</td>
-              <td>$1,000</td>
+              <td>$2,000</td>
               <td>Use a contractor from its list</td>
             </tr>
             <tr>

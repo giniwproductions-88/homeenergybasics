@@ -7,7 +7,7 @@
 // The questions people ask, the rebate table, the low-income help and the
 // winter temperatures are in src/app/heat-pumps/states/mn/page.tsx.
 //
-// Xcel, CenterPoint, Minnesota Power, Bright Energy and several co-ops have
+// Xcel, CenterPoint, Bright Energy and several co-ops have
 // amounts that end December 31, 2026. Their status is "call" until they post 2027 amounts.
 
 import type { Group, Program, Question, Result, StateSheet } from "./types";
@@ -948,8 +948,8 @@ export const minnesota: StateSheet = {
   code: "MN",
   lead: "Pick your electric company and your rebate sheet fills in. Anything left in yellow is what to find out before you come back.",
   start: [
-    ["Open now", "Otter Tail Power, Rochester, Austin, Owatonna and many co-ops"],
-    ["2026 amounts end December 31", "Xcel, CenterPoint, Minnesota Power, the Bright Energy cities and some co-ops"],
+    ["Open now", "Minnesota Power, Otter Tail Power, Rochester, Austin, Owatonna and many co-ops"],
+    ["2026 amounts ended December 31", "Xcel, CenterPoint, the Bright Energy cities and some co-ops"],
     ["Expected in early 2027", "HEAR, the state’s $4,000 heat pump rebate and its electrical panel grant"],
     ["Ended", "Federal tax credits"],
   ],
@@ -1065,48 +1065,50 @@ export const minnesota: StateSheet = {
         {
           id: "minnesota-power",
           name: "Minnesota Power",
-          status: "call",
-          endsOn: "2026-12-31",
-          amount: "$400 or $1,000",
-          sub: "2026 amounts. Ask about 2027",
+          status: "open",
+          endsOn: "2027-12-31",
+          amount: "$1,000 or $2,000",
+          sub: "2027 amounts. More if your income qualifies",
           ...KIND,
           any: {
-            big: "$400 or $1,000",
-            what: "for an air-source heat pump, if it’s bought and installed by December 31, 2026. A cold-climate model gets the higher amount.",
-            picked: "for the kind you picked, if it’s bought and installed by December 31, 2026.",
+            big: "$1,000 or $2,000",
+            what: "for an air-source heat pump bought in 2027. A cold-climate model gets the higher amount.",
+            picked: "for the kind you picked, if you buy it in 2027.",
             tiers: [
-              ["Cold-climate, ducted or ductless", "$1,000"],
-              ["Standard, ducted or ductless", "$400"],
-              ["Air-to-water", "$400 a ton"],
-              ["Geothermal", "$800 or $1,000 a ton"],
+              ["Cold-climate, ducted or ductless", "$2,000"],
+              ["Standard, ducted or ductless", "$1,000"],
+              ["Air-to-water", "$600 a ton"],
+              ["Geothermal", "$1,600 or $2,000 a ton"],
             ],
             watch: "You have to use a contractor from Minnesota Power’s list.",
           },
           applies: "contractor",
           appliesNote: "You only apply yourself for the water heater rebate.",
-          form: ["https://www.mnpower.com/ProgramsRebates/ApplianceRebateForm", "Open the water heater form"],
+          form: ["https://www.mnpower.com/ProgramsRebates/ResidentialRebateForm", "Open the online form"],
           contractors: ["https://www.mnpower.com/ProgramsRebates/FindContractor", "Find a participating contractor"],
           next: [
-            "Installed in 2026? Ask your contractor now if the form is in. It has to be postmarked within 30 days of installation.",
-            "Installing it after December 31, 2026? Call 218-355-2843 and ask what you’d get before you sign.",
+            "Ask your contractor to send the form right away. It has to be postmarked within 30 days of installation.",
+            "Bought it in 2026? You’d get that year’s amounts: $1,000 for a cold-climate heat pump or $400 for a standard one. Questions? Call 218-355-2843.",
             "Allow 8 to 10 weeks for the check. To ask where it is, call 855-669-8196.",
           ],
           phone: "218-355-2843",
-          url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
-          link: "Open Minnesota Power’s heat pump page",
+          url: "https://www.mnpower.com/ProgramsRebates/RebatesAndSavings",
+          link: "Open Minnesota Power’s rebate page",
           rules: [
             "The rebate can’t be more than 75% of the project cost, counting the equipment and the labor.",
+            ["Lower income:", "$2,600 for a cold-climate heat pump, $1,300 for a standard one, $800 a ton for air-to-water and $500 for a water heater. You have to meet the income guidelines and be enrolled in LIHEAP or Minnesota Power’s own income-based discount."],
+            ["Dual Fuel bonus:", "$200 more if the heat pump is connected to Minnesota Power’s Dual Fuel service."],
             ["Cold-climate:", "at least 15.2 SEER2 and a COP of 1.75 at 5°F, plus 8.1 HSPF2 for a ducted one or 8.5 HSPF2 for a ductless one."],
-            ["Building a home with electric heat?", "a separate program pays more: $1,500 for a cold-climate heat pump, $500 for a standard one, $1,000 or $1,200 a ton for geothermal and $600 for a heat pump water heater. It takes the place of these amounts. Call before you build."],
-            ["Geothermal:", "the $1,000 a ton is for a contractor who’s certified as a Master Installer by the Minnesota Geothermal Heat Pump Association."],
-            ["Heating with gas, propane or oil:", "geothermal or air-to-water added to that system counts if it was installed on or after April 1, 2026."],
+            ["Building a home with electric heat?", "its BuildForward program pays more: $3,000 for a cold-climate heat pump, $1,250 for a standard one, $2,100 or $2,500 a ton for geothermal and $600 for a heat pump water heater. Call before you build."],
+            ["Geothermal:", "the $2,000 a ton is for a contractor who’s certified as a Master Installer by the Minnesota Geothermal Heat Pump Association."],
+            ["Heating with gas, propane or oil:", "call before you sign and ask if your home qualifies. The 2027 page doesn’t spell it out."],
             ["Gilbert and Mt. Iron:", "customers of those city utilities can get rebates too. The program may differ there, so call your utility."],
           ],
           also: [
-            ["Heat pump water heater", "$300"],
+            ["Heat pump water heater", "$400"],
             ["Geothermal that also heats your water", "$400"],
           ],
-          alsoNote: ["The $400 is for a new home, or if it takes the place of an electric water heater.", "For the water heater, the form has to be postmarked by January 15, 2027. The rebate can’t be more than 75% of its price."],
+          alsoNote: ["For a water heater bought in 2027, the form has to be postmarked by January 15, 2028. Bought in 2026? It’s January 15, 2027, and the rebate is $300."],
         },
         {
           id: "otter-tail",

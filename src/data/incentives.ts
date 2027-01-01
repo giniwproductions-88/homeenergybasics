@@ -523,7 +523,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Minnesota",
     status: "open",
     lastVerified: "2026-12-27",
-    lastUpdated: "2026-12-27",
+    lastUpdated: "2027-01-01",
     summary:
       "It depends on your electric company. Xcel pays $1,600 or $2,000 for a ducted heat pump if it supplies your gas too, or $500 or $900 if it only supplies your electricity, for work installed and invoiced by December 31, 2026. Minnesota Power, Otter Tail, Rochester, Austin, Owatonna and many co-ops pay their own rebates, and CenterPoint pays $1,100 if a gas furnace stays. The state expects to open HEAR and its own $4,000 heat pump rebate in early 2027. The federal tax credits ended December 31, 2025.",
     sources: [
@@ -541,7 +541,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
       },
       {
         label: "Minnesota Power — Air-source heat pump rebates",
-        url: "https://www.mnpower.com/ProgramsRebates/ASHPRebates",
+        url: "https://www.mnpower.com/ProgramsRebates/RebatesAndSavings",
       },
       {
         label: "Otter Tail Power — Heat pump rebates (choose your state)",
@@ -1299,7 +1299,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Washington",
     status: "open",
     lastVerified: "2026-12-28",
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2027-01-01",
     summary:
       "Most Washington rebates come from the company that sends your electric or gas bill. PSE pays $1,500 for a heat pump, and up to $4,000 to replace gas heat if your income qualifies. Seattle City Light pays $1,250 or $1,500, Snohomish County PUD $1,800 or $2,500, Tacoma Power $1,000 or $2,000, Clark $500 to $1,250, and Pacific Power up to $2,500. Avista gives your contractor a discount of $300, $400 or $600. Many PUDs pay $600 to $1,560, and Chelan PUD pays up to $3,300. The state's HEAR money is open through local groups for incomes up to 150% of the area median. The federal HARP rebate, up to $8,000, is expected in February 2027. Federal tax credits ended December 31, 2025.",
     sources: [
@@ -1883,8 +1883,8 @@ export const incentives: Record<StateCode, StateIncentive> = {
         url: "https://xcelenergycores.clearesult.com/income-qualified",
       },
       {
-        label: "Black Hills Energy — 2026 standard rebate form (PDF)",
-        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-COE-EE-Residential-Precriptive-Rebate-App.pdf",
+        label: "Black Hills Energy — 2027 standard rebate form (PDF)",
+        url: "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2027-COE-EE-Residential-Precriptive-Rebate-App.pdf",
       },
       {
         label: "Black Hills Energy — Electrification rebates (PDF, January 2026)",
@@ -2718,9 +2718,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Virginia",
     status: "limited",
     lastVerified: "2026-12-25",
-    lastUpdated: "2026-12-25",
+    lastUpdated: "2027-01-01",
     summary:
-      "Federal tax credits expired Dec 31, 2025. Virginia's HEAR and HOMES rebates have not launched — Virginia Energy submitted updated application materials to DOE in September 2026 and gives no launch date. Utility rebates are the main incentive: Washington Gas pays up to $2,000 for a dual-fuel heat pump replacing central AC, Dominion Energy pays $1,000–$1,500 to replace electric baseboard heat with an air-source heat pump, and Appalachian Power pays $300–$400 for mini-splits. Dominion's and Appalachian Power's current programs end Dec 31, 2026, and 2027 amounts aren't posted. None of the 11 electric cooperatives we checked lists its own heat pump rebate, but customers of Powell Valley Electric Cooperative and BVU Authority can use TVA's rebates. Income-qualified households can get free upgrades through WAP and Dominion's Income and Age Qualifying program.",
+      "Federal tax credits expired Dec 31, 2025. Virginia's HEAR and HOMES rebates have not launched — Virginia Energy submitted updated application materials to DOE in September 2026 and gives no launch date. Utility rebates are the main incentive: Washington Gas pays up to $1,500 for a dual-fuel heat pump replacing central AC, Dominion Energy pays $1,000–$1,500 to replace electric baseboard heat with an air-source heat pump, and Appalachian Power pays $300–$400 for mini-splits. Dominion's and Appalachian Power's current programs end Dec 31, 2026, and 2027 amounts aren't posted. None of the 11 electric cooperatives we checked lists its own heat pump rebate, but customers of Powell Valley Electric Cooperative and BVU Authority can use TVA's rebates. Income-qualified households can get free upgrades through WAP and Dominion's Income and Age Qualifying program.",
     sources: [
       {
         label: "Virginia Energy — Home Energy Rebates FAQ",
@@ -3170,7 +3170,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Hawaii",
     status: "open",
     lastVerified: "2026-12-29",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     summary:
       "On every island except Kauai, Hawaii Energy pays $400 to $550 for each mini-split that qualifies and $500 or $700 for a heat pump water heater, through June 30, 2027 or until the money runs out. On Kauai, KIUC pays $500 for a heat pump water heater, and $250 or $350 for a split air conditioner (ask if a heat pump counts). The state\u2019s eHale program (HEAR and HOMES) isn\u2019t open: its page says early 2027 in one place and that it can\u2019t estimate a date in another. Federal tax credits ended December 31, 2025.",
     sources: [

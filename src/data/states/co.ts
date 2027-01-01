@@ -709,8 +709,8 @@ export const colorado: StateSheet = {
         {
           id: "black-hills",
           name: "Black Hills Energy",
-          status: "call",
-          endsOn: "2026-12-31",
+          status: "open",
+          endsOn: "2027-12-31",
           amount: "$1,500 to $3,648",
           sub: "Pueblo area. Most if you replace gas heat",
           ...KIND,
@@ -726,7 +726,7 @@ export const colorado: StateSheet = {
           any: {
             big: "$1,500 to $3,648",
             what: "for an air-source heat pump. It pays more if you’re replacing gas heat.",
-            watch: "Its forms are for 2026. It hasn’t posted 2027 amounts.",
+            watch: "The standard amounts are from its 2027 form. The gas amounts are from a January 2026 form it still links to, so confirm those first.",
           },
           v: {
             g: {
@@ -751,7 +751,7 @@ export const colorado: StateSheet = {
                 ["Geothermal", "$1,700"],
               ],
               note: "The $3,648 in the list is for replacing gas heat.",
-              watch: "It has to be bought and installed by December 31, 2026. Black Hills hasn’t posted 2027 amounts.",
+              watch: "It has to be bought and installed between January 1 and December 31, 2027. The program stops early if the money runs out.",
             },
             p: {
               big: "$1,500 or $2,500",
@@ -764,15 +764,14 @@ export const colorado: StateSheet = {
                 ["Geothermal", "$1,700"],
               ],
               note: "The $3,648 in the list is for replacing gas heat. Its catalog doesn’t mention propane or oil, so call 888-391-8702 and ask if you’d get it.",
-              watch: "It has to be bought and installed by December 31, 2026. Black Hills hasn’t posted 2027 amounts.",
+              watch: "It has to be bought and installed between January 1 and December 31, 2027. The program stops early if the money runs out.",
             },
           },
           applies: "you",
           form: ["https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/colorado-electric-residential-rebates", "Open the rebate forms"],
           next: [
             "Replacing gas heat? Call 888-391-8702 and get approval in writing before the work starts. For standard rebates, call 888-567-0799.",
-            "For standard rebates, get your form in by January 31, 2027.",
-            "Buying in 2027? Ask what it will pay before you sign.",
+            "For standard rebates, get your form in by January 31, 2028. For work done in 2026, it’s January 31, 2027.",
           ],
           phone: "888-391-8702",
           url: "https://www.blackhillsenergy.com/efficiency-and-savings/residential-rebates/colorado-electric-residential-rebates",
@@ -1074,7 +1073,7 @@ export const colorado: StateSheet = {
             ["Geothermal, new", "$500 a ton"],
             ["Geothermal, replacing one", "$250 a ton"],
             ["Geothermal that also heats your water", "$100 more"],
-            ["Heat pump water heater", "$350"],
+            ["Heat pump water heater", "$400"],
           ],
           alsoNote: ["The water heater has to hold at least 30 gallons and be ENERGY STAR rated."],
         },
