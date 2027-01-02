@@ -7,14 +7,14 @@ import SourceList from "@/components/SourceList";
 
 export const metadata: Metadata = {
   title:
-    "New Jersey Heat Pump Rebates 2026: Up to $10,000 to Replace Gas, Oil, or Propane | Home Energy Basics",
+    "New Jersey Heat Pump Rebates 2027: Up to $10,000 to Replace Gas, Oil, or Propane | Home Energy Basics",
   description:
     "All four New Jersey electric utilities pay up to $10,000 to replace gas, oil, or propane heat with a heat pump. See amounts, rules, and who qualifies.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/nj",
   },
   openGraph: {
-    title: "New Jersey Heat Pump Rebates 2026",
+    title: "New Jersey Heat Pump Rebates 2027",
     description:
       "New Jersey\u2019s electric utilities pay up to $10,000 to replace gas, oil, or propane heat with a heat pump, and $300–$2,000 for a standard rebate.",
     url: "https://homeenergybasics.com/heat-pumps/states/nj",
@@ -30,10 +30,10 @@ const faqJsonLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "What heat pump rebates are available in New Jersey in 2026?",
+      name: "What heat pump rebates are available in New Jersey in 2027?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on how you heat now. If you replace gas, oil, or propane heat with a cold-climate heat pump, your electric utility (PSE&G, JCP&L, Atlantic City Electric, or Rockland Electric) pays up to $10,000 or half the project cost, whichever is less. Most of them raise that to $12,000 or 60% for low- and moderate-income homes. If you already heat with electricity, standard rebates from PSE&G, JCP&L, and Atlantic City Electric run $300\u2013$2,000 for an air-source heat pump. The Whole Home program pays $2,000\u2013$7,500 for a package of upgrades, based on your total energy savings. Federal tax credits aren\u2019t available for 2026 installations.",
+        text: "It depends on how you heat now. If you replace gas, oil, or propane heat with a cold-climate heat pump, your electric utility (PSE&G, JCP&L, Atlantic City Electric, or Rockland Electric) pays up to $10,000 or half the project cost, whichever is less. Most of them raise that to $12,000 or 60% for low- and moderate-income homes. If you already heat with electricity, standard rebates from PSE&G, JCP&L, and Atlantic City Electric run $300\u2013$2,000 for an air-source heat pump. The Whole Home program pays $2,000\u2013$7,500 for a package of upgrades, based on your total energy savings. The federal tax credits ended December 31, 2025.",
       },
     },
     {
@@ -82,7 +82,7 @@ const faqJsonLd = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "New Jersey Heat Pump Rebates & Incentives (2026)",
+  headline: "New Jersey Heat Pump Rebates & Incentives (2027)",
   datePublished: "2026-03-22T15:44:19-05:00",
   dateModified: `${incentives.NJ.lastUpdated}T00:00:00Z`,
   author: { "@type": "Organization", name: "Home Energy Basics", url: "https://homeenergybasics.com" },
@@ -110,7 +110,7 @@ export default function NewJerseyPage() {
             {" "}/ New Jersey
           </nav>
           <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            New Jersey Heat Pump Rebates &amp; Incentives (2026)
+            New Jersey Heat Pump Rebates &amp; Incentives (2027)
           </h1>
           <p className="text-lg text-gray-700 leading-relaxed mb-6">
             All four New Jersey electric utilities pay up to <strong>$10,000</strong> to replace gas, oil, or propane heat with a cold-climate heat pump. If you already heat with electricity, standard rebates from PSE&amp;G, JCP&amp;L, and Atlantic City Electric run <strong>$300&ndash;$2,000</strong> for an air-source heat pump. The Whole Home program pays up to <strong>$7,500</strong> for a package of upgrades. You can use more than one program on a project, but each heat pump only gets paid for once. This guide covers PSE&amp;G, JCP&amp;L, Atlantic City Electric, Rockland Electric (RECO), New Jersey Natural Gas, Whole Home, and the status of the federal rebates.
@@ -674,7 +674,7 @@ export default function NewJerseyPage() {
             <p className="text-gray-500 text-xs leading-relaxed">
               <strong>Disclaimer:</strong> This page covers the main statewide,
               utility, and IRA heat pump incentives available to New Jersey
-              homeowners in 2026. It does not calculate savings, guarantee
+              homeowners in 2027. It does not calculate savings, guarantee
               eligibility, or represent any incentive program. Utility rebate
               amounts differ by territory (PSE&amp;G vs. JCP&amp;L vs. ACE vs.
               RECO) and PSE&amp;G&apos;s $10,000 rebate requires full

@@ -7,8 +7,8 @@
 // The questions people ask, the costs, the low-income help and the winter
 // temperatures are in src/app/heat-pumps/states/co/page.tsx.
 //
-// Highline opens January 1, 2027 and Mountain Parks opens January 4, 2027.
-// Change their status from "soon" to "open" after that.
+// Mountain Parks opens January 4, 2027.
+// Change its status from "soon" to "open" after that.
 
 import type { Group, Program, Question, Result, StateSheet } from "./types";
 
@@ -195,8 +195,8 @@ const coops: Program[] = [
   coop({
     id: "highline",
     name: "Highline Electric",
-    status: "soon",
-    amount: "From January 1, 2027",
+    status: "open",
+    amount: "$500 or $1,500",
     phone: "800-816-2236",
     url: "https://www.hea.coop/rebates",
     applies: "you",
@@ -205,13 +205,13 @@ const coops: Program[] = [
     tf: "It’s on your contractor’s quote.",
     any: {
       big: "$500 or $1,500",
-      what: "for an air-source heat pump, starting January 1, 2027. The size decides which one.",
+      what: "for an air-source heat pump. The size decides which one.",
       tiers: [
         ["Up to 1.5 tons", "$500"],
         ["Larger than 1.5 tons", "$1,500"],
       ],
       note: "Add $500 for a ducted heat pump with propane or gas backup heat.",
-      watch: "These are its 2027 amounts. Buying before January 1? Ask what you’d get.",
+      watch: "These amounts started January 1, 2027. If you bought before that, ask what you’d get.",
     },
     next: [
       "Call Highline at 800-816-2236 before you buy, and ask if you need approval before the work starts.",

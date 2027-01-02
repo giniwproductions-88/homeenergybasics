@@ -1786,7 +1786,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Colorado",
     status: "limited",
     lastVerified: "2026-12-27",
-    lastUpdated: "2026-12-27",
+    lastUpdated: "2027-01-01",
     summary:
       "It depends on your electric company. Xcel pays $1,500 a ton for a cold-climate heat pump if you heat with gas, propane or oil, or $750 a ton if you heat with electricity, but most payments are paused until 2027. Black Hills, Colorado Springs, Efficiency Works, Holy Cross and many co-ops pay their own rebates. The state tax credit takes at least $333 off, and Power Ahead pays $1,500 in the Denver area. HEAR is closed for single-family homes, and federal tax credits have ended.",
     sources: [
@@ -2334,7 +2334,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "New Jersey",
     status: "open",
     lastVerified: "2026-12-25",
-    lastUpdated: "2026-12-25",
+    lastUpdated: "2027-01-01",
     summary:
       "All four electric utilities (PSE&G, JCP&L, Atlantic City Electric, and RECO) pay up to $10,000 to replace gas, oil, or propane heat with a heat pump. At PSE&G, JCP&L, and Atlantic City Electric, homes that already heat with electricity get $300–$2,000 for an air-source heat pump. Whole Home pays up to $7,500 for a package of upgrades, but each heat pump only gets paid for once. Federal HEAR/HOMES rebates haven't launched. Federal tax credits ended December 31, 2025.",
     sources: [
@@ -4762,7 +4762,7 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Washington DC",
     status: "open",
     lastVerified: "2026-12-29",
-    lastUpdated: "2026-12-29",
+    lastUpdated: "2027-01-01",
     summary:
       "DCSEU pays $4,000 or $5,000 for a heat pump that replaces gas heat, and $1,000 or $1,500 if you already heat with electricity. Heat pump water heaters get $750 to $1,600. If you heat with oil or propane, ask DCSEU first. The free program for homes at or below 80% of area median income has a waitlist, and its rules are changing. Federal tax credits have ended.",
     sources: [
@@ -6123,9 +6123,9 @@ export const incentives: Record<StateCode, StateIncentive> = {
     stateName: "Kansas",
     status: "limited",
     lastVerified: "2026-12-28",
-    lastUpdated: "2026-12-28",
+    lastUpdated: "2027-01-01",
     summary:
-      "Evergy pays $500\u2013$1,000 for a ducted heat pump in 2026, only to replace a heat pump, or a central air conditioner in a home with electric heat. Wheatland pays $50 per half ton. KEPCo lists $50\u2013$125 per half ton for its 17 member co-ops to pass on, so confirm with yours. Midwest Energy offers on-bill financing. Kansas\u2019s HEAR and HOMES rebates aren\u2019t open yet. Federal 25C/25D expired Dec 2025.",
+      "Evergy paid $500\u2013$1,000 for a ducted heat pump in 2026, only to replace a heat pump, or a central air conditioner in a home with electric heat. Call to confirm its 2027 amounts. Wheatland pays $50 per half ton. KEPCo lists $50\u2013$125 per half ton for its 17 member co-ops to pass on, so confirm with yours. Midwest Energy offers on-bill financing. Kansas\u2019s HEAR and HOMES rebates aren\u2019t open yet. Federal 25C/25D expired Dec 2025.",
     sources: [
       {
         label: "KCC \u2014 Kansas Home Rebates (HEAR/HOMES Status)",

@@ -8,14 +8,14 @@ import StateSheets, { LinkList, MoreItem, SourcesBox } from "@/components/state/
 
 export const metadata: Metadata = {
   title:
-    "Washington DC Heat Pump Rebates 2026: $1,000 to $5,000 | Home Energy Basics",
+    "Washington DC Heat Pump Rebates 2027: $1,000 to $5,000 | Home Energy Basics",
   description:
     "DCSEU pays $4,000 or $5,000 for a heat pump that replaces gas heat, and $1,000 or $1,500 if you heat with electricity. See the rules and deadlines.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/dc",
   },
   openGraph: {
-    title: "Washington DC Heat Pump Rebates 2026",
+    title: "Washington DC Heat Pump Rebates 2027",
     description:
       "What DCSEU pays for a heat pump in Washington DC, who qualifies, and where the free program for lower incomes stands.",
     url: "https://homeenergybasics.com/heat-pumps/states/dc",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Washington DC Heat Pump Rebates & Incentives (2026)",
+  headline: "Washington DC Heat Pump Rebates & Incentives (2027)",
   datePublished: "2026-03-23T21:36:24-05:00",
   dateModified: `${incentives.DC.lastUpdated}T00:00:00Z`,
   author: { "@type": "Organization", name: "Home Energy Basics", url: "https://homeenergybasics.com" },
@@ -243,7 +243,7 @@ export default function WashingtonDCPage() {
       <StateSheets
         sheet={districtOfColumbia}
         incentive={dcIncentive}
-        title="Washington DC Heat Pump Rebates & Incentives (2026)"
+        title="Washington DC Heat Pump Rebates & Incentives (2027)"
         more={more}
       >
         <LinkList>
@@ -254,7 +254,7 @@ export default function WashingtonDCPage() {
           <li><Link href="/federal-heat-pump-tax-credit-expired">Federal tax credits have ended</Link></li>
         </LinkList>
         <p>
-          <b>Disclaimer:</b> This page covers the main DCSEU, District and IRA heat pump incentives available to Washington DC homeowners in 2026. It does not estimate your energy bill savings, guarantee eligibility, or represent any incentive program. Rebate amounts and program rules are subject to change. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with DCSEU and your contractor before making decisions.
+          <b>Disclaimer:</b> This page covers the main DCSEU, District and IRA heat pump incentives available to Washington DC homeowners in 2027. It does not estimate your energy bill savings, guarantee eligibility, or represent any incentive program. Rebate amounts and program rules are subject to change. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with DCSEU and your contractor before making decisions.
         </p>
       </StateSheets>
     </>

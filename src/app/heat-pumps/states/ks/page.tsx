@@ -48,7 +48,7 @@ export default function KansasPage() {
         name: "What heat pump rebates are available in Kansas in 2026?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "It depends on your electric company. Evergy pays $500 to $1,000 for a ducted air-source heat pump and $1,000 for a ground-source one. Either one has to replace a heat pump, or a central air conditioner in a home with electric heat. A mini-split gets $150 if it replaces a mini-split or is added to a home with electric heat. Wheatland Electric pays $50 per half ton, or $200 per unit for a mini-split. FreeState Electric pays $50 to $125 per half ton in its East District. KEPCo, which supplies 17 co-ops, lists the same $50 to $125 per half ton for its members to pass on, and Caney Valley adds $200 of its own. Midwest Energy has financing you repay on your bill, but we found no rebate there. Kansas City BPU\u2019s budget mentions rebates, but it doesn\u2019t post an amount, so call. The state\u2019s HEAR and HOMES rebates aren\u2019t open yet. The federal tax credits ended December 31, 2025.",
+          text: "It depends on your electric company. In 2026, Evergy paid $500 to $1,000 for a ducted air-source heat pump and $1,000 for a ground-source one. Either one had to replace a heat pump, or a central air conditioner in a home with electric heat. A mini-split got $150 if it replaced a mini-split or was added to a home with electric heat. Call 855-667-7594 for its 2027 amounts. Wheatland Electric pays $50 per half ton, or $200 per unit for a mini-split. FreeState Electric pays $50 to $125 per half ton in its East District. KEPCo, which supplies 17 co-ops, lists the same $50 to $125 per half ton for its members to pass on, and Caney Valley adds $200 of its own. Midwest Energy has financing you repay on your bill, but we found no rebate there. Kansas City BPU\u2019s budget mentions rebates, but it doesn\u2019t post an amount, so call. The state\u2019s HEAR and HOMES rebates aren\u2019t open yet. The federal tax credits ended December 31, 2025.",
         },
       },
       {
@@ -77,10 +77,10 @@ export default function KansasPage() {
       },
       {
         "@type": "Question",
-        name: "Will Evergy\u2019s rebates continue in 2027?",
+        name: "Are Evergy\u2019s rebates continuing in 2027?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Evergy\u2019s chart says the program runs until December 31, 2027, but its terms only hold the current amounts through December 31, 2026. The 2027 amounts weren\u2019t posted when we checked. If the work will be done in 2027, call 855-667-7594 and ask what you\u2019ll get before you sign. Your contractor\u2019s application has to reach Evergy within 30 days after the work is done.",
+          text: "Evergy\u2019s chart says the program runs until December 31, 2027, but its terms only held the 2026 amounts through December 31, 2026. We haven\u2019t confirmed the 2027 amounts. Call 855-667-7594 and ask what you\u2019ll get before you sign. Your contractor\u2019s application has to reach Evergy within 30 days after the work is done.",
         },
       },
       {
@@ -119,7 +119,7 @@ export default function KansasPage() {
             <tr>
               <td>Evergy, replacing a heat pump, or a central air conditioner in a home with electric heat</td>
               <td>$500, $700, $900 or $1,000</td>
-              <td>2026 amounts. A higher SEER2 rating gets more. An Evergy-authorized contractor has to do the work</td>
+              <td>2026 amounts, so call for 2027. A higher SEER2 rating gets more. An Evergy-authorized contractor has to do the work</td>
             </tr>
             <tr>
               <td>Evergy, home heated with gas, propane or oil</td>

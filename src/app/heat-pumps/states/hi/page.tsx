@@ -8,14 +8,14 @@ import StateSheets, { LinkList, MoreItem, SourcesBox } from "@/components/state/
 
 export const metadata: Metadata = {
   title:
-    "Hawaii Heat Pump Rebates 2026: Hawaii Energy Instant Rebates + eHale Status | Home Energy Basics",
+    "Hawaii Heat Pump Rebates 2027: Hawaii Energy Instant Rebates + eHale Status | Home Energy Basics",
   description:
     "Hawaii Energy pays $400 to $550 for a mini-split and $500 or $700 for a heat pump water heater. Kauai homes use KIUC. The state\u2019s eHale program isn\u2019t open yet.",
   alternates: {
     canonical: "https://homeenergybasics.com/heat-pumps/states/hi",
   },
   openGraph: {
-    title: "Hawaii Heat Pump Rebates 2026",
+    title: "Hawaii Heat Pump Rebates 2027",
     description:
       "What Hawaii Energy and KIUC pay for mini-splits and heat pump water heaters, who applies, and where the state\u2019s eHale program stands.",
     url: "https://homeenergybasics.com/heat-pumps/states/hi",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const articleJsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Hawaii Heat Pump Rebates & Incentives (2026)",
+  headline: "Hawaii Heat Pump Rebates & Incentives (2027)",
   datePublished: "2026-03-23T21:52:26-05:00",
   dateModified: `${incentives.HI.lastUpdated}T00:00:00Z`,
   author: { "@type": "Organization", name: "Home Energy Basics", url: "https://homeenergybasics.com" },
@@ -45,7 +45,7 @@ export default function HawaiiPage() {
     mainEntity: [
       {
         "@type": "Question",
-        name: "What heat pump rebates are available in Hawaii in 2026?",
+        name: "What heat pump rebates are available in Hawaii in 2027?",
         acceptedAnswer: {
           "@type": "Answer",
           text: "On every island except Kauai, Hawaii Energy pays $400 to $550 for each mini-split that qualifies and $500 or $700 for a heat pump water heater. It also pays $1,250 to replace an old central AC, but its form doesn\u2019t say if a heat pump counts, so ask first. On Kauai, KIUC pays $500 for a heat pump water heater. It also pays $250 or $350 for a new split air conditioner that replaces an old one, but its form doesn\u2019t mention heat pumps either, so ask KIUC too. The state\u2019s eHale program isn\u2019t open yet, and federal tax credits ended December 31, 2025.",
@@ -271,7 +271,7 @@ export default function HawaiiPage() {
       <StateSheets
         sheet={hawaii}
         incentive={hiIncentive}
-        title="Hawaii Heat Pump Rebates and Incentives (2026)"
+        title="Hawaii Heat Pump Rebates and Incentives (2027)"
         more={more}
       >
         <LinkList>
@@ -282,7 +282,7 @@ export default function HawaiiPage() {
           <li><Link href="/federal-heat-pump-tax-credit-expired">Federal tax credits have ended</Link></li>
         </LinkList>
         <p>
-          <b>Disclaimer:</b> This page covers the main Hawaii Energy, KIUC and state heat pump incentives available to Hawaii homeowners in 2026. It does not estimate your energy bill savings, guarantee eligibility, or represent any incentive program. Rebate amounts and program rules are subject to change. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with Hawaii Energy or KIUC and your contractor before making decisions.
+          <b>Disclaimer:</b> This page covers the main Hawaii Energy, KIUC and state heat pump incentives available to Hawaii homeowners in 2027. It does not estimate your energy bill savings, guarantee eligibility, or represent any incentive program. Rebate amounts and program rules are subject to change. We verify status regularly but programs can change without notice. Always confirm current amounts and eligibility with Hawaii Energy or KIUC and your contractor before making decisions.
         </p>
       </StateSheets>
     </>

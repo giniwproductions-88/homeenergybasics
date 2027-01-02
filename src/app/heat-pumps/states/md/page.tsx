@@ -1022,7 +1022,7 @@ export default function MarylandPage() {
             </li>
             <li>
               <Link href="/heat-pumps/states/dc" className="text-brand-600 hover:underline">
-                Washington DC Heat Pump Rebates &amp; Incentives (2026)
+                Washington DC Heat Pump Rebates &amp; Incentives (2027)
               </Link>
             </li>
             <li>

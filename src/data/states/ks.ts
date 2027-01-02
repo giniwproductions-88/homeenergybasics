@@ -8,8 +8,8 @@
 // winter temperatures are in src/app/heat-pumps/states/ks/page.tsx.
 //
 // Evergy's terms hold its amounts through December 31, 2026, but its chart says
-// the program runs to December 31, 2027. endsOn is the earlier date, so
-// check-internal.mjs flags the sheet until the 2027 amounts are in.
+// the program runs to December 31, 2027. It says "call" since January 1, 2027.
+// When the 2027 amounts are confirmed, set it back to "open" and change endsOn.
 //
 // The co-ops here pay by the half ton, so their amounts are written that way.
 // The sheet only multiplies amounts written as "a ton".
@@ -53,7 +53,7 @@ const EVERGY_TIERS = [
 ] as const;
 const EVERGY_CONTRACTOR = "The work has to be done by an Evergy-authorized contractor, who also sends in the application. If you hire anyone else, you can’t get the rebate.";
 const EVERGY_MINI = "A mini-split gets $150, and only if it replaces a mini-split or is added to a home with electric heat.";
-const EVERGY_YEAR = "These are the 2026 amounts. The 2027 amounts weren’t posted when we checked.";
+const EVERGY_YEAR = "These are the 2026 amounts. We haven’t confirmed the 2027 amounts, so call before you buy.";
 
 /* ------------------------------ the KEPCo co-ops ------------------------------ */
 
@@ -223,8 +223,8 @@ export const kansas: StateSheet = {
   code: "KS",
   lead: "Pick your electric company and your rebate sheet fills in. Anything left in yellow is what to find out before you come back.",
   start: [
-    ["Open now", "Evergy, Wheatland, FreeState (East District) and Caney Valley"],
-    ["Call first", "Other KEPCo co-ops and Kansas City BPU"],
+    ["Open now", "Wheatland, FreeState (East District) and Caney Valley"],
+    ["Call first", "Evergy, other KEPCo co-ops and Kansas City BPU"],
     ["Not open yet", "State rebates called HEAR and HOMES"],
     ["Ended", "Federal tax credits"],
   ],
@@ -235,10 +235,10 @@ export const kansas: StateSheet = {
         {
           id: "evergy",
           name: "Evergy",
-          status: "open",
+          status: "call",
           endsOn: "2026-12-31",
           amount: "$500–$1,000",
-          sub: "2026 amounts, for homes with electric heat or a heat pump",
+          sub: "2026 amounts, for homes with electric heat or a heat pump. Call for 2027",
           ask: HEAT,
           any: {
             big: "$500 to $1,000",
@@ -280,8 +280,8 @@ export const kansas: StateSheet = {
           appliesNote: "You can’t apply yourself. Many contractors can take the rebate off your price upfront.",
           contractors: ["https://findprovider.evergy.com/", "Find an Evergy-authorized contractor"],
           next: [
+            `Call ${EVERGY_PHONE} and ask for the 2027 amounts.`,
             "Pick a contractor from Evergy’s list.",
-            `Having the work done in 2027? Call ${EVERGY_PHONE} and ask for the amounts first.`,
             "The application has to reach Evergy within 30 days after the work is done. Ask your contractor for a copy.",
           ],
           hop: ["state", "See the state rebates that haven’t opened yet"],
@@ -290,7 +290,7 @@ export const kansas: StateSheet = {
           link: "Open Evergy’s rebate page",
           rules: [
             ["What it can replace:", "a heat pump, or a central air conditioner in a home with an electric furnace or baseboards. The old equipment can be working or broken. If you have electric heat but no central air conditioner, call and ask."],
-            ["Dates:", "Evergy’s terms hold these amounts through December 31, 2026, and say they can change without notice. Its chart says the program itself runs until December 31, 2027."],
+            ["Dates:", "Evergy’s terms held these amounts through December 31, 2026, and say they can change without notice. Its chart says the program itself runs until December 31, 2027."],
             ["Equipment:", "the system has to be AHRI certified at its SEER2 rating. That takes a matching coil, and may take a new furnace or air handler."],
             ["Money:", "funds are limited, and it’s first come, first served."],
             ["Renters:", "you need your landlord’s consent."],
